@@ -38,7 +38,7 @@
     },
     "Independent": {
       "name": "Independente",
-      "description": "<p>Em um encontro, se você não Comandar seu familiar, ele ainda recebe 1 ação a cada rodada. Normalmente, você ainda decide como ele gasta essa ação, mas o MJ pode determinar que seu familiar escolha as próprias táticas em vez de realizar sua ação preferida. Isto não funciona com @UUID[Compendium.pf2e.familiar-abilities.Item.9PsptrEoCC4QdM23]{Valete} ou habilidades similares que exigem um comando, se você for capaz de cavalgar seu familiar, ou em situações similares.</p>"
+      "description": "<p>Em um encontro, se você não Comandar seu familiar, ele ainda recebe 1 ação a cada rodada. Normalmente, você ainda decide como ele gasta essa ação, mas o Mestre pode determinar que seu familiar escolha as próprias táticas em vez de realizar sua ação preferida. Isto não funciona com @UUID[Compendium.pf2e.familiar-abilities.Item.9PsptrEoCC4QdM23]{Valete} ou habilidades similares que exigem um comando, se você for capaz de cavalgar seu familiar, ou em situações similares.</p>"
     },
     "Radiant": {
       "name": "Radiante",
@@ -202,7 +202,7 @@
     },
     "Verdant Burst": {
       "name": "Explosão Verdejante",
-      "description": "<p><strong>Pré-requisitos</strong> @UUID[Compendium.pf2e.feats-srd.Item.baz18CdB13DVMHV9]{Segredos do Familiar Leshy}</p>\n<p>Quando seu familiar morre, ele libera sua energia primal para conjurar a versão de 3 ações de @UUID[Compendium.pf2e.spells-srd.Item.rfZpqmj0AIIdkVIs]{Curar}, elevada a um ranque abaixo do seu slot de magia de ranque mais alto. A magia <em>curar</em> ganha um bônus de condição igual ao dobro do ranque da magia aos Pontos de Vida que ela restaura a plantas. Você deve ser capaz de conjurar magias de 2º ranque usando slots de magia para selecionar esta habilidade de familiar.</p>"
+      "description": "<p><strong>Pré-requisitos</strong> @UUID[Compendium.pf2e.feats-srd.Item.baz18CdB13DVMHV9]{Segredos do Familiar Leshy}</p>\n<p>Quando seu familiar morre, ele libera sua energia primal para conjurar a versão de 3 ações de @UUID[Compendium.pf2e.spells-srd.Item.rfZpqmj0AIIdkVIs]{Curar}, elevada a um ranque abaixo do seu slot de magia de ranque mais alto. A magia <em>curar</em> recebe um bônus de condição igual ao dobro do ranque da magia aos Pontos de Vida que ela restaura a plantas. Você deve ser capaz de conjurar magias de 2º ranque usando slots de magia para selecionar esta habilidade de familiar.</p>"
     },
     "Touch Telepathy": {
       "name": "Telepatia por Toque",
@@ -294,7 +294,7 @@
     },
     "Kindling": {
       "name": "Isca",
-      "description": "<p>Você pode imolar o corpo do seu familiar para um surto de poder. Uma vez por dia como uma ação livre, quando você Conjurar uma Magia que tenha o traço fogo, cause dano e não tenha duração, você pode sacrificar seu familiar para potencializar a magia. Seu familiar é imediatamente morto, e você ganha um bônus de condição ao dano dessa magia igual ao dobro do ranque da magia.</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.Pe4qwrE1oU68iW4g]{Efeito: Isca}</p>"
+      "description": "<p>Você pode imolar o corpo do seu familiar para um surto de poder. Uma vez por dia como uma ação livre, quando você Conjurar uma Magia que tenha o traço fogo, cause dano e não tenha duração, você pode sacrificar seu familiar para potencializar a magia. Seu familiar é imediatamente morto, e você recebe um bônus de condição ao dano dessa magia igual ao dobro do ranque da magia.</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.Pe4qwrE1oU68iW4g]{Efeito: Isca}</p>"
     },
     "Major Resistance": {
       "name": "Resistência Maior",
@@ -322,7 +322,7 @@
     },
     "Skilled": {
       "name": "Habilidoso",
-      "description": "<p>Escolha uma perícia diferente de Acrobacia ou Furtividade. O modificador do seu familiar para essa perícia é igual ao seu nível mais o modificador do seu atributo de conjuração, em vez de apenas o seu nível. Você pode selecionar esta habilidade repetidamente, escolhendo uma perícia diferente a cada vez.</p>"
+      "description": "<p>Escolha uma perícia diferente de Acrobatismo ou Furtividade. O modificador do seu familiar para essa perícia é igual ao seu nível mais o modificador do seu atributo de conjuração, em vez de apenas o seu nível. Você pode selecionar esta habilidade repetidamente, escolhendo uma perícia diferente a cada vez.</p>"
     },
     "Fungus": {
       "name": "Fungo",

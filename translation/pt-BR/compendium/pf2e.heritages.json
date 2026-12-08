@@ -34,7 +34,7 @@
     },
     "Warrenbred Hobgoblin": {
       "name": "Hobgoblin Criado em Tocas",
-      "description": "<p>Seus ancestrais viviam no subsolo. Suas orelhas são maiores que as de outros hobgoblins e sensíveis a ecos. Enquanto estiver no subsolo, quando você mirar um oponente @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Ocultado} de você ou @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{Escondido} de você, reduza a CD do teste simples para 3 para um alvo ocultado ou 9 para um escondido. Além disso, se você obtiver sucesso em um teste de Acrobacia para @UUID[Compendium.pf2e.actionspf2e.Item.kMcV8e5EZUxa6evt]{Apertar}, você obtém sucesso crítico em vez disso.</p>"
+      "description": "<p>Seus ancestrais viviam no subsolo. Suas orelhas são maiores que as de outros hobgoblins e sensíveis a ecos. Enquanto estiver no subsolo, quando você mirar um oponente @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Ocultado} de você ou @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{Escondido} de você, reduza a CD do teste simples para 3 para um alvo ocultado ou 9 para um escondido. Além disso, se você obtiver sucesso em um teste de Acrobatismo para @UUID[Compendium.pf2e.actionspf2e.Item.kMcV8e5EZUxa6evt]{Apertar}, você obtém sucesso crítico em vez disso.</p>"
     },
     "Climbing Animal": {
       "name": "Animal Escalador",
@@ -50,7 +50,7 @@
     },
     "Hunting Catfolk": {
       "name": "Povo-Felino Caçador",
-      "description": "<p>Você vem de uma longa linhagem de caçadores e rastreadores habilidosos e tem um senso de olfato particularmente apurado. Você ganha olfato impreciso com alcance de 9 metros (30 pés). Isso significa que você pode usar seu senso de olfato para determinar a localização de uma criatura. O MJ normalmente dobrará o alcance se você estiver a favor do vento da criatura ou reduzirá o alcance pela metade se você estiver contra o vento.</p>\n<p>Além disso, você recebe +2 de bônus de circunstância para @UUID[Compendium.pf2e.actionspf2e.Item.EA5vuSgJfiHH7plD]{Rastrear} uma criatura ou objeto se já o tiver cheirado antes.</p>"
+      "description": "<p>Você vem de uma longa linhagem de caçadores e rastreadores habilidosos e tem um senso de olfato particularmente apurado. Você ganha olfato impreciso com alcance de 9 metros (30 pés). Isso significa que você pode usar seu senso de olfato para determinar a localização de uma criatura. O Mestre normalmente dobrará o alcance se você estiver a favor do vento da criatura ou reduzirá o alcance pela metade se você estiver contra o vento.</p>\n<p>Além disso, você recebe +2 de bônus de circunstância para @UUID[Compendium.pf2e.actionspf2e.Item.EA5vuSgJfiHH7plD]{Rastrear} uma criatura ou objeto se já o tiver cheirado antes.</p>"
     },
     "Nephilim": {
       "name": "Nefilim",
@@ -102,7 +102,7 @@
     },
     "Cavernstalker Kobold": {
       "name": "Kobold Caçador de Cavernas",
-      "description": "<p>Você nasceu em uma toca com túneis estreitos que também era o lar de um ser de energia primal da terra, o que o tornou ágil e flexível. Ao @UUID[Compendium.pf2e.actionspf2e.Item.pprgrYQ1QnIDGZiy]{Escalar} paredes de rocha, estalactites e outras características de pedra natural, você se move a metade da sua Velocidade com sucesso e à Velocidade plena com sucesso crítico (e se move à Velocidade plena com sucesso se tiver @UUID[Compendium.pf2e.feats-srd.Item.P04Hw8E6WAWARKHP]{Escalada Rápida}). Isso não o afeta se você estiver usando uma velocidade de escalada. Se você obtiver sucesso em um teste de Acrobacia para @UUID[Compendium.pf2e.actionspf2e.Item.kMcV8e5EZUxa6evt]{Apertar}, você obtém sucesso crítico em vez disso.</p>"
+      "description": "<p>Você nasceu em uma toca com túneis estreitos que também era o lar de um ser de energia primal da terra, o que o tornou ágil e flexível. Ao @UUID[Compendium.pf2e.actionspf2e.Item.pprgrYQ1QnIDGZiy]{Escalar} paredes de rocha, estalactites e outras características de pedra natural, você se move a metade da sua Velocidade com sucesso e à Velocidade plena com sucesso crítico (e se move à Velocidade plena com sucesso se tiver @UUID[Compendium.pf2e.feats-srd.Item.P04Hw8E6WAWARKHP]{Escalada Rápida}). Isso não o afeta se você estiver usando uma velocidade de escalada. Se você obtiver sucesso em um teste de Acrobatismo para @UUID[Compendium.pf2e.actionspf2e.Item.kMcV8e5EZUxa6evt]{Apertar}, você obtém sucesso crítico em vez disso.</p>"
     },
     "Liminal Catfolk": {
       "name": "Povo-Felino Liminar",
@@ -134,7 +134,7 @@
     },
     "Shadow of the Sailor": {
       "name": "Sombra do Marinheiro",
-      "description": "<p>Sua sombra desliza pela superfície da água, e você também. Você pode caminhar sobre a superfície de água parada e outros líquidos não prejudiciais, movendo-se a metade da sua Velocidade normal. Você também pode tentar caminhar ao longo da superfície de água corrente, ainda se movendo a metade da Velocidade, mas para fazê-lo, você deve ter sucesso em um teste de Acrobacia para @UUID[Compendium.pf2e.actionspf2e.Item.M76ycLAqHoAgbcej]{Equilibrar-se} usando a CD de um teste de Nadar para se mover pela água; em uma falha, você cai na água. Este teste de Acrobacia não usa uma ação.</p>"
+      "description": "<p>Sua sombra desliza pela superfície da água, e você também. Você pode caminhar sobre a superfície de água parada e outros líquidos não prejudiciais, movendo-se a metade da sua Velocidade normal. Você também pode tentar caminhar ao longo da superfície de água corrente, ainda se movendo a metade da Velocidade, mas para fazê-lo, você deve ter sucesso em um teste de Acrobatismo para @UUID[Compendium.pf2e.actionspf2e.Item.M76ycLAqHoAgbcej]{Equilibrar-se} usando a CD de um teste de Nadar para se mover pela água; em uma falha, você cai na água. Este teste de Acrobatismo não usa uma ação.</p>"
     },
     "Steadfast Tanuki": {
       "name": "Tanuki Inabalável",
@@ -490,7 +490,7 @@
     },
     "Ascetic Tanuki": {
       "name": "Tanuki Asceta",
-      "description": "<p>Dizem que sua forma arredondada é resultado de calma e contenção, não de indulgência. Você recebe faro como sentido impreciso com alcance de 9 metros (30 pés). O MJ normalmente dobrará o alcance se você estiver a favor do vento em relação a algo que está tentando cheirar, ou reduzirá o alcance pela metade se estiver contra o vento. Além disso, você recebe +2 de bônus de circunstância em testes de Percepção sempre que estiver tentando localizar comida, bebida ou um item consumível ingerido (como uma poção ou elixir) usando seu faro.</p>"
+      "description": "<p>Dizem que sua forma arredondada é resultado de calma e contenção, não de indulgência. Você recebe faro como sentido impreciso com alcance de 9 metros (30 pés). O Mestre normalmente dobrará o alcance se você estiver a favor do vento em relação a algo que está tentando cheirar, ou reduzirá o alcance pela metade se estiver contra o vento. Além disso, você recebe +2 de bônus de circunstância em testes de Percepção sempre que estiver tentando localizar comida, bebida ou um item consumível ingerido (como uma poção ou elixir) usando seu faro.</p>"
     },
     "Fruit Leshy": {
       "name": "Leshy Frutífero",
@@ -506,11 +506,11 @@
     },
     "Observant Halfling": {
       "name": "Halfling Observador",
-      "description": "<p>Seus sentidos bem afiados rapidamente alertam você sobre perigos ou truques. Você ganha +1 de bônus de circunstância à sua CD de Percepção, embora não em seus testes de Percepção.</p>"
+      "description": "<p>Seus sentidos bem afiados rapidamente alertam você sobre perigos ou truques. Você recebe +1 de bônus de circunstância à sua CD de Percepção, embora não em seus testes de Percepção.</p>"
     },
     "Waning Moon Sarangay": {
       "name": "Sarangay da Lua Minguante",
-      "description": "<p>Seus ancestrais foram nomeados em homenagem à lua em transição, sempre mutável e efêmera. Eles são guardiões de artes secretas, assim como a lua minguante esconde seu rosto, e suas comunidades eram muito respeitadas por seus contadores de histórias, artistas e performers. Você viveu entre sua comunidade nas bordas de florestas ou rios, onde muitas respostas chegavam como enigmas, e aprendeu a ver o mundo de diferentes perspectivas. Seu povo frequentemente tem cores vermelhas ou fulvas, com olhos proeminentes e chifres achatados e compactos. Você se torna treinado em Acrobacia, Manufatura ou Performance à sua escolha.</p>\n<p>Uma vez por dia, quando você obtém uma falha crítica com a perícia escolhida, pode relançar o teste, tomando o novo resultado, mesmo que seja pior. Relançar desta forma é um efeito de fortúnio.</p>"
+      "description": "<p>Seus ancestrais foram nomeados em homenagem à lua em transição, sempre mutável e efêmera. Eles são guardiões de artes secretas, assim como a lua minguante esconde seu rosto, e suas comunidades eram muito respeitadas por seus contadores de histórias, artistas e performers. Você viveu entre sua comunidade nas bordas de florestas ou rios, onde muitas respostas chegavam como enigmas, e aprendeu a ver o mundo de diferentes perspectivas. Seu povo frequentemente tem cores vermelhas ou fulvas, com olhos proeminentes e chifres achatados e compactos. Você se torna treinado em Acrobatismo, Manufatura ou Performance à sua escolha.</p>\n<p>Uma vez por dia, quando você obtém uma falha crítica com a perícia escolhida, pode relançar o teste, tomando o novo resultado, mesmo que seja pior. Relançar desta forma é um efeito de fortúnio.</p>"
     },
     "Laborer Android": {
       "name": "Androide Trabalhador",
@@ -538,7 +538,7 @@
     },
     "Impersonator Android": {
       "name": "Androide Impostor",
-      "description": "<p>Seu corpo foi aumentado com processos e uma aparência destinados a se misturar mais facilmente com humanos.</p>\n<p>Você se torna treinado em Dissimulação (ou em outra perícia se já fosse treinado em Dissimulação). Você não precisa de um kit de disfarce ao tentar testes de Dissimulação para @UUID[Compendium.pf2e.actionspf2e.Item.AJstokjdG6iDjVjE]{Imitar} um humano.</p>\n<p>Além disso, você ganha +4 de bônus de circunstância em testes de Imitar para fingir ser uma versão humana de si mesmo, em vez de um androide. Esse bônus não se aplica a outros testes de Imitar humanos.</p>"
+      "description": "<p>Seu corpo foi aumentado com processos e uma aparência destinados a se misturar mais facilmente com humanos.</p>\n<p>Você se torna treinado em Dissimulação (ou em outra perícia se já fosse treinado em Dissimulação). Você não precisa de um kit de disfarce ao tentar testes de Dissimulação para @UUID[Compendium.pf2e.actionspf2e.Item.AJstokjdG6iDjVjE]{Imitar} um humano.</p>\n<p>Além disso, você recebe +4 de bônus de circunstância em testes de Imitar para fingir ser uma versão humana de si mesmo, em vez de um androide. Esse bônus não se aplica a outros testes de Imitar humanos.</p>"
     },
     "Sanctuary Samsaran": {
       "name": "Samsaran do Santuário",
@@ -566,7 +566,7 @@
     },
     "Sharp-Eared Catfolk": {
       "name": "Povo-Felino Orelhas Aguçadas",
-      "description": "<p>Você nasceu com orelhas grandes e expressivas que se movem com seu humor e ficam alertas ao menor som inesperado. Você ganha +2 de bônus de circunstância para localizar criaturas não detectadas que você pudesse ouvir a até 9 metros (30 pés) com a ação @UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{Buscar}. Enquanto você estiver ciente de uma criatura pelo som, uma vez por rodada, suas orelhas podem ajudá-lo a @UUID[Compendium.pf2e.actionspf2e.Item.sn2hIy1iIJX9Vpgj]{Apontar} a criatura para todos os aliados como uma ação livre.</p>"
+      "description": "<p>Você nasceu com orelhas grandes e expressivas que se movem com seu humor e ficam alertas ao menor som inesperado. Você recebe +2 de bônus de circunstância para localizar criaturas não detectadas que você pudesse ouvir a até 9 metros (30 pés) com a ação @UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{Buscar}. Enquanto você estiver ciente de uma criatura pelo som, uma vez por rodada, suas orelhas podem ajudá-lo a @UUID[Compendium.pf2e.actionspf2e.Item.sn2hIy1iIJX9Vpgj]{Apontar} a criatura para todos os aliados como uma ação livre.</p>"
     },
     "Ancient Elf": {
       "name": "Elfo Antigo",
@@ -598,7 +598,7 @@
     },
     "Dragonscaled Kobold": {
       "name": "Kobold Escamas de Dragão",
-      "description": "<p>Graças à associação de sua toca com um dragão, suas escamas são mais resistentes do que as de outros kobolds. Você ganha 10 Pontos de Vida de sua ancestralidade em vez de 6. Você ganha +1 de bônus de circunstância em salvamentos contra sopro de dragão, efeitos com o traço sono e efeitos que o deixariam @UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{Paralisado}.</p>"
+      "description": "<p>Graças à associação de sua toca com um dragão, suas escamas são mais resistentes do que as de outros kobolds. Você ganha 10 Pontos de Vida de sua ancestralidade em vez de 6. Você recebe +1 de bônus de circunstância em salvamentos contra sopro de dragão, efeitos com o traço sono e efeitos que o deixariam @UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{Paralisado}.</p>"
     },
     "Sturdy Skeleton": {
       "name": "Esqueleto Robusto",
@@ -614,7 +614,7 @@
     },
     "Liminal Fetchling": {
       "name": "Fetchling Liminar",
-      "description": "<p>Você vem de uma linhagem de fetchlings com uma conexão mais próxima com os Planos Etéreo e das Sombras, e você compartilha a afinidade desses reinos com o entremeio e o invisível. Você ganha +1 de bônus de circunstância para localizar criaturas @UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{Não Detectadas} a até 18 metros (60 pés) ao usar a ação Buscar. Seu teste simples para mirar criaturas @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Ocultadas} é @Check[flat|dc:3] em vez de CD 5, e seu teste simples para mirar criaturas não detectadas é @Check[flat|dc:9] em vez de CD 11.</p>"
+      "description": "<p>Você vem de uma linhagem de fetchlings com uma conexão mais próxima com os Planos Etéreo e das Sombras, e você compartilha a afinidade desses reinos com o entremeio e o invisível. Você recebe +1 de bônus de circunstância para localizar criaturas @UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{Não Detectadas} a até 18 metros (60 pés) ao usar a ação Buscar. Seu teste simples para mirar criaturas @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Ocultadas} é @Check[flat|dc:3] em vez de CD 5, e seu teste simples para mirar criaturas não detectadas é @Check[flat|dc:9] em vez de CD 11.</p>"
     },
     "Reef Merfolk": {
       "name": "Povo do Mar do Recife",
@@ -634,7 +634,7 @@
     },
     "Born of Elements": {
       "name": "Nascido dos Elementos",
-      "description": "<p>Você era um aspecto da natureza — a chuva, o vento, um raio de luz — até que as essências selvagens lhe deram uma alma. Devido à sua conexão natural, a tradição de quaisquer magias ou habilidades mágicas que você ganha de uma herança ou talento de ancestralidade yaoguai é primal em vez de sua tradição normal (geralmente oculto).</p><ul><li><strong>Forma Humanoide</strong> Você permanece sintonizado com o mundo natural. Você ganha +1 de bônus de circunstância em testes de Sobrevivência para @UUID[Compendium.pf2e.actionspf2e.Item.fJImDBQfqfjKJOhk]{Sentido de Direção}, e não sofre penalidade se não tiver uma bússola.</li><li><strong>Forma Yaoguai</strong> O poder da natureza flui por você, pronto para se manifestar. Escolha @UUID[Compendium.pf2e.spells-srd.Item.kBhaPuzLUSwS6vVf]{Arco Elétrico}, @UUID[Compendium.pf2e.spells-srd.Item.IxhGEKl63R4QBvkj]{Queimadura de Frio}, @UUID[Compendium.pf2e.spells-srd.Item.6DfLZBl8wKIV03Iq]{Ignição}, @UUID[Compendium.pf2e.spells-srd.Item.iYRDFxeVpJ5KIjmr]{Dardos de Agulha}, @UUID[Compendium.pf2e.spells-srd.Item.9I8mp7RkjeXbkYfx]{Madeirão}, @UUID[Compendium.pf2e.spells-srd.Item.zA0jNIBRgLsyTpbm]{Dispersão de Escombros}, @UUID[Compendium.pf2e.spells-srd.Item.1Yoipc5jNcMehtEW]{Rajada Cortante} ou @UUID[Compendium.pf2e.spells-srd.Item.eSL5hVT9gXrnRLtd]{Jorro}. Você pode conjurar esta magia como um truque inato primal à vontade. Um truque é elevado a um ranque de magia igual à metade do seu nível arredondado para cima.</li></ul>"
+      "description": "<p>Você era um aspecto da natureza — a chuva, o vento, um raio de luz — até que as essências selvagens lhe deram uma alma. Devido à sua conexão natural, a tradição de quaisquer magias ou habilidades mágicas que você ganha de uma herança ou talento de ancestralidade yaoguai é primal em vez de sua tradição normal (geralmente oculto).</p><ul><li><strong>Forma Humanoide</strong> Você permanece sintonizado com o mundo natural. Você recebe +1 de bônus de circunstância em testes de Sobrevivência para @UUID[Compendium.pf2e.actionspf2e.Item.fJImDBQfqfjKJOhk]{Sentido de Direção}, e não sofre penalidade se não tiver uma bússola.</li><li><strong>Forma Yaoguai</strong> O poder da natureza flui por você, pronto para se manifestar. Escolha @UUID[Compendium.pf2e.spells-srd.Item.kBhaPuzLUSwS6vVf]{Arco Elétrico}, @UUID[Compendium.pf2e.spells-srd.Item.IxhGEKl63R4QBvkj]{Queimadura de Frio}, @UUID[Compendium.pf2e.spells-srd.Item.6DfLZBl8wKIV03Iq]{Ignição}, @UUID[Compendium.pf2e.spells-srd.Item.iYRDFxeVpJ5KIjmr]{Dardos de Agulha}, @UUID[Compendium.pf2e.spells-srd.Item.9I8mp7RkjeXbkYfx]{Madeirão}, @UUID[Compendium.pf2e.spells-srd.Item.zA0jNIBRgLsyTpbm]{Dispersão de Escombros}, @UUID[Compendium.pf2e.spells-srd.Item.1Yoipc5jNcMehtEW]{Rajada Cortante} ou @UUID[Compendium.pf2e.spells-srd.Item.eSL5hVT9gXrnRLtd]{Jorro}. Você pode conjurar esta magia como um truque inato primal à vontade. Um truque é elevado a um ranque de magia igual à metade do seu nível arredondado para cima.</li></ul>"
     },
     "Fodder Skeleton": {
       "name": "Esqueleto Descartável",
@@ -654,7 +654,7 @@
     },
     "Tactile Azarketi": {
       "name": "Azarketi Tátil",
-      "description": "<p>Sua pele pode detectar as menores mudanças nas correntes oceânicas. Você ganha percepção de ondas imprecisa com alcance de 9 metros (30 pés), permitindo que você detecte movimentos na água ao seu redor. Você também ganha +1 de bônus de circunstância em testes de Sobrevivência para Sentido de Direção em ambientes aquáticos.</p>"
+      "description": "<p>Sua pele pode detectar as menores mudanças nas correntes oceânicas. Você ganha percepção de ondas imprecisa com alcance de 9 metros (30 pés), permitindo que você detecte movimentos na água ao seu redor. Você também recebe +1 de bônus de circunstância em testes de Sobrevivência para Sentido de Direção em ambientes aquáticos.</p>"
     },
     "Mightyfall Kobold": {
       "name": "Kobold da Queda Poderosa",
@@ -666,7 +666,7 @@
     },
     "Great Kholo": {
       "name": "Grande Kholo",
-      "description": "<p>Você é um kholo imponente e poderoso, com pelagem fulva e manchas marrons no couro. Você ganha 10 Pontos de Vida de sua ancestralidade em vez de 8 e ganha +1 de bônus de circunstância em testes de Atletismo para @UUID[Compendium.pf2e.actionspf2e.Item.lOE4yjUnETTdaf2T]{Reposicionar}, @UUID[Compendium.pf2e.actionspf2e.Item.7blmbDrQFNfdT731]{Empurrar} ou @UUID[Compendium.pf2e.actionspf2e.Item.ge56Lu1xXVFYUnLP]{Derrubar}.</p>"
+      "description": "<p>Você é um kholo imponente e poderoso, com pelagem fulva e manchas marrons no couro. Você ganha 10 Pontos de Vida de sua ancestralidade em vez de 8 e recebe +1 de bônus de circunstância em testes de Atletismo para @UUID[Compendium.pf2e.actionspf2e.Item.lOE4yjUnETTdaf2T]{Reposicionar}, @UUID[Compendium.pf2e.actionspf2e.Item.7blmbDrQFNfdT731]{Empurrar} ou @UUID[Compendium.pf2e.actionspf2e.Item.ge56Lu1xXVFYUnLP]{Derrubar}.</p>"
     },
     "Naari": {
       "name": "Naari",
@@ -690,7 +690,7 @@
     },
     "Tunnel Rat": {
       "name": "Rato dos Túneis",
-      "description": "<p>Você pode comprimir facilmente seu corpo e passar por frestas. Você ganha o talento @UUID[Compendium.pf2e.feats-srd.Item.3G8xUlgCjRmRJNfP]{Apertar Rápido} como um talento bônus, mesmo que não seja treinado em Acrobacia. Espaços apertados que não sejam apertados o suficiente para exigir a ação @UUID[Compendium.pf2e.actionspf2e.Item.kMcV8e5EZUxa6evt]{Apertar} não são terreno difícil para você.</p>"
+      "description": "<p>Você pode comprimir facilmente seu corpo e passar por frestas. Você ganha o talento @UUID[Compendium.pf2e.feats-srd.Item.3G8xUlgCjRmRJNfP]{Apertar Rápido} como um talento bônus, mesmo que não seja treinado em Acrobatismo. Espaços apertados que não sejam apertados o suficiente para exigir a ação @UUID[Compendium.pf2e.actionspf2e.Item.kMcV8e5EZUxa6evt]{Apertar} não são terreno difícil para você.</p>"
     },
     "Unbreakable Goblin": {
       "name": "Goblin Inquebrável",
@@ -726,7 +726,7 @@
     },
     "Unseen Lizardfolk": {
       "name": "Povo-Lagarto Invisível",
-      "description": "<p>Você pode mudar a cor da sua pele para se misturar à sua vizinhança, fazendo mudanças menores com uma única ação e mudanças dramáticas ao longo de uma hora. Quando você está em uma área onde sua coloração é aproximadamente semelhante ao ambiente (por exemplo, verde floresta em uma floresta), você pode usar a aplicação menor de ação única desta habilidade para fazer mudanças localizadas que ajudam você a se misturar à sua vizinhança, ganhando +2 de bônus de circunstância em testes de Furtividade até que sua vizinhança mude de coloração ou padrão.</p>"
+      "description": "<p>Você pode mudar a cor da sua pele para se misturar à sua vizinhança, fazendo mudanças menores com uma única ação e mudanças dramáticas ao longo de uma hora. Quando você está em uma área onde sua coloração é aproximadamente semelhante ao ambiente (por exemplo, verde floresta em uma floresta), você pode usar a aplicação menor de ação única desta habilidade para fazer mudanças localizadas que ajudam você a se misturar à sua vizinhança, recebendo +2 de bônus de circunstância em testes de Furtividade até que sua vizinhança mude de coloração ou padrão.</p>"
     },
     "Artisan Android": {
       "name": "Androide Artesão",
@@ -738,7 +738,7 @@
     },
     "Enchanting Lily": {
       "name": "Lírio Encantador",
-      "description": "<p>Você cheira de forma muito agradável — um aroma delicado e floral como a fragrância intoxicante de lírios e o suave cheiro de lilases. Você é treinado em Diplomacia (ou em outra perícia se já fosse treinado em Diplomacia). Você também ganha +1 de bônus de circunstância em testes para @UUID[Compendium.pf2e.actionspf2e.Item.OX4fy22hQgUHDr0q]{Causar Impressão} se o alvo puder sentir sua fragrância.</p>"
+      "description": "<p>Você cheira de forma muito agradável — um aroma delicado e floral como a fragrância intoxicante de lírios e o suave cheiro de lilases. Você é treinado em Diplomacia (ou em outra perícia se já fosse treinado em Diplomacia). Você também recebe +1 de bônus de circunstância em testes para @UUID[Compendium.pf2e.actionspf2e.Item.OX4fy22hQgUHDr0q]{Causar Impressão} se o alvo puder sentir sua fragrância.</p>"
     },
     "Grave Orc": {
       "name": "Orc Sepulcral",
@@ -778,7 +778,7 @@
     },
     "Fey Dragonet": {
       "name": "Dragonet Feérico",
-      "description": "<p>Você tem um corpo vividamente colorido com escamas brilhantes que ficam mais lustrosas com a idade, e asas de borboleta iridescentes. Você pode mudar a coloração e o padrão de suas asas com uma única ação para se misturar a uma área.</p>\n<p>Quando suas asas combinam com seu ambiente, você ganha +2 de bônus de circunstância em testes de Furtividade até que sua vizinhança mude de coloração ou padrão. Você ganha o traço feérico e adiciona Feérico à sua lista de idiomas conhecidos.</p>"
+      "description": "<p>Você tem um corpo vividamente colorido com escamas brilhantes que ficam mais lustrosas com a idade, e asas de borboleta iridescentes. Você pode mudar a coloração e o padrão de suas asas com uma única ação para se misturar a uma área.</p>\n<p>Quando suas asas combinam com seu ambiente, você recebe +2 de bônus de circunstância em testes de Furtividade até que sua vizinhança mude de coloração ou padrão. Você ganha o traço feérico e adiciona Feérico à sua lista de idiomas conhecidos.</p>"
     },
     "Deny the Traitor's Rebirth": {
       "name": "Negar o Renascimento do Traidor",
@@ -798,15 +798,15 @@
     },
     "Respite of Cloudless Paths": {
       "name": "Refúgio dos Caminhos Desobstruídos",
-      "description": "<p>Você fez um voto para proteger os extraviados e os perdidos. Tanto os efeitos de calor ambiental quanto os efeitos de frio ambiental são um grau menos extremos para você (calor incrível torna-se extremo, frio extremo torna-se severo, e assim por diante), e você ganha +1 de bônus de circunstância em salvamentos contra características ou perigos ambientais, como inundações, deslizamentos de terra e tempestades de areia.</p><hr /><p><strong>Édito Adicional</strong> auxiliar viajantes perdidos ou incapacitados</p>"
+      "description": "<p>Você fez um voto para proteger os extraviados e os perdidos. Tanto os efeitos de calor ambiental quanto os efeitos de frio ambiental são um grau menos extremos para você (calor incrível torna-se extremo, frio extremo torna-se severo, e assim por diante), e você recebe +1 de bônus de circunstância em salvamentos contra características ou perigos ambientais, como inundações, deslizamentos de terra e tempestades de areia.</p><hr /><p><strong>Édito Adicional</strong> auxiliar viajantes perdidos ou incapacitados</p>"
     },
     "Ghost Bull Minotaur": {
       "name": "Minotauro Touro Fantasma",
-      "description": "<p>Seu pelo é tão pálido quanto a morte, possivelmente por alguma conexão que você ou sua família tem com o além, o que permite que você encontre seu caminho de forma sobrenatural. Você pode conjurar @UUID[Compendium.pf2e.spells-srd.Item.tXa5vOu5giBNCjdR]{Conhecer o Caminho} como uma magia inata oculta à vontade. Um truque é elevado a um ranque de magia igual à metade do seu nível arredondado para cima. Além disso, você ganha +1 de bônus de circunstância contra magias ou efeitos que causam a condição @UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{Confuso}.</p>"
+      "description": "<p>Seu pelo é tão pálido quanto a morte, possivelmente por alguma conexão que você ou sua família tem com o além, o que permite que você encontre seu caminho de forma sobrenatural. Você pode conjurar @UUID[Compendium.pf2e.spells-srd.Item.tXa5vOu5giBNCjdR]{Conhecer o Caminho} como uma magia inata oculta à vontade. Um truque é elevado a um ranque de magia igual à metade do seu nível arredondado para cima. Além disso, você recebe +1 de bônus de circunstância contra magias ou efeitos que causam a condição @UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{Confuso}.</p>"
     },
     "Strong Oak": {
       "name": "Carvalho Forte",
-      "description": "<p>A maioria dos ghorans tem corpos de vinhas flexíveis e caules resistentes, mas você é coberto de casca sólida e áspera e suas pernas são estáveis como raízes. Você ganha +2 de bônus de circunstância na sua CD de Fortitude ou Reflexos contra tentativas de @UUID[Compendium.pf2e.actionspf2e.Item.PMbdMWc2QroouFGD]{Agarrar} ou @UUID[Compendium.pf2e.actionspf2e.Item.ge56Lu1xXVFYUnLP]{Derrubar} você. Esse bônus também se aplica a salvamentos contra efeitos que o @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Agarrem}, @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Restrinjam} ou o derrubem @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Prostrado}. Você também ganha +2 de bônus de circunstância em testes de Acrobacia para @UUID[Compendium.pf2e.actionspf2e.Item.M76ycLAqHoAgbcej]{Equilibrar-se}.</p>"
+      "description": "<p>A maioria dos ghorans tem corpos de vinhas flexíveis e caules resistentes, mas você é coberto de casca sólida e áspera e suas pernas são estáveis como raízes. Você recebe +2 de bônus de circunstância na sua CD de Fortitude ou Reflexos contra tentativas de @UUID[Compendium.pf2e.actionspf2e.Item.PMbdMWc2QroouFGD]{Agarrar} ou @UUID[Compendium.pf2e.actionspf2e.Item.ge56Lu1xXVFYUnLP]{Derrubar} você. Esse bônus também se aplica a salvamentos contra efeitos que o @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Agarrem}, @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Restrinjam} ou o derrubem @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Prostrado}. Você também recebe +2 de bônus de circunstância em testes de Acrobatismo para @UUID[Compendium.pf2e.actionspf2e.Item.M76ycLAqHoAgbcej]{Equilibrar-se}.</p>"
     },
     "Clawed Catfolk": {
       "name": "Povo-Felino Garras Afiadas",
@@ -822,7 +822,7 @@
     },
     "Born of Animal": {
       "name": "Nascido de Animal",
-      "description": "<p>Você era um animal simples até que o sol o iluminou.</p><ul><li><strong>Forma Humanoide</strong> Os animais podem sentir o poder da sua presença. Você ganha +1 de bônus de circunstância em testes de Intimidação contra animais e bestas e não sofre penalidade ao tentar Intimidar animais ou bestas com os quais não compartilha um idioma.</li><li><strong>Forma Yaoguai</strong> Você pode correr como um animal. Se tiver ambas as mãos livres, pode aumentar sua Velocidade para 9 metros (30 pés) ao correr de quatro patas.</li></ul>"
+      "description": "<p>Você era um animal simples até que o sol o iluminou.</p><ul><li><strong>Forma Humanoide</strong> Os animais podem sentir o poder da sua presença. Você recebe +1 de bônus de circunstância em testes de Intimidação contra animais e bestas e não sofre penalidade ao tentar Intimidar animais ou bestas com os quais não compartilha um idioma.</li><li><strong>Forma Yaoguai</strong> Você pode correr como um animal. Se tiver ambas as mãos livres, pode aumentar sua Velocidade para 9 metros (30 pés) ao correr de quatro patas.</li></ul>"
     },
     "Twilight Halfling": {
       "name": "Halfling Crepuscular",
@@ -834,7 +834,7 @@
     },
     "Tsukumogami Poppet": {
       "name": "Poppet Tsukumogami",
-      "description": "<p>Você tem a forma e as memórias de uma ferramenta comum. Escolha uma perícia de Lore relacionada ao tipo de ferramenta que você era; por exemplo, Lore de Culinária para uma faca de cozinha ou colher. Você é treinado nessa perícia, e você ganha +2 de bônus de circunstância em testes para Auxiliar com essa perícia. Se você pegar o talento @UUID[Compendium.pf2e.feats-srd.Item.ARBIhYAREcytOIaL]{Poppet Prestativo}, o bônus aumenta para +3.</p>\n<p>Embora a maioria dos poppets seja feita de recheio, tecido ou metais moles, alguns tsukumogami são feitos de outros materiais, alterando a fraqueza do poppet ao fogo. Se seu corpo for principalmente madeira ou tecido, você tem a fraqueza normal do poppet ao fogo. Se seu corpo for principalmente metal, você tem fraqueza à eletricidade em vez disso; se for principalmente cerâmica, você tem fraqueza ao frio em vez disso.</p>"
+      "description": "<p>Você tem a forma e as memórias de uma ferramenta comum. Escolha uma perícia de Lore relacionada ao tipo de ferramenta que você era; por exemplo, Lore de Culinária para uma faca de cozinha ou colher. Você é treinado nessa perícia, e você recebe +2 de bônus de circunstância em testes para Auxiliar com essa perícia. Se você pegar o talento @UUID[Compendium.pf2e.feats-srd.Item.ARBIhYAREcytOIaL]{Poppet Prestativo}, o bônus aumenta para +3.</p>\n<p>Embora a maioria dos poppets seja feita de recheio, tecido ou metais moles, alguns tsukumogami são feitos de outros materiais, alterando a fraqueza do poppet ao fogo. Se seu corpo for principalmente madeira ou tecido, você tem a fraqueza normal do poppet ao fogo. Se seu corpo for principalmente metal, você tem fraqueza à eletricidade em vez disso; se for principalmente cerâmica, você tem fraqueza ao frio em vez disso.</p>"
     },
     "Dragonblood": {
       "name": "Sangue de Dragão",
@@ -842,7 +842,7 @@
     },
     "Insightful Goloma": {
       "name": "Goloma Perspicaz",
-      "description": "<p>Você aprendeu a observar sinais reveladores de sentimentos perigosos para ajudá-lo a evitar problemas. Você ganha +1 de bônus de circunstância à sua CD de Percepção contra tentativas de Mentir para você e em seus testes de Percepção para Sentir Intenção.</p>"
+      "description": "<p>Você aprendeu a observar sinais reveladores de sentimentos perigosos para ajudá-lo a evitar problemas. Você recebe +1 de bônus de circunstância à sua CD de Percepção contra tentativas de Mentir para você e em seus testes de Percepção para Sentir Intenção.</p>"
     },
     "Snaring Anadi": {
       "name": "Anadi das Armadilhas",
@@ -886,7 +886,7 @@
     },
     "Sewer Rat": {
       "name": "Rato do Esgoto",
-      "description": "<p>Você vem de uma longa linhagem de povo-rato com uma comunidade baseada nos esgotos abaixo de um grande assentamento. Você é imune à doença praga pútrida. Você ganha +1 de bônus de circunstância em salvamentos contra doenças e venenos. Se você obtiver sucesso em um salvamento contra uma doença ou veneno, você obtém sucesso crítico em vez disso. Se você tiver uma habilidade diferente que melhoraria o salvamento desta forma (como o recurso de classe de guerreiro @UUID[Compendium.pf2e.classfeatures.Item.gdSmSTaGDxf4g2d8]{Endurecido em Batalha}), se você obtiver uma falha crítica no salvamento você obtém uma falha em vez disso.</p>"
+      "description": "<p>Você vem de uma longa linhagem de povo-rato com uma comunidade baseada nos esgotos abaixo de um grande assentamento. Você é imune à doença praga pútrida. Você recebe +1 de bônus de circunstância em salvamentos contra doenças e venenos. Se você obtiver sucesso em um salvamento contra uma doença ou veneno, você obtém sucesso crítico em vez disso. Se você tiver uma habilidade diferente que melhoraria o salvamento desta forma (como o recurso de classe de guerreiro @UUID[Compendium.pf2e.classfeatures.Item.gdSmSTaGDxf4g2d8]{Endurecido em Batalha}), se você obtiver uma falha crítica no salvamento você obtém uma falha em vez disso.</p>"
     },
     "Forge-Blessed Dwarf": {
       "name": "Anão Abençoado pela Forja",
@@ -902,11 +902,11 @@
     },
     "Longsnout Rat": {
       "name": "Rato Focinho Longo",
-      "description": "<p>Seu focinho longo lhe dá um sentido de olfato mais aguçado do que a maioria do povo-rato. Você ganha olfato impreciso com alcance de 9 metros (30 pés). Isso significa que você pode usar seu sentido de olfato para determinar a localização de uma criatura. O MJ normalmente dobrará o alcance se você estiver a favor do vento da criatura ou reduzirá o alcance pela metade se você estiver contra o vento.</p>\n<p>Além disso, você ganha +2 de bônus de circunstância em testes de Percepção para @UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{Buscar} uma criatura ou objeto dentro do alcance do seu olfato.</p>"
+      "description": "<p>Seu focinho longo lhe dá um sentido de olfato mais aguçado do que a maioria do povo-rato. Você ganha olfato impreciso com alcance de 9 metros (30 pés). Isso significa que você pode usar seu sentido de olfato para determinar a localização de uma criatura. O Mestre normalmente dobrará o alcance se você estiver a favor do vento da criatura ou reduzirá o alcance pela metade se você estiver contra o vento.</p>\n<p>Além disso, você recebe +2 de bônus de circunstância em testes de Percepção para @UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{Buscar} uma criatura ou objeto dentro do alcance do seu olfato.</p>"
     },
     "Songbird Strix": {
       "name": "Strix Pássaro Cantor",
-      "description": "<p>Você descende de uma linhagem talentosa de strix contadores de histórias. Das mais altas montanhas e paisagens mais puras onde seus pulmões se enchem de ar limpo e glorioso, você trina, assobia e entoa canções doces. Embora os sons naturais o predisponham a cantar, as vozes o predispõem à imitação. Você recebe +1 de bônus de circunstância em testes de Dissimulação para Imitar uma voz mimetizada, onde o som da voz é o único fator; se você for mestre em Dissimulação, você ganha +2 de bônus de circunstância em vez disso. Você também ganha +1 de bônus de circunstância em testes de Performance para cantar; se você for mestre em Performance, você ganha +2 de bônus de circunstância em vez disso.</p>"
+      "description": "<p>Você descende de uma linhagem talentosa de strix contadores de histórias. Das mais altas montanhas e paisagens mais puras onde seus pulmões se enchem de ar limpo e glorioso, você trina, assobia e entoa canções doces. Embora os sons naturais o predisponham a cantar, as vozes o predispõem à imitação. Você recebe +1 de bônus de circunstância em testes de Dissimulação para Imitar uma voz mimetizada, onde o som da voz é o único fator; se você for mestre em Dissimulação, você recebe +2 de bônus de circunstância em vez disso. Você também recebe +1 de bônus de circunstância em testes de Performance para cantar; se você for mestre em Performance, você recebe +2 de bônus de circunstância em vez disso.</p>"
     },
     "Rite of Knowing": {
       "name": "Rito do Conhecimento",
@@ -922,7 +922,7 @@
     },
     "Reflection": {
       "name": "Reflexo",
-      "description": "<p>Você foi criado como um duplicado de outra criatura, intencionalmente ou acidentalmente, embora você possa não conhecer suas origens. Com exceção de uma marca ou duas menores, você parece exatamente com seu progenitor. Você ganha o traço reflexo, além dos traços da sua ancestralidade. Você não precisa tentar testes de Dissimulação para Imitar seu progenitor, a menos que esteja interagindo com pessoas que o conhecem pessoalmente ou faça algo conhecido por estar fora do seu caráter. O MJ pode exigir que você jogue um teste de Dissimulação em outras circunstâncias, como se você fosse surgido do espelho e interagir com alguém que viu uma semelhança precisa do seu progenitor e pode notar uma característica distintiva no lado reverso. Você pode escolher entre talentos de reflexo e talentos da sua ancestralidade sempre que ganhar um talento de ancestralidade.</p>"
+      "description": "<p>Você foi criado como um duplicado de outra criatura, intencionalmente ou acidentalmente, embora você possa não conhecer suas origens. Com exceção de uma marca ou duas menores, você parece exatamente com seu progenitor. Você ganha o traço reflexo, além dos traços da sua ancestralidade. Você não precisa tentar testes de Dissimulação para Imitar seu progenitor, a menos que esteja interagindo com pessoas que o conhecem pessoalmente ou faça algo conhecido por estar fora do seu caráter. O Mestre pode exigir que você jogue um teste de Dissimulação em outras circunstâncias, como se você fosse surgido do espelho e interagir com alguém que viu uma semelhança precisa do seu progenitor e pode notar uma característica distintiva no lado reverso. Você pode escolher entre talentos de reflexo e talentos da sua ancestralidade sempre que ganhar um talento de ancestralidade.</p>"
     },
     "Snow Goblin": {
       "name": "Goblin das Neves",
@@ -930,7 +930,7 @@
     },
     "Dokkaebi Goblin": {
       "name": "Goblin Dokkaebi",
-      "description": "<p>Seus ancestrais dominaram a magia baseada em ilusões, dando a você uma compreensão inata dela. Você pode conjurar @UUID[Compendium.pf2e.spells-srd.Item.0zU8CPejjQFnhZFI]{Figmento} como um truque inato oculto à vontade. Um truque é elevado a um ranque de magia igual à metade do seu nível arredondado para cima. Você também ganha +1 de bônus de circunstância em salvamentos de Vontade contra ilusões.</p>"
+      "description": "<p>Seus ancestrais dominaram a magia baseada em ilusões, dando a você uma compreensão inata dela. Você pode conjurar @UUID[Compendium.pf2e.spells-srd.Item.0zU8CPejjQFnhZFI]{Figmento} como um truque inato oculto à vontade. Um truque é elevado a um ranque de magia igual à metade do seu nível arredondado para cima. Você também recebe +1 de bônus de circunstância em salvamentos de Vontade contra ilusões.</p>"
     },
     "Grig": {
       "name": "Grig",
@@ -938,11 +938,11 @@
     },
     "Irongut Goblin": {
       "name": "Goblin Bucho-de-ferro",
-      "description": "<p>Você consegue subsistir de alimentos que a maioria das pessoas consideraria estragados. Você pode manter-se alimentado com refeições ruins quando estiver em um assentamento, desde que haja lixo disponível, sem precisar da atividade de recesso @UUID[Compendium.pf2e.actionspf2e.Item.49y9Ec4bDii8pcD3]{Subsistir}. Você pode comer e beber quando estiver @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{enjoado}.</p>\n<p>Você ganha +2 de bônus de circunstância em salvamentos contra aflições, contra ganhar a condição adoecido e para remover a condição adoecido. Quando você obtém sucesso em um salvamento de Fortitude afetado por esse bônus, você obtém sucesso crítico em vez disso. Todos esses benefícios se aplicam apenas quando a aflição ou condição resultou de algo que você ingeriu.</p>"
+      "description": "<p>Você consegue subsistir de alimentos que a maioria das pessoas consideraria estragados. Você pode manter-se alimentado com refeições ruins quando estiver em um assentamento, desde que haja lixo disponível, sem precisar da atividade de recesso @UUID[Compendium.pf2e.actionspf2e.Item.49y9Ec4bDii8pcD3]{Subsistir}. Você pode comer e beber quando estiver @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{enjoado}.</p>\n<p>Você recebe +2 de bônus de circunstância em salvamentos contra aflições, contra ganhar a condição adoecido e para remover a condição adoecido. Quando você obtém sucesso em um salvamento de Fortitude afetado por esse bônus, você obtém sucesso crítico em vez disso. Todos esses benefícios se aplicam apenas quando a aflição ou condição resultou de algo que você ingeriu.</p>"
     },
     "Nyktera": {
       "name": "Nyktera",
-      "description": "<p>Você tem características de morcego, uma afinidade com os morcegos e uma audição sem igual. Enquanto você puder ouvir normalmente, você pode usar a ação Buscar para detectar criaturas @UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{Não Detectadas} em um @Template[cone|distance:60] em vez de um @Template[cone|distance:30]. Você também ganha +2 de bônus de circunstância para localizar criaturas não detectadas que você pudesse ouvir a até 9 metros (30 pés) com a ação Buscar.</p>"
+      "description": "<p>Você tem características de morcego, uma afinidade com os morcegos e uma audição sem igual. Enquanto você puder ouvir normalmente, você pode usar a ação Buscar para detectar criaturas @UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{Não Detectadas} em um @Template[cone|distance:60] em vez de um @Template[cone|distance:30]. Você também recebe +2 de bônus de circunstância para localizar criaturas não detectadas que você pudesse ouvir a até 9 metros (30 pés) com a ação Buscar.</p>"
     },
     "Versatile Human": {
       "name": "Humano Versátil",
@@ -970,11 +970,11 @@
     },
     "Sacred Nagaji": {
       "name": "Nagaji Sagrado",
-      "description": "<p>Você se destaca da maioria dos nagaji, com a parte superior do corpo de um humano belo e a parte inferior do corpo de uma serpente verde ou branca. As lendas afirmam que seus ancestrais eram serpentes fiéis elevadas por Nalinivati em vez de nagaji criados pela deusa. Em vez de um ataque desarmado com presas, você tem um ataque com cauda que causa 1d6 de dano contundente, pertence ao grupo de armas de luta e tem os traços destreza e desarmado. Você ganha +2 de bônus de circunstância à sua CD de Fortitude ou Reflexos contra tentativas de @UUID[Compendium.pf2e.actionspf2e.Item.PMbdMWc2QroouFGD]{Agarrar} ou @UUID[Compendium.pf2e.actionspf2e.Item.ge56Lu1xXVFYUnLP]{Derrubar} você. Esse bônus também se aplica a salvamentos contra efeitos que o @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Agarrem}, @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Restrinjam} ou o derrubem @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Prostrado}.</p>"
+      "description": "<p>Você se destaca da maioria dos nagaji, com a parte superior do corpo de um humano belo e a parte inferior do corpo de uma serpente verde ou branca. As lendas afirmam que seus ancestrais eram serpentes fiéis elevadas por Nalinivati em vez de nagaji criados pela deusa. Em vez de um ataque desarmado com presas, você tem um ataque com cauda que causa 1d6 de dano contundente, pertence ao grupo de armas de luta e tem os traços destreza e desarmado. Você recebe +2 de bônus de circunstância à sua CD de Fortitude ou Reflexos contra tentativas de @UUID[Compendium.pf2e.actionspf2e.Item.PMbdMWc2QroouFGD]{Agarrar} ou @UUID[Compendium.pf2e.actionspf2e.Item.ge56Lu1xXVFYUnLP]{Derrubar} você. Esse bônus também se aplica a salvamentos contra efeitos que o @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Agarrem}, @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Restrinjam} ou o derrubem @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Prostrado}.</p>"
     },
     "Created Fleshwarp": {
       "name": "Distorcido Criado",
-      "description": "<p>Você foi criado por processos ocultos ou alquímicos, como ser cultivado em um vat ou costurado a partir de partes do corpo de outras criaturas por um cientista em Ustalav. Seu corpo fabricado é durável; você não precisa comer e não pode passar fome. Você ganha +2 de bônus de circunstância em salvamentos contra doenças.</p>"
+      "description": "<p>Você foi criado por processos ocultos ou alquímicos, como ser cultivado em um vat ou costurado a partir de partes do corpo de outras criaturas por um cientista em Ustalav. Seu corpo fabricado é durável; você não precisa comer e não pode passar fome. Você recebe +2 de bônus de circunstância em salvamentos contra doenças.</p>"
     },
     "Nomadic Halfling": {
       "name": "Halfling Nômade",
@@ -1010,7 +1010,7 @@
     },
     "Seer Elf": {
       "name": "Elfo Vidente",
-      "description": "<p>Você nasceu com a capacidade de detectar e compreender fenômenos mágicos. Você pode conjurar à vontade o truque mágico @UUID[Compendium.pf2e.spells-srd.Item.gpzpAAAJ1Lza2JVl]{detectar magia} como uma magia arcana inata. Truques mágicos são elevados a um ranque de magia igual a metade do seu nível, arredondado para cima.</p>\n<p>Além disso, você ganha +1 de bônus de circunstância em testes para @UUID[Compendium.pf2e.actionspf2e.Item.eReSHVEPCsdkSL4G]{Identificar Magia} e para @UUID[Compendium.pf2e.actionspf2e.Item.d9gbpiQjChYDYA2L]{Decifrar Escrita} de natureza mágica. Essas ações de perícia tipicamente usam as perícias Arcanismo, Natureza, Ocultismo ou Religião.</p>"
+      "description": "<p>Você nasceu com a capacidade de detectar e compreender fenômenos mágicos. Você pode conjurar à vontade o truque mágico @UUID[Compendium.pf2e.spells-srd.Item.gpzpAAAJ1Lza2JVl]{detectar magia} como uma magia arcana inata. Truques mágicos são elevados a um ranque de magia igual a metade do seu nível, arredondado para cima.</p>\n<p>Além disso, você recebe +1 de bônus de circunstância em testes para @UUID[Compendium.pf2e.actionspf2e.Item.eReSHVEPCsdkSL4G]{Identificar Magia} e para @UUID[Compendium.pf2e.actionspf2e.Item.d9gbpiQjChYDYA2L]{Decifrar Escrita} de natureza mágica. Essas ações de perícia tipicamente usam as perícias Arcanismo, Natureza, Ocultismo ou Religião.</p>"
     },
     "Glacier Cavern Minotaur": {
       "name": "Minotauro da Caverna Glacial",
@@ -1022,7 +1022,7 @@
     },
     "Wisp Fetchling": {
       "name": "Fetchling Bruxuleio",
-      "description": "<p>A exposição de seus ancestrais ao Plano das Sombras causou grandes mudanças físicas. Seu cabelo ou pele às vezes parece incorpóreo, e você é mais esguio e ágil do que outros fetchlings. Você é Pequeno em vez de Médio. Você ganha a classificação de proficiência treinado em Acrobacia, o talento de perícia @UUID[Compendium.pf2e.feats-srd.Item.3G8xUlgCjRmRJNfP]{Apertar Rápido} e +1 de bônus de circunstância em testes de Acrobacia para [[/act tumble-through]]. Se você automaticamente se tornaria treinado em Acrobacia (por sua origem ou classe, por exemplo), você em vez disso se torna treinado em uma perícia à sua escolha.</p>"
+      "description": "<p>A exposição de seus ancestrais ao Plano das Sombras causou grandes mudanças físicas. Seu cabelo ou pele às vezes parece incorpóreo, e você é mais esguio e ágil do que outros fetchlings. Você é Pequeno em vez de Médio. Você ganha a classificação de proficiência treinado em Acrobatismo, o talento de perícia @UUID[Compendium.pf2e.feats-srd.Item.3G8xUlgCjRmRJNfP]{Apertar Rápido} e +1 de bônus de circunstância em testes de Acrobatismo para [[/act tumble-through]]. Se você automaticamente se tornaria treinado em Acrobatismo (por sua origem ou classe, por exemplo), você em vez disso se torna treinado em uma perícia à sua escolha.</p>"
     },
     "Frozen Wind Kitsune": {
       "name": "Kitsune do Vento Gelado",
@@ -1030,7 +1030,7 @@
     },
     "Born of Item": {
       "name": "Nascido de Objeto",
-      "description": "<p>Você era um objeto até que a lua deu vida a você. Escolha uma perícia de Lore relacionada ao tipo de ferramenta que você era; por exemplo, Lore de Culinária para um cutelo ou Lore de Agricultura para um ancinho. Você se torna treinado nessa perícia.</p><ul><li><strong>Forma Humanoide</strong> Você retém memórias das tarefas que executou como objeto. Você ganha +1 de bônus de circunstância na perícia de Lore que obteve por meio desta herança.</li><li><strong>Forma Yaoguai</strong> Seu tempo como um objeto inerte torna mais difícil afetá-lo mentalmente. Se você obtiver sucesso em um efeito mental, você obtém sucesso crítico em vez disso.</li></ul>"
+      "description": "<p>Você era um objeto até que a lua deu vida a você. Escolha uma perícia de Lore relacionada ao tipo de ferramenta que você era; por exemplo, Lore de Culinária para um cutelo ou Lore de Agricultura para um ancinho. Você se torna treinado nessa perícia.</p><ul><li><strong>Forma Humanoide</strong> Você retém memórias das tarefas que executou como objeto. Você recebe +1 de bônus de circunstância na perícia de Lore que obteve por meio desta herança.</li><li><strong>Forma Yaoguai</strong> Seu tempo como um objeto inerte torna mais difícil afetá-lo mentalmente. Se você obtiver sucesso em um efeito mental, você obtém sucesso crítico em vez disso.</li></ul>"
     },
     "Anvil Dwarf": {
       "name": "Anão da Bigorna",
@@ -1042,7 +1042,7 @@
     },
     "Witch Kholo": {
       "name": "Kholo Bruxo",
-      "description": "<p>Você é um kholo peludo e de pelo escuro capaz de fazer sons verdadeiramente sobrenaturais. Você pode conjurar o truque @UUID[Compendium.pf2e.spells-srd.Item.0zU8CPejjQFnhZFI]{Figmento} como uma magia inata oculta à vontade. Um truque é elevado a um ranque de magia igual à metade do seu nível arredondado para cima. Além disso, você ganha +1 de bônus de circunstância em testes para @UUID[Compendium.pf2e.actionspf2e.Item.GkmbTGfg8KcgynOA]{Criar Distração} e Imitar usando apenas sua voz.</p>"
+      "description": "<p>Você é um kholo peludo e de pelo escuro capaz de fazer sons verdadeiramente sobrenaturais. Você pode conjurar o truque @UUID[Compendium.pf2e.spells-srd.Item.0zU8CPejjQFnhZFI]{Figmento} como uma magia inata oculta à vontade. Um truque é elevado a um ranque de magia igual à metade do seu nível arredondado para cima. Além disso, você recebe +1 de bônus de circunstância em testes para @UUID[Compendium.pf2e.actionspf2e.Item.GkmbTGfg8KcgynOA]{Criar Distração} e Imitar usando apenas sua voz.</p>"
     },
     "Desert Elf": {
       "name": "Elfo do Deserto",
@@ -1058,7 +1058,7 @@
     },
     "Keeper Jotunborn": {
       "name": "Nascido de Jotun Guardião",
-      "description": "<p>Seu trabalho como guardião iivlar lhe concedeu uma compreensão maior dessas criaturas sagradas e a capacidade de rastreá-las, por mais elusivas que possam ser. Você é treinado em Sobrevivência, e você ganha o talento de perícia @UUID[Compendium.pf2e.feats-srd.Item.tGIXuk0XeWmG04CX]{Inspecionar Vida Selvagem}. Você ganha +1 de bônus de circunstância para @UUID[Compendium.pf2e.actionspf2e.Item.EA5vuSgJfiHH7plD]{Rastrear} animais.</p>"
+      "description": "<p>Seu trabalho como guardião iivlar lhe concedeu uma compreensão maior dessas criaturas sagradas e a capacidade de rastreá-las, por mais elusivas que possam ser. Você é treinado em Sobrevivência, e você ganha o talento de perícia @UUID[Compendium.pf2e.feats-srd.Item.tGIXuk0XeWmG04CX]{Inspecionar Vida Selvagem}. Você recebe +1 de bônus de circunstância para @UUID[Compendium.pf2e.actionspf2e.Item.EA5vuSgJfiHH7plD]{Rastrear} animais.</p>"
     },
     "Venomtail Kobold": {
       "name": "Kobold Cauda Venenosa",
@@ -1074,7 +1074,7 @@
     },
     "Compact Skeleton": {
       "name": "Esqueleto Compacto",
-      "description": "<p>Para tarefas que requerem um toque mais leve, os restos de gnomos, goblins e halflings são mais adequados do que os de uma criatura maior. Esses esqueletos menores e mais ágeis cabem bem em um baú de viagem, podem ser forçados por espaços apertados e evitam detecção com mais facilidade. Seu tamanho é Pequeno em vez de Médio. Você ganha o talento @UUID[Compendium.pf2e.feats-srd.Item.3G8xUlgCjRmRJNfP]{Apertar Rápido}, mesmo que não seja treinado em Acrobacia. Espaços apertados que não sejam apertados o suficiente para exigir a atividade Apertar não são terreno difícil para você.</p>"
+      "description": "<p>Para tarefas que requerem um toque mais leve, os restos de gnomos, goblins e halflings são mais adequados do que os de uma criatura maior. Esses esqueletos menores e mais ágeis cabem bem em um baú de viagem, podem ser forçados por espaços apertados e evitam detecção com mais facilidade. Seu tamanho é Pequeno em vez de Médio. Você ganha o talento @UUID[Compendium.pf2e.feats-srd.Item.3G8xUlgCjRmRJNfP]{Apertar Rápido}, mesmo que não seja treinado em Acrobatismo. Espaços apertados que não sejam apertados o suficiente para exigir a atividade Apertar não são terreno difícil para você.</p>"
     },
     "Paddler Shoony": {
       "name": "Shoony Remador",
@@ -1090,7 +1090,7 @@
     },
     "Wajaghand Vanara": {
       "name": "Vanara Wajaghand",
-      "description": "<p>Seus ancestrais foram forçados ao trabalho pelo imortal rakshasa Ravana, o Primeiro e o Último. Embora sua astúcia enquanto em cativeiro tenha salvado incontáveis vidas, e eles não estejam mais presos, o período marcou sua família com cicatrizes na mente que nunca sanarão verdadeiramente, mesmo através das gerações. Você ganha +1 de bônus de circunstância em salvamentos contra efeitos de emoção, e sempre que você obtiver sucesso em um salvamento contra um efeito de emoção, você obtém sucesso crítico em vez disso.</p>"
+      "description": "<p>Seus ancestrais foram forçados ao trabalho pelo imortal rakshasa Ravana, o Primeiro e o Último. Embora sua astúcia enquanto em cativeiro tenha salvado incontáveis vidas, e eles não estejam mais presos, o período marcou sua família com cicatrizes na mente que nunca sanarão verdadeiramente, mesmo através das gerações. Você recebe +1 de bônus de circunstância em salvamentos contra efeitos de emoção, e sempre que você obtiver sucesso em um salvamento contra um efeito de emoção, você obtém sucesso crítico em vez disso.</p>"
     },
     "Woodland Elf": {
       "name": "Elfo das Florestas",
@@ -1146,7 +1146,7 @@
     },
     "Stickytoe Tripkee": {
       "name": "Tripkee Dedos Grudados",
-      "description": "<p>Suas mãos e pés exsudam uma película que os ajuda a aderir às superfícies. Você ganha +2 de bônus de circunstância à sua CD de Fortitude e Reflexos contra tentativas de @UUID[Compendium.pf2e.actionspf2e.Item.Dt6B1slsBy8ipJu9]{Desarmar}, @UUID[Compendium.pf2e.actionspf2e.Item.7blmbDrQFNfdT731]{Empurrar}, @UUID[Compendium.pf2e.actionspf2e.Item.lOE4yjUnETTdaf2T]{Reposicionar} ou @UUID[Compendium.pf2e.actionspf2e.Item.ge56Lu1xXVFYUnLP]{Derrubar} você. Ao subir árvores, vinhas e outra folhagem, se você obtiver sucesso no teste de Atletismo para Escalar, você obtém sucesso crítico em vez disso.</p>"
+      "description": "<p>Suas mãos e pés exsudam uma película que os ajuda a aderir às superfícies. Você recebe +2 de bônus de circunstância à sua CD de Fortitude e Reflexos contra tentativas de @UUID[Compendium.pf2e.actionspf2e.Item.Dt6B1slsBy8ipJu9]{Desarmar}, @UUID[Compendium.pf2e.actionspf2e.Item.7blmbDrQFNfdT731]{Empurrar}, @UUID[Compendium.pf2e.actionspf2e.Item.lOE4yjUnETTdaf2T]{Reposicionar} ou @UUID[Compendium.pf2e.actionspf2e.Item.ge56Lu1xXVFYUnLP]{Derrubar} você. Ao subir árvores, vinhas e outra folhagem, se você obtiver sucesso no teste de Atletismo para Escalar, você obtém sucesso crítico em vez disso.</p>"
     },
     "Skyborn Tengu": {
       "name": "Tengu Nascido dos Céus",
@@ -1158,11 +1158,11 @@
     },
     "Stoutheart Centaur": {
       "name": "Centauro Coração Firme",
-      "description": "<p>Você é um centauro resistente, firme de postura e forte de coração. Você ganha 10 Pontos de Vida de sua ancestralidade em vez de 8 e ganha +1 de bônus de circunstância em testes de Acrobacia para @UUID[Compendium.pf2e.actionspf2e.Item.M76ycLAqHoAgbcej]{Equilibrar-se} e à sua CD de Reflexos para evitar ser derrubado.</p>"
+      "description": "<p>Você é um centauro resistente, firme de postura e forte de coração. Você ganha 10 Pontos de Vida de sua ancestralidade em vez de 8 e recebe +1 de bônus de circunstância em testes de Acrobatismo para @UUID[Compendium.pf2e.actionspf2e.Item.M76ycLAqHoAgbcej]{Equilibrar-se} e à sua CD de Reflexos para evitar ser derrubado.</p>"
     },
     "Cloudleaper Lizardfolk": {
       "name": "Povo-Lagarto Saltador de Nuvens",
-      "description": "<p>Seu corpo é leve, com abas de pele ao longo dos membros que capturam o ar que passa por baixo de você. Enquanto você puder agir e tiver espaço suficiente, você pode abrir as abas para diminuir qualquer queda o suficiente para evitar dano (se você tem espaço para fazê-lo depende do critério do MJ).</p>"
+      "description": "<p>Seu corpo é leve, com abas de pele ao longo dos membros que capturam o ar que passa por baixo de você. Enquanto você puder agir e tiver espaço suficiente, você pode abrir as abas para diminuir qualquer queda o suficiente para evitar dano (se você tem espaço para fazê-lo depende do critério do Mestre).</p>"
     },
     "Vigilant Goloma": {
       "name": "Goloma Vigilante",
@@ -1178,7 +1178,7 @@
     },
     "Sensate Gnome": {
       "name": "Gnomo Sensitivo",
-      "description": "<p>As cores são mais vibrantes para seus olhos, os sons mais ricos, e, especialmente, você consegue sentir todos os aromas com detalhes incríveis. Você tem um sentido especial: faro impreciso com distância de 9 metros (30 pés). Isso significa que você consegue usar o seu olfato para determinar a localização exata de uma criatura. O Mestre geralmente dobrará a distância se você estiver a favor do vento em relação à criatura, ou o diminuirá pela metade se você estiver contra o vento.</p>\n<p>Além disso, você ganha +2 de bônus de circunstância em testes de Percepção sempre que estiver tentando localizar uma criatura não detectada que esteja dentro do alcance do seu olfato.</p>"
+      "description": "<p>As cores são mais vibrantes para seus olhos, os sons mais ricos, e, especialmente, você consegue sentir todos os aromas com detalhes incríveis. Você tem um sentido especial: faro impreciso com distância de 9 metros (30 pés). Isso significa que você consegue usar o seu olfato para determinar a localização exata de uma criatura. O Mestre geralmente dobrará a distância se você estiver a favor do vento em relação à criatura, ou o diminuirá pela metade se você estiver contra o vento.</p>\n<p>Além disso, você recebe +2 de bônus de circunstância em testes de Percepção sempre que estiver tentando localizar uma criatura não detectada que esteja dentro do alcance do seu olfato.</p>"
     },
     "Stalker Minotaur": {
       "name": "Minotauro Predador",
@@ -1198,11 +1198,11 @@
     },
     "Even-Tempered Tanuki": {
       "name": "Tanuki Equilibrado",
-      "description": "<p>Você possui uma serenidade incomum para outros tanukis, que sempre parecem estar perdendo o controle. Você ganha +1 de bônus de circunstância em salvamentos contra efeitos de emoção. Se você obtiver sucesso em um salvamento contra um efeito de emoção, você obtém sucesso crítico em vez disso, mas quando você obtém uma falha em um salvamento contra um efeito de emoção, você obtém uma falha crítica em vez disso.</p>"
+      "description": "<p>Você possui uma serenidade incomum para outros tanukis, que sempre parecem estar perdendo o controle. Você recebe +1 de bônus de circunstância em salvamentos contra efeitos de emoção. Se você obtiver sucesso em um salvamento contra um efeito de emoção, você obtém sucesso crítico em vez disso, mas quando você obtém uma falha em um salvamento contra um efeito de emoção, você obtém uma falha crítica em vez disso.</p>"
     },
     "Ant Kholo": {
       "name": "Kholo Formiga",
-      "description": "<p>Você é um kholo de feições afiadas e orelhas grandes com cerca de 90 cm (3 pés) de altura. Muitos são céticos de que você é de fato um kholo. Seu tamanho é Pequeno em vez de Médio. Você é treinado em Dissimulação (ou em outra perícia se já fosse treinado em Dissimulação). Você ganha +1 de bônus de circunstância em testes de Dissimulação para Mentir ao afirmar especificamente inocência, nas CDs de Dissimulação contra testes de @UUID[Compendium.pf2e.actionspf2e.Item.1xRFPTFtWtGJ9ELw]{Sentir Intenção} para descobrir tais mentiras, e em jogadas de iniciativa quando você joga Dissimulação para iniciativa.</p>"
+      "description": "<p>Você é um kholo de feições afiadas e orelhas grandes com cerca de 90 cm (3 pés) de altura. Muitos são céticos de que você é de fato um kholo. Seu tamanho é Pequeno em vez de Médio. Você é treinado em Dissimulação (ou em outra perícia se já fosse treinado em Dissimulação). Você recebe +1 de bônus de circunstância em testes de Dissimulação para Mentir ao afirmar especificamente inocência, nas CDs de Dissimulação contra testes de @UUID[Compendium.pf2e.actionspf2e.Item.1xRFPTFtWtGJ9ELw]{Sentir Intenção} para descobrir tais mentiras, e em jogadas de iniciativa quando você joga Dissimulação para iniciativa.</p>"
     },
     "Shapewrought Fleshwarp": {
       "name": "Distorcido Remodelado",
@@ -1258,7 +1258,7 @@
     },
     "Born of Vegetation": {
       "name": "Nascido da Vegetação",
-      "description": "<p>Você era uma planta ou fungo até que a chuva lhe deu uma mente. Você ganha à sua escolha o traço planta ou fungo.</p><ul><li><strong>Forma Humanoide</strong> Com vegetação fresca, você pode melhor ajudar os necessitados. Você ganha +1 de bônus de circunstância em testes de Medicina para @UUID[Compendium.pf2e.actionspf2e.Item.MHLuKy4nQO2Z4Am1]{Prestar Primeiros Socorros}.</li><li><strong>Forma Yaoguai</strong> Quando alguém usa a perícia Medicina para @UUID[Compendium.pf2e.actionspf2e.Item.1kGNdIIhuglAjIp9]{Tratar suas Feridas}, adicione seu nível aos Pontos de Vida que você recupera com esse tratamento. Além disso, a criatura tentando o teste ganha +1 de bônus de circunstância se você tiver o traço planta e estiver em luz forte, ou o traço fungo e estiver na escuridão.</li></ul>"
+      "description": "<p>Você era uma planta ou fungo até que a chuva lhe deu uma mente. Você ganha à sua escolha o traço planta ou fungo.</p><ul><li><strong>Forma Humanoide</strong> Com vegetação fresca, você pode melhor ajudar os necessitados. Você recebe +1 de bônus de circunstância em testes de Medicina para @UUID[Compendium.pf2e.actionspf2e.Item.MHLuKy4nQO2Z4Am1]{Prestar Primeiros Socorros}.</li><li><strong>Forma Yaoguai</strong> Quando alguém usa a perícia Medicina para @UUID[Compendium.pf2e.actionspf2e.Item.1kGNdIIhuglAjIp9]{Tratar suas Feridas}, adicione seu nível aos Pontos de Vida que você recupera com esse tratamento. Além disso, a criatura tentando o teste recebe +1 de bônus de circunstância se você tiver o traço planta e estiver em luz forte, ou o traço fungo e estiver na escuridão.</li></ul>"
     },
     "Hopeful Athamaru": {
       "name": "Athamaru Esperançoso",
@@ -1270,11 +1270,11 @@
     },
     "Rite of Passage": {
       "name": "Rito de Passagem",
-      "description": "<p>Seu exoesqueleto permanece conectado com as plantas que o criaram. Você pode ignorar terreno difícil e terreno irregular causado por vegetação rasteira. Além disso, quando você usa a perícia Acrobacia para Equilibrar-se em superfícies estreitas ou terreno irregular dentro de florestas, você não fica desprotegido. Quando você obtém sucesso em uma dessas verificações de Acrobacia, você obtém sucesso crítico em vez disso.</p>"
+      "description": "<p>Seu exoesqueleto permanece conectado com as plantas que o criaram. Você pode ignorar terreno difícil e terreno irregular causado por vegetação rasteira. Além disso, quando você usa a perícia Acrobatismo para Equilibrar-se em superfícies estreitas ou terreno irregular dentro de florestas, você não fica desprotegido. Quando você obtém sucesso em uma dessas verificações de Acrobatismo, você obtém sucesso crítico em vez disso.</p>"
     },
     "Elusive Vishkanya": {
       "name": "Vishkanya Esquiva",
-      "description": "<p>Seu corpo flexível parece sobrenatural para alguns, embora eles raramente consigam identificar o que parece estranho em você. Você pode escapar de inimigos com facilidade. Você ganha +1 de bônus de circunstância em testes para @UUID[Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9]{Escapar}. Além disso, você se move duas vezes mais rápido ao Apertar.</p>"
+      "description": "<p>Seu corpo flexível parece sobrenatural para alguns, embora eles raramente consigam identificar o que parece estranho em você. Você pode escapar de inimigos com facilidade. Você recebe +1 de bônus de circunstância em testes para @UUID[Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9]{Escapar}. Além disso, você se move duas vezes mais rápido ao Apertar.</p>"
     },
     "Shadow of the Hermit": {
       "name": "Sombra do Eremita",
@@ -1286,7 +1286,7 @@
     },
     "Bloodhound Shoony": {
       "name": "Shoony Cão de Caça",
-      "description": "<p>Seus ancestrais eram rastreadores famosos, e você carrega no sangue esse mesmo dom da caça.</p>\n<p>Você ganha um sentido especial: olfato impreciso com alcance de 9 metros (30 pés). Isso significa que você pode usar seu sentido de olfato para determinar a localização de uma criatura, mas ela permanece @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{Escondida}.</p>\n<p>Além disso, você ganha +2 de bônus de circunstância em testes de Sobrevivência para @UUID[Compendium.pf2e.actionspf2e.Item.EA5vuSgJfiHH7plD]{Rastrear} criaturas que você tenha sentido anteriormente com seu olfato.</p>"
+      "description": "<p>Seus ancestrais eram rastreadores famosos, e você carrega no sangue esse mesmo dom da caça.</p>\n<p>Você ganha um sentido especial: olfato impreciso com alcance de 9 metros (30 pés). Isso significa que você pode usar seu sentido de olfato para determinar a localização de uma criatura, mas ela permanece @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{Escondida}.</p>\n<p>Além disso, você recebe +2 de bônus de circunstância em testes de Sobrevivência para @UUID[Compendium.pf2e.actionspf2e.Item.EA5vuSgJfiHH7plD]{Rastrear} criaturas que você tenha sentido anteriormente com seu olfato.</p>"
     },
     "Ancient Scale Azarketi": {
       "name": "Azarketi de Escamas Antigas",
