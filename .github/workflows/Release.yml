@@ -1,0 +1,94 @@
+name: Release
+
+on:
+  workflow_dispatch:
+    inputs:
+      checks:
+        description: 'Atualizou a versão no module.json e o CURRENT-RELEASE.md?'
+        required: false
+        type: boolean
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+
+    strategy:
+      matrix:
+        node-version: [24.x]
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: Conferir pré-requisitos
+        if: inputs.checks == false
+        uses: actions/github-script@v9
+        with:
+          script: |
+            core.setFailed('Release não criada: atualize a versão no module.json e o CURRENT-RELEASE.md')
+
+      - name: Usar Node.js ${{ matrix.node-version }}
+        uses: actions/setup-node@v7
+        with:
+          node-version: ${{ matrix.node-version }}
+
+      - name: Ler a versão do módulo
+        run: |
+          MODULE_VERSION=$(grep -oP '(?<="version": ")[^"]+' ./module.json | tr -d '\n')
+          echo "moduleVersion=$MODULE_VERSION" >> $GITHUB_ENV
+
+      - name: Atualizar o CHANGELOG
+        run: |
+          git config user.email "action@github.com"
+          git config user.name "Github Action"
+          git checkout -b update-changelog
+          echo -e "$(cat CURRENT-RELEASE.md)\n\n$(cat CHANGELOG.md)" > CHANGELOG.md
+          git add CHANGELOG.md
+          git commit --allow-empty -m "Atualiza o CHANGELOG"
+          git push origin update-changelog
+
+      - name: Autenticar o GitHub CLI
+        run: echo "${{ secrets.GITHUB_TOKEN }}" | gh auth login --with-token
+
+      - name: Abrir o PR do CHANGELOG
+        id: create_pr
+        run: |
+          gh pr create --title "Atualiza o CHANGELOG" --body "CHANGELOG com as notas da versão atual" --base main --head update-changelog --repo ${{ github.repository }}
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Mesclar o PR do CHANGELOG
+        if: steps.create_pr.outcome == 'success'
+        run: |
+          PR_NUMBER=$(gh pr list --head update-changelog --json number --jq '.[0].number')
+          gh pr merge $PR_NUMBER --merge --repo ${{ github.repository }}
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Montar a versão
+        run: |
+          echo '{"buildPath": "./pf2e-ptbr-zenger"}' > buildconfig.json
+          git submodule init
+          git submodule update
+          npm ci
+          npm run build
+
+      - name: Compactar
+        working-directory: ./pf2e-ptbr-zenger
+        run: zip -r ./pf2e-ptbr-zenger.zip ./*
+
+      - name: Criar a release
+        uses: ncipollo/release-action@v1
+        with:
+          name: v${{ env.moduleVersion }}
+          bodyFile: "CURRENT-RELEASE.md"
+          allowUpdates: false
+          draft: false
+          prerelease: false
+          token: ${{ secrets.GITHUB_TOKEN }}
+          artifacts: './pf2e-ptbr-zenger/module.json,./pf2e-ptbr-zenger/pf2e-ptbr-zenger.zip'
+          tag: v${{ env.moduleVersion }}

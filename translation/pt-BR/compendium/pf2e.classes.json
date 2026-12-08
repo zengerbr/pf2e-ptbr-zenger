@@ -1,0 +1,128 @@
+{
+  "label": "Classes",
+  "mapping": {
+    "description": "system.description.value",
+    "name": {
+      "converter": "translateDualLanguage",
+      "path": "name"
+    },
+    "rules": {
+      "converter": "translateRules",
+      "path": "system.rules"
+    },
+    "source": {
+      "converter": "translateSource",
+      "path": "system.publication.title"
+    }
+  },
+  "entries": {
+    "Sorcerer": {
+      "name": "Feiticeiro",
+      "description": "<p><em>Você não escolheu se tornar um conjurador; você nasceu assim. Há magia em seu sangue, seja porque uma divindade tocou um de seus ancestrais, um antepassado comungou com uma criatura primal ou um poderoso ritual oculto influenciou sua linhagem. Autorreflexão e estudo permitem que você refine suas habilidades mágicas inerentes e desbloqueie habilidades novas e mais poderosas. Contudo, o poder em seu sangue carrega um risco, e você encara constantemente a escolha entre ascender como um mestre conjurador ou cair na destruição.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.kzxu2dI7tFxv6Ix6.JournalEntryPage.ixBx2wZpnf4qUoEv]{Feiticeiro}</em></p>"
+    },
+    "Guardian": {
+      "name": "Guardião",
+      "description": "<p><em>Morte e perigo vindos de todo tipo de inimigo ameaçam tudo que você e seus companheiros prezam. Mas você é o escudo, a muralha de aço que contém a maré da oposição. Você veste uma armadura como uma segunda pele e consegue incliná-la para proteger a si mesmo e seus aliados contra dano e manter adversários à distância. Aliados recorrem a você para salvaguardá-los, estejam ao seu lado no campo de batalha ou nas linhas de trás, e inimigos o veem como a ameaça imponente que você é. Seja para amigos ou inimigos, sua presença é difícil de ignorar.</em></p>\n<p>@UUID[Compendium.pf2e.journals.JournalEntry.kzxu2dI7tFxv6Ix6.JournalEntryPage.SUwUvef7khs2ZlrK]{Guardião}</p>"
+    },
+    "Inventor": {
+      "name": "Inventor",
+      "description": "<p><em>Qualquer funileiro consegue seguir um diagrama para fazer um dispositivo, mas você inventa o impossível! Cada engenhoca estranha que você concebe é um experimento único que empurra os limites da possibilidade, uma máquina misteriosa que parece funcionar apenas para você. Você está sempre à beira da próxima grande descoberta, e cada provação e tribulação é outra oportunidade de testar e ajustar. Se você consegue sonhar, consegue construir.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.kzxu2dI7tFxv6Ix6.JournalEntryPage.gcRmL4Id1ggKDhvg]{Inventor}</em></p>"
+    },
+    "Bard": {
+      "name": "Bardo",
+      "description": "<p><em>Você é um mestre das artes, um estudioso dos segredos ocultos, persuasivo e carismático. Através das suas poderosas performances, você influencia mentes e eleva almas a novos níveis de heroísmo. Você pode usar seus poderes para se tornar um líder carismático, ou talvez prefira ser um conselheiro, manipulador, erudito, canalha ou virtuoso. Embora essa versatilidade faça com que algumas pessoas o enxerguem como um patife e um faz-tudo, menosprezá-lo acreditando que você não domina nada é uma armadilha perigosa.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.kzxu2dI7tFxv6Ix6.JournalEntryPage.Tz0NWVqhZyt8EyUV]{Bardo}</em></p>"
+    },
+    "Investigator": {
+      "name": "Investigador",
+      "description": "<p><em>Você busca revelar a verdade, perseguindo pistas com tenacidade para expor as tramas de vilões ardilosos, descobrir segredos antigos ou desvendar outros mistérios. Sua mente analítica formula rapidamente soluções para problemas complicados, e seus sentidos aguçados identificam até as pistas mais obscuras. Empunhando conhecimento como arma, você estuda as criaturas e perigos que encontra para explorar suas fraquezas.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.kzxu2dI7tFxv6Ix6.JournalEntryPage.omDi7otL3UWLVgct]{Investigador}</em></p>"
+    },
+    "Druid": {
+      "name": "Druida",
+      "description": "<p><em>É impossível resistir ao poder da natureza. Ela pode arruinar a mais resistente das fortalezas em minutos, reduzir as obras mais grandiosas a destroços, queimando-as até virarem cinzas, enterrando-as sob uma avalanche de neve ou submergindo-as sob as ondas. Ela pode proporcionar abundância infinita e esplendor de tirar o fôlego àqueles que a respeitam — e uma morte agonizante àqueles que a desrespeitarem. Você é uma das pessoas que ouvem o chamado da natureza. Reverenciando a majestade desse poder, você se entrega ao serviço dela.</em></p>\n<p>@UUID[Compendium.pf2e.journals.JournalEntry.kzxu2dI7tFxv6Ix6.JournalEntryPage.8ElntNAGahQka70r]{Druida}</p>"
+    },
+    "Fighter": {
+      "name": "Guerreiro",
+      "description": "<p><em>Esteja lutando por honra, ganância, lealdade ou apenas pela emoção da batalha, você é um mestre incontestável de armas e técnicas de combate. Em suas lutas, você utiliza combinações astutas de movimentos de abertura, golpes de finalização e contra-ataques sempre que seus adversários cometem o erro de baixar a guarda. Quer seja um cavaleiro, mercenário, atirador ou mestre da lâmina, você afiou suas habilidades marciais e transformou-as em uma forma de arte, conseguindo realizar ataques devastadores contra seus inimigos.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.kzxu2dI7tFxv6Ix6.JournalEntryPage.HZbrRRVzW7w17L2W]{Guerreiro}</em></p>"
+    },
+    "Animist": {
+      "name": "Animista",
+      "description": "<p><em>Você é o interlocutor entre o visto e o invisível, a voz que conecta o mortal e o espiritual. Você cria vínculos com espíritos, manifestando a magia distinta deles e permitindo que seu conhecimento flua através de você. Você pode favorecer aparições que lhe concedem magia de cura, outras que concedem magias de poder destrutivo, ou escolher entre diferentes aparições conforme seu ambiente e suas circunstâncias exigem. Você pode considerar seus poderes parte de uma confiança sagrada ou ver suas habilidades únicas como um sinal de que foi escolhido como campeão de dois mundos. Quer defenda mortais nos planos além, quer represente os interesses dos espíritos, você fornece a ponte entre os reinos.</em></p>\n<p>@UUID[Compendium.pf2e.journals.JournalEntry.kzxu2dI7tFxv6Ix6.JournalEntryPage.ThFPVuxGiZ2Asgyr]{Animista}</p>"
+    },
+    "Cleric": {
+      "name": "Clérigo",
+      "description": "<p><em>As divindades exercem sua vontade sobre o mundo de infinitas formas, e você é um dos servos mortais mais resolutos. Abençoado com magia divina, você vive segundo os ideais de sua fé, adorna-se com os símbolos de sua igreja e treina diligentemente para empunhar a arma favorecida da sua divindade. Suas magias podem proteger e curar seus aliados ou punir os adversários e inimigos de sua fé, conforme a vontade do seu deus. Você leva uma vida de devoção, pregando os ensinamentos da sua fé através de palavras e atos.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.kzxu2dI7tFxv6Ix6.JournalEntryPage.N4ABcd6CcCbqmw3x]{Clérigo}</em></p>"
+    },
+    "Magus": {
+      "name": "Magus",
+      "description": "<p><em>Combinando a fisicalidade e a técnica de um guerreiro com a capacidade de conjurar magia arcana, você busca aperfeiçoar a arte de fundir magia e golpe. Embora o tomo pesado que carrega reflita horas conduzindo pesquisa arcana, seus inimigos não precisam de lembrete de seu treinamento. Eles o reconhecem quando você os derruba.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.kzxu2dI7tFxv6Ix6.JournalEntryPage.YVoyzV9v4QyP2UIC]{Magus}</em></p>"
+    },
+    "Psychic": {
+      "name": "Psíquico",
+      "description": "<p><em>A mente consegue perceber verdades ocultas a instrumentos de precisão, guardar mais segredos do que qualquer tomo e mover objetos e corações com mais destreza do que qualquer alavanca. Ao mergulhar nos aspectos conscientes e subconscientes de seu eu interior, você despertou para a força da magia psíquica, permitindo-lhe conjurar magias não por encantamentos ou gestos, mas apenas pelo poder de sua vontade. Embora a linha tênue entre sua mente e a realidade signifique que um único pensamento errante possa ter consequências indesejadas para você e seus companheiros, você sabe que tudo é possível, se conseguir imaginá-lo.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.kzxu2dI7tFxv6Ix6.JournalEntryPage.KVoEUJBAbAFUJTqw]{Psíquico}</em></p>"
+    },
+    "Rogue": {
+      "name": "Ladino",
+      "description": "<p><em>Você é habilidoso e oportunista. Utilizando sua sagacidade e reações rápidas, você se aproveita dos erros dos oponentes e ataca onde mais dói. Você brinca com o perigo, buscando emoções e testando suas capacidades, e provavelmente não se importa em quebrar leis que atrapalhem seus objetivos. Embora o caminho de cada ladino seja único e repleto de ameaças, algo que todos têm em comum é a variedade e profundidade de suas habilidades.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.kzxu2dI7tFxv6Ix6.JournalEntryPage.u4qPrDRBagxG9wj8]{Ladino}</em></p>"
+    },
+    "Commander": {
+      "name": "Comandante",
+      "description": "<p><em>Você aborda a batalha com o conhecimento de que táticas e estratégia são tão cruciais quanto força bruta ou números. Você pode ter treinado em teorias clássicas de guerra e estratégia em uma academia militar, ou pode ter refinado suas técnicas por meio de experiência arduamente conquistada como parte de um exército ou companhia mercenária. Independentemente de como adquiriu seu conhecimento, você tem um dom para sinalizar a seus aliados através do campo de batalha e emitir comandos capazes de reverter até os conflitos mais desesperados, fortalecendo seu esquadrão para exceder seus limites e reivindicar a vitória.</em></p>\n<p>@UUID[Compendium.pf2e.journals.JournalEntry.kzxu2dI7tFxv6Ix6.JournalEntryPage.BhnMSPWXfCshRvR0]{Comandante}</p>"
+    },
+    "Kineticist": {
+      "name": "Cinético",
+      "description": "<p><em>O poder dos elementos flui de dentro de você. Fogo rugente, água pura, ar fugaz, terra firme, madeira retorcida, metal cortante. Um portal cinético inextricavelmente ligado ao seu corpo canaliza poder diretamente dos planos elementais, fazendo os elementos saltarem para sua mão, rodopiarem ao redor de seu corpo e atingirem adversários ao seu capricho. Conforme sua conexão com os planos cresce, você alcança verdadeira maestria sobre seus elementos escolhidos.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.kzxu2dI7tFxv6Ix6.JournalEntryPage.lNWQPwgT4vhYCOT7]{Cinético}</em></p>"
+    },
+    "Wizard": {
+      "name": "Mago",
+      "description": "<p><em>Você é um eterno estudante dos segredos do universo, que usa seu domínio sobre a magia para poderosas conjurações. Você enxerga a magia como uma ciência, cruzando referências entre os textos mais recentes sobre a prática da conjuração e tomos antigos para descobrir e compreender a magia arcana. Contudo, a teoria mágica é vasta e impossível de ser estudada por completo. A maioria dos magos aprende através de ensino formal, com currículos ensinando-os sobre um campo específico, embora pesquisadores especialmente esforçados às vezes formem suas próprias teorias.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.kzxu2dI7tFxv6Ix6.JournalEntryPage.wDukeO3euLEGn6FA]{Mago}</em></p>"
+    },
+    "Alchemist": {
+      "name": "Alquimista",
+      "description": "<p><em>Não há visão mais bela para você do que uma mistura estranha borbulhando em um béquer, e você consome seus elixires engenhosos com abandono. Você é fascinado por desvendar os segredos da ciência e do mundo natural, e está constantemente experimentando em seu laboratório ou em movimento com misturas inventivas para qualquer eventualidade. Você não teme riscos, arremessando criações explosivas ou tóxicas contra seus adversários. Seu caminho único rumo à grandeza é pavimentado por preparações alquímicas que levam sua mente e corpo aos limites.</em></p>\n<p>@UUID[Compendium.pf2e.journals.JournalEntry.kzxu2dI7tFxv6Ix6.JournalEntryPage.Om4e4tsgNWrComie]{Alquimista}</p>"
+    },
+    "Thaumaturge": {
+      "name": "Taumaturgo",
+      "description": "<p><em>O mundo está cheio do inexplicável: magia antiga, deuses mortos e coisas ainda mais estranhas. Em resposta, você recolheu as melhores partes de cada tradição mágica e construiu uma coleção de esotérica; uma relíquia sagrada quebrada aqui, um ramo de visco ali; que pode usar para vencer qualquer criatura explorando suas fraquezas e vulnerabilidades. O implemento místico que você carrega é tanto insígnia quanto arma, seu peso simbólico ajudando-o a negociar com o sobrenatural e subjugá-lo. Todo caminho para o poder tem suas restrições e custos, mas você transforma todos eles em vantagem. Você é um taumaturgo, e realiza maravilhas.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.kzxu2dI7tFxv6Ix6.JournalEntryPage.qigU4oNH2KDVvhjX]{Taumaturgo}</em></p>"
+    },
+    "Barbarian": {
+      "name": "Bárbaro",
+      "description": "<p><em>A fúria consome você em batalha. Você se deleita em causar estragos e usar armas poderosas para talhar através de seus inimigos, confiando em uma durabilidade surpreendente sem precisar de técnicas complicadas ou treinamento rígido. Suas fúrias recorrem a um instinto feroz, que você pode associar a um animal, um espírito ou alguma parte de si mesmo. Para muitos bárbaros, força bruta é um martelo e todo problema parece um prego, enquanto outros tentam conter a tempestade de emoções dentro de si e liberar sua fúria apenas quando mais importa.</em></p>\n<p>@UUID[Compendium.pf2e.journals.JournalEntry.kzxu2dI7tFxv6Ix6.JournalEntryPage.lvuutBI9BSCU6cWe]{Bárbaro}</p>"
+    },
+    "Monk": {
+      "name": "Monge",
+      "description": "<p><em>A força de seu punho flui de sua mente e espírito. Você busca a perfeição, refinando seu corpo em um instrumento impecável e sua mente em um bastião ordeiro de sabedoria. Você é um combatente feroz, renomado por habilidades de artes marciais e posturas de combate que lhe concedem movimentos de luta únicos. Embora o desafio de dominar muitos estilos de luta o leve a grandes alturas, você também aprecia meditar sobre questões filosóficas e descobrir novas formas de obter paz e iluminação.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.kzxu2dI7tFxv6Ix6.JournalEntryPage.hGKd722Kn4ZxIOJs]{Monge}</em></p>"
+    },
+    "Ranger": {
+      "name": "Patrulheiro",
+      "description": "<p><em>Alguns patrulheiros acreditam que a civilização desgasta a alma, mas que ainda deve ser protegida de criaturas selvagens. Outros dizem que a natureza precisa ser protegida contra os gananciosos, que desejam domar sua beleza e saquear seus tesouros. Você pode ser o defensor de um ou ambos esses objetivos. Pode ser um batedor, rastreador ou caçador de feras ou de fugitivos, espreitando as margens da civilização ou explorando os ermos. Você sabe viver da terra e é habilidoso em rastrear e abater tanto presas oportunas quanto inimigos odiados.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.kzxu2dI7tFxv6Ix6.JournalEntryPage.gdEmPPRYhRai7I1N]{Patrulheiro}</em></p>"
+    },
+    "Summoner": {
+      "name": "Convocador",
+      "description": "<p><em>Você consegue chamar magicamente um ser poderoso chamado eidolon para seu lado, servindo como o conduto mortal que o ancora ao mundo. Quer seu eidolon seja um amigo, um servo ou até mesmo um deus pessoal, sua conexão com ele marca você como extraordinário, moldando dramaticamente o curso de sua vida.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.kzxu2dI7tFxv6Ix6.JournalEntryPage.gA4Ud8oSUGkkLwAi]{Convocador}</em></p>"
+    },
+    "Gunslinger": {
+      "name": "Pistoleiro",
+      "description": "<p><em>Enquanto alguns temem armas de projétil, você saboreia o clarão abrasador, o coice selvagem e a fumaça enjoativa que acompanham um disparo, ou o estalo do cabo e o baque revelador de sua besta logo antes de seu virote se fixar. Pronto para mirar em um inimigo a cada virada, você confia em seus reflexos, mão firme e conhecimento de suas armas para crivar seus adversários de buracos.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.kzxu2dI7tFxv6Ix6.JournalEntryPage.88K0xjShkhkckbhv]{Pistoleiro}</em></p>"
+    },
+    "Witch": {
+      "name": "Bruxa",
+      "description": "<p><em>Você comanda magia poderosa, não por estudo ou devoção, mas como agente de um patrono sobrenatural que nem você compreende por completo. Essa entidade pode ser uma divindade oculta, uma fada poderosa, um espírito antigo ou qualquer outro ser sobrenatural poderoso, mas sua natureza provavelmente é tão misteriosa para você quanto para os outros. Por meio de um familiar especial, seu patrono lhe concede magias versáteis e poderosas maldições para usar como achar adequado, embora você nunca tenha certeza se está apenas servindo ao plano maior de seu patrono.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.kzxu2dI7tFxv6Ix6.JournalEntryPage.fYJruhQfzs4dj0mp]{Bruxa}</em></p>"
+    },
+    "Oracle": {
+      "name": "Oráculo",
+      "description": "<p><em>Seu conduto para o poder divino evita os canais tradicionais de oração e servidão; em vez disso, você extrai verdades sagradas e grandes mistérios incorporados em conceitos abrangentes, seja porque percebe o terreno comum entre múltiplas divindades ou contorna inteiramente o poder delas.</em></p>\n<p><em>Você explora um desses mistérios e recorre ao poder dele para conjurar magias milagrosas, mas esse poder vem com um preço terrível: uma maldição que fica mais forte quanto mais você recorre a ela, que você pode sustentar como instrumento do divino ou ver como punição dos deuses.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.kzxu2dI7tFxv6Ix6.JournalEntryPage.bqaqOx3naiwTozBX]{Oráculo}</em></p>"
+    },
+    "Swashbuckler": {
+      "name": "Esgrimista",
+      "description": "<p><em>Muitos guerreiros dependem de força bruta, armaduras pesadas ou armas desajeitadas. Para você, a batalha é uma dança na qual se move entre adversários com estilo e graça. Você dispara entre combatentes com floreio e desfere finalizações poderosas com um giro do pulso e um lampejo da lâmina, tudo enquanto rebate ataques com ripostas elegantes que mantêm inimigos desequilibrados. Assediar e frustrar seus adversários permite que você encante o destino e engane a morte repetidas vezes com desenvoltura e muito estilo.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.kzxu2dI7tFxv6Ix6.JournalEntryPage.rsDTKu4HUuKft7fk]{Esgrimista}</em></p>"
+    },
+    "Exemplar": {
+      "name": "Exemplar",
+      "description": "<p><em>Quando o deus da guerra morreu, seu poder choveu pelos muitos planos da criação, acendendo conflito e instilando energia divina naqueles que antes não a possuíam. Quer você tenha sido tocado diretamente por esse poder, reivindicado-o de um ser ou artefato antigo, ou ele tenha despertado algo há muito adormecido em sua linhagem, uma centelha do divino agora arde em sua alma, concedendo-lhe habilidades, armas sagradas e significantes divinos que alcançam o reino antes reservado a deuses e lendas. Como você empunha essas ferramentas e faz seu poder crescer cabe a você decidir; você pode se tornar um herói ou pode se voltar para fins egoístas, mas uma coisa é certa: você pretende entalhar seu epíteto na história, imortalizado na memória de deuses e mortais igualmente.</em></p>\n<p>@UUID[Compendium.pf2e.journals.JournalEntry.kzxu2dI7tFxv6Ix6.JournalEntryPage.CIQggvnSfmuLa7eH]{Exemplar}</p>"
+    },
+    "Champion": {
+      "name": "Campeão",
+      "description": "<p><em>Você é um emissário de uma divindade, um servo devotado que assumiu um manto pesado, e adere a um código que o separa daqueles ao seu redor. Embora campeões existam para todos os alinhamentos, como um campeão do bem, você oferece certeza e esperança aos inocentes. Você possui defesas poderosas que compartilha livremente com seus aliados e espectadores inocentes, bem como poder sagrado que usa para encerrar a ameaça do mal. Sua devoção até atrai a atenção de espíritos sagrados que o auxiliam em sua jornada.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.kzxu2dI7tFxv6Ix6.JournalEntryPage.rebppVgBVi8J6TT2]{Campeão}</em></p>"
+    }
+  }
+}

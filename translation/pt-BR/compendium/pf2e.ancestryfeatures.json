@@ -1,0 +1,240 @@
+{
+  "label": "Características de Ancestralidade",
+  "mapping": {
+    "description": "system.description.value",
+    "name": {
+      "converter": "translateDualLanguage",
+      "path": "name"
+    },
+    "rules": {
+      "converter": "translateRules",
+      "path": "system.rules"
+    },
+    "source": {
+      "converter": "translateSource",
+      "path": "system.publication.title"
+    }
+  },
+  "entries": {
+    "Awakened Mind": {
+      "name": "Mente Desperta",
+      "description": "<p>O despertar alterou sua mente. Você não é mais um animal, mas ainda pode fazer perguntas a animais de seu tipo, receber respostas deles e usar a perícia Diplomacia com eles. Ao se lembrar de seus instintos, você pode permitir que magias e outros efeitos afetem você como se fosse um animal.</p>"
+    },
+    "Glowing Horn": {
+      "name": "Chifre Luminescente",
+      "description": "<p>Seu chifre reage à energia psíquica brilhando suavemente. O chifre emana luz fraca em uma @Template[emanation|distance:10] até o início de seu próximo turno sempre que você usar uma ação ocultista que obteve de um talento de ancestralidade, conjurar uma magia ocultista inata ou Conjurar uma Magia que tenha o traço mental.</p>"
+    },
+    "Eyes in Back": {
+      "name": "Olhos Atrás",
+      "description": "<p>Você tem olhos voltados para várias direções diferentes e percebe instintivamente movimentos nas periferias de sua visão. Quando usa a ação básica Buscar, você pode procurar criaturas em duas áreas em vez de uma. Se precisão for necessária, você pode selecionar dois @Template[cone|distance:30]s ou @Template[burst|distance:15]s dentro de sua linha de visão em vez de um.</p>"
+    },
+    "Aquatic Adaptation": {
+      "name": "Adaptação Aquática",
+      "description": "<p>Sua biologia reptiliana permite que você prenda a respiração por muito tempo. Você recebe o talento geral @UUID[Compendium.pf2e.feats-srd.Item.aJUXbe9HJVvv0Mxa]{Controle de Respiração} como um talento bônus.</p>"
+    },
+    "Constructed (Poppet)": {
+      "name": "Construído (Poppet)",
+      "description": "<p>Os materiais de seu corpo resistem a males que assolam a carne. Você recebe um bônus de circunstância de +1 em salvamentos contra efeitos de morte, doença e veneno, bem como em salvamentos contra efeitos que lhe dariam as condições drenado, paralisado ou enjoado. Sua centelha de vida significa que você é uma criatura viva, e pode ser curado por energia de vitalidade e ferido por energia de vazio normalmente.</p>"
+    },
+    "Sunlight Healing": {
+      "name": "Cura Solar",
+      "description": "<p>Um conrasu pode entrar em um estado meditativo e curativo como uma atividade de 10 minutos quando exposto à luz solar direta; nesse caso, recupera @Damage[(max(1,(ceil(@actor.level/2))))d8[healing]] Pontos de Vida. No 3º nível, e a cada 2 níveis depois disso, esta cura aumenta em 1d8.</p>\n<p>Depois que um conrasu recupera Pontos de Vida dessa forma, fica temporariamente imune a usos adicionais de Cura Solar por 1 dia.</p>"
+    },
+    "Wanderer's Soul": {
+      "name": "Alma Errante",
+      "description": "<p>Sua alma é especialmente capaz de retornar ao ciclo de reencarnação. Quando você é alvo de @UUID[Compendium.pf2e.spells-srd.Item.IkGYwHRLhkuoGReG]{Reviver os Mortos}, @UUID[Compendium.pf2e.spells-srd.Item.gIVaSCrLhhBzGHQY]{Reencarnar} ou de um ritual similar que devolveria você à vida, o conjurador primário usa o resultado um grau de sucesso melhor que a jogada dele. Você sempre retorna à vida como samsaran, mesmo se o ritual fosse reencarná-lo em um corpo de outra ancestralidade.</p>"
+    },
+    "Iivlar Weaving": {
+      "name": "Tessitura Iivlar",
+      "description": "<p>Fios planares produzidos por criaturas chamadas iivlars são tecidos em sua pele. Este fio brilha com luz fraca em uma emanação de 3 metros (10 pés). Você pode Sustentar para extinguir, reativar ou ajustar a coloração dessa luz.</p>"
+    },
+    "Hydration (Merfolk)": {
+      "name": "Hidratação (Povo-sereia)",
+      "description": "<p>Seu corpo exige que você retorne a ambientes aquáticos pelo menos uma vez em um período de 24 horas. Após as primeiras 24 horas fora da água, você sofre uma penalidade de estado de –1 em salvamentos de Fortitude. Após 48 horas, você tem dificuldade para respirar ar e começa a sufocar até retornar à água.</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.Q5FUu7yhWPJlcXei]{Efeito: Desidratado}</p>"
+    },
+    "Constructed Body": {
+      "name": "Corpo Construído",
+      "description": "<p>Suas necessidades fisiológicas são diferentes das de criaturas vivas. Você não precisa comer nem beber. Você não precisa dormir, mas ainda precisa de um período diário de descanso. Durante esse período de descanso, você deve entrar em um estado de espera recuperadora por 2 horas, que é semelhante ao sono, exceto que você fica ciente de seus arredores e não sofre penalidades por estar @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Inconsciente}. Assim como acontece com o sono, se você passar tempo demais sem entrar em seu estado de espera, fica @UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{Fatigado} e não pode se recuperar até entrar em espera por 2 horas.</p>"
+    },
+    "Clan Dagger": {
+      "name": "Adaga de Clã",
+      "description": "<p>Você recebe gratuitamente uma @UUID[Compendium.pf2e.equipment-srd.Item.kJJvKm80KwWXPukV]{Adaga de Clã} de seu clã, pois ela lhe foi dada ao nascer. Vender esta adaga é um tabu terrível e rende a você o desprezo de outros anões.</p>"
+    },
+    "Head Gem": {
+      "name": "Gema da Cabeça",
+      "description": "<p>Sobre sua fronte há uma gema que abriga sua alma. Ao conjurar qualquer magia ou ritual para devolver você à vida, sua @UUID[Compendium.pf2e.equipment-srd.Item.FA1mAc7rEyC9vzZa]{Gema da Cabeça} intacta pode substituir seu corpo. Embora você possa remover livremente sua gema da cabeça, normalmente é impossível que outra criatura remova ou destrua sua gema da cabeça à força, a menos que você seja morto ou permanentemente incapacitado primeiro; a critério do MJ, magia ou habilidades poderosas podem contornar esta restrição. Se sua gema da cabeça for removida ou destruída, ela pode crescer novamente por meio de um ritual que dura um dia. Quando isso ocorre, quaisquer restos da gema anterior imediatamente se desfazem em pó.</p>"
+    },
+    "Innate Venom": {
+      "name": "Veneno Inato",
+      "description": "<p>Seu sangue carrega toxinas mortais para todos exceto você. Você recebe a ação @UUID[Compendium.pf2e.actionspf2e.Item.s4V7JWSMF9JPJAeX]{Envenenar}, que pode transmitir veneno vishkanya menor. A CD de salvamento de seu veneno é igual à maior entre sua CD de classe e sua CD de magia.</p>"
+    },
+    "Awakened Form": {
+      "name": "Forma Desperta",
+      "description": "<p>O despertar alterou sua forma, permitindo que você fale verbalmente e fique de pé sobre duas pernas. Você pode vestir, segurar, empunhar e usar itens. Quais membros você usa para manipular itens e quantos são determinados por você e seu MJ, mas, para as regras, você funciona como um humanoide com duas mãos.</p>"
+    },
+    "Horns (Sarangay)": {
+      "name": "Chifres (Sarangay)",
+      "description": "<p>Seus chifres poderosos são armas formidáveis. Você tem um ataque desarmado de chifres que causa 1d6 de dano perfurante e tem o traço empurrar. Seus chifres estão no grupo pugilato.</p>"
+    },
+    "Photosynthesis": {
+      "name": "Fotossíntese",
+      "description": "<p>Você obtém nutrição por fotossíntese. Você normalmente não precisa pagar por comida. Se passar 1 semana sem luz solar, começa a passar fome. Você pode obter nutrição de frascos especialmente formulados de luz solar alquímica em vez de luz solar natural, mas estes frascos custam 10 vezes mais que rações padrão (40 pp).</p>"
+    },
+    "Claws": {
+      "name": "Garras",
+      "description": "<p>Suas garras afiadas oferecem uma alternativa aos punhos que outros humanoides levam para uma luta. Você tem um ataque desarmado de garra que causa 1d4 de dano cortante e tem os traços ágil e acuidade.</p>"
+    },
+    "Big Sharp Teeth": {
+      "name": "Dentes Grandes e Afiados",
+      "description": "<p>Sua boca está eriçada de dentes afiados como navalhas. Você recebe um ataque desarmado de mandíbulas que causa 1d4 de dano perfurante. Suas mandíbulas estão no grupo pugilato e têm os traços acuidade e desarmado.</p>"
+    },
+    "Prehensile Tail": {
+      "name": "Cauda Preênsil",
+      "description": "<p>Você pode usar sua cauda longa e flexível para realizar ações Interagir que exigem uma mão livre, mesmo se ambas as mãos estiverem ocupadas de outra forma. Sua cauda não pode realizar ações que exigem dedos ou destreza manual significativa, incluindo qualquer ação que exigiria um teste para ser realizada, e você não pode usá-la para segurar itens.</p>"
+    },
+    "Cryptomnesia": {
+      "name": "Criptomnésia",
+      "description": "<p>Você retém fragmentos de conhecimento de suas vidas anteriores. Você recebe um bônus de circunstância de +1 em testes de perícia sem treinamento.</p>"
+    },
+    "Empathic Sense": {
+      "name": "Sentido Empático",
+      "description": "<p>Kashrishis são capazes de obter uma noção vaga do estado emocional atual de outros a até 4,5 metros (15 pés) deles. Isso se manifesta como um sentimento geral de felicidade, raiva ou medo, sem quaisquer detalhes específicos. Para aqueles com quem kashrishis têm uma conexão emocional, o toque físico pode intensificar este sentido para graus maiores de detalhe e compreensão, aumentando com a força do vínculo. Isto também funciona como um sentido impreciso que alerta você sobre a presença, mas não a localização precisa, de criaturas não acéfalas dentro da área. Você recebe um bônus de circunstância de +2 em testes de Percepção para @UUID[Compendium.pf2e.actionspf2e.Item.1xRFPTFtWtGJ9ELw]{Sentir Motivação} contra criaturas não acéfalas dentro da área de seu sentido empático.</p>"
+    },
+    "Automaton Core": {
+      "name": "Núcleo de Autômato",
+      "description": "<p>Seu corpo contém um núcleo de autômato infundido com quintessência planar que lhe concede poder para realizar várias tarefas e abriga sua alma e energia vital. Esta energia vital flui por você de modo muito semelhante ao sangue dos humanoides. Como resultado, você é uma criatura viva. Você não tem as imunidades típicas de construto, pode ser afetado por efeitos que tenham uma criatura viva como alvo e pode recuperar Pontos de Vida normalmente por meio de energia de vitalidade. Além disso, você não é destruído quando é reduzido a 0 Pontos de Vida. Em vez disso, sua energia vital tenta mantê-lo ativo mesmo em situações desesperadoras; você fica desacordado e começa a morrer quando é reduzido a 0 Pontos de Vida.</p>"
+    },
+    "Wings (Dragonet)": {
+      "name": "Asas (Dragonete)",
+      "description": "<p>Suas asas podem não ser tão fortes quanto as de outros dragonetes, mas ainda conseguem impedir quedas descontroladas. Você não sofre dano de queda, independentemente da distância que cair.</p>"
+    },
+    "Robust": {
+      "name": "Robusto",
+      "description": "<p>Você aumenta seus limites de Volume máximo e sobrecarregado em 2.</p>"
+    },
+    "Basic Undead Benefits": {
+      "name": "Benefícios Básicos de Morto-vivo",
+      "description": "<p><strong>Necril:</strong> Você conhece o idioma Necril.</p>\n<p><strong>Visão de Morto-vivo:</strong> Você recebe visão na penumbra, ou recebe visão no escuro se sua ancestralidade já tiver visão na penumbra.</p>\n<p><strong>Cura de Vazio:</strong> Você sofre dano vital e não é curado por efeitos de cura de vitalidade. Você não sofre dano eversivo e é curado por efeitos de vazio que curam mortos-vivos.</p>\n<p><strong>Sobrevivência de Vazio:</strong> Diferentemente de mortos-vivos normais, você não é destruído quando é reduzido a 0 Pontos de Vida. Em vez disso, energia de vazio poderosa tenta impedir que você seja destruído mesmo em situações desesperadoras. Você fica desacordado e começa a morrer quando é reduzido a 0 Pontos de Vida. Como você é morto-vivo, muitos métodos de trazer alguém de volta de morrendo, como @UUID[Compendium.pf2e.spells-srd.Item.SnjhtQYexDtNDdEg]{Estabilizar}, não beneficiam você. Quando você morreria, você é destruído em vez de morto, assim como outros mortos-vivos.</p>\n<p><strong>Imunidade a Efeitos de Morte:</strong> Você é imune a efeitos de morte. Isto impede que você seja morto automaticamente ou que seu valor de morrendo aumente automaticamente, mas não torna você imune a outras partes da magia ou efeito. Por exemplo, você ainda pode sofrer dano mental e ficar amedrontado por um @UUID[Compendium.pf2e.spells-srd.Item.tlcrVRqW1MSKJ5IC]{Assassino Fantasmagórico}; você apenas não morre instantaneamente por causa dele.</p>\n<p><strong>Proteção contra Doença e Veneno:</strong> Você recebe um bônus de circunstância de +1 em salvamentos (ou qualquer outra defesa) contra doença e veneno.</p>\n<p><strong>Fome de Morto-vivo:</strong> Embora você não coma nem beba os mesmos alimentos que humanoides, geralmente tem sedes e fomes relacionadas a seu estado de morto-vivo, como a fome de um carniçal por carne humanoide, o desejo de um zumbi por cérebros e o desejo de um vampiro por sangue. Além disso, embora você não durma, entra em um estado de quiescência por pelo menos 4 horas por dia para se recuperar, o que permite que sua carne morta-viva se recomponha e se recupere naturalmente. Muitos mortos-vivos escolhem descansar quando o sol está no ponto mais alto.</p>"
+    },
+    "Plant Nourishment": {
+      "name": "Nutrição Vegetal",
+      "description": "<p>Você obtém nutrição da mesma forma que as plantas ou fungos que correspondem ao seu tipo de corpo, através de uma combinação de fotossíntese, absorção de minerais por suas raízes ou coleta de matéria em decomposição. Você geralmente não precisa pagar por comida. Se você normalmente depender de fotossíntese e ficar sem luz solar por 1 semana, você começa a passar fome. Você consegue obter nutrientes através de garrafas especiais feitas para conter luz solar, mas elas custam 10 vezes mais do que rações comuns (ou 40 pp). de Derrubá-lo, Empurrá-lo ou Reposicioná-lo.</p>"
+    },
+    "Magical Strikes": {
+      "name": "Golpes Mágicos",
+      "description": "<p>Sua magia inerente permeia todo o seu ser. Todos os seus Golpes são mágicos, seja com ataques desarmados ou armas.</p>"
+    },
+    "Draconic Benefactor": {
+      "name": "Benfeitor Dracônico",
+      "description": "<p>Algumas habilidades fazem referência a seu benfeitor dracônico, exemplar dracônico ou instinto dracônico, que é um tipo específico de dragão do qual você extrai seus poderes dracônicos — normalmente o tipo de dragão a que você serve ou cujo sangue corre em suas veias. Você pode escolher seu exemplar quando cria seu personagem, mas só é obrigado a escolher um quando seleciona um talento ou outra opção que exija que você tenha um (como Sopro do Dragão). Isso significa que seu poder dracônico pode permanecer um mistério para você por algum tempo, revelando sua verdadeira natureza apenas conforme você cresce em experiência.</p>\n<p>A tabela abaixo pode ser usada para determinar os benefícios de sua conexão dracônica ou os benefícios que você recebe ao usar forma de dragão e efeitos similares. Se escolher um dragão de uma fonte diferente, trabalhe com seu MJ para determinar se você tem acesso a ele e quais opções esse dragão concede a você.</p><h2>Benfeitores Dracônicos</h2><table border=\"1\" class=\"pf2e lost-omens\"><thead><tr style=\"text-align:right\"><th>Dragão</th><th>Tradição</th><th>Deslocamentos</th><th>Sopro do Dragão</th><th>Salvamento</th></tr></thead><tbody><tr><td>Adamantino</td><td>Primal</td><td>Escavação</td><td>Cone de contundente</td><td>Reflexos</td></tr><tr><td>Barragem</td><td>Arcana</td><td>—</td><td>Cone de força</td><td>Reflexos</td></tr><tr><td>Pântano</td><td>Primal</td><td>Natação</td><td>Cone de ácido</td><td>Reflexos</td></tr><tr><td>Salmoura</td><td>Primal</td><td>Natação</td><td>Linha de contundente</td><td>Reflexos</td></tr><tr><td>Cinza</td><td>Primal</td><td>—</td><td>Cone de fogo</td><td>Reflexos</td></tr><tr><td>Nuvem</td><td>Primal</td><td>—</td><td>Cone de eletricidade</td><td>Reflexos</td></tr><tr><td>Conspirador</td><td>Oculta</td><td>Escalada</td><td>Cone de veneno</td><td>Fortitude</td></tr><tr><td>Coral</td><td>Primal</td><td>Natação</td><td>Linha de contundente</td><td>Reflexos</td></tr><tr><td>Cristal</td><td>Primal</td><td>—</td><td>Cone de perfurante</td><td>Reflexos</td></tr><tr><td>Deleite</td><td>Divina</td><td>—</td><td>Cone de espírito</td><td>Reflexos</td></tr><tr><td>Desespero</td><td>Oculta</td><td>—</td><td>Cone de sônico</td><td>Vontade</td></tr><tr><td>Diabólico</td><td>Divina</td><td>—</td><td>Cone de fogo</td><td>Reflexos</td></tr><tr><td>Empíreo</td><td>Divina</td><td>—</td><td>Cone de espírito</td><td>Reflexos</td></tr><tr><td>Executor</td><td>Divina</td><td>—</td><td>Cone de sônico</td><td>Reflexos</td></tr><tr><td>Floresta</td><td>Primal</td><td>—</td><td>Cone de perfurante</td><td>Reflexos</td></tr><tr><td>Fortuna</td><td>Arcana</td><td>—</td><td>Cone de força</td><td>Reflexos</td></tr><tr><td>Chifrudo</td><td>Primal</td><td>Natação</td><td>Cone de veneno</td><td>Fortitude</td></tr><tr><td>Magma</td><td>Primal</td><td>Escavação</td><td>Cone de fogo</td><td>Reflexos</td></tr><tr><td>Miragem</td><td>Arcana</td><td>Escalada</td><td>Cone de mental</td><td>Vontade</td></tr><tr><td>Zombeteiro</td><td>Oculta</td><td>—</td><td>Cone de contundente</td><td>Reflexos</td></tr><tr><td>Juramento</td><td>Divina</td><td>—</td><td>Cone de espírito</td><td>Vontade</td></tr><tr><td>Presságio</td><td>Oculta</td><td>—</td><td>Cone de mental</td><td>Vontade</td></tr><tr><td>Fase</td><td>Arcana</td><td>—</td><td>Cone de força</td><td>Reflexos</td></tr><tr><td>Réquiem</td><td>Divina</td><td>Natação</td><td>Linha de espírito</td><td>Vontade</td></tr><tr><td>Ressurreição</td><td>Divina</td><td>—</td><td>Cone de vazio</td><td>Fortitude</td></tr><tr><td>Geada</td><td>Primal</td><td>Natação</td><td>Cone de frio</td><td>Reflexos</td></tr><tr><td>Runa</td><td>Arcana</td><td>—</td><td>Cone de fogo</td><td>Reflexos</td></tr><tr><td>Sábio</td><td>Oculta</td><td>—</td><td>Cone de mental</td><td>Vontade</td></tr><tr><td>Mar</td><td>Arcana</td><td>Natação</td><td>Cone de contundente</td><td>Reflexos</td></tr><tr><td>Céu</td><td>Divina</td><td>—</td><td>Cone de eletricidade</td><td>Reflexos</td></tr><tr><td>Soberano</td><td>Oculta</td><td>—</td><td>Cone de mental</td><td>Vontade</td></tr><tr><td>Coroa da Tempestade</td><td>Primal</td><td>—</td><td>Linha de eletricidade</td><td>Reflexos</td></tr><tr><td>Tempo</td><td>Arcana</td><td>—</td><td>Cone de força</td><td>Vontade</td></tr><tr><td>Umbral</td><td>Oculta</td><td>—</td><td>Cone de vazio</td><td>Reflexos</td></tr><tr><td>Submundo</td><td>Arcana</td><td>Escavação</td><td>Cone de fogo</td><td>Reflexos</td></tr><tr><td>Vizir</td><td>Oculta</td><td>Natação</td><td>Cone de fogo</td><td>Reflexos</td></tr><tr><td>Vorpal</td><td>Arcana</td><td>—</td><td>Cone de vazio</td><td>Vontade</td></tr><tr><td>Lamento</td><td>Arcana</td><td>—</td><td>Cone de sônico</td><td>Fortitude</td></tr><tr><td>Sussurro</td><td>Oculta</td><td>—</td><td>Cone de mental</td><td>Vontade</td></tr><tr><td>Desejo</td><td>Arcana</td><td>Escalada</td><td>Cone de mental</td><td>Vontade</td></tr></tbody></table>"
+    },
+    "Mount": {
+      "name": "Montaria",
+      "description": "<p>Seu corpo equino é bem adequado para carregar aliados de confiança. Um PJ pode cavalgar você se for uma categoria de tamanho menor que você (tamanho Médio, para a maioria dos centauros), em vez de precisar ser duas categorias de tamanho menor.</p>"
+    },
+    "Advanced Undead Benefits": {
+      "name": "Benefícios Avançados de Morto-vivo",
+      "description": "<p><strong>Visão no Escuro:</strong> Você recebe visão no escuro se ainda não a tiver.</p>\n<p><strong>Proteção Maior contra Doença e Veneno:</strong> Seu bônus contra doença e veneno aumenta para +2. Você recebe resistência a veneno igual à metade de seu nível.</p>\n<p><strong>Proteção contra Paralisia e Sono:</strong> Você recebe um bônus de circunstância de +1 em salvamentos (ou qualquer outra defesa) contra efeitos que deixariam você @UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{Paralisado} ou que tenham o traço sono.</p>"
+    },
+    "Sunlight": {
+      "name": "Luz Solar",
+      "description": "<p>Se for exposto à luz solar direta, você imediatamente fica @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Desacelerado 1}. O valor de desacelerado aumenta em 1 cada vez que você encerra seu turno sob luz solar. Se perder todas as suas ações dessa forma, você é destruído. Devido à sua aversão sobrenatural à luz, você não projeta sombras nem mostra reflexo em espelhos.</p>"
+    },
+    "Aquatic Grace": {
+      "name": "Graça Aquática",
+      "description": "<p>Quando obtém um sucesso em um salvamento contra um efeito de água, você obtém um sucesso crítico em vez disso.</p>"
+    },
+    "Fangs": {
+      "name": "Presas",
+      "description": "<p>Você nasceu com um meio natural de caça e autodefesa. Você recebe um ataque desarmado de presas que causa 1d6 de dano perfurante. Suas presas estão no grupo pugilato e têm os traços acuidade e desarmado.</p>"
+    },
+    "Revulsion": {
+      "name": "Repulsa",
+      "description": "<p>Você não pode se aproximar voluntariamente a até 3 metros (10 pés) de alho brandido ou de um símbolo religioso de uma divindade não maligna. Uma criatura deve Interagir para brandir alho ou um símbolo religioso por 1 rodada (similar a Erguer um Escudo). Se você se aproximar involuntariamente a até 3 metros (10 pés) de um objeto de sua repulsa, recebe a condição @UUID[Compendium.pf2e.conditionitems.Item.sDPxOjQ9kx2RZE8D]{Fugindo}, correndo para longe do alvo de sua repulsa até encerrar uma ação além de 3 metros (10 pés) dele. Após 1 rodada exposto ao alvo de sua repulsa, você pode tentar um salvamento de @Check[will|dc:25] como uma ação simples, que tem o traço concentração. Em um sucesso, você supera suas repulsas por [[/r 1d6 #Overcome Revulsion Duration]]{1d6 rodadas}, ou por 1 hora em um sucesso crítico.</p>"
+    },
+    "Blunt Snout": {
+      "name": "Focinho Achatado",
+      "description": "<p>Seu focinho pequeno e achatado e seu sistema sinusal labiríntico tornam você resistente a fenômenos que assolam o nariz. Quando joga um salvamento contra ameaças inaladas (como venenos inalados) e efeitos olfativos (como o fedor de xulgath), você obtém o resultado um grau de sucesso melhor que o resultado de sua jogada.</p>"
+    },
+    "Draconic Exemplar": {
+      "name": "Exemplar Dracônico",
+      "description": "<p>Você extrai poderes menores de seu exemplar dracônico. Escolha um tipo de dragão cromático ou metálico para ser seu exemplar. Isto determina a cor e aparência de suas escamas, e dragões às vezes veem com mais bons olhos aqueles kobolds que se assemelham a eles, a critério do MJ. Seu exemplar também pode determinar detalhes de outras habilidades que você tem, usando a tabela Exemplares Dracônicos.</p><h3><strong>Tabela 1-1 Exemplares Dracônicos</strong></h3><table class=\"pf2e remaster\"><thead><tr><th>Dragão</th><th>Formato da Arma de Sopro</th><th>Tipo de Dano</th><th>Salvamento</th></tr></thead><tbody><tr><td>Negro</td><td>Linha</td><td>Ácido</td><td>Reflexos</td></tr><tr><td>Azul</td><td>Linha</td><td>Eletricidade</td><td>Reflexos</td></tr><tr><td>Verde</td><td>Cone</td><td>Veneno</td><td>Fortitude</td></tr><tr><td>Vermelho</td><td>Cone</td><td>Fogo</td><td>Reflexos</td></tr><tr><td>Branco</td><td>Cone</td><td>Frio</td><td>Reflexos</td></tr><tr><td>Latão</td><td>Linha</td><td>Fogo</td><td>Reflexos</td></tr><tr><td>Bronze</td><td>Linha</td><td>Eletricidade</td><td>Reflexos</td></tr><tr><td>Cobre</td><td>Linha</td><td>Ácido</td><td>Reflexos</td></tr><tr><td>Ouro</td><td>Cone</td><td>Fogo</td><td>Reflexos</td></tr><tr><td>Prata</td><td>Cone</td><td>Frio</td><td>Reflexos</td></tr></tbody></table>"
+    },
+    "Natural Climber": {
+      "name": "Escalador Natural",
+      "description": "<p>Você recebe um bônus de circunstância de +2 em testes de Atletismo para Escalar.</p>"
+    },
+    "Horns (Minotaur)": {
+      "name": "Chifres (Minotauro)",
+      "description": "<p>Seus chifres afiados são tão mortais quanto lanças. Você tem um ataque desarmado de chifres que causa 1d8 de dano perfurante. Seus chifres estão no grupo pugilato e têm o traço desarmado.</p>"
+    },
+    "Fangs (Nagaji)": {
+      "name": "Presas (Nagaji)",
+      "description": "<p>Sua boca contém fileiras de dentes curvos e afiados como agulhas ou um par de presas serpentinas cruéis. Você recebe um ataque desarmado de presas que causa 1d6 de dano perfurante. Suas presas estão no grupo pugilato e têm os traços acuidade e desarmado.</p>"
+    },
+    "Bite": {
+      "name": "Mordida",
+      "description": "<p>Seus dentes afiados e mandíbulas poderosas são armas temíveis. Você tem um ataque desarmado de mandíbulas que causa 1d6 de dano perfurante. Suas mandíbulas estão no grupo pugilato.</p>"
+    },
+    "Swim": {
+      "name": "Natação",
+      "description": "<p>Azarketis recebem um deslocamento base de Natação de 9 metros (30 pés).</p>"
+    },
+    "Change Shape": {
+      "name": "Mudar Forma",
+      "description": "<p>Como kitsune, você recebe a habilidade @UUID[Compendium.pf2e.actionspf2e.Item.34E7k2YRcsOU5uyl]{Mudar Forma}.</p>"
+    },
+    "Unusual Anatomy": {
+      "name": "Anatomia Incomum",
+      "description": "<p>Seu corpo pouco ortodoxo resiste a aflições físicas destinadas a outras criaturas. Você recebe um bônus de circunstância de +1 em salvamentos contra doenças e venenos.</p>"
+    },
+    "Constructed": {
+      "name": "Construído",
+      "description": "<p>Seu corpo sintético resiste a males melhor que os de organismos puramente biológicos. Você recebe um bônus de circunstância de +1 em salvamentos contra doenças, venenos e radiação.</p>"
+    },
+    "Wings": {
+      "name": "Asas",
+      "description": "<p>Todos os strix possuem asas poderosas. Embora nem todos os strix se concentrem em aprimorar suas habilidades de voo, uma forte batida de suas asas permite que strix percorram distâncias maiores ao saltar.</p>\n<p>Quando @UUID[Compendium.pf2e.actionspf2e.Item.d5I6018Mci2SWokk]{Saltando} horizontalmente, você se move 1,5 metro (5 pés) adicional. Você não falha automaticamente em seus testes para @UUID[Compendium.pf2e.actionspf2e.Item.2HJ4yuEFY1Cast4h]{Salto em Altura} ou @UUID[Compendium.pf2e.actionspf2e.Item.JUvAvruz7yRQXfz2]{Salto em Distância} se não Andar pelo menos 3 metros (10 pés) antes. Além disso, quando faz um Salto em Distância, você pode saltar uma distância até 3 metros (10 pés) maior que o resultado de seu teste de Atletismo, embora ainda com o máximo normal de seu Deslocamento. Além disso, você não sofre dano de queda, independentemente da distância que cair.</p>"
+    },
+    "Magiphage": {
+      "name": "Magífago",
+      "description": "<p>Os vários nódulos por todo o seu corpo absorvem magia latente do mundo ao seu redor. Você não precisa comer nem beber, a menos que esteja em um ambiente especialmente pobre em magia (como as Terras da Mana). Escolha qual tradição de magia você mais consumiu como larva; esse tipo de magia ficou tão enraizado em seu corpo que muda a tradição de todas as magias e ações mágicas surki para essa tradição.</p>"
+    },
+    "Animal Attack": {
+      "name": "Ataque Animal",
+      "description": "<p>Sua herança concede a você um ataque desarmado especial em vez do ataque desarmado de punho que humanoides normalmente recebem. Este ataque está no grupo de armas pugilato. Trabalhe com seu MJ para determinar qual deles você tem, usando o tipo de animal que você é e as sugestões de sua herança como orientação. Por exemplo, você poderia escolher bico, garra ou asa para uma águia, punho ou cauda para um macaco, ou língua ou mandíbulas para um sapo.</p><table class=\"pf2-table remaster\"><thead><tr><th>Ataque Desarmado</th><th>Dano</th><th>Traços</th></tr></thead><tbody><tr><td><strong>Galhada</strong></td><td>1d6 P</td><td>Acuidade, desarmado</td></tr><tr><td><strong>Bico</strong></td><td>1d6 P</td><td>Acuidade, desarmado</td></tr><tr><td><strong>Garra</strong></td><td>1d4 C</td><td>Ágil, acuidade, desarmado</td></tr><tr><td><strong>Presas</strong></td><td>1d6 P</td><td>Acuidade, desarmado</td></tr><tr><td><strong>Punho</strong></td><td>1d4 Co</td><td>Ágil, acuidade, não letal, desarmado</td></tr><tr><td><strong>Chifre</strong></td><td>1d6 P</td><td>Acuidade, desarmado</td></tr><tr><td><strong>Mandíbulas</strong></td><td>1d6 P</td><td>Acuidade, desarmado</td></tr><tr><td><strong>Cauda</strong></td><td>1d6 Co</td><td>Acuidade, derrubar, desarmado</td></tr><tr><td><strong>Garra de Ave</strong></td><td>1d4 P</td><td>Ágil, acuidade, desarmado</td></tr><tr><td><strong>Língua</strong></td><td>1d6 Co</td><td>Acuidade, desarmado</td></tr><tr><td><strong>Asa</strong></td><td>1d4 Co</td><td>Ágil, acuidade, desarmado</td></tr></tbody></table>"
+    },
+    "Sharp Beak": {
+      "name": "Bico Afiado",
+      "description": "<p>Com seu bico afiado, você nunca fica sem uma arma. Você tem um ataque desarmado de bico que causa 1d6 de dano perfurante. Seu bico está no grupo de armas pugilato e tem os traços acuidade e desarmado.</p>"
+    },
+    "Flammable": {
+      "name": "Inflamável",
+      "description": "<p>Você tem fraqueza a dano de fogo igual a um terço de seu nível (mínimo 1).</p>"
+    },
+    "Land on Your Feet": {
+      "name": "Cair de Pé",
+      "description": "<p>Quando cai, você sofre apenas metade do dano normal e não aterrissa @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Prostrado}.</p>"
+    },
+    "Sharp Teeth": {
+      "name": "Dentes Afiados",
+      "description": "<p>Seus incisivos proeminentes oferecem uma alternativa aos punhos que outros humanoides levam para uma luta. Você tem um ataque desarmado de mandíbulas que causa 1d4 de dano perfurante, está no grupo pugilato e tem os traços ágil e acuidade.</p>"
+    },
+    "Emotionally Unaware": {
+      "name": "Emocionalmente Alheio",
+      "description": "<p>Você acha difícil compreender e expressar emoções complexas. Você sofre uma penalidade de circunstância de -1 em testes de Diplomacia e Performance, e em testes de Percepção para @UUID[Compendium.pf2e.actionspf2e.Item.1xRFPTFtWtGJ9ELw]{Sentir Motivação}.</p>"
+    },
+    "Greater Darkvision": {
+      "name": "Visão no Escuro Maior",
+      "description": "<p>Você consegue enxergar na escuridão e luz fraca tão bem quanto enxerga sob luz plena, embora sua visão na escuridão seja em preto e branco. Algumas formas de escuridão mágica, como uma magia @UUID[Compendium.pf2e.spells-srd.Item.4GE2ZdODgIQtg51c]{Escuridão} de 4º ranque, bloqueiam a visão no escuro normal. Você, porém, consegue enxergar através até mesmo dessas formas de escuridão mágica.</p>"
+    },
+    "Hydration": {
+      "name": "Hidratação",
+      "description": "<p>Embora você seja um ser anfíbio igualmente capaz em terra e na água, seu corpo exige que você retorne a ambientes aquáticos pelo menos uma vez em um período de 24 horas. Você deve submergir em água para reidratar sua pele aclimatada à água.</p>\n<p>Se não fizer isso, sua pele começa a rachar e suas guelras ficam doloridas. Após as primeiras 24 horas fora da água, você sofre uma penalidade de estado de -1 em salvamentos de Fortitude. Após 48 horas, você tem dificuldade para respirar ar e começa a sufocar até retornar à água.</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.Q5FUu7yhWPJlcXei]{Efeito: Desidratado}</p>"
+    },
+    "Keen Eyes": {
+      "name": "Olhos Aguçados",
+      "description": "<p>Sua visão é aguçada, permitindo que perceba detalhes pequenos sobre criaturas @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{ocultadas} — ou até mesmo @UUID[Compendium.pf2e.conditionitems.Item.zJxUflt9np0q4yML]{invisíveis} — que poderiam passar despercebidos para outras pessoas. Você recebe +2 de bônus de circunstância ao utilizar a ação @UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{Buscar} para encontrar criaturas @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{escondidas} ou @UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{indetectadas} que estejam a até 9 metros (30 pés). Quando visar um alvo que esteja ocultado ou escondido, reduza a CD do teste simples para 3, no caso de um alvo ocultado, ou 9, no caso de um escondido.</p>"
+    }
+  }
+}

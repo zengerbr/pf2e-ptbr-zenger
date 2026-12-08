@@ -1,0 +1,63 @@
+# PF2e – Português (Brasil) · Tradução Zenger
+
+Tradução **não oficial** dos compêndios do sistema [Pathfinder 2e](https://github.com/foundryvtt/pf2e) para o Foundry VTT, em português do Brasil.
+
+- Termos de regra padronizados pelo glossário e pelo índice dos livros em português (ex.: Acionamento, desacelerado, jogada).
+- Parte dos textos acompanha a redação do Livro do Jogador em português; o restante é tradução própria feita a partir do glossário. Os outros livros entram aos poucos.
+- Distâncias no formato `9 metros (30 pés)`.
+
+Feita com autorização da New Order Editora para a criação do módulo. Não é um produto oficial da New Order nem da Paizo.
+
+## Requisitos
+
+- Foundry VTT 14
+- Sistema PF2e
+- [Babele](https://foundryvtt.com/packages/babele) 2.9.1 ou mais novo
+- [libWrapper](https://foundryvtt.com/packages/lib-wrapper)
+
+Use um módulo de tradução de compêndios por vez: desative outros módulos pt-BR do PF2e que também usem o Babele.
+
+## O que está traduzido
+
+| Compêndio | Entradas |
+|---|---|
+| Ações | 551 |
+| Ancestralidades / características de ancestralidade | 50 / 55 |
+| Antecedentes | 490 |
+| Classes / características de classe | 27 / 841 |
+| Divindades | 478 |
+| Equipamentos | 5.622 |
+| Habilidades de familiar | 111 |
+| Talentos | 5.983 |
+| Heranças | 321 |
+| Magias | 1.796 |
+
+Ainda em inglês: a interface do sistema (`translation/pt-BR/pt-BR.json` está vazio), a maior parte do `dictionary.json` (durações, tempos e fontes; os alcances simples já estão em metros) e os demais compêndios (bestiários, diários, efeitos, aventuras).
+
+## Estrutura
+
+| Caminho | Função |
+|---|---|
+| `translation/pt-BR/compendium/` | Arquivos do Babele (`label` / `mapping` / `entries`, chave pelo nome em inglês) |
+| `translation/pt-BR/dictionary.json` | Alcance, duração, tempo e fonte |
+| `translation/en/` | Textos em inglês extraídos do sistema, para comparar a cada versão nova |
+| `src/babele-register.js`, `src/translator/` | Registro no Babele e conversores do PF2e (regras, elevação, pré-requisitos, variantes de magia) |
+| `src/pack-extractor/` | Extrai o inglês de uma release do pf2e (`npm run pack-extractor -- <URL do json-assets.zip>`) |
+| `src/helper/` | Submódulo [lang-de-pf2e-helper](https://github.com/Foundry-VTT-PF2-German/lang-de-pf2e-helper) |
+
+Os compêndios são gerados pelo projeto de tradução (pipeline próprio) e copiados para cá.
+
+## Montar o módulo
+
+```sh
+git submodule update --init
+npm ci
+cp buildconfig.example.json buildconfig.json   # ajuste "buildPath" (ex.: "./build"); "systemPath" só é usado pelo extrator
+npm run build
+```
+
+## Créditos
+
+O código (Babele, conversores, extrator e automação) vem do módulo alemão [lang-de-pf2e](https://github.com/Foundry-VTT-PF2-German/lang-de-pf2e), sob licença MIT. Obrigado à equipe alemã.
+
+Este produto usa material licenciado sob a ORC License. Pathfinder Player Core © 2023 Paizo Inc., design de Logan Bonner, Jason Bulmahn, Stephen Radney-MacFarland e Mark Seifter. Paizo, Pathfinder e marcas relacionadas são propriedade da Paizo Inc.

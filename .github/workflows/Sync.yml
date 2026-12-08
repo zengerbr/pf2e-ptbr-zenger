@@ -1,0 +1,51 @@
+name: Sync
+
+on:
+  workflow_dispatch:
+    inputs:
+      pack_source:
+        description: 'URL do json-assets.zip da release atual do pf2e'
+        required: true
+        type: string
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+
+    strategy:
+      matrix:
+        node-version: [24.x]
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+      
+      - name: Use Node.js ${{ matrix.node-version }}
+        uses: actions/setup-node@v7
+        with:
+          node-version: ${{ matrix.node-version }}
+
+      - name: Sync packs and Commit Changes
+        run: |
+          git submodule init
+          git submodule update
+          npm ci
+          git config user.email "action@github.com"
+          git config user.name "Github Action"
+          npm run pack-extractor -- "${{ inputs.pack_source }}"
+          git add translation/en
+          git commit -m "Sync packs"
+
+      - name: Create Pull Request
+        id: cpr
+        uses: peter-evans/create-pull-request@v8
+        with:
+          title: 'Sync packs'
+          commit-message: 'Sync PF2 pack updates into main'
+          branch: sync-packs
+          body: |
+            Sync PF2 pack updates into main

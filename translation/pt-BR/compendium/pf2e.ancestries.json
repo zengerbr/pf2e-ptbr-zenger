@@ -1,0 +1,220 @@
+{
+  "label": "Ancestralidades",
+  "mapping": {
+    "description": "system.description.value",
+    "name": {
+      "converter": "translateDualLanguage",
+      "path": "name"
+    },
+    "rules": {
+      "converter": "translateRules",
+      "path": "system.rules"
+    },
+    "source": {
+      "converter": "translateSource",
+      "path": "system.publication.title"
+    }
+  },
+  "entries": {
+    "Tengu": {
+      "name": "Tengu",
+      "description": "<p><em>Tengus são sobrevivencialistas e bons conversadores, igualmente à vontade vivendo dos ermos e encontrando um nicho em cidades densas. Eles acumulam conhecimento, ferramentas e companheiros, adicionando-os à sua coleção conforme viajam.</em></p>\n<p>@UUID[Compendium.pf2e.journals.JournalEntry.45SK8rdbbxvEHfMn.JournalEntryPage.YGIwmuVOJI7uNhGM]{Tengu}</p>"
+    },
+    "Minotaur": {
+      "name": "Minotauro",
+      "description": "<p>Minotauros rondam passagens complexas, sejam naturais ou artificiais, e são mestres da arquitetura em pedra. Inquisitivos e resolutos, estes humanoides bovinos passam suas vidas aperfeiçoando a vocação que os chama, o que às vezes pode levá-los para longe dos enclaves onde foram criados. Minotauros são originários do arquipélago de Iblydos, mas se espalharam por toda Golarion, formando comunidades muito unidas frequentemente perto de montanhas ou sob a superfície da terra. Embora às vezes sejam confundidos com brutos simplórios, minotauros têm estudiosos e combatentes em igual medida. Aqueles que conseguem enxergar além de sua aparência encontram uma afinidade por construção e navegação, bem como por resolução criativa de problemas.</p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.45SK8rdbbxvEHfMn.JournalEntryPage.D1SZXGFA8Hh4huax]{Minotauro}</em></p>"
+    },
+    "Kitsune": {
+      "name": "Kitsune",
+      "description": "<p><em>Kitsunes são um povo carismático e espirituoso com uma conexão com o espiritual que lhes concede muitas habilidades mágicas, principalmente o poder de mudar de forma para outras formas. Quer passem despercebidos entre outros povos ou mantenham suas caudas erguidas com orgulho, kitsunes são observadores astutos das sociedades ao seu redor.</em></p>\n<p>@UUID[Compendium.pf2e.journals.JournalEntry.45SK8rdbbxvEHfMn.JournalEntryPage.26YL1jOPQQS6k7A9]{Kitsune}</p>"
+    },
+    "Skeleton": {
+      "name": "Esqueleto",
+      "description": "<p><em>Esqueletos são considerados entre os tipos mais baixos de mortos-vivos. Eles normalmente são criaturas acéfalas, sem muitas das habilidades que tornam outros mortos-vivos uma ameaça séria. Contudo, os ossos animados de dragões, gigantes e outras grandes feras são adversários perigosos. Criaturas vivas poderosas podem reter parte de seu poder e intelecto ao retornarem como esqueletos. Alguns necromantes transformam seus inimigos mais fortes em servos mortos-vivos esqueléticos, presumindo que consigam manter controle sobre eles.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.45SK8rdbbxvEHfMn.JournalEntryPage.EcNSrvwIj22Jxkjz]{Esqueleto}</em></p>"
+    },
+    "Poppet": {
+      "name": "Poppet",
+      "description": "<p><em>Poppets são construtos pequenos e simples que normalmente ajudam seus donos com tarefas simples. Ocasionalmente, poppets adquirem sapiência, independência e uma centelha de vida. Elevados além de meros ajudantes ou brinquedos, estes poppets são livres para traçar seus próprios destinos.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.45SK8rdbbxvEHfMn.JournalEntryPage.Ck8L9livQph1GFal]{Poppet}</em></p>"
+    },
+    "Sarangay": {
+      "name": "Sarangay",
+      "description": "<p><em>Sarangays são pessoas com cabeça de carabao que há muito sobrevivem nas profundezas das florestas por Tian Xia. Muitos aventureiros inicialmente os tomaram por monstros, mas sarangays não são nada além de uma sociedade próspera que valoriza sua comunidade e suas almas acima de tudo. Suas culturas são construídas sobre o intenso desejo de proteger suas comunidades e seu líder escolhido. Diz-se que seus chifres são uma lua crescente, e que suas estaturas imponentes vieram de seus ancestrais terem sido esticados tanto para cima a fim de alcançar seu Pai Lua, enquanto sua Mãe Terra os mantinha próximos a seu seio. Eles reverenciam o grande Pai Lua, seu Primeiro Ancestral, e se esforçam para proteger e exaltar a natureza acima de tudo, pois compreendem que fazem parte dela.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.45SK8rdbbxvEHfMn.JournalEntryPage.oTRP3yJNZp5KRoHK]{Sarangay}</em></p>"
+    },
+    "Kobold": {
+      "name": "Kobold",
+      "description": "<p><em>Todo kobold entende instintivamente a importância do poder, e muitos se inclinam a venerar aqueles que o possuem, sejam dragões poderosos, ínferos cruéis, fadas imperiosas ou até artefatos antigos. Kobolds buscam estas alianças por pragmatismo - afinal, quem ousaria intimidar um kobold que serve a um dragão antigo? - mas também porque ovos kobolds incubados perto desses locais de poder assumem traços físicos (e às vezes habilidades) similares aos do benfeitor da toca. Por conta própria, kobolds são manufatores engenhosos e aliados devotados, mas forasteiros que invadem seu território os descobrem como escaramuçadores inspirados e emboscadores astutos. Contudo, estes oportunistas reptilianos mostram-se felizes em cooperar com outros humanoides quando isso os beneficia, combinando cautela e astúcia para fazer fortuna no mundo mais amplo.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.45SK8rdbbxvEHfMn.JournalEntryPage.naQrTTE7CXu5lnNt]{Kobold}</em></p>"
+    },
+    "Wayang": {
+      "name": "Wayang",
+      "description": "<p><em>Wayangs são viajantes diaspóricos do Submundo, onde viviam e trabalhavam ao lado de seus aliados, os d'ziriaks tecelões de luz. Ambos os povos compartilhavam afinidades por expressão artística e introspecção espiritual, inspirando as sensibilidades uns dos outros para cor, forma e função; eles também reforçavam as defesas uns dos outros contra dragões, onis e mortos-vivos em fúria. Este idílio ruiu por intervenção divina; alguns dizem que, quando Abadar sentenciou Zon-Kuthon ao exílio no Submundo, a presença deífica do Senhor da Meia-Noite distorceu o plano em um domínio de pesadelo, enquanto outros relatos atribuem esta ruína a fontes ínferas.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.45SK8rdbbxvEHfMn.JournalEntryPage.lLXEwzxawJ3Q0tpg]{Wayang}</em></p>"
+    },
+    "Catfolk": {
+      "name": "Povo-felino",
+      "description": "<p><em>Andarilhos curiosos e gregários, povo-felino combina características de felinos e humanoides tanto em aparência quanto em temperamento. Eles gostam de aprender coisas novas, colecionar novas histórias e bugigangas, e garantir que seus entes queridos estejam seguros e felizes. Povos-felinos veem a si mesmos como guardiões escolhidos dos lugares naturais do mundo e frequentemente são imprudentemente corajosos, mesmo diante de oposição esmagadora. Eles acreditam que comunidades fortes, amplitude de experiência e autoaperfeiçoamento contínuo os auxiliam nesta luta.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.45SK8rdbbxvEHfMn.JournalEntryPage.5S1Pq3GoEzLfBbH7]{Povo-felino}</em></p>"
+    },
+    "Surki": {
+      "name": "Surki",
+      "description": "<p>Surkis são uma espécie insectoide que subsiste da magia latente no mundo ao seu redor. Como uma espécie subterrânea nativa das Terras Sombrias, surkis raramente foram vistos na superfície, e sempre com longas pausas entre avistamentos históricos. Isso se deve ao ciclo de vida dos surkis - longas dormências seguidas pelas chamadas \"escavações geracionais\", quando migram por grandes distâncias em resposta a acontecimentos subterrâneos. A cura da Ferida do Mundo iniciou uma das maiores dessas escavações de sua história, trazendo surkis para cima, às cavernas e passagens da Cicatriz de Sarkoris, e fazendo-os emergir na superfície pela primeira vez em muitos anos. Desde sua emergência, vários pequenos assentamentos surki foram estabelecidos em cantos isolados de Sarkoris, catalogando vorazmente a fauna, as magias e vários outros habitantes da área enquanto exploram o ambiente alienígena da superfície.</p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.45SK8rdbbxvEHfMn.JournalEntryPage.6kuNg9Pr7LdaNPQq]{Surki}</em></p>"
+    },
+    "Dragonet": {
+      "name": "Dragonete",
+      "description": "<p><em>Dragonetes são dragões miniatura, completos com asas, dentes semelhantes a adagas e sopro mágico. Eles podem ser ferozmente independentes e orgulhosos, às vezes protetores ou avarentos, e se deleitam com as coisas mais refinadas da vida.</em></p>\n<p>@UUID[Compendium.pf2e.journals.JournalEntry.45SK8rdbbxvEHfMn.JournalEntryPage.XL2BDTsaIEDkpKj0]{Dragonete}</p>"
+    },
+    "Dwarf": {
+      "name": "Anão",
+      "description": "<p><em>Anões têm a reputação merecida de serem um povo estoico e austero, mas também são bastante fervorosos e valorizam muito o artesanato. Enquanto alguns os veem como manufatores de pedra e metal sombrios e sem humor, anões e aqueles que passaram tempo entre eles compreendem seu zelo intenso pelo trabalho, importando-se muito mais com qualidade do que quantidade. Para um estranho, eles podem parecer desconfiados e fechados em seus clãs, mas para seus amigos e familiares são calorosos e atenciosos, com seus salões cheios dos sons de risadas e martelos batendo em bigornas.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.45SK8rdbbxvEHfMn.JournalEntryPage.XzRv30zY3UXRbBho]{Anão}</em></p>"
+    },
+    "Gnome": {
+      "name": "Gnomo",
+      "description": "<p><em>Há muito tempo, os primeiros ancestrais dos gnomos emigraram do Primeiro Mundo, o reino das fadas. Embora o motivo dessa peregrinação para Golarion ainda não esteja claro, essa linhagem feérica se manifesta nos gnomos modernos na forma de lógicas bizarras, excentricidade, tendências obsessivas e o que algumas pessoas enxergam como ingenuidade. Estas qualidades se refletem ainda mais em suas características físicas, como membros finos, cabelo de cores vivas e traços faciais infantis e extremamente expressivos que refletem ainda mais suas origens extraplanares.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.45SK8rdbbxvEHfMn.JournalEntryPage.qIu10HByKeRaPPvD]{Gnomo}</em></p>"
+    },
+    "Athamaru": {
+      "name": "Athamaru",
+      "description": "<p>Athamarus são humanoides semelhantes a peixes que formam comunidades submarinas muito unidas. Em pequenos assentamentos, praticam a agricultura de subsistência de algas marinhas, treinam enguias para servirem como montarias e criam elaboradas obras de arte em coral. Suas interações com outras ancestralidades aquáticas são tensas, pois athamarus sofreram maus-tratos nas mãos delas. Contudo, eles permanecem curiosos sobre possíveis conexões e sobre o que novas oportunidades podem oferecer.</p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.45SK8rdbbxvEHfMn.JournalEntryPage.19pE89qVIMELrZoY]{Athamaru}</em></p>"
+    },
+    "Merfolk": {
+      "name": "Povo-sereia",
+      "description": "<p>Povos-sereia vivem em todos os oceanos de Golarion, infinitos em sua variedade e assombrosos em sua majestade. Eles se consideram, não sem algum mérito, os governantes do mar. Entre os recifes tropicais do Mar Febril, povos-sereia constroem templos e palácios de corais de cores vivas. Sob os blocos de gelo do Mar Resplandecente, povos-sereia caçam focas e baleias para se alimentar em pequenos clãs reservados. No Oceano Embaral, povos-sereia povoam a grande cidade comercial de Alohmab, construída na concha de um caracol titânico que rasteja pelo leito oceânico.</p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.45SK8rdbbxvEHfMn.JournalEntryPage.9hcAMLgnCAKkuyH6]{Povo-sereia}</em></p>"
+    },
+    "Fleshwarp": {
+      "name": "Mutacarne",
+      "description": "<p><em>Mutacarnes são pessoas cujas formas foram criadas ou radicalmente transformadas por magia, alquimia ou energias antinaturais. Sua aparência pouco ortodoxa pode dificultar que encontrem um lugar para si no mundo.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.45SK8rdbbxvEHfMn.JournalEntryPage.vTB1bTYVE4onyyy1]{Mutacarne}</em></p>"
+    },
+    "Awakened Animal": {
+      "name": "Animal Desperto",
+      "description": "<p>Você antes desfrutava dos prazeres simples e ilimitados da natureza com uma mente inocente e desimpedida. Você vivia de momento a momento, nunca questionando o que viria a seguir nem ponderando as ramificações do que aconteceu antes. Você era uno com os ermos. Então veio o evento que mudou tudo. Você bebeu de um lago reluzente, alguém fez uma pegadinha mágica, um druida buscou elevar sua mente. Você foi puxado para fora do momento presente dos ermos e para uma terra de pensamento.</p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.45SK8rdbbxvEHfMn.JournalEntryPage.jX3VHEFgpqqUy0aP]{Animal Desperto}</em></p>"
+    },
+    "Strix": {
+      "name": "Strix",
+      "description": "<p><em>Conhecidos como itarii em seu próprio idioma, strix são humanoides aviários reclusos devotados às suas terras natais e suas tribos. Eles defendem suas preciosas comunidades com amplas envergaduras e garras afiadas.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.45SK8rdbbxvEHfMn.JournalEntryPage.N8aShsDuf3ur0vZ2]{Strix}</em></p>"
+    },
+    "Android": {
+      "name": "Androide",
+      "description": "<p><em>Maravilhas tecnológicas de outro mundo, androides têm corpos sintéticos e almas vivas. Sua natureza dual os torna rápidos de raciocínio e calmos sob pressão, mas confortáveis na quietude e na solitude.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.45SK8rdbbxvEHfMn.JournalEntryPage.dyusFHHyaQOaQhZ0]{Androide}</em></p>"
+    },
+    "Halfling": {
+      "name": "Halfling",
+      "description": "<p><em>Sem reivindicar nenhum lugar como seu, halflings controlam poucos assentamentos maiores que vilarejos. Em vez disso, costumam viver entre humanos em cidades maiores, criando pequenas comunidades ao lado dos povos mais altos. Muitos halflings levam vidas perfeitamente satisfatórias nas sombras de seus vizinhos maiores, enquanto outros preferem uma existência nômade, viajando pelo mundo e aproveitando oportunidades e aventuras conforme surgem.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.45SK8rdbbxvEHfMn.JournalEntryPage.voI7uPS9vsG74JIn]{Halfling}</em></p>"
+    },
+    "Lizardfolk": {
+      "name": "Povo-lagarto",
+      "description": "<p><em>Povos-lagartos são sobreviventes consumados, herdeiros de impérios considerados antigos até mesmo pelos elfos.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.45SK8rdbbxvEHfMn.JournalEntryPage.cbLJs37Nc8FveriK]{Povo-lagarto}</em></p>"
+    },
+    "Human": {
+      "name": "Humano",
+      "description": "<p><em>Tão imprevisíveis e variados quanto qualquer outro povo de Golarion, os humanos possuem uma ambição excepcional e uma grande capacidade de persistir e expandir. Embora muitas civilizações tenham prosperado antes de a humanidade tornar-se predominante, os humanos criaram algumas das mais grandiosas — e algumas das mais terríveis — sociedades no decorrer da história, e hoje são o povo mais populoso dos reinos que circundam o Mar Interior.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.45SK8rdbbxvEHfMn.JournalEntryPage.7pU8yM7yPMw92SY3]{Humano}</em></p>"
+    },
+    "Nagaji": {
+      "name": "Nagaji",
+      "description": "<p>Com figuras humanoides e cabeças serpentinas, nagajis são arautos, companheiros e servidores de nagas poderosas. Eles têm profunda reverência por áreas sagradas e verdades espirituais, um aspecto que muitos outros consideram tão intimidador quanto a aparência de um nagaji.</p>\n<p>@UUID[Compendium.pf2e.journals.JournalEntry.45SK8rdbbxvEHfMn.JournalEntryPage.TlTIwW61zK0dk95v]{Nagaji}</p>"
+    },
+    "Ratfolk": {
+      "name": "Povo-rato",
+      "description": "<p><em>Ysoki são seres que a maioria dos humanoides habitantes da superfície chama de \"povo-rato\". Eles são um povo comunitário que prefere condições apertadas, com até 100 indivíduos vivendo em uma única moradia. Se não conseguem encontrar lares em uma cidade, povos-ratos podem viver em cavernas e complexos cavernosos, pois estes fornecem ótimo armazenamento para os muitos e variados bens que trazem de volta de expedições comerciais.</em></p>\n<p>@UUID[Compendium.pf2e.journals.JournalEntry.45SK8rdbbxvEHfMn.JournalEntryPage.zoSkNev57C8OEDYL]{Povo-rato}</p>"
+    },
+    "Elf": {
+      "name": "Elfo",
+      "description": "<p><em>Sendo um povo muito antigo, os elfos já testemunharam inúmeras mudanças e têm uma perspectiva que só surge com a contemplação dos grandes arcos da história. Após terem deixado Golarion nos tempos antigos, eles retornaram, deparando-se com uma terra mudada, e lutam até hoje para retomar seus lares ancestrais. Para alguns, os elfos são objetos de admiração - graciosos e belos, com imenso talento e conhecimento. Entre si, contudo, os elfos dão muito mais importância à liberdade pessoal do que a viver de acordo com esses ideais.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.45SK8rdbbxvEHfMn.JournalEntryPage.3cfdiId1IoxLsF9V]{Elfo}</em></p>"
+    },
+    "Anadi": {
+      "name": "Anadi",
+      "description": "<p><em>O povo anadi é formado por aranhas reclusas e sapientes oriundas das selvas do sul de Garund. Embora ajam de muitas formas como metamorfos natos, suas formas gêmeas na verdade derivam de magia cuidadosamente desenvolvida.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.45SK8rdbbxvEHfMn.JournalEntryPage.9dpHTBpL3j8ZpqTS]{Anadi}</em></p>"
+    },
+    "Sprite": {
+      "name": "Sprite",
+      "description": "<p><em>Sprites são criaturas diminutas, caprichosas e exuberantes do reino das fadas conhecido como Primeiro Mundo. Eles adoram fazer pegadinhas, explorar coisas novas e abraçar tudo relacionado à magia.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.45SK8rdbbxvEHfMn.JournalEntryPage.rvbMGyBr6y5K7HDP]{Sprite}</em></p>"
+    },
+    "Goloma": {
+      "name": "Goloma",
+      "description": "<p><em>Golomas temem a maioria das outras pessoas e usam deliberadamente sua biologia incomum para afugentar aqueles que consideram predadores perigosos. Raramente vistos e pouco compreendidos, os semblantes de muitos olhos e faces de madeira dos golomas instilam terror na maioria daqueles que encontram.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.45SK8rdbbxvEHfMn.JournalEntryPage.jKglnHBFvzI80tIe]{Goloma}</em></p>"
+    },
+    "Vanara": {
+      "name": "Vanara",
+      "description": "<p>Vanaras são humanoides inquisitivos e travessos, semelhantes a macacos, com pelagem curta e macia, olhos expressivos e caudas longas e preênseis. Seus pés semelhantes a mãos e corpos ágeis lhes servem bem nos reinos de selva onde a maioria dos vanaras vive.</p>\n<p>@UUID[Compendium.pf2e.journals.JournalEntry.45SK8rdbbxvEHfMn.JournalEntryPage.40koksC576nYV2Tf]{Vanara}</p>"
+    },
+    "Leshy": {
+      "name": "Leshy",
+      "description": "<p><em>Leshies são espíritos imortais da natureza que receberam formas físicas temporárias.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.45SK8rdbbxvEHfMn.JournalEntryPage.SWkwNivrfzWZqas9]{Leshy}</em></p>"
+    },
+    "Yaoguai": {
+      "name": "Yaoguai",
+      "description": "<p><em>Yaoguais geralmente começam como simples animais, plantas ou objetos antes de encontrar uma forma de despertar para a sapiência, tornando-se estranhas criaturas metamórficas no processo. Muitas vezes originados de uma infusão de energia ambiente em sua forma original, yaoguais alcançam seus poderes por meio do treinamento de sua magia inata. Tomando cuidado para não expor sua verdadeira aparência e natureza, yaoguais de mesmas origens ou espécies às vezes formam enclaves nos quais dedicam suas vidas a aperfeiçoar seus poderes ou a se entregar a buscas hedonistas - embora as duas coisas não sejam mutuamente exclusivas. Yaoguais sem uma comunidade sólida, por sua vez, sentem-se compelidos a cultivar a si mesmos até transcenderem sua origem, o que pode permitir que ingressem na sociedade e experimentem um novo tipo de liberdade.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.45SK8rdbbxvEHfMn.JournalEntryPage.OlqTCYZK9sBDeuKf]{Yaoguai}</em></p>"
+    },
+    "Kashrishi": {
+      "name": "Kashrishi",
+      "description": "<p>Kashrishis fazem seus lares em áreas remotas do mundo. Estes seres quietos têm corpos robustos e duráveis e chifres cristalinos distintos. Suas habilidades psíquicas inerentes os tornam empatas naturais, mas também ocasionalmente os sobrecarregam com os pensamentos incessantes de seus vizinhos.</p>\n<p>@UUID[Compendium.pf2e.journals.JournalEntry.45SK8rdbbxvEHfMn.JournalEntryPage.IJOH7nk0w1IybAhp]{Kashrishi}</p>"
+    },
+    "Jotunborn": {
+      "name": "Jotunborn",
+      "description": "<p><em>De acordo com suas histórias mais antigas, os primeiros jotunborn foram criações diretas dos deuses primevos. Tendo acabado de completar a maior parte da criação de Golarion, estes deuses criaram vários grupos de pessoas para atuarem como guardiões deste novo mundo. Entre estes grupos estavam os jotunborn, seres formados dos restos de titãs que ousaram se rebelar contra os deuses nos primeiros dias da existência. Em vez de dar aos jotunborn todo o poder que deram aos titãs, os deuses instilaram nos primeiros jotunborn a mais tênue centelha de criação e lhes deram formas mais modestas. Estes novos servidores seriam igualmente capazes de ajudar a moldar o restante de Golarion, mas também seriam mais fracos e fáceis de derrubar caso se rebelassem como seus progenitores.</em></p>"
+    },
+    "Fetchling": {
+      "name": "Fetchling",
+      "description": "<p><em>Outrora humanos e agora algo à parte, fetchlings exibem a antiga influência do Plano das Sombras por meio de compleições monocromáticas, olhos brilhantes e a projeção de sombras sobrenaturais.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.45SK8rdbbxvEHfMn.JournalEntryPage.RlMgeku1FNJjF7YR]{Fetchling}</em></p>"
+    },
+    "Tripkee": {
+      "name": "Tripkee",
+      "description": "<p><em>Tripkees são um povo tímido e cauteloso que geralmente busca evitar ser arrastado para os assuntos dos outros. Apesar de sua visão cautelosa e pequena estatura, tripkees aventureiros ainda tomam ações ousadas e nobres quando a situação exige.</em></p>\n<p>@UUID[Compendium.pf2e.journals.JournalEntry.45SK8rdbbxvEHfMn.JournalEntryPage.FhIJtKcINEe7fipX]</p>"
+    },
+    "Yaksha": {
+      "name": "Yaksha",
+      "description": "<p><em>Longe de cidadelas reluzentes e palácios opulentos, yakshas reticentes protegem os sertões rurais de Tian Xia contra desastres naturais e depredações extraplanares. Famosos por votos resolutos e proeza com magia primal, yakshas abrigam os necessitados e protegem os ermos, punindo aqueles que ameaçam qualquer um deles com fúria esmagadora. Lendas yaksha recordam suas origens como espíritos divinos, zelando pela segurança de estradas e moradas em um mundo primevo de vastas florestas tempestuosas e inundações flamejantes titânicas - o Primeiro Mundo, um reino de potencialidade ilimitada. Durante o Grande Abandono, quando os deuses deixaram o Primeiro Mundo, muitos yakshas rejeitaram este êxodo, permanecendo para cumprir seus deveres como cuidadores. Apesar da súbita escassez de poder divino no reino, os yakshas remanescentes juraram votos primordiais, permitindo-lhes canalizar poder da Forja da Criação próxima para magia primal e transformar extensões do metamórfico Primeiro Mundo em regiões estáveis para prover refúgio a fadas destituídas.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.45SK8rdbbxvEHfMn.JournalEntryPage.f6IU2EGcJUzVZ4nD]{Yaksha}</em></p>"
+    },
+    "Automaton": {
+      "name": "Autômato",
+      "description": "<p><em>Estes construtos inteligentes abrigam almas reais e representam o que resta da última tentativa de grandeza de um império moribundo. Autômatos combinam engenhosidade tecnológica com poder mágico, criando um ser híbrido totalmente único em Golarion.</em></p>\n<p>@UUID[Compendium.pf2e.journals.JournalEntry.45SK8rdbbxvEHfMn.JournalEntryPage.rsx8cRI20oEDgfQh]{Autômato}</p>"
+    },
+    "Samsaran": {
+      "name": "Samsaran",
+      "description": "<p><em>Samsarans, segundo a história, originaram-se de um grupo de estudiosos em Zi Ha que se aventurou pelas montanhas para encontrar a cura para uma doença que devastava sua vila. Após semanas de perigo, encontraram uma nascente de água doce repleta de pura essência vital mágica. Essa água trouxe os estudiosos de volta da beira da morte e curou os aldeões. Dada uma nova chance de vida, todos que beberam a água devotaram o resto de suas vidas a aprender e experimentar o mundo plenamente. Após a morte, essa devoção, combinada com a essência mágica agora infundida em seus corpos, transformou essas pessoas nos primeiros samsarans.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.45SK8rdbbxvEHfMn.JournalEntryPage.pwrptby8NB54A6HQ]{Samsaran}</em></p>"
+    },
+    "Orc": {
+      "name": "Orc",
+      "description": "<p><em>Orcs são forjados nas chamas da violência e do conflito, muitas vezes desde o dia em que nascem. Frequentemente vivendo vidas muitas vezes encurtadas pela brutalidade, os orcs gostam de testar sua força contra adversários dignos, e muitos desafiam membros de alto escalão de suas próprias comunidades pelo domínio do grupo. Muitos orcs buscam glória assim que conseguem andar e carregar uma lâmina ou clava, domando feras selvagens ou caçando monstros mortais.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.45SK8rdbbxvEHfMn.JournalEntryPage.GCxhDyf1ZNlLiDKZ]{Orc}</em></p>"
+    },
+    "Tanuki": {
+      "name": "Tanuki",
+      "description": "<p><em>Tian Xia é repleta de ancestralidades magicamente dotadas - como tengus, kitsunes, yakshas e yaoguais - cujos poderes lhes conferem grande estima e que, por sua vez, usam seus dons para fins responsáveis. Tanukis não são uma dessas ancestralidades. Em vez disso, estes humanoides metamórficos semelhantes a cães-guaxinins usam seus poderes de ilusão e transformação de maneiras que mais pessoas deveriam: por diversão! Tanukis se deleitam com travessuras e pegadinhas, especialmente aquelas que lhes permitem rebaixar os altivos e poderosos e mostrar a eles como é a vida para todos os demais. Enquanto outros povos se orgulham de suas histórias ilustres, tradições nobres ou cerimônias intrincadas, tanukis se orgulham de sua simplicidade e desconsideração pelas muitas regras do mundo. Embora alguns possam alegar que essa visão reduz tanukis a caipiras grosseiros, tanukis sentem que ela os torna mais cultos; afinal, é preciso conhecer uma regra para dobrá-la, e é preciso entender uma norma para quebrá-la.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.45SK8rdbbxvEHfMn.JournalEntryPage.I1uEGrIhe4zLs8Ei]{Tanuki}</em></p>"
+    },
+    "Centaur": {
+      "name": "Centauro",
+      "description": "<p>Centauros são nômades orgulhosos que percorrem grandes distâncias por seus territórios ancestrais, protegendo suas terras contra exploração e intrusão. São sobreviventes que forjam laços estreitos com a família e a comunidade e permanecem firmes diante do perigo. Muitos são caçadores, rastreadores e guerreiros habilidosos que lutam com arco, aço e cascos. Corajosos e teimosos, estão dispostos a desafiar até os adversários mais ferozes e as maiores forças para proteger seus lares, seus parentes e a terra dentro de seus domínios.</p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.45SK8rdbbxvEHfMn.JournalEntryPage.AhKqWjsodDXRUelE]{Centauro}</em></p>"
+    },
+    "Hobgoblin": {
+      "name": "Hobgoblin",
+      "description": "<p><em>Mais altos e mais fortes que seus parentes goblins, hobgoblins se igualam em força e tamanho aos humanos, com ombros largos e braços longos e poderosos.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.45SK8rdbbxvEHfMn.JournalEntryPage.DuWzeY4zugKFFthl]{Hobgoblin}</em></p>"
+    },
+    "Shoony": {
+      "name": "Shoony",
+      "description": "<p><em>Humanoides diminutos que lembram cães atarracados e bípedes, shoonies às vezes são confundidos com pacifistas fracos e insulares. Contudo, sua pura perseverança, incrível ética de trabalho e uso engenhoso da diplomacia tornam os shoonies muito longe de indefesos.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.45SK8rdbbxvEHfMn.JournalEntryPage.j2hOTtHcdu2SA8Ha]{Shoony}</em></p>"
+    },
+    "Goblin": {
+      "name": "Goblin",
+      "description": "<p><em>As histórias confusas com que os outros povos tanto se importam não interessam muito aos goblins. Este povo pequeno vive o momento e prefere contos exagerados a registros verídicos. As guerras de algumas décadas atrás poderiam muito bem pertencer ao passado antigo. Mal compreendidos por outros povos, goblins são felizes como são. Os valores goblínicos são sobre estar presente e ser criativo e honesto. Eles buscam levar vidas bem vividas, em vez de se preocuparem com como suas jornadas vão terminar. Contar histórias sem se importar tanto com os fatos. Ser pequeno, mas sonhar alto.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.45SK8rdbbxvEHfMn.JournalEntryPage.Gn0XGCWDb0N4zLE0]{Goblin}</em></p>"
+    },
+    "Ghoran": {
+      "name": "Ghoran",
+      "description": "<p>Este povo-planta inteligente, criado por um druida morto há muito tempo, possui uma espécie de imortalidade por meio de suas sementes — a menos que elas sejam destruídas por eventos externos que não sejam meramente os estragos do tempo.</p>\n<p>@UUID[Compendium.pf2e.journals.JournalEntry.45SK8rdbbxvEHfMn.JournalEntryPage.kRjkrWAqQNXj3LLP]{Ghoran}</p>"
+    },
+    "Conrasu": {
+      "name": "Conrasu",
+      "description": "<p><em>Conrasus são fragmentos de força cósmica dotados de consciência que constroem exoesqueletos intricados para interagir com o mundo mortal. Ao mesmo tempo parte integral dos processos subjacentes do universo e estranhamente apartados deles, conrasus buscam nos éons a compreensão de sua existência.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.45SK8rdbbxvEHfMn.JournalEntryPage.ufWdokSN5W3Einus]{Conrasu}</em></p>"
+    },
+    "Vishkanya": {
+      "name": "Vishkanya",
+      "description": "<p>Vishkanyas são humanoides ofidianos que carregam veneno potente no sangue e na saliva. Amplamente mal compreendidos devido a antigas histórias sobre sua toxicidade e finesse natural, vishkanyas trabalham para se tornar mais do que aquilo que as histórias pintam deles.</p>\n<p>@UUID[Compendium.pf2e.journals.JournalEntry.45SK8rdbbxvEHfMn.JournalEntryPage.1lCAkGgIYYkczZ28]{Vishkanya}</p>"
+    },
+    "Kholo": {
+      "name": "Kholo",
+      "description": "<p><em>Kholos têm má reputação como saqueadores brutais e adoradores de demônios. Muitos acreditam que kholos são bruxos, canibais e coisa pior. A verdade é mais complexa. Kholos são caçadores e saqueadores eminentemente práticos e pragmáticos. Para eles, honra é apenas outra palavra para risco sem sentido. Qualquer perda de um kholo afeta não apenas o indivíduo, mas também seus companheiros de matilha e parentes. Perder tempo com qualquer coisa além da vitória, seja misericórdia ou crueldade, é visto como pouco menos que imoral. Kholos são mestres de emboscadas, fintas táticas e guerra psicológica. Igualmente mal compreendida é a prática kholo de veneração ancestral e endocanibalismo. Kholos consomem seus mortos como sinal de reverência, realizando um grande banquete e transformando os ossos em arte ou armas. Kholos estendem esta honra a adversários respeitados, esperando trazer a astúcia ou a força de seus inimigos para o clã.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.45SK8rdbbxvEHfMn.JournalEntryPage.xBV8oGvecw7abZxc]</em></p>"
+    },
+    "Shisk": {
+      "name": "Shisk",
+      "description": "<p><em>Shisks são moradores secretos das montanhas, humanoides com penas ósseas que espreitam no subterrâneo, em túneis e cavernas escuras. Sua fascinação por coletar e proteger conhecimento esotérico é uma das poucas coisas que podem persuadi-los a explorar o mundo exterior.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.45SK8rdbbxvEHfMn.JournalEntryPage.qsbc1ZLCWzfl1sfZ]{Shisk}</em></p>"
+    },
+    "Azarketi": {
+      "name": "Azarketi",
+      "description": "<p>Azarketis, herdeiros do legado de um império despedaçado, mantêm suas orgulhosas tradições por perto, mas ainda emergem à superfície para interagir com o restante do mundo.</p>\n<p>Os humanoides aquáticos do Mar Interior compartilham uma história sombria e carregada. A maioria se refere a estes povos aquáticos como homens-guelra ou, às vezes, Baixos Azlanti, embora eles normalmente se refiram a si mesmos como azarketi, uma palavra azlanti que se traduz aproximadamente como \"povo dos mares\". Após a Queda da Terra, estes humanos orgulhosos foram transformados em servos aquáticos por seus inimigos alghollthus. Sentindo que não pertencem plenamente nem a seus irmãos humanos nem ao mar que os prende, muitos azarketis lutam por um senso de identidade e propósito. Embora continuem sendo vistos com desconfiança pelos habitantes da superfície, azarketis celebram sua linhagem única e sua descendência da venerada cultura azlanti.</p>\n<p>@UUID[Compendium.pf2e.journals.JournalEntry.45SK8rdbbxvEHfMn.JournalEntryPage.SNhp04cirQnnBTbb]{Azarketi}</p>"
+    }
+  }
+}
