@@ -20,6 +20,58 @@ https://github.com/zengerbr/pf2e-ptbr-zenger/releases/latest/download/module.jso
 
 Depois, no mundo, ative o módulo (com o Babele e o libWrapper) e escolha **Português (Brasil)** como idioma em **Configurações → Configurar ajustes → Idioma padrão**.
 
+## Como fica no Foundry
+
+As imagens abaixo foram tiradas de um mundo de teste com o módulo ativo e o idioma em Português (Brasil). Nada foi editado à mão: é o que aparece ao abrir as fichas e os compêndios do sistema.
+
+### Ficha de personagem
+
+![Ficha de personagem do Valeros traduzida](docs/imagens/ficha-personagem.jpg)
+
+A ficha do Valeros, guerreiro pré-gerado. A interface do sistema aparece em português (Pontos de Vida, Classe de Armadura, Percepção, Salvamentos, Modificadores de Atributo), e a ancestralidade, a herança, o antecedente e a classe vêm dos compêndios traduzidos: Humano, Humano Perito, Lavrador e Guerreiro. O nome do personagem é do mundo de teste e não é traduzido.
+
+### Ações e ataques na ficha
+
+![Aba de ações da ficha com ataques e ações traduzidos](docs/imagens/ficha-acoes.jpg)
+
+A aba de ações, com os botões de Golpear, Dano e Crítico, as armas (Escudo de Aço, Espada Longa Impactante +1, Arco Curto) e as ações e reações do personagem (Corte Duplo, Bloqueio com Escudo, Escudo Reativo). Um ou outro item ainda pode aparecer em inglês na ficha, como o Shield Boss (no compêndio ele já está como Bossa de Escudo).
+
+### Talentos na ficha
+
+![Aba de talentos da ficha](docs/imagens/ficha-talentos.jpg)
+
+Os talentos e as características de classe, separados por tipo e por nível: Golpe Reativo, Bravura, Maestria em Armas de Guerreiro, Ambição Natural, Obstinação Altiva, Corte Duplo, Bloqueio Agressivo e Empurrão Poderoso.
+
+### Magia
+
+![Magia Bola de Fogo traduzida](docs/imagens/magia.jpg)
+
+A magia Bola de Fogo, com tradições, distância convertida para metros, defesa, descrição e o efeito elevado. Os traços (Concentração, Fogo, Manuseio) também ficam em português. A área ainda aparece como "explosão de 20 pé"; essa conversão está na lista de ajustes.
+
+### Ação
+
+![Ação Agarrar traduzida](docs/imagens/acao.jpg)
+
+A ação básica Agarrar, com requerimentos, os quatro graus de sucesso e os links de teste e de condição (Atletismo, agarrado, restringido) funcionando no texto.
+
+### Talento
+
+![Talento Investida Súbita traduzido](docs/imagens/talento.jpg)
+
+O talento Investida Súbita, de bárbaro e guerreiro, com os traços e a descrição em português.
+
+### Condição
+
+![Condição Assustado traduzida](docs/imagens/condicao.jpg)
+
+A condição Assustado, como aparece ao ser aplicada em uma criatura.
+
+### Equipamento
+
+![Arma Espada Longa traduzida](docs/imagens/equipamento.jpg)
+
+A Espada Longa, com o resumo da arma (mãos, volume, tamanho, preço em peças de ouro) e a descrição com as medidas em metros.
+
 ## Requisitos
 
 - Foundry VTT 14
