@@ -522,7 +522,7 @@
     },
     "Mirrored Wall": {
       "name": "Muralha Espelhada",
-      "description": "<p><strong>Frequência</strong> uma vez a cada 10 minutos</p>\n<p><strong>Requerimentos</strong> Pelo menos um de seus companheiros de esquadrão está em luz forte ou tem uma fonte de luz focada disponível, como uma lanterna olho-de-boi.</p><hr /><p>Seus companheiros de esquadrão poliram seus escudos até um brilho refletivo e agora os posicionam para refletir uma luz cegante nos olhos de seu inimigo. Todos os seus companheiros de esquadrão podem Erguer Escudo ou conjurar @UUID[Compendium.pf2e.spells-srd.Item.TVKNbcgTee19PXZR]{Escudo} como uma reação.</p>\n<p>Então, sinalize para um companheiro de esquadrão dentro da aura do estandarte de seu comandante que atualmente tenha um escudo erguido (incluindo aliados conjuradores com uma conjuração ativa do truque mágico <em>escudo</em>), e escolha um inimigo a até 18 metros (60 pés). A formação reflete luz do escudo erguido para os olhos do inimigo; o alvo deve obter sucesso em um salvamento de @Check[fortitude|against:commander|options:inflicts:blinded,inflicts:dazzled] contra sua CD de classe ou fica @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{Cegado} por 1 rodada (em uma falha crítica, a criatura permanece @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{Ofuscada} por 3 rodadas após a cegueira terminar).</p>\n<p>Você pode sinalizar para aliados adicionais com escudos erguidos participarem desta tática; o alvo sofre uma penalidade de circunstância neste salvamento igual ao número de companheiros de esquadrão participantes adicionais (até uma penalidade máxima de circunstância de -4 no salvamento do alvo).</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.IIjE6NOYpOfRuCBR]{Efeito: Muralha Espelhada}</p>"
+      "description": "<p><strong>Frequência</strong> uma vez a cada 10 minutos</p>\n<p><strong>Requerimentos</strong> Pelo menos um de seus companheiros de esquadrão está em luz forte ou tem uma fonte de luz focada disponível, como uma lanterna olho-de-boi.</p><hr /><p>Seus companheiros de esquadrão poliram seus escudos até um brilho refletivo e agora os posicionam para refletir uma luz cegante nos olhos de seu inimigo. Todos os seus companheiros de esquadrão podem Erguer Escudo ou conjurar @UUID[Compendium.pf2e.spells-srd.Item.TVKNbcgTee19PXZR]{Escudo Místico} como uma reação.</p>\n<p>Então, sinalize para um companheiro de esquadrão dentro da aura do estandarte de seu comandante que atualmente tenha um escudo erguido (incluindo aliados conjuradores com uma conjuração ativa do truque mágico <em>escudo</em>), e escolha um inimigo a até 18 metros (60 pés). A formação reflete luz do escudo erguido para os olhos do inimigo; o alvo deve obter sucesso em um salvamento de @Check[fortitude|against:commander|options:inflicts:blinded,inflicts:dazzled] contra sua CD de classe ou fica @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{Cegado} por 1 rodada (em uma falha crítica, a criatura permanece @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{Ofuscada} por 3 rodadas após a cegueira terminar).</p>\n<p>Você pode sinalizar para aliados adicionais com escudos erguidos participarem desta tática; o alvo sofre uma penalidade de circunstância neste salvamento igual ao número de companheiros de esquadrão participantes adicionais (até uma penalidade máxima de circunstância de -4 no salvamento do alvo).</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.IIjE6NOYpOfRuCBR]{Efeito: Muralha Espelhada}</p>"
     },
     "Call Gun": {
       "name": "Chamar Arma",
@@ -806,7 +806,7 @@
     },
     "Shields Up!": {
       "name": "Escudos ao Alto!",
-      "description": "<p>Você sinaliza a seus aliados para prepararem suas defesas. Sinalize todos os colegas de esquadrão dentro da aura do estandarte de seu comandante; cada um pode imediatamente Erguer Escudo como uma reação. Colegas de esquadrão que estejam empunhando uma arma de aparar podem, em vez disso, posicionar essa arma defensivamente como uma reação.</p><hr /><p><strong>Especial</strong> Se um de seus colegas de esquadrão conhece ou preparou o truque mágico @UUID[Compendium.pf2e.spells-srd.Item.TVKNbcgTee19PXZR]{Escudo}, ele pode conjurá-lo como uma reação em vez de realizar as ações normalmente concedidas por esta tática.</p>"
+      "description": "<p>Você sinaliza a seus aliados para prepararem suas defesas. Sinalize todos os colegas de esquadrão dentro da aura do estandarte de seu comandante; cada um pode imediatamente Erguer Escudo como uma reação. Colegas de esquadrão que estejam empunhando uma arma de aparar podem, em vez disso, posicionar essa arma defensivamente como uma reação.</p><hr /><p><strong>Especial</strong> Se um de seus colegas de esquadrão conhece ou preparou o truque mágico @UUID[Compendium.pf2e.spells-srd.Item.TVKNbcgTee19PXZR]{Escudo Místico}, ele pode conjurá-lo como uma reação em vez de realizar as ações normalmente concedidas por esta tática.</p>"
     },
     "Collect Spirit Remnant": {
       "name": "Coletar Remanescente Espiritual",
@@ -1890,7 +1890,7 @@
     },
     "True Shapeshift": {
       "name": "Metamorfose Verdadeira",
-      "description": "<p><strong>Requerimentos</strong> Você está sob os efeitos de @UUID[Compendium.pf2e.spells-srd.Item.8RWfKConLYFZpQ9X]{Forma Indomada}</p>\n<hr />\n<p><strong>Efeito</strong> Você se transforma em qualquer outra forma em sua lista de <em>forma indomada</em>. Se a duração dessa forma for diferente da forma em que você estava anteriormente, use a duração mais curta para determinar a duração restante.</p>"
+      "description": "<p><strong>Requerimentos</strong> Você está sob os efeitos de @UUID[Compendium.pf2e.spells-srd.Item.8RWfKConLYFZpQ9X]{Forma Indomável}</p>\n<hr />\n<p><strong>Efeito</strong> Você se transforma em qualquer outra forma em sua lista de <em>forma indomada</em>. Se a duração dessa forma for diferente da forma em que você estava anteriormente, use a duração mais curta para determinar a duração restante.</p>"
     },
     "Climb": {
       "name": "Escalar",
@@ -2291,7 +2291,7 @@
     },
     "Hellish Impression": {
       "name": "Impressão Infernal",
-      "description": "<p><strong>Acionamento</strong> Você falha em um teste de Diplomacia para [[/act make-an-impression]]</p>\n<p><strong>Frequência</strong> uma vez por dia</p>\n<hr />\n<p><strong>Efeito</strong> Você conjura @UUID[Compendium.pf2e.spells-srd.Item.vLA0q0WOK2YPuJs6]{Cativar} de 1º ranque como uma magia divina inata no alvo da ação acionadora.</p>"
+      "description": "<p><strong>Acionamento</strong> Você falha em um teste de Diplomacia para [[/act make-an-impression]]</p>\n<p><strong>Frequência</strong> uma vez por dia</p>\n<hr />\n<p><strong>Efeito</strong> Você conjura @UUID[Compendium.pf2e.spells-srd.Item.vLA0q0WOK2YPuJs6]{Subjugar} de 1º ranque como uma magia divina inata no alvo da ação acionadora.</p>"
     },
     "Hilarious Insult": {
       "name": "Insulto Hilário",

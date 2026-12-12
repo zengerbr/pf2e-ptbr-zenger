@@ -32,7 +32,7 @@
       "description": "<p>Concedida por @UUID[Compendium.pf2e.spells-srd.Item.IqBfoUaWDennHYoZ]{Manifestar Vontade}</p>\n<p>Você emana uma aura de 3 metros (10 pés). Se possuir o talento Vontade Multifacetada, pode escolher qualquer tradição. Você e seus aliados recebem +1 de bônus de estado em salvamentos contra magias com o traço dessa tradição.</p>"
     },
     "Aura: Protective Wards": {
-      "name": "Aura: Proteções Protetoras",
+      "name": "Aura: Guarita de Proteção",
       "badges": [
         "1,5 metro (5 pés)",
         "3 metros (10 pés)",
@@ -41,7 +41,7 @@
         "7,5 metros (25 pés)",
         "9 metros (30 pés)"
       ],
-      "description": "<p>Concedida por @UUID[Compendium.pf2e.spells-srd.Item.lY9fOk1qBDDhBT8s]{Proteções Protetoras}</p>\n<p>Você e quaisquer aliados na área recebem +1 de bônus de estado na CA. A cada vez que Sustentar a magia, o raio da emanação aumenta em 1,5 metro (5 pés), até o máximo de 9 metros (30 pés).</p>"
+      "description": "<p>Concedida por @UUID[Compendium.pf2e.spells-srd.Item.lY9fOk1qBDDhBT8s]{Guarita de Proteção}</p>\n<p>Você e quaisquer aliados na área recebem +1 de bônus de estado na CA. A cada vez que Sustentar a magia, o raio da emanação aumenta em 1,5 metro (5 pés), até o máximo de 9 metros (30 pés).</p>"
     },
     "Aura: Protector's Sphere": {
       "name": "Aura: Esfera do Protetor",
@@ -85,7 +85,7 @@
     },
     "Effect: Shield Immunity": {
       "name": "Efeito: Imunidade a Escudo",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.TVKNbcgTee19PXZR]{Escudo}</p>\n<p>Após usar Bloqueio com Escudo, a magia termina e você não pode conjurá-la novamente por 10 minutos.</p>"
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.TVKNbcgTee19PXZR]{Escudo Místico}</p>\n<p>Após usar Bloqueio com Escudo, a magia termina e você não pode conjurá-la novamente por 10 minutos.</p>"
     },
     "Spell Effect: Aberrant Form": {
       "name": "Efeito de Magia: Forma Aberrante",
@@ -164,8 +164,8 @@
       "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.X0t0gr7S7CeCt2Q5]{Invocação Anímica (Modificada)}</p>\n<p>Você recebe resistência a todo dano e um bônus de estado em salvamentos contra efeitos criados por criaturas malignas. Seus Golpes recebem o traço sagrado e os efeitos da runa <em>toque fantasma</em>, e causam dano espiritual adicional.</p>"
     },
     "Spell Effect: Animal Feature": {
-      "name": "Efeito de Magia: Característica Animal",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.vGEgI8e7AW6FQ3tP]{Característica Animal}</p>\n<p>Você recebe uma característica animal.</p>"
+      "name": "Efeito de Magia: Característica Animalesca",
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.vGEgI8e7AW6FQ3tP]{Característica Animalesca}</p>\n<p>Você recebe uma característica animal.</p>"
     },
     "Spell Effect: Animal Form": {
       "name": "Efeito de Magia: Forma de Animal",
@@ -224,8 +224,8 @@
       "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.pSepsfCrrAKuwA0N]{Corpo Aumentado}</p>\n<p>Escolha um dos efeitos a seguir.</p>\n<ul>\n<li>\n<p><strong>Blindagem Ablativa</strong> Você recebe resistência 1 a dano físico.</p>\n</li>\n<li>\n<p><strong>Braço Mecânico</strong> Você recebe um ataque desarmado de punho mecânico, que possui os traços ágil, acuidade e mão livre e causa 1d6 de dano contundente.</p>\n</li>\n<li>\n<p><strong>Pontas dos Dedos Espinhosas</strong> Você recebe uma Velocidade de escalada de 6 metros (20 pés).</p>\n</li>\n<li>\n<p><strong>Pernas com Molas</strong> Você recebe +3 metros (+10 pés) de bônus de estado em sua Velocidade.</p>\n</li>\n</ul>\n<hr />\n<p><strong>Elevada (3º)</strong> A resistência da blindagem ablativa aumenta para 2. O punho mecânico é uma arma +1 impactante.</p>\n<p><strong>Elevada (5º)</strong> A resistência da blindagem ablativa aumenta para 3 e o punho mecânico é uma arma +2 impactante.</p>\n<p><strong>Elevada (7º)</strong> A resistência da blindagem ablativa aumenta para 4 e o punho mecânico é uma arma +2 impactante maior.</p>\n<p><strong>Elevada (9º)</strong> A resistência da blindagem ablativa aumenta para 5 e o punho mecânico é uma arma +3 impactante superior.</p>"
     },
     "Spell Effect: Bane": {
-      "name": "Efeito de Magia: Perdição",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.7ZinJNzxq0XF0oMx]{Perdição}.</p>\n<p>Você sofre -1 de penalidade de estado em testes de ataque.</p>"
+      "name": "Efeito de Magia: Ruína",
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.7ZinJNzxq0XF0oMx]{Ruína}.</p>\n<p>Você sofre -1 de penalidade de estado em testes de ataque.</p>"
     },
     "Spell Effect: Bathe in Blood": {
       "name": "Efeito de Magia: Banhar-se em Sangue",
@@ -249,7 +249,7 @@
         "28,5 metros (95 pés)",
         "31,5 metros (105 pés)"
       ],
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.HGSCofGACf1TVH55]{Bênção}</p>\n<p>Você e seus aliados recebem +1 de bônus de estado na CA enquanto estiverem na emanação. Uma vez por turno de combate, em seus turnos subsequentes, você pode Sustentar a magia para aumentar o raio da emanação em 3 metros (10 pés).</p>"
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.HGSCofGACf1TVH55]{Benção}</p>\n<p>Você e seus aliados recebem +1 de bônus de estado na CA enquanto estiverem na emanação. Uma vez por turno de combate, em seus turnos subsequentes, você pode Sustentar a magia para aumentar o raio da emanação em 3 metros (10 pés).</p>"
     },
     "Spell Effect: Beseech the Sphinx": {
       "name": "Efeito de Magia: Suplicar à Esfinge",
@@ -268,7 +268,7 @@
       "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.NjSzfuDu5i4rUR3a]{Vincular Espírito Heroico}</p>\n<p>Você recebe um bônus de estado em testes de ataque e salvamentos. Além disso, sempre que acertar criticamente uma criatura com um Golpe, você pode criar um servo em um espaço adjacente ao alvo do Golpe.</p>"
     },
     "Spell Effect: Bind Undead": {
-      "name": "Efeito de Magia: Compelir Morto-vivo",
+      "name": "Efeito de Magia: Compelir Morto-Vivo",
       "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.GUeRTriJkMlMlVrk]{Vincular Morto-Vivo}</p>\n<p>A criatura morta-viva acéfala alvo recebe o traço lacaio.</p>"
     },
     "Spell Effect: Bit of Luck": {
@@ -276,7 +276,7 @@
       "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.Fr2CGvWcgSyLcUi7]{Um Pouco de Sorte}</p>\n<p>Quando for tentar um salvamento, você pode jogar duas vezes e usar o melhor resultado. Após fazer isso, a magia termina.</p>"
     },
     "Spell Effect: Bless": {
-      "name": "Efeito de Magia: Bênção",
+      "name": "Efeito de Magia: Benção",
       "badges": [
         "4,5 metros (15 pés)",
         "7,5 metros (25 pés)",
@@ -289,7 +289,7 @@
         "28,5 metros (95 pés)",
         "31,5 metros (105 pés)"
       ],
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.XSujb7EsSwKl19Uu]{Bênção}</p>\n<p>Você e seus aliados recebem +1 de bônus de estado em testes de ataque enquanto estiverem na emanação. Uma vez por turno de combate, em seus turnos subsequentes, você pode Sustentar a magia para aumentar o raio da emanação em 3 metros (10 pés).</p>"
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.XSujb7EsSwKl19Uu]{Benção}</p>\n<p>Você e seus aliados recebem +1 de bônus de estado em testes de ataque enquanto estiverem na emanação. Uma vez por turno de combate, em seus turnos subsequentes, você pode Sustentar a magia para aumentar o raio da emanação em 3 metros (10 pés).</p>"
     },
     "Spell Effect: Blessing of Defiance": {
       "name": "Efeito de Magia: Benção de Desafio",
@@ -309,11 +309,11 @@
     },
     "Spell Effect: Blood Vendetta (Failure)": {
       "name": "Efeito de Magia: Vendeta de Sangue (Falha)",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.TaaMEYdZXQXF0Sks]{Vendeta de Sangue}</p>\n<p>Você recebe fraqueza 1 a dano perfurante e cortante até o sangramento parar.</p>"
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.TaaMEYdZXQXF0Sks]{Vingança de Sangue}</p>\n<p>Você recebe fraqueza 1 a dano perfurante e cortante até o sangramento parar.</p>"
     },
     "Spell Effect: Blood Ward": {
-      "name": "Efeito de Magia: Proteção de Sangue",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.dFejDNEmVj3CwYLL]{Proteção de Sangue}</p>\n<p>Você recebe +1 de bônus de estado em salvamentos e na CA contra criaturas com o traço que selecionar.</p>"
+      "name": "Efeito de Magia: Proteção do Sangue",
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.dFejDNEmVj3CwYLL]{Proteção do Sangue}</p>\n<p>Você recebe +1 de bônus de estado em salvamentos e na CA contra criaturas com o traço que selecionar.</p>"
     },
     "Spell Effect: Blunt the Final Blade (Critical Success)": {
       "name": "Efeito de Magia: Embotar a Lâmina Final (Sucesso Crítico)",
@@ -360,8 +360,8 @@
       "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.dqaCLzINHBiKjh4J]{Chamado às Armas}</p>\n<p>Você recebe um bônus de estado na iniciativa e Pontos de Vida temporários.</p>"
     },
     "Spell Effect: Calm": {
-      "name": "Efeito de Magia: Calmar",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.b515AZlB0sridKSq]{Calmar}</p>\n<p>Você sofre -1 de penalidade de estado em seus testes de ataque.</p>"
+      "name": "Efeito de Magia: Acalmar",
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.b515AZlB0sridKSq]{Acalmar}</p>\n<p>Você sofre -1 de penalidade de estado em seus testes de ataque.</p>"
     },
     "Spell Effect: Canopy Crawler": {
       "name": "Efeito de Magia: Rastejador do Dossel",
@@ -369,15 +369,15 @@
     },
     "Spell Effect: Canticle of Everlasting Grief (Critical Failure)": {
       "name": "Efeito de Magia: Cântico do Pesar Eterno (Falha Crítica)",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.qlxM7Ik3uUeUIOcv]{Cântico do Pesar Eterno}</p>\n<p>Você não pode se beneficiar de bônus de circunstância ou de estado e fica assustado 4. Seus aliados também são afetados pela maldição enquanto estiverem a até 4,5 metros (15 pés) de você.</p>"
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.qlxM7Ik3uUeUIOcv]{Cântico do Pesar Perpétuo}</p>\n<p>Você não pode se beneficiar de bônus de circunstância ou de estado e fica assustado 4. Seus aliados também são afetados pela maldição enquanto estiverem a até 4,5 metros (15 pés) de você.</p>"
     },
     "Spell Effect: Canticle of Everlasting Grief (Failure)": {
       "name": "Efeito de Magia: Cântico do Pesar Eterno (Falha)",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.qlxM7Ik3uUeUIOcv]{Cântico do Pesar Eterno}</p>\n<p>Você não pode se beneficiar de bônus de circunstância ou de estado e fica assustado 3.</p>"
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.qlxM7Ik3uUeUIOcv]{Cântico do Pesar Perpétuo}</p>\n<p>Você não pode se beneficiar de bônus de circunstância ou de estado e fica assustado 3.</p>"
     },
     "Spell Effect: Canticle of Everlasting Grief (Success)": {
       "name": "Efeito de Magia: Cântico do Pesar Eterno (Sucesso)",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.qlxM7Ik3uUeUIOcv]{Cântico do Pesar Eterno}</p>\n<p>Você não pode se beneficiar de bônus de circunstância ou de estado e fica assustado 1.</p>"
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.qlxM7Ik3uUeUIOcv]{Cântico do Pesar Perpétuo}</p>\n<p>Você não pode se beneficiar de bônus de circunstância ou de estado e fica assustado 1.</p>"
     },
     "Spell Effect: Capital Dividend": {
       "name": "Efeito de Magia: Dividendo de Capital",
@@ -400,8 +400,8 @@
       "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.g1eY1vN44mgluE33]{Azagaia Carregada}</p>\n<p>Você recebe +1 de bônus de estado em testes de ataque com armas de metal ou efeitos de eletricidade contra a origem.</p>"
     },
     "Spell Effect: Charming Push": {
-      "name": "Efeito de Magia: Empurrão Encantador",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.KMFRKzNCq7hVNH7H]{Empurrão Encantador}</p>\n<p>Você sofre –1 de penalidade de circunstância em testes de ataque e jogadas de dano contra a origem.</p>"
+      "name": "Efeito de Magia: Ímpeto Cativante",
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.KMFRKzNCq7hVNH7H]{Ímpeto Cativante}</p>\n<p>Você sofre –1 de penalidade de circunstância em testes de ataque e jogadas de dano contra a origem.</p>"
     },
     "Spell Effect: Chromatic Armor": {
       "name": "Efeito de Magia: Armadura Cromática",
@@ -430,8 +430,8 @@
       "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.7OFKYR1VY6EXDuiR]{Canção das Garras}</p>\n<p>Seu ataque de garra recebe o traço versátil (perfurante) e causa 1d6 de dano cortante. Se seu ataque de garra já causar 1d6 de dano cortante, ele passa a causar 1d8.</p>\n<p>Se o ataque de garra já possuía o traço versátil (perfurante), ele recebe o traço mortal 1d8.</p>"
     },
     "Spell Effect: Clinging Ice": {
-      "name": "Efeito de Magia: Gelo Aderente",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.MraZBLJ4Be3ogmWL]{Gelo Aderente}</p>\n<p>Você sofre uma penalidade de circunstância em suas Velocidades.</p>"
+      "name": "Efeito de Magia: Gelo Duradouro",
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.MraZBLJ4Be3ogmWL]{Gelo Duradouro}</p>\n<p>Você sofre uma penalidade de circunstância em suas Velocidades.</p>"
     },
     "Spell Effect: Cloak of Light": {
       "name": "Efeito de Magia: Manto de Luz",
@@ -818,8 +818,8 @@
       "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.8rj45fKzCFcB0fxs]{Aumentar Companheiro}</p>\n<p>Você cresce até ficar Grande. Seu equipamento cresce com você, mas retorna ao tamanho natural se for removido. Você fica desajeitado 1, seu alcance aumenta em 1,5 metro (5 pés), ou em 3 metros (10 pés) se você era Minúsculo, e você recebe +2 de bônus de estado no dano corpo a corpo. Esta magia não tem efeito sobre uma criatura Grande ou maior.</p>\n<p><strong>Elevada (4º)</strong> Em vez disso, você cresce até ficar Enorme. O bônus de estado no dano corpo a corpo é +4 e seu alcance aumenta em 3 metros (10 pés), ou em 4,5 metros (15 pés) se você era Minúsculo. A magia não tem efeito sobre uma criatura Enorme ou maior.</p>"
     },
     "Spell Effect: Entangling Flora": {
-      "name": "Efeito de Magia: Flora Emaranhante",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.J6vNvrUT3b1hx2iA]{Flora Emaranhante}</p>\n<p>A criatura sofre –3 metros (–10 pés) de penalidade de circunstância nas Velocidades dela.</p>"
+      "name": "Efeito de Magia: Flora Emaranhadora",
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.J6vNvrUT3b1hx2iA]{Flora Emaranhadora}</p>\n<p>A criatura sofre –3 metros (–10 pés) de penalidade de circunstância nas Velocidades dela.</p>"
     },
     "Spell Effect: Entreat Spirit": {
       "name": "Efeito de Magia: Suplicar ao Espírito",
@@ -930,8 +930,8 @@
       "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.YgbYvkLvnWJ4WfEA]{Desaparecimento Espalhafatoso}</p>\n<p>Você fica indetectado por todas as criaturas, exceto aquelas capazes de enxergar criaturas invisíveis. Você Anda. Ao final de seu movimento, se tiver cobertura, cobertura maior ou ocultação, tente um teste de Furtividade para Esconder-se. Você recebe +2 de bônus de estado neste teste de Furtividade. A invisibilidade então termina, e você fica observado ou escondido das criaturas conforme o resultado de seu teste para Esconder-se, caso tenha tentado um.</p>"
     },
     "Spell Effect: Fleet Step": {
-      "name": "Efeito de Magia: Passo Veloz",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.aEM2cttJ2eYcLssW]{Passo Veloz}</p>\n<p>Você recebe +9 metros (30 pés) de bônus de estado em sua Velocidade.</p>"
+      "name": "Efeito de Magia: Passos Velozes",
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.aEM2cttJ2eYcLssW]{Passos Velozes}</p>\n<p>Você recebe +9 metros (30 pés) de bônus de estado em sua Velocidade.</p>"
     },
     "Spell Effect: Flicker": {
       "name": "Efeito de Magia: Tremular",
@@ -970,8 +970,8 @@
       "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.yRf59eFtZ50cGlem]{Bebida Fortificante}</p>\n<p>Você recebe Pontos de Vida temporários. Em um sucesso crítico, você também recebe +2 de bônus de estado em salvamentos contra doenças e venenos.</p>"
     },
     "Spell Effect: Fortissimo Composition": {
-      "name": "Efeito de Magia: Composição Fortissimo",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.kF0rs9mCPvJGfAZE]{Composição Fortissimo}</p>\n<p>Aumente o bônus de estado da composição para +2 (+3 em um sucesso crítico).</p>"
+      "name": "Efeito de Magia: Composição em Fortíssimo",
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.kF0rs9mCPvJGfAZE]{Composição em Fortíssimo}</p>\n<p>Aumente o bônus de estado da composição para +2 (+3 em um sucesso crítico).</p>"
     },
     "Spell Effect: Frenzied Revelry": {
       "name": "Efeito de Magia: Folia Frenética",
@@ -1154,12 +1154,12 @@
       "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.P7AToTm0ulueRk63]{Colheita do Íbex}</p>\n<p>Você recebe Pontos de Vida temporários.</p>"
     },
     "Spell Effect: Ill Omen": {
-      "name": "Efeito de Magia: Mau Agouro",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.6ZIKB0151LUR19Rw]{Mau Agouro}</p>\n<p>Ao tentar um teste de ataque ou de perícia, você deve jogar duas vezes e usar o pior resultado. Em uma Falha, isso se aplica apenas ao primeiro teste; em uma Falha Crítica, aplica-se a todos esses testes pela duração da magia.</p>"
+      "name": "Efeito de Magia: Mau Presságio",
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.6ZIKB0151LUR19Rw]{Mau Presságio}</p>\n<p>Ao tentar um teste de ataque ou de perícia, você deve jogar duas vezes e usar o pior resultado. Em uma Falha, isso se aplica apenas ao primeiro teste; em uma Falha Crítica, aplica-se a todos esses testes pela duração da magia.</p>"
     },
     "Spell Effect: Illusory Disguise": {
-      "name": "Efeito de Magia: Disfarce ilusório",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.i35dpZFI7jZcRoBo]{Disfarce ilusório}</p>\n<p>O alvo recebe +4 de bônus de estado em testes de Dissimulação para impedir que outros descubram o disfarce e pode adicionar seu nível a esses testes de Dissimulação mesmo se for destreinado.</p>"
+      "name": "Efeito de Magia: Disfarce Ilusório",
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.i35dpZFI7jZcRoBo]{Disfarce Ilusório}</p>\n<p>O alvo recebe +4 de bônus de estado em testes de Dissimulação para impedir que outros descubram o disfarce e pode adicionar seu nível a esses testes de Dissimulação mesmo se for destreinado.</p>"
     },
     "Spell Effect: Illusory Shroud": {
       "name": "Efeito de Magia: Mortalha Ilusória",
@@ -1227,7 +1227,7 @@
     },
     "Spell Effect: Inspire Heroics (Courage, +2)": {
       "name": "Efeito de Magia: Inspirar Heroísmo (Coragem, +2)",
-      "description": "<p>Concedido ao obter um sucesso em @UUID[Compendium.pf2e.spells-srd.Item.kF0rs9mCPvJGfAZE]{Composição Fortissimo} para aprimorar @UUID[Compendium.pf2e.spells-srd.Item.IAjvwqgiDr3qGYxY]{Hino Corajoso}.</p>\n<p>Você é inspirado por palavras ou melodias de encorajamento. Você recebe +2 de bônus de estado em testes de ataque, jogadas de dano e salvamentos contra efeitos de medo.</p>",
+      "description": "<p>Concedido ao obter um sucesso em @UUID[Compendium.pf2e.spells-srd.Item.kF0rs9mCPvJGfAZE]{Composição em Fortíssimo} para aprimorar @UUID[Compendium.pf2e.spells-srd.Item.IAjvwqgiDr3qGYxY]{Hino Corajoso}.</p>\n<p>Você é inspirado por palavras ou melodias de encorajamento. Você recebe +2 de bônus de estado em testes de ataque, jogadas de dano e salvamentos contra efeitos de medo.</p>",
       "rules": {
         "0": {
           "label": "Inspirar Coragem"
@@ -1239,7 +1239,7 @@
     },
     "Spell Effect: Inspire Heroics (Courage, +3)": {
       "name": "Efeito de Magia: Inspirar Heroísmo (Coragem, +3)",
-      "description": "<p>Concedido ao obter um sucesso crítico em @UUID[Compendium.pf2e.spells-srd.Item.kF0rs9mCPvJGfAZE]{Composição Fortissimo} para aprimorar @UUID[Compendium.pf2e.spells-srd.Item.IAjvwqgiDr3qGYxY]{Hino Corajoso}.</p>\n<p>Você é inspirado por palavras ou melodias de encorajamento. Você recebe +3 de bônus de estado em testes de ataque, jogadas de dano e salvamentos contra efeitos de medo.</p>",
+      "description": "<p>Concedido ao obter um sucesso crítico em @UUID[Compendium.pf2e.spells-srd.Item.kF0rs9mCPvJGfAZE]{Composição em Fortíssimo} para aprimorar @UUID[Compendium.pf2e.spells-srd.Item.IAjvwqgiDr3qGYxY]{Hino Corajoso}.</p>\n<p>Você é inspirado por palavras ou melodias de encorajamento. Você recebe +3 de bônus de estado em testes de ataque, jogadas de dano e salvamentos contra efeitos de medo.</p>",
       "rules": {
         "0": {
           "label": "Inspirar Coragem"
@@ -1251,7 +1251,7 @@
     },
     "Spell Effect: Inspire Heroics (Defense, +2)": {
       "name": "Efeito de Magia: Inspirar Heroísmo (Defesa, +2)",
-      "description": "<p>Concedido ao obter um sucesso em @UUID[Compendium.pf2e.spells-srd.Item.kF0rs9mCPvJGfAZE]{Composição Fortissimo} para aprimorar @UUID[Compendium.pf2e.spells-srd.Item.bH0kPuf7UKxRvi2P]{Hino Revigorante}.</p>\n<p>Você inspira os aliados para se protegerem de forma mais eficaz. Você e todos os aliados que estiverem na área recebem +2 de bônus de estado na CA e em salvamentos, bem como uma quantidade de resistência a dano físico igual a metade do ranque da magia.</p>\n<p><em>Nota: a resistência não é adicionada automaticamente.</em></p>",
+      "description": "<p>Concedido ao obter um sucesso em @UUID[Compendium.pf2e.spells-srd.Item.kF0rs9mCPvJGfAZE]{Composição em Fortíssimo} para aprimorar @UUID[Compendium.pf2e.spells-srd.Item.bH0kPuf7UKxRvi2P]{Antífona Instigadora}.</p>\n<p>Você inspira os aliados para se protegerem de forma mais eficaz. Você e todos os aliados que estiverem na área recebem +2 de bônus de estado na CA e em salvamentos, bem como uma quantidade de resistência a dano físico igual a metade do ranque da magia.</p>\n<p><em>Nota: a resistência não é adicionada automaticamente.</em></p>",
       "rules": {
         "0": {
           "label": "Inspirar Defesa"
@@ -1260,7 +1260,7 @@
     },
     "Spell Effect: Inspire Heroics (Defense, +3)": {
       "name": "Efeito de Magia: Inspirar Heroísmo (Defesa, +3)",
-      "description": "<p>Concedido ao obter um sucesso crítico em @UUID[Compendium.pf2e.spells-srd.Item.kF0rs9mCPvJGfAZE]{Composição Fortissimo} para aprimorar @UUID[Compendium.pf2e.spells-srd.Item.bH0kPuf7UKxRvi2P]{Hino Revigorante}.</p>\n<p>Você inspira os aliados para se protegerem de forma mais eficaz. Você e todos os aliados que estiverem na área recebem +3 de bônus de estado na CA e em salvamentos, bem como uma quantidade de resistência a dano físico igual a metade do ranque da magia.</p>\n<p><em>Nota: a resistência não é adicionada automaticamente.</em></p>",
+      "description": "<p>Concedido ao obter um sucesso crítico em @UUID[Compendium.pf2e.spells-srd.Item.kF0rs9mCPvJGfAZE]{Composição em Fortíssimo} para aprimorar @UUID[Compendium.pf2e.spells-srd.Item.bH0kPuf7UKxRvi2P]{Antífona Instigadora}.</p>\n<p>Você inspira os aliados para se protegerem de forma mais eficaz. Você e todos os aliados que estiverem na área recebem +3 de bônus de estado na CA e em salvamentos, bem como uma quantidade de resistência a dano físico igual a metade do ranque da magia.</p>\n<p><em>Nota: a resistência não é adicionada automaticamente.</em></p>",
       "rules": {
         "0": {
           "label": "Inspirar Defesa"
@@ -1269,11 +1269,11 @@
     },
     "Spell Effect: Inspire Heroics (Strength, +2)": {
       "name": "Efeito de Magia: Inspirar Heroísmo (Força, +2)",
-      "description": "<p>Concedido ao obter um sucesso em @UUID[Compendium.pf2e.spells-srd.Item.kF0rs9mCPvJGfAZE]{Composição Fortissimo} para aprimorar @UUID[Compendium.pf2e.spells-srd.Item.Xxdwkt0EEDgP1LGc]{Canção de Força}</p>\n<p>Você amplifica a força física dos seus aliados com uma performance emocionante. Você e os seus aliados recebem +2 de bônus de estado em Atletismo e nas CDs contra ações da perícia Atletismo, como Desarmar, Empurrar e Derrubar.</p>\n<p><em>Nota: o bônus nas CDs não é adicionado automaticamente.</em></p>"
+      "description": "<p>Concedido ao obter um sucesso em @UUID[Compendium.pf2e.spells-srd.Item.kF0rs9mCPvJGfAZE]{Composição em Fortíssimo} para aprimorar @UUID[Compendium.pf2e.spells-srd.Item.Xxdwkt0EEDgP1LGc]{Canção de Força}</p>\n<p>Você amplifica a força física dos seus aliados com uma performance emocionante. Você e os seus aliados recebem +2 de bônus de estado em Atletismo e nas CDs contra ações da perícia Atletismo, como Desarmar, Empurrar e Derrubar.</p>\n<p><em>Nota: o bônus nas CDs não é adicionado automaticamente.</em></p>"
     },
     "Spell Effect: Inspire Heroics (Strength, +3)": {
       "name": "Efeito de Magia: Inspirar Heroísmo (Força, +3)",
-      "description": "<p>Concedido ao obter um sucesso crítico em @UUID[Compendium.pf2e.spells-srd.Item.kF0rs9mCPvJGfAZE]{Composição Fortissimo} para aprimorar @UUID[Compendium.pf2e.spells-srd.Item.Xxdwkt0EEDgP1LGc]{Canção de Força}</p>\n<p>Você amplifica a força física dos seus aliados com uma performance emocionante. Você e os seus aliados recebem +3 de bônus de estado em Atletismo e nas CDs contra ações da perícia Atletismo, como Desarmar, Empurrar e Derrubar.</p>\n<p><em>Nota: o bônus nas CDs não é adicionado automaticamente.</em></p>"
+      "description": "<p>Concedido ao obter um sucesso crítico em @UUID[Compendium.pf2e.spells-srd.Item.kF0rs9mCPvJGfAZE]{Composição em Fortíssimo} para aprimorar @UUID[Compendium.pf2e.spells-srd.Item.Xxdwkt0EEDgP1LGc]{Canção de Força}</p>\n<p>Você amplifica a força física dos seus aliados com uma performance emocionante. Você e os seus aliados recebem +3 de bônus de estado em Atletismo e nas CDs contra ações da perícia Atletismo, como Desarmar, Empurrar e Derrubar.</p>\n<p><em>Nota: o bônus nas CDs não é adicionado automaticamente.</em></p>"
     },
     "Spell Effect: Instant Armor": {
       "name": "Efeito de Magia: Armadura Instantânea",
@@ -1328,8 +1328,8 @@
       "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.fI20AVwOzJMHXRdo]{Levitar}.</p>\n<p>Você sofre -2 de penalidade de circunstância em testes de ataque enquanto flutua no ar. Você pode gastar uma ação Interagir para se estabilizar e anular essa penalidade pelo restante do turno.</p>"
     },
     "Spell Effect: Life Boost": {
-      "name": "Efeito de Magia: Impulso Vital",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.fAlzXtQAASaJx0mY]{Impulso Vital}.</p>\n<p>Você recebe cura acelerada 2.</p>\n<hr />\n<p><strong>Elevada (+1)</strong> A cura acelerada aumenta em 2.</p>"
+      "name": "Efeito de Magia: Estímulo Vital",
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.fAlzXtQAASaJx0mY]{Estímulo Vital}.</p>\n<p>Você recebe cura acelerada 2.</p>\n<hr />\n<p><strong>Elevada (+1)</strong> A cura acelerada aumenta em 2.</p>"
     },
     "Spell Effect: Life Connection": {
       "name": "Efeito de Magia: Conexão Vital",
@@ -1517,12 +1517,12 @@
       "description": "<p>Concedido ao segurar o símbolo criado por @UUID[Compendium.pf2e.spells-srd.Item.pHrVvoTKygXeczVG]{Símbolo da Ninfa}</p>"
     },
     "Spell Effect: Oaken Resilience": {
-      "name": "Efeito de Magia: Resiliência de Carvalho",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.YWrfKetOqDwVFut7]{Resiliência de Carvalho}</p>\n<p>Você adquire resistência a dano contundente e perfurante e fraqueza a fogo.</p>"
+      "name": "Efeito de Magia: Resiliência do Carvalho",
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.YWrfKetOqDwVFut7]{Resiliência do Carvalho}</p>\n<p>Você adquire resistência a dano contundente e perfurante e fraqueza a fogo.</p>"
     },
     "Spell Effect: Oaken Resilience (Arboreal's Revenge)": {
       "name": "Efeito de Magia: Resiliência de Carvalho (Vingança do Arbóreo)",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.YWrfKetOqDwVFut7]{Resiliência de Carvalho} conjurada com @UUID[Compendium.pf2e.equipment-srd.Item.4kyf3ScoJ4TvhPG3]{Vingança do Arbóreo}</p>\n<p>Você adquire resistência 2 a dano contundente e perfurante e fraqueza 8 a fogo.</p>"
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.YWrfKetOqDwVFut7]{Resiliência do Carvalho} conjurada com @UUID[Compendium.pf2e.equipment-srd.Item.4kyf3ScoJ4TvhPG3]{Vingança do Arbóreo}</p>\n<p>Você adquire resistência 2 a dano contundente e perfurante e fraqueza 8 a fogo.</p>"
     },
     "Spell Effect: Object Memory (Weapon)": {
       "name": "Efeito de Magia: Memória do Objeto (Arma)",
@@ -1585,8 +1585,8 @@
       "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.5gophZ4AOKW4VW27]{Seta de Fase}</p>\n<p>Se você possuir algum bônus de circunstância na CA, reduza esse bônus em 2 contra este ataque.</p>"
     },
     "Spell Effect: Phase Familiar": {
-      "name": "Efeito de Magia: Familiar Fásico",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.rMOI8JFJ0nT2mrCF]{Familiar Fásico}</p>\n<p>Seu familiar recebe resistência a todo dano e é imune a dano de precisão.</p>"
+      "name": "Efeito de Magia: Desvanecer Familiar",
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.rMOI8JFJ0nT2mrCF]{Desvanecer Familiar}</p>\n<p>Seu familiar recebe resistência a todo dano e é imune a dano de precisão.</p>"
     },
     "Spell Effect: Phoenix Ward": {
       "name": "Efeito de Magia: Proteção da Fênix",
@@ -1645,8 +1645,8 @@
       "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.gMODOGamz88rgHuf]{Proteção}.</p>\n<p>Você recebe um bônus de estado de +1 na Classe de Armadura e em salvamentos.</p>"
     },
     "Spell Effect: Protective Wards": {
-      "name": "Efeito de Magia: Proteções Protetoras",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.lY9fOk1qBDDhBT8s]{Proteções Protetoras}</p>\n<p>Você recebe um bônus de estado de +1 na CA.</p>"
+      "name": "Efeito de Magia: Guarita de Proteção",
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.lY9fOk1qBDDhBT8s]{Guarita de Proteção}</p>\n<p>Você recebe um bônus de estado de +1 na CA.</p>"
     },
     "Spell Effect: Protector's Sphere": {
       "name": "Efeito de Magia: Esfera do Protetor",
@@ -1665,8 +1665,8 @@
       "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.YDMOqndvYFu3OjA6]{Forma de Qi}</p>\n<p>Você recebe uma Velocidade de voo igual à sua Velocidade em terra. Escolha dano de força, espiritual, de vitalidade ou de vazio. Todos os seus Golpes causam 1d6 de dano adicional do tipo escolhido.</p>\n<p>Todo o seu corpo também é envolvido por uma coroa luminosa da mesma cor de seu qi interior; este é um efeito de luz. Sua coroa é uma aura em uma emanação de 1,5 metros (5 pés) que causa @Damage[2d6[untyped]] de dano do tipo escolhido a criaturas que iniciarem o turno dentro da emanação. Você pode Sustentar para expandir sua coroa até uma emanação de 9 metros (30 pés) ou fazê-la retornar a uma emanação de 1,5 metros (5 pés).</p>\n<p>Suas armas e ataques desarmados perdem o traço não letal. Você sofre uma penalidade de estado de -2 em salvamentos contra efeitos de emoção, mas recebe um bônus de estado de +2 em salvamentos contra todos os outros efeitos mentais.</p>"
     },
     "Spell Effect: Rallying Anthem": {
-      "name": "Efeito de Magia: Hino Revigorante",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.bH0kPuf7UKxRvi2P]{Hino Revigorante}</p>\n<p>Você recebe um bônus de estado de +1 na CA e em salvamentos, além de resistência a dano físico igual à metade do ranque da magia.</p>"
+      "name": "Efeito de Magia: Antífona Instigadora",
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.bH0kPuf7UKxRvi2P]{Antífona Instigadora}</p>\n<p>Você recebe um bônus de estado de +1 na CA e em salvamentos, além de resistência a dano físico igual à metade do ranque da magia.</p>"
     },
     "Spell Effect: Rapid Adaptation": {
       "name": "Efeito de Magia: Adaptação Rápida",
@@ -1841,8 +1841,8 @@
       "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.TRlI5zAbNW2hDiH9]{Compartilhar Visão}</p>\n<p>Você recebe +2 de bônus de estado em testes de Percepção.</p>"
     },
     "Spell Effect: Shield": {
-      "name": "Efeito de Magia: Escudo",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.TVKNbcgTee19PXZR]{Escudo}</p>\n<p>Você recebe +1 de bônus de circunstância na CA. Enquanto esta magia estiver em vigor, você pode usar a reação Bloqueio com Escudo usando seu escudo mágico. Após usar Bloqueio com Escudo, esta magia se encerra.</p>"
+      "name": "Efeito de Magia: Escudo Místico",
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.TVKNbcgTee19PXZR]{Escudo Místico}</p>\n<p>Você recebe +1 de bônus de circunstância na CA. Enquanto esta magia estiver em vigor, você pode usar a reação Bloqueio com Escudo usando seu escudo mágico. Após usar Bloqueio com Escudo, esta magia se encerra.</p>"
     },
     "Spell Effect: Shield (Amped)": {
       "name": "Efeito de Magia: Escudo (Amplificado)",
@@ -1851,7 +1851,7 @@
         "2 Camadas",
         "3 Camadas"
       ],
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.TVKNbcgTee19PXZR]{Escudo}</p>\n<p>Você recebe +1 de bônus de circunstância na CA. Quando usa Bloqueio com Escudo com esta magia, uma das três camadas se quebra e você deixa de receber o bônus na CA. Você pode escolher quebrar camadas adicionais ao usar Bloqueio com Escudo com esta magia. Se quebrar duas camadas em vez de uma, aumente a Dureza para 1-1/2 × o valor normal. Se quebrar todas as três camadas, aumente a Dureza para o dobro do valor normal.</p>"
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.TVKNbcgTee19PXZR]{Escudo Místico}</p>\n<p>Você recebe +1 de bônus de circunstância na CA. Quando usa Bloqueio com Escudo com esta magia, uma das três camadas se quebra e você deixa de receber o bônus na CA. Você pode escolher quebrar camadas adicionais ao usar Bloqueio com Escudo com esta magia. Se quebrar duas camadas em vez de uma, aumente a Dureza para 1-1/2 × o valor normal. Se quebrar todas as três camadas, aumente a Dureza para o dobro do valor normal.</p>"
     },
     "Spell Effect: Shielding Formation": {
       "name": "Efeito de Magia: Formação Escudante",
@@ -1954,12 +1954,12 @@
       "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.jyYBuGRfpkZz2kxs]{Aguilhão do Mar}</p>\n<p>O alvo sofre –2 de penalidade em testes de Percepção envolvendo visão.</p>"
     },
     "Spell Effect: Stoke the Heart": {
-      "name": "Efeito de Magia: Atiçar o Coração",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.GeUbPvwdZ4B4l0up]{Atiçar o Coração}</p>\n<p>Você recebe um bônus de estado em jogadas de dano.</p>"
+      "name": "Efeito de Magia: Avivar o Coração",
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.GeUbPvwdZ4B4l0up]{Avivar o Coração}</p>\n<p>Você recebe um bônus de estado em jogadas de dano.</p>"
     },
     "Spell Effect: Stormwind Flight": {
-      "name": "Efeito de Magia: Voo do Vento Tempestuoso",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.gSFg9zKwgcNZLMEs]{Voo do Vento Tempestuoso}.</p>\n<p>Você recebe uma Velocidade de voo igual à sua Velocidade.</p>"
+      "name": "Efeito de Magia: Voo Tempestuoso",
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.gSFg9zKwgcNZLMEs]{Voo Tempestuoso}.</p>\n<p>Você recebe uma Velocidade de voo igual à sua Velocidade.</p>"
     },
     "Spell Effect: Strength of Mind": {
       "name": "Efeito de Magia: Força da Mente",
@@ -1974,8 +1974,8 @@
       "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.3r897dYO8oYvuyn5]{Convocar Servidor Curativo}</p>\n<p>Você recebe Pontos de Vida temporários.</p>"
     },
     "Spell Effect: Summon Instrument": {
-      "name": "Efeito de Magia: Invocar Instrumento",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.yvs1zN5Pai5U4CJX]{Invocar Instrumento}</p>\n<p>Você materializa um instrumento musical portátil em suas mãos.</p>\n<hr />\n<p><strong>Elevada (5º)</strong> Em vez disso, o instrumento é um instrumento portátil de virtuoso.</p>"
+      "name": "Efeito de Magia: Convocar Instrumento",
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.yvs1zN5Pai5U4CJX]{Convocar Instrumento}</p>\n<p>Você materializa um instrumento musical portátil em suas mãos.</p>\n<hr />\n<p><strong>Elevada (5º)</strong> Em vez disso, o instrumento é um instrumento portátil de virtuoso.</p>"
     },
     "Spell Effect: Summoner's Visage": {
       "name": "Efeito de Magia: Semblante do Convocador",
@@ -2002,8 +2002,8 @@
       "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.AYN0UihkU8Fa8yC6]{Jurar Juramento}</p>\n<p>Você recebe +1 de bônus de estado no teste de ataque ou de perícia preparado.</p>"
     },
     "Spell Effect: Sweet Dream": {
-      "name": "Efeito de Magia: Sonho Doce",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.BRtKFk0PKfWIlCAB]{Sonho Doce}</p>\n<ul>\n<li><strong>Sonho de intuição</strong> bônus de estado em testes de perícia baseados em Inteligência</li>\n<li><strong>Sonho de fascínio</strong> bônus de estado em testes de perícia baseados em Carisma</li>\n<li><strong>Sonho de viagem</strong> +1,5 metro (5 pés) de bônus de estado na Velocidade</li>\n</ul>"
+      "name": "Efeito de Magia: Sonho Agradável",
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.BRtKFk0PKfWIlCAB]{Sonho Agradável}</p>\n<ul>\n<li><strong>Sonho de intuição</strong> bônus de estado em testes de perícia baseados em Inteligência</li>\n<li><strong>Sonho de fascínio</strong> bônus de estado em testes de perícia baseados em Carisma</li>\n<li><strong>Sonho de viagem</strong> +1,5 metro (5 pés) de bônus de estado na Velocidade</li>\n</ul>"
     },
     "Spell Effect: Sweetest Solstice": {
       "name": "Efeito de Magia: Solstício Mais Doce",
@@ -2031,15 +2031,15 @@
     },
     "Spell Effect: Take its Course (Affliction, Help)": {
       "name": "Efeito de Magia: Seguir seu Curso (Aflição, Ajudar)",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.ZeHeNQ5BNq6m5F1j]{Seguir seu Curso}, quando usada para ajudar um alvo contra uma aflição.</p>\n<p>O alvo recebe +2 de bônus de estado no salvamento dele contra a aflição.</p>"
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.ZeHeNQ5BNq6m5F1j]{Seguir o Rumo}, quando usada para ajudar um alvo contra uma aflição.</p>\n<p>O alvo recebe +2 de bônus de estado no salvamento dele contra a aflição.</p>"
     },
     "Spell Effect: Take its Course (Affliction, Hinder)": {
       "name": "Efeito de Magia: Seguir seu Curso (Aflição, Prejudicar)",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.ZeHeNQ5BNq6m5F1j]{Seguir seu Curso}, quando usada para prejudicar um alvo contra uma aflição.</p>\n<p>O alvo recebe -2 de bônus de estado no salvamento dele contra a aflição.</p>"
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.ZeHeNQ5BNq6m5F1j]{Seguir o Rumo}, quando usada para prejudicar um alvo contra uma aflição.</p>\n<p>O alvo recebe -2 de bônus de estado no salvamento dele contra a aflição.</p>"
     },
     "Spell Effect: Tangle Vine": {
-      "name": "Efeito de Magia: Vinha Emaranhadora",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.uZK2BYzPnxUBnDjr]{Vinha Emaranhadora}</p>\n<p>Você sofre –3 metros (–10 pés) de penalidade de circunstância nas suas Velocidades. Em um sucesso crítico, você também fica imobilizado.</p>"
+      "name": "Efeito de Magia: Cipós Emaranhadores",
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.uZK2BYzPnxUBnDjr]{Cipós Emaranhadores}</p>\n<p>Você sofre –3 metros (–10 pés) de penalidade de circunstância nas suas Velocidades. Em um sucesso crítico, você também fica imobilizado.</p>"
     },
     "Spell Effect: Tangling Creepers": {
       "name": "Efeito de Magia: Trepadeiras Emaranhadoras",
@@ -2184,8 +2184,8 @@
       "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.4VsCGrIz07NrMaZA]{Correnteza de Retorno}</p>\n<p>Você sofre –2 de penalidade de circunstância nos testes de Atletismo para Nadar e –3 metros (–10 pés) de penalidade de circunstância na sua Velocidade de natação, se tiver uma.</p>"
     },
     "Spell Effect: Unfettered Movement": {
-      "name": "Efeito de Magia: Movimento Livre",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.aqRYNoSvxsVfqglH]{Movimento Livre}</p>\n<p>Você ignora penalidades de circunstância na sua Velocidade.</p>"
+      "name": "Efeito de Magia: Movimento Irrestrito",
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.aqRYNoSvxsVfqglH]{Movimento Irrestrito}</p>\n<p>Você ignora penalidades de circunstância na sua Velocidade.</p>"
     },
     "Spell Effect: Unimpeded Stride": {
       "name": "Efeito de Magia: Deslocamento Desimpedido",
@@ -2196,12 +2196,12 @@
       "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.EFLXGyIz2HZVSmll]{Desfiar Conhecimento}</p>\n<p>Você sofre –2 de penalidade de estado em qualquer teste ou CD da habilidade afetada na primeira vez que a usar a cada turno de combate.</p>"
     },
     "Spell Effect: Untamed Form": {
-      "name": "Efeito de Magia: Forma Indomada",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.8RWfKConLYFZpQ9X]{Forma Indomada}</p>\n<p>Você se transforma em qualquer forma listada em <em>forma de peste</em>, com duração de 10 minutos. Todas as outras formas de <em>forma indomada</em> duram 1 minuto. Você pode adicionar mais formas à sua lista de <em>forma indomada</em> com talentos de druida, que podem conceder algumas ou todas as formas de uma determinada magia de polimorfia.</p>\n<p>Quando assumir a forma concedida por uma magia, você recebe todos os efeitos dela, mas de uma versão elevada ao ranque da sua <em>forma indomada</em>. <em>Forma indomada</em> permite que você use seu próprio treinamento de metamorfose com mais facilidade do que a maioria das magias de polimorfia. Ao escolher usar seu próprio modificador de ataque enquanto estiver transformado, em vez do modificador de ataque padrão da forma, você recebe +2 de bônus de estado nos seus testes de ataque.</p>\n<hr />\n<p><strong>Elevada (2º)</strong> Você pode se transformar nas formas listadas em <em>forma animal</em>.</p>"
+      "name": "Efeito de Magia: Forma Indomável",
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.8RWfKConLYFZpQ9X]{Forma Indomável}</p>\n<p>Você se transforma em qualquer forma listada em <em>forma de peste</em>, com duração de 10 minutos. Todas as outras formas de <em>forma indomada</em> duram 1 minuto. Você pode adicionar mais formas à sua lista de <em>forma indomada</em> com talentos de druida, que podem conceder algumas ou todas as formas de uma determinada magia de polimorfia.</p>\n<p>Quando assumir a forma concedida por uma magia, você recebe todos os efeitos dela, mas de uma versão elevada ao ranque da sua <em>forma indomada</em>. <em>Forma indomada</em> permite que você use seu próprio treinamento de metamorfose com mais facilidade do que a maioria das magias de polimorfia. Ao escolher usar seu próprio modificador de ataque enquanto estiver transformado, em vez do modificador de ataque padrão da forma, você recebe +2 de bônus de estado nos seus testes de ataque.</p>\n<hr />\n<p><strong>Elevada (2º)</strong> Você pode se transformar nas formas listadas em <em>forma animal</em>.</p>"
     },
     "Spell Effect: Untamed Shift": {
-      "name": "Efeito de Magia: Mudança Indomada",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.0xR9vrt6uDFl0Umo]{Mudança Indomada}</p>\n<p>Você transforma apenas uma parte do seu corpo.</p>"
+      "name": "Efeito de Magia: Transformação Indomável",
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.0xR9vrt6uDFl0Umo]{Transformação Indomável}</p>\n<p>Você transforma apenas uma parte do seu corpo.</p>"
     },
     "Spell Effect: Untwisting Iron Augmentation": {
       "name": "Efeito de Magia: Ampliação do Ferro Desenrolante",
@@ -2220,8 +2220,8 @@
       "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.ddKBoCjmSyPSHcws]{Anatomia Incomum}</p>\n<p>Você recebe resistência a dano de precisão e resistência a dano adicional de acertos críticos, além de visão no escuro.</p>"
     },
     "Spell Effect: Uplifting Overture": {
-      "name": "Efeito de Magia: Abertura Inspiradora",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.f0Z5mqGA6Yu79B8x]{Abertura Inspiradora}</p>\n<p>Ao usar a reação Auxiliar, você pode usar Performance, em vez do teste de perícia normal; adicionalmente, se você jogar uma falha, em vez disso, trate como um sucesso. Se você for lendário em Performance, você conseguirá um sucesso crítico automático.</p>"
+      "name": "Efeito de Magia: Abertura Edificante",
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.f0Z5mqGA6Yu79B8x]{Abertura Edificante}</p>\n<p>Ao usar a reação Auxiliar, você pode usar Performance, em vez do teste de perícia normal; adicionalmente, se você jogar uma falha, em vez disso, trate como um sucesso. Se você for lendário em Performance, você conseguirá um sucesso crítico automático.</p>"
     },
     "Spell Effect: Valiant Anthem": {
       "name": "Efeito de Magia: Antema Valente",
@@ -2236,8 +2236,8 @@
       "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.DcmWrD0V5PWQQyDm]{Gravidade Variável}</p>\n<p>Você fica sobrecarregado. Você recebe +2 de bônus de estado nos seus salvamentos e CDs para resistir a movimento forçado e tentativas de deixá-lo prostrado.</p>"
     },
     "Spell Effect: Veil of Dreams": {
-      "name": "Efeito de Magia: Véu dos Sonhos",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.NNoKWiWKqJkdD2ln]{Véu dos Sonhos}</p>\n<p>Você sofre -1 de penalidade de estado em Percepção, testes de ataque e salvamentos de Vontade. Esta penalidade aumenta para -2 nos salvamentos de Vontade contra efeitos de sono.</p>"
+      "name": "Efeito de Magia: Véu de Sonhos",
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.NNoKWiWKqJkdD2ln]{Véu de Sonhos}</p>\n<p>Você sofre -1 de penalidade de estado em Percepção, testes de ataque e salvamentos de Vontade. Esta penalidade aumenta para -2 nos salvamentos de Vontade contra efeitos de sono.</p>"
     },
     "Spell Effect: Veil of Spirits": {
       "name": "Efeito de Magia: Véu de Espíritos",
@@ -2306,8 +2306,8 @@
       "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.eyKkLp8V55ydA64J]{Enfraquecer Terra}</p>\n<p>Você recebe fraqueza a dano físico.</p>"
     },
     "Spell Effect: Weapon Surge": {
-      "name": "Efeito de Magia: Surto de Arma",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.W37iBXLsY2trJ1rS]{Surto de Arma}</p>\n<p>No seu próximo Golpe com a arma antes do início do seu próximo turno, você recebe +1 de bônus de estado no teste de ataque, a arma causa dano espiritual adicional e o Golpe recebe o traço santificado.</p>"
+      "name": "Efeito de Magia: Santificar Arma",
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.W37iBXLsY2trJ1rS]{Santificar Arma}</p>\n<p>No seu próximo Golpe com a arma antes do início do seu próximo turno, você recebe +1 de bônus de estado no teste de ataque, a arma causa dano espiritual adicional e o Golpe recebe o traço santificado.</p>"
     },
     "Spell Effect: Weapon Trance": {
       "name": "Efeito de Magia: Transe de Arma",
@@ -2346,12 +2346,12 @@
       "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.aF7RiG7c8GzSQLYt]{Palavra da Verdade}</p>\n<p>Você recebe +2 de bônus de estado em testes de Diplomacia.</p>"
     },
     "Spell Effect: Wrathful Storm": {
-      "name": "Efeito de Magia: Tempestade Iracunda",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.yLJROsQtyrPIKcDx]{Tempestade Iracunda}</p>\n<p>Você sofre -4 de penalidade de circunstância em ataques físicos à distância.</p>"
+      "name": "Efeito de Magia: Tormenta Colérica",
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.yLJROsQtyrPIKcDx]{Tormenta Colérica}</p>\n<p>Você sofre -4 de penalidade de circunstância em ataques físicos à distância.</p>"
     },
     "Spell Effect: Zealous Conviction": {
-      "name": "Efeito de Magia: Convicção Zelosa",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.GYD0XZ4t3tQq6shc]{Convicção Zelosa}</p>\n<p>Você recebe Pontos de Vida temporários e um bônus de estado em salvamentos de Vontade contra efeitos mentais.</p>"
+      "name": "Efeito de Magia: Convicção Fervorosa",
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.GYD0XZ4t3tQq6shc]{Convicção Fervorosa}</p>\n<p>Você recebe Pontos de Vida temporários e um bônus de estado em salvamentos de Vontade contra efeitos mentais.</p>"
     }
   }
 }

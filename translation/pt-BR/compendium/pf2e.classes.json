@@ -108,7 +108,7 @@
       "description": "<p><em>Enquanto alguns temem armas de projétil, você saboreia o clarão abrasador, o coice selvagem e a fumaça enjoativa que acompanham um disparo, ou o estalo do cabo e o baque revelador de sua besta logo antes de seu virote se fixar. Pronto para mirar em um inimigo a cada virada, você confia em seus reflexos, mão firme e conhecimento de suas armas para crivar seus adversários de buracos.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.kzxu2dI7tFxv6Ix6.JournalEntryPage.88K0xjShkhkckbhv]{Pistoleiro}</em></p>"
     },
     "Witch": {
-      "name": "Bruxa",
+      "name": "Bruxo",
       "description": "<p><em>Você comanda magia poderosa, não por estudo ou devoção, mas como agente de um patrono sobrenatural que nem você compreende por completo. Essa entidade pode ser uma divindade oculta, uma fada poderosa, um espírito antigo ou qualquer outro ser sobrenatural poderoso, mas sua natureza provavelmente é tão misteriosa para você quanto para os outros. Por meio de um familiar especial, seu patrono lhe concede magias versáteis e poderosas maldições para usar como achar adequado, embora você nunca tenha certeza se está apenas servindo ao plano maior de seu patrono.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.kzxu2dI7tFxv6Ix6.JournalEntryPage.fYJruhQfzs4dj0mp]{Bruxa}</em></p>"
     },
     "Oracle": {

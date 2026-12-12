@@ -670,7 +670,7 @@
     },
     "(Kallas Devil) Waterfall Torrent": {
       "name": "(Diaba de Kallas) Torrente da Cachoeira",
-      "description": "<p>A Diaba de Kallas controla qualquer água que toque. Enquanto estiver na água, a Diaba de Kallas pode conjurar @UUID[Compendium.pf2e.spells-srd.Item.jfVCuOpzC6mUrf6f]{Empurrão hidráulico} à vontade como uma magia inata ocultista.</p>"
+      "description": "<p>A Diaba de Kallas controla qualquer água que toque. Enquanto estiver na água, a Diaba de Kallas pode conjurar @UUID[Compendium.pf2e.spells-srd.Item.jfVCuOpzC6mUrf6f]{Empurrão Hidráulico} à vontade como uma magia inata ocultista.</p>"
     },
     "(Kuworsys) Careless Block": {
       "name": "(Kuworsys) Bloqueio Descuidado",
@@ -1073,7 +1073,7 @@
     },
     "(Nymph Queen) Tied to the Land": {
       "name": "(Rainha Ninfa) Ligada à Terra",
-      "description": "<p>Uma rainha ninfa é intrinsecamente vinculada a uma região específica. Enquanto a rainha estiver saudável, o ambiente é excepcionalmente resiliente, permitindo que ela tente automaticamente neutralizar qualquer magia que prejudicaria o ambiente (como o ritual @UUID[Compendium.pf2e.spells-srd.Item.7yWXx3qC4eFNHhxD]{Praga}), usando sua CD de magia e um ranque de neutralização igual ao maior ranque de magia de druida que ela puder conjurar.</p>\n<p>Entretanto, quando a saúde física ou psicológica da rainha ninfa se deteriora, a região sob sua proteção também acaba se tornando distorcida ou doentia. Nesse caso, restaurar a saúde da rainha ninfa cura rapidamente toda a região.</p>"
+      "description": "<p>Uma rainha ninfa é intrinsecamente vinculada a uma região específica. Enquanto a rainha estiver saudável, o ambiente é excepcionalmente resiliente, permitindo que ela tente automaticamente neutralizar qualquer magia que prejudicaria o ambiente (como o ritual @UUID[Compendium.pf2e.spells-srd.Item.7yWXx3qC4eFNHhxD]{Esmorecimento}), usando sua CD de magia e um ranque de neutralização igual ao maior ranque de magia de druida que ela puder conjurar.</p>\n<p>Entretanto, quando a saúde física ou psicológica da rainha ninfa se deteriora, a região sob sua proteção também acaba se tornando distorcida ou doentia. Nesse caso, restaurar a saúde da rainha ninfa cura rapidamente toda a região.</p>"
     },
     "(Omen Dragon) Forewarned and Forearmed": {
       "name": "(Dragão do Presságio) Prevenido e Preparado",
@@ -1170,7 +1170,7 @@
     },
     "(Resurrection Dragon) Deathless Servant": {
       "name": "(Dragão da Ressurreição) Servo Imorredouro",
-      "description": "<p>Quando um dragão da ressurreição executa o ritual @UUID[Compendium.pf2e.spells-srd.Item.c3b6LdLlQDPngNIb]{Criar Morto-vivo}, ele pode criar qualquer morto-vivo comum e não precisa de conjuradores secundários. Se o dragão criar uma criatura morta-viva acéfala cujo nível seja pelo menos 2 inferior ao dele, ela automaticamente se torna seu lacaio — um servo imorredouro. Esse lacaio não pode ser destruído a menos que o dragão seja morto; se for reduzido a 0 Pontos de Vida, ele recupera todos os Pontos de Vida após [[/gmr 1d6 #days]]{1d6 dias}. Um dragão da ressurreição pode ter apenas um servo imorredouro por vez.</p>"
+      "description": "<p>Quando um dragão da ressurreição executa o ritual @UUID[Compendium.pf2e.spells-srd.Item.c3b6LdLlQDPngNIb]{Criar Mortos-Vivos}, ele pode criar qualquer morto-vivo comum e não precisa de conjuradores secundários. Se o dragão criar uma criatura morta-viva acéfala cujo nível seja pelo menos 2 inferior ao dele, ela automaticamente se torna seu lacaio — um servo imorredouro. Esse lacaio não pode ser destruído a menos que o dragão seja morto; se for reduzido a 0 Pontos de Vida, ele recupera todos os Pontos de Vida após [[/gmr 1d6 #days]]{1d6 dias}. Um dragão da ressurreição pode ter apenas um servo imorredouro por vez.</p>"
     },
     "(Resurrection Dragon) Harmful Claw": {
       "name": "(Dragão da Ressurreição) Garra Nociva",
@@ -1477,7 +1477,7 @@
     },
     "(Special Forces) War Mages": {
       "name": "(Forças Especiais) Magos de Guerra",
-      "description": "<p>Esta unidade de forças especiais possui alguns magos de batalha entre seus integrantes. Magos de guerra não podem possuir arcos compostos. A unidade perde sua habilidade Salva Curta, mas recebe o seguinte:</p>\n<p><strong>Magias Arcanas Preparadas</strong> CD 34, ataque +26</p>\n<p><strong>7º</strong> @UUID[Compendium.pf2e.spells-srd.Item.0jadeyQIItIuRgeH]{Explosão de Eclipse}, @UUID[Compendium.pf2e.spells-srd.Item.9igi8LcrNQKwljK7]{Riposta Mágica}</p>\n<p><strong>6º</strong> @UUID[Compendium.pf2e.spells-srd.Item.7PnjDM52lb4LEqHR]{Salva de Flechas}, @UUID[Compendium.pf2e.spells-srd.Item.TDNlDWbYb58Y55Da]{Relâmpago em Cadeia}, @UUID[Compendium.pf2e.spells-srd.Item.7Iela4GgVeO3LfAo]{Muralha de Força}</p>\n<p><strong>5º</strong> @UUID[Compendium.pf2e.spells-srd.Item.AnWCohzPgK4L9GVl]{Detectar Vidência}, @UUID[Compendium.pf2e.spells-srd.Item.sxQZ6yqTn0czJxVd]{Bola de Fogo}, @UUID[Compendium.pf2e.spells-srd.Item.xFp4EwVcYwSG336t]{Arrastar}</p>\n<p><strong>Truques (8º)</strong> @UUID[Compendium.pf2e.spells-srd.Item.gpzpAAAJ1Lza2JVl]{Detectar magia}, @UUID[Compendium.pf2e.spells-srd.Item.WBmvzNDfpwka3qT4]{Luz}, @UUID[Compendium.pf2e.spells-srd.Item.1Yoipc5jNcMehtEW]{Lufada Cortante}</p>"
+      "description": "<p>Esta unidade de forças especiais possui alguns magos de batalha entre seus integrantes. Magos de guerra não podem possuir arcos compostos. A unidade perde sua habilidade Salva Curta, mas recebe o seguinte:</p>\n<p><strong>Magias Arcanas Preparadas</strong> CD 34, ataque +26</p>\n<p><strong>7º</strong> @UUID[Compendium.pf2e.spells-srd.Item.0jadeyQIItIuRgeH]{Explosão de Eclipse}, @UUID[Compendium.pf2e.spells-srd.Item.9igi8LcrNQKwljK7]{Riposta Mágica}</p>\n<p><strong>6º</strong> @UUID[Compendium.pf2e.spells-srd.Item.7PnjDM52lb4LEqHR]{Salva de Flechas}, @UUID[Compendium.pf2e.spells-srd.Item.TDNlDWbYb58Y55Da]{Relâmpago em Cadeia}, @UUID[Compendium.pf2e.spells-srd.Item.7Iela4GgVeO3LfAo]{Muralha de Força}</p>\n<p><strong>5º</strong> @UUID[Compendium.pf2e.spells-srd.Item.AnWCohzPgK4L9GVl]{Detectar Vidência}, @UUID[Compendium.pf2e.spells-srd.Item.sxQZ6yqTn0czJxVd]{Bola de Fogo}, @UUID[Compendium.pf2e.spells-srd.Item.xFp4EwVcYwSG336t]{Serpentes Sombrias}</p>\n<p><strong>Truques (8º)</strong> @UUID[Compendium.pf2e.spells-srd.Item.gpzpAAAJ1Lza2JVl]{Detectar Magia}, @UUID[Compendium.pf2e.spells-srd.Item.WBmvzNDfpwka3qT4]{Luz}, @UUID[Compendium.pf2e.spells-srd.Item.1Yoipc5jNcMehtEW]{Lufada Cortante}</p>"
     },
     "(Sporeborn) Consume Biomatter": {
       "name": "(Nascido de Esporos) Consumir Biomassa",

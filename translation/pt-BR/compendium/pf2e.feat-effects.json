@@ -196,7 +196,7 @@
       "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.zDmc6JlvdVzHEtcE]{Dedicação de Celestial Ascendido}</p>\n<p>Você recebe +1 de bônus de estado em salvamentos contra medo.</p>"
     },
     "Effect: Assisting Shot": {
-      "name": "Efeito: Disparo Auxiliador",
+      "name": "Efeito: Tiro de Assistência",
       "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.UiQbjeqBUFjUtgUR]{Tiro de Assistência}</p>\n<p>Você recebe um bônus de circunstância em seu teste de ataque.</p>"
     },
     "Effect: Augment Senses": {
@@ -270,7 +270,7 @@
     },
     "Effect: Battle Medicine Immunity": {
       "name": "Efeito: Imunidade a Medicina de Batalha",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.wYerMk6F1RZb0Fwt]{Medicina de Batalha}</p>\n<p>Você fica temporariamente imune à Medicina de Batalha dessa pessoa.</p>"
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.wYerMk6F1RZb0Fwt]{Medicina de Combate}</p>\n<p>Você fica temporariamente imune à Medicina de Batalha dessa pessoa.</p>"
     },
     "Effect: Battle Planner": {
       "name": "Efeito: Planejador de Batalha",
@@ -421,7 +421,7 @@
       "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.56HvICglqH7uR3AY]{Rejuvenescimento Cantoriano}</p>\n<p>Você recebe 10 Pontos de Vida temporários. No 15º nível, em vez disso, você recebe 15 PV temporários.</p>"
     },
     "Effect: Cast Down": {
-      "name": "Efeito: Derrubar",
+      "name": "Efeito: Subjugar",
       "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.lGCFVYjL9Lp5m9Ex]{Jogar ao Chão}</p>\n<p>Você sofre uma penalidade de estado de –3 metros (–10 pés) em sua Velocidade.</p>"
     },
     "Effect: Castigating Weapon": {
@@ -599,7 +599,7 @@
       "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.fzERYW7BJQoxlvoD]{Desafio do Matador de Cadáveres}</p>\n<p>Você recebe +1 de bônus de estado em testes de ataque e jogadas de dano contra mortos-vivos.</p>"
     },
     "Effect: Coven Spell": {
-      "name": "Efeito: Magia de Covil",
+      "name": "Efeito: Magia de Coven",
       "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.1GxDzMf32UTTro1d]{Magia de Coven}</p>\n<p>Você recebe um bônus de estado no dano da sua magia igual ao ranque dela.</p>"
     },
     "Effect: Cozy Campfire": {
@@ -1020,7 +1020,7 @@
       "description": "<p>Você recebe +1 de bônus de circunstância na CA.</p>"
     },
     "Effect: Echoes in Stone": {
-      "name": "Efeito: Ecos na Pedra",
+      "name": "Efeito: Ecos na Pedra ",
       "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.nKkbEKbE9vfKWKdd]{Ecos na Pedra}</p>\n<p>Você recebe sentido sísmico impreciso com alcance de 6 metros (20 pés).</p>"
     },
     "Effect: Echolocation": {
@@ -2049,7 +2049,7 @@
       "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.YTTJqRKH8QZl6al2]{Caçador de Monstros}</p>\n<p>Você recebe +1 de bônus de circunstância em seu próximo teste de ataque contra a criatura avaliada. Esse bônus aumenta para +2 se a criatura que concedeu o efeito possuir Caçador de Monstros Lendário.</p>"
     },
     "Effect: Monster Warden": {
-      "name": "Efeito: Guardião de Monstros",
+      "name": "Efeito: Rechaçar Monstros",
       "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.2yq3l8e2Vzz34yRV]{Guardião contra Monstros}</p>\n<p>Você recebe +2 de bônus de circunstância na CA contra o próximo ataque da criatura avaliada contra você ou em seu próximo salvamento contra um efeito dessa criatura.</p>"
     },
     "Effect: Mountain Strategy (Critically Hit)": {
@@ -2551,7 +2551,7 @@
       "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.xUlRLkWnfZ7reej6]{Golpe Restaurador}</p>\n<p>Conjure uma magia @UUID[Compendium.pf2e.spells-srd.Item.wdA52JJnsuQWeyqz]{ferir} ou @UUID[Compendium.pf2e.spells-srd.Item.rfZpqmj0AIIdkVIs]{curar} de 1 ação em si mesmo, gastando-a normalmente. A magia perde o traço manuseio quando é conjurada desta forma. Faça um Golpe corpo a corpo. Se fizer esse Golpe com a arma favorecida da sua divindade, você recebe +1 de bônus de estado no teste de ataque.</p>\n<p>Se o Golpe acertar, você pode afetar uma segunda criatura voluntária com a magia, curando-a na mesma quantidade. Essa criatura pode estar fora da distância da magia, desde que esteja adjacente ao inimigo atingido.</p>"
     },
     "Effect: Resurrectionist": {
-      "name": "Efeito: Ressurricionista",
+      "name": "Efeito: Ressuscitador",
       "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Dr6h8WRW6xnLRfxr]{Ressuscitador}</p>\n<p>Você recebe cura acelerada 5.</p>"
     },
     "Effect: Revitalizing Finisher": {
@@ -3010,8 +3010,8 @@
       "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.AmFv3ClkAVRowHLI]{Familiaridade com Armas de Tengu}</p>\n<p>Durante suas preparações diárias, você pode praticar com uma arma do grupo espada que esteja em sua posse. Você também adquire familiaridade com essa arma. Isso dura até você praticar com uma espada diferente da mesma maneira.</p>"
     },
     "Effect: Sympathetic Strike": {
-      "name": "Efeito: Golpe Simpático",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.VOgAiCqC5kpIpLaf]{Golpe Simpático}</p>\n<p>Você sofre –1 de penalidade de circunstância em seus salvamentos contra os sortilégios da criatura de origem, ou –2 de penalidade se o Golpe acionador foi um acerto crítico.</p>"
+      "name": "Efeito: Golpe Empático",
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.VOgAiCqC5kpIpLaf]{Golpe Empático}</p>\n<p>Você sofre –1 de penalidade de circunstância em seus salvamentos contra os sortilégios da criatura de origem, ou –2 de penalidade se o Golpe acionador foi um acerto crítico.</p>"
     },
     "Effect: Tactical Debilitations (No Flanking)": {
       "name": "Efeito: Debilitações Táticas (Sem Flanquear)",
@@ -3263,8 +3263,8 @@
       "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.6m2oJVzwufgjJi9W]{Remanescente Vingativo}</p>\n<p>Você recebe resistência 10 a todo dano, exceto dano de força, espiritual, de vitalidade e de ataques com toque fantasma. Essa resistência é dobrada se a fonte do dano não for mágica.</p>"
     },
     "Effect: Vicious Debilitations": {
-      "name": "Efeito: Debilitações Cruéis",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.zt5CWn3UrPViwaB3]{Debilitações Cruéis}</p>\n<p>Você recebe fraqueza 5 a dano contundente, perfurante ou cortante, à sua escolha.</p>"
+      "name": "Efeito: Debilitações Ferozes",
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.zt5CWn3UrPViwaB3]{Debilitações Ferozes}</p>\n<p>Você recebe fraqueza 5 a dano contundente, perfurante ou cortante, à sua escolha.</p>"
     },
     "Effect: Victor's Wreath": {
       "name": "Efeito: Coroa do Vencedor",
@@ -3371,7 +3371,7 @@
       "description": "<p>Concedido por @UUID[Compendium.pf2e.actionspf2e.Item.N6U02s9qJKQIvmQd]{Desejo de Sorte}</p>\n<p>Role o teste de ataque, salvamento ou teste de perícia duas vezes e use o maior resultado.</p>"
     },
     "Effect: Witch's Charge": {
-      "name": "Efeito: Encargo da Bruxa",
+      "name": "Efeito: Carga de Bruxo",
       "description": "<p>Concedido quando você designa alguém como seu @UUID[Compendium.pf2e.feats-srd.Item.52QyoGaysrfBOy5H]{Protegido da Bruxa}.</p>"
     },
     "Effect: Wither Away": {
@@ -3642,7 +3642,7 @@
       "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.C3MgEkPNaIhTddbr]{Postura do Pavão}</p>\n<p>Os únicos Golpes que você pode fazer são Golpes corpo a corpo com a espada exigida. Uma vez por turno de combate, após acertar um Golpe com uma espada de monge, você pode Dar um Passo como uma ação livre como sua próxima ação.</p>"
     },
     "Stance: Point Blank Stance": {
-      "name": "Postura: Postura de Queima-roupa",
+      "name": "Postura: Postura de Queima-Roupa",
       "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.Yl2wYv24v5kw95aS]{Postura de Queima-Roupa}</p>\n<p>Quando usar uma arma à distância que não tem o traço voleio, você recebe +2 de bônus de circunstância nas jogadas de dano em ataques contra alvos que estiverem no primeiro incremento de distância da arma.</p>"
     },
     "Stance: Powder Punch Stance": {

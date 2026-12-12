@@ -36,7 +36,7 @@
       "description": "<p>Concedida por @UUID[Compendium.pf2e.equipment-srd.Item.ASjNBiQfQfWppPJc]{Lamento do Pesadelo}</p>\n<p>O <em>lamento do pesadelo</em> expele continuamente uma fumaça negra e espessa que fornece ocultação em uma aura de 4,5 metros (15 pés) ao redor do portador da arma.</p>"
     },
     "Aura: Searing Blade (Greater)": {
-      "name": "Aura: Lâmina Cauterizante (Maior)",
+      "name": "Aura: Lâmina Calcinante (Maior)",
       "description": "<p>Concedida por @UUID[Compendium.pf2e.equipment-srd.Item.pvxRcuBexbFawjCg]{Lâmina Abrasadora (Maior)}</p>\n<p>Uma @Template[emanation|distance:10]{emanação de 3 metros (10 pés)} de chamas irradia da <em>lâmina abrasadora maior</em> por 1 minuto. Todos os ataques com armas e ataques desarmados feitos por você e seus aliados dentro da área recebem o efeito da runa de propriedade <em>flamejante</em>.</p>"
     },
     "Aura: Shining Symbol": {
@@ -68,11 +68,11 @@
       "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.RdsQliP7Gi1xe8xH]{Revestimento Ablativo de Armadura (Verdadeiro)}</p>\n<p>O revestimento concede ao usuário da armadura os 40 Pontos de Vida por 1 hora ou até serem perdidos. Remover o revestimento antes disso o destrói.</p>"
     },
     "Effect: Aeon Stone (Black Pearl)": {
-      "name": "Efeito: Pedra Iônica (Pérola Negra)",
+      "name": "Efeito: Pedra Eônica (Pérola Negra)",
       "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.J7vQowV531Sz73Gw]{Pedra Eônica (Pérola Negra)}</p>\n<p>Você recebe +4 de bônus de estado em seu salvamento contra o efeito acionador.</p>"
     },
     "Effect: Aeon Stone (Pink Rhomboid)": {
-      "name": "Efeito: Pedra Aeônica (Romboide Rosa)",
+      "name": "Efeito: Pedra Eônica (Romboide Rosa)",
       "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.lJ3BzUZkGTOCWleL]{Pedra Eônica (Romboide Rosa)}</p>\n<p>Você recebe 15 Pontos de Vida temporários.</p>"
     },
     "Effect: Aeon Stone (Sprouting)": {
@@ -100,23 +100,23 @@
       "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.7JVgLiNTAs4clEW8]{Óculos de Alquimista}</p>\n<p>Ao fazer Golpes com bombas alquímicas, você ignora cobertura menor.</p>"
     },
     "Effect: Alloy Orb (Exquisite High-Grade)": {
-      "name": "Efeito: Orbe de Liga (Requintado de Qualidade Alta)",
+      "name": "Efeito: Orbe Metálica (Exótica de Qualidade Alta)",
       "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.ECjche2BfpWHZ3vU]{Orbe de Liga Metálica (Requintado de Qualidade Alta)}</p>\n<p>Ao Ativar o <em>orbe de liga metálica</em>, escolha adamantino, ferro frio ou raiaprata. A arma à qual ele está afixado funciona como se fosse feita do material escolhido.</p>"
     },
     "Effect: Alloy Orb (Exquisite Standard-Grade)": {
-      "name": "Efeito: Orbe de Liga Metálica (Qualidade Padrão Requintada)",
+      "name": "Efeito: Orbe Metálica (Exótica de Qualidade Padrão)",
       "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.tTrJnXJYt15arH6G]{Orbe de Liga Metálica (Requintado de Qualidade Padrão)}</p>\n<p>Ao Ativar o <em>orbe de liga metálica</em>, escolha adamantino, ferro frio ou raiaprata. A arma à qual ele está afixado funciona como se fosse feita do material escolhido.</p>"
     },
     "Effect: Alloy Orb (High-Grade)": {
-      "name": "Efeito: Orbe de Liga Metálica (Qualidade Alta)",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.s0DffbZbYlav3mu1]{Orbe de Liga Metálica (Qualidade Alta)}</p>\n<p>Ao Ativar o <em>orbe de liga metálica</em>, escolha ferro frio ou prata. A arma à qual ele está afixado funciona como se fosse feita do material escolhido.</p>"
+      "name": "Efeito: Orbe Metálica (Qualidade Alta)",
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.s0DffbZbYlav3mu1]{Orbe Metálica (Qualidade Alta)}</p>\n<p>Ao Ativar o <em>orbe de liga metálica</em>, escolha ferro frio ou prata. A arma à qual ele está afixado funciona como se fosse feita do material escolhido.</p>"
     },
     "Effect: Alloy Orb (Low-Grade)": {
-      "name": "Efeito: Orbe de Liga (Qualidade Baixa)",
+      "name": "Efeito: Orbe Metálica (Qualidade Baixa)",
       "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.X345VfEx9DZwO47G]{Orbe de Liga Metálica (Qualidade Baixa)}</p>\n<p>Ao Ativar o <em>orbe de liga metálica</em>, escolha ferro frio ou prata. A arma à qual ele está afixado funciona como se fosse feita do material escolhido.</p>"
     },
     "Effect: Alloy Orb (Standard-Grade)": {
-      "name": "Efeito: Orbe de Liga (Grau Padrão)",
+      "name": "Efeito: Orbe Metálica (Qualidade Padrão)",
       "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.OOli8iQmLZoMOoG0]{Orbe de Liga Metálica (Qualidade Padrão)}</p>\n<p>Ao Ativar o <em>orbe de liga metálica</em>, escolha ferro frio ou prata. A arma à qual ele está afixado funciona como se fosse feita do material escolhido.</p>"
     },
     "Effect: Amphisbaena Spittle": {
@@ -246,7 +246,7 @@
       "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.xldy59c3WDGYlAYs]{Estandarte do Repouso}, @UUID[Compendium.pf2e.equipment-srd.Item.gIzTEarIzmm037vP]{Estandarte do Repouso (Superior)}, @UUID[Compendium.pf2e.equipment-srd.Item.NpyFguDxjWng8MLU]{Estandarte do Repouso (Superior)}</p>\n<p>Você recebe um bônus de item nas CDs de Percepção.</p>"
     },
     "Effect: Barding of the Zephyr": {
-      "name": "Efeito: Barda do Zéfiro",
+      "name": "Efeito: Armadura do Zéfiro",
       "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.eoI3M6FXtcPWeg7i]{Armadura do Zéfiro}</p>\n<p>Você passa o dedo ao longo dos desenhos de vento, concedendo à montaria que está equipada com a armadura uma Velocidade de voo de 9 metros (30 pés) por 10 minutos. Mesmo que o companheiro não tenha a habilidade especial montaria, ele ainda pode Voar enquanto estiver sendo montado.</p>"
     },
     "Effect: Batsbreath Cane": {
@@ -392,7 +392,7 @@
       "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.P1hk0BO89ihEAw8g]{Estimuladores Olfativos de Sabujo}</p>\n<p>Você recebe faro impreciso com distância de 9 metros (30 pés).</p>"
     },
     "Effect: Bloodseeker Beak": {
-      "name": "Efeito: Bico de Sangue-Chupa",
+      "name": "Efeito: Bico de Buscassangue",
       "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.k6D64EAjcKMf8NZB]{Bico de Buscassangue}, @UUID[Compendium.pf2e.equipment-srd.Item.oTRUHPASPD4USU4o]{Bico de Buscassangue (Maior)}</p>\n<p>Você causa d4 de dano de precisão adicional na sua jogada de dano.</p>"
     },
     "Effect: Bolster Flesh": {
@@ -452,7 +452,7 @@
       "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.fZLZGO0YLY8xYPh5]{Braçadeiras da Devoção}</p>\n<p>Você recebe um benefício de acordo com sua bênção do devoto</p>\n<ul>\n<li><strong>Armamento Abençoado</strong> Você recebe +2 de bônus de item contra tentativas de Desarmar seu armamento abençoado.</li>\n<li><strong>Escudo Abençoado</strong> Enquanto estiver erguido, o escudo concede resistência 10 a profano se você for sagrado, resistência 10 a sagrado se você for profano ou resistência 5 a sagrado e profano se você não for nenhum dos dois.</li>\n<li><strong>Rapidez Abençoada</strong> Seu bônus na Velocidade aumenta para +3 metros (10 pés).</li>\n</ul>"
     },
     "Effect: Bracers of Missile Deflection": {
-      "name": "Efeito: Braceletes de Deflexão de Projéteis",
+      "name": "Efeito: Braçadeiras de Deflexão de Projéteis",
       "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.eurAnvH8bK0ZctOR]{Braçadeiras de Deflexão de Projéteis}</p>\n<p>Você recebe +2 de bônus de circunstância na CA contra o ataque acionador.</p>"
     },
     "Effect: Bragging Rights (Failure or Worse)": {
@@ -560,7 +560,7 @@
       "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.WiuMwJV4LHejvcsp]{Sino Alegre}, @UUID[Compendium.pf2e.equipment-srd.Item.alz5KwsKdNGJFrXS]{Sino Alegre (Maior)}, @UUID[Compendium.pf2e.equipment-srd.Item.IJKAx5lvmT8tdOAA]{Sino Alegre (Superior)}</p>\n<p>Golpes com a arma causam dano mental adicional.</p>"
     },
     "Effect: Cheetah's Elixir (Greater)": {
-      "name": "Efeito: Elixir de Guepardo (Maior)",
+      "name": "Efeito: Elixir do Guepardo (Maior)",
       "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.t4X6GDybqLmt7UkN]{Elixir do Guepardo (Maior)}</p>\n<p>Você recebe +3 metros (10 pés) de bônus de estado na sua Velocidade.</p>"
     },
     "Effect: Cheetah's Elixir (Lesser)": {
@@ -584,7 +584,7 @@
       "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.Hm0dZYfXHMNcTCo3]{Videntes de Canela}</p>\n<p>Você recebe +1 de bônus de item em testes para Recordar Conhecimento.</p>"
     },
     "Effect: Clandestine Cloak": {
-      "name": "Efeito: Capa Clandestina",
+      "name": "Efeito: Manto Clandestino",
       "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.hmmDa6LCS22dZT7P]{Manto Clandestino}</p>\n<p>Você recebe +1 de bônus de item em testes de Furtividade e em testes de Dissimulação para Personificar um personagem de pano de fundo esquecível, como um criado, mas também sofre -1 de penalidade de item em testes de Diplomacia e Intimidação.</p>"
     },
     "Effect: Clandestine Cloak (Greater)": {
@@ -612,8 +612,8 @@
       "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.MNBnZn0b80Q7yHJM]{Manto Élfico}, @UUID[Compendium.pf2e.equipment-srd.Item.ZelCRLDI6M5IfjAI]{Manto Élfico (Maior)}</p>\n<p>Você recebe um bônus de item em testes de Furtividade.</p>"
     },
     "Effect: Cloak of Swiftness": {
-      "name": "Efeito: Manto da Ligeireza",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.C3SwBSW8XzzBPDVT]{Manto da Ligeireza}</p>\n<p>Você recebe uma Velocidade de voo de 9 metros (30 pés) e fica ocultado.</p>"
+      "name": "Efeito: Capa da Ligeireza",
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.C3SwBSW8XzzBPDVT]{Capa da Ligeireza}</p>\n<p>Você recebe uma Velocidade de voo de 9 metros (30 pés) e fica ocultado.</p>"
     },
     "Effect: Cloak of the Bat": {
       "name": "Efeito: Manto do Morcego",
@@ -868,8 +868,8 @@
       "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.rqwmqnCZ0xz7vF1b]{Botas de Dinossauro}, @UUID[Compendium.pf2e.equipment-srd.Item.6epYSje4gOgYPvK0]{Botas de Dinossauro (Maiores)}</p>\n<p>Você recebe os efeitos de <em>crescer</em> (de 4º ranque para as <em>maiores</em>). Você adquire um ataque desarmado com o pé.</p>"
     },
     "Effect: Diplomat's Badge": {
-      "name": "Efeito: Distintivo do Diplomata",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.JJZgRx6naNJmDa81]{Distintivo do Diplomata}</p>\n<p>O bônus do distintivo aumenta para +2 em testes de Diplomacia com criaturas desse grupo pelo restante do dia.</p>"
+      "name": "Efeito: Insígnia do Diplomata",
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.JJZgRx6naNJmDa81]{Insígnia do Diplomata}</p>\n<p>O bônus do distintivo aumenta para +2 em testes de Diplomacia com criaturas desse grupo pelo restante do dia.</p>"
     },
     "Effect: Diplomat's Charcuterie": {
       "name": "Efeito: Charcutaria do Diplomata",
@@ -908,8 +908,8 @@
       "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.C35j9PXcyDdrTsat]{Escama de Garganta de Dragão}</p>\n<p>Sua <em>barragem de força</em> perde o traço força e o tipo de dano de força e passa a ter o tipo de dano do sopro do dragão do qual a escama foi retirada, assim como o traço correspondente.</p>"
     },
     "Effect: Dragon Turtle Scale": {
-      "name": "Efeito: Escama de Tartaruga-dragão",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.GnXKCkgZQG0UmuHz]{Escama de Tartaruga-dragão}, @UUID[Compendium.pf2e.equipment-srd.Item.4MfrhRlz4VeYtYVn]{Escama de Tartaruga-dragão (Maior)}</p>\n<p>Você recebe uma Velocidade de natação igual à metade de sua Velocidade em terra ou igual à sua Velocidade em terra (<em>maior</em>).</p>"
+      "name": "Efeito: Escama de Tartaruga-Dragão",
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.GnXKCkgZQG0UmuHz]{Escama de Tartaruga-Dragão}, @UUID[Compendium.pf2e.equipment-srd.Item.4MfrhRlz4VeYtYVn]{Escama de Tartaruga-dragão (Maior)}</p>\n<p>Você recebe uma Velocidade de natação igual à metade de sua Velocidade em terra ou igual à sua Velocidade em terra (<em>maior</em>).</p>"
     },
     "Effect: Dragon's Blood Pudding": {
       "name": "Efeito: Pudim de Sangue de Dragão",
@@ -1337,8 +1337,8 @@
       "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.IOj7cNqBU6nG08tB]{Gola do Marinheiro (Maior)}</p>\n<p>Você recebe uma Velocidade de natação de 3 metros (10 pés).</p>"
     },
     "Effect: Gecko Potion": {
-      "name": "Efeito: Poção de Lagartixa",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.hGw7Q1y2IEXRGAfv]{Poção de Lagartixa}</p>\n<p>Você recebe +1 de bônus de item em testes para Escalar e Empalmar Objeto e em sua CD de Reflexos contra tentativas de Desarmar.</p>"
+      "name": "Efeito: Poção da Lagartixa",
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.hGw7Q1y2IEXRGAfv]{Poção da Lagartixa}</p>\n<p>Você recebe +1 de bônus de item em testes para Escalar e Empalmar Objeto e em sua CD de Reflexos contra tentativas de Desarmar.</p>"
     },
     "Effect: Ghost Blocking Tiger": {
       "name": "Efeito: Tigre que Barra Fantasmas",
@@ -1402,7 +1402,7 @@
     },
     "Effect: Glue Bomb": {
       "name": "Efeito: Bomba de Cola",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.T6Appwwl6nUl56Xj]{Bomba de Cola (Menor)}, @UUID[Compendium.pf2e.equipment-srd.Item.evBPzM1VsuYcoenn]{Bomba de Cola (Moderada)}, @UUID[Compendium.pf2e.equipment-srd.Item.5Qkz4RVJr2Kx3RL6]{Bomba de Cola (Maior)}, @UUID[Compendium.pf2e.equipment-srd.Item.BxJNWWvpxacDIsdt]{Bomba de Cola (Maior)}</p>\n<p>O alvo sofre uma penalidade de estado nas Velocidades dele.</p>"
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.T6Appwwl6nUl56Xj]{Bomba de Cola (Menor)}, @UUID[Compendium.pf2e.equipment-srd.Item.evBPzM1VsuYcoenn]{Bomba de Cola (Moderado)}, @UUID[Compendium.pf2e.equipment-srd.Item.5Qkz4RVJr2Kx3RL6]{Bomba de Cola (Maior)}, @UUID[Compendium.pf2e.equipment-srd.Item.BxJNWWvpxacDIsdt]{Bomba de Cola (Maior)}</p>\n<p>O alvo sofre uma penalidade de estado nas Velocidades dele.</p>"
     },
     "Effect: Glue Bullet": {
       "name": "Efeito: Bala de Cola",
@@ -1769,7 +1769,7 @@
     },
     "Effect: Lion's Bite": {
       "name": "Efeito: Mordida de Leão",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.eMDt5vCQztp7cC6B]{Escudo do Leão}</p>\n<p>A mandíbula do escudo é uma arma corpo a corpo marcial que causa 2d6 de dano perfurante e tem o traço mortal d6; ela não pode ser aprimorada por runas.</p>"
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.eMDt5vCQztp7cC6B]{Escudo Leonino}</p>\n<p>A mandíbula do escudo é uma arma corpo a corpo marcial que causa 2d6 de dano perfurante e tem o traço mortal d6; ela não pode ser aprimorada por runas.</p>"
     },
     "Effect: Longnight Tea": {
       "name": "Efeito: Chá da Longa Noite",
@@ -1976,12 +1976,12 @@
       "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.K7VHhUamFz3kTnm5]{Óculos de Obsidiana}</p>\n<p>Você recebe visão no escuro por 1 hora.</p>"
     },
     "Effect: Obsidian Goggles (Greater)": {
-      "name": "Efeito: Óculos de Obsidiana (Maiores)",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.Tej30MsQo8Ek9aA6]{Óculos de Obsidiana (Superiores)}</p>\n<p>Você recebe visão no escuro até desativar os óculos com uma ação Interagir ou deixar de investir o item, o que ocorrer primeiro.</p>"
+      "name": "Efeito: Óculos de Obsidiana (Maior)",
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.Tej30MsQo8Ek9aA6]{Óculos de Obsidiana (Superior)}</p>\n<p>Você recebe visão no escuro até desativar os óculos com uma ação Interagir ou deixar de investir o item, o que ocorrer primeiro.</p>"
     },
     "Effect: Obsidian Goggles (Major)": {
-      "name": "Efeito: Óculos de Obsidiana (Superiores)",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.rXXNw6dwVn96giDi]{Óculos de Obsidiana (Superiores)}</p>\n<p>Você recebe <em>visão no escuro maior</em> até desativar os óculos com uma ação Interagir ou deixar de investir o item, o que ocorrer primeiro.</p>"
+      "name": "Efeito: Óculos de Obsidiana (Superior)",
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.rXXNw6dwVn96giDi]{Óculos de Obsidiana (Superior)}</p>\n<p>Você recebe <em>visão no escuro maior</em> até desativar os óculos com uma ação Interagir ou deixar de investir o item, o que ocorrer primeiro.</p>"
     },
     "Effect: Ochre Fulcrum Lens": {
       "name": "Efeito: Lente Fulcro Ocre",
@@ -2429,7 +2429,7 @@
       "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.SlQ6KsMUnmG6FhtW]{Gota do Estudioso}</p>\n<p>Você ignora os efeitos da condição fatigado.</p>"
     },
     "Effect: Sea Touch Elixir (Greater)": {
-      "name": "Efeito: Elixir do Toque Marinho (Maior)",
+      "name": "Efeito: Elixir do Toque do Mar (Maior)",
       "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.i4D4B7tpYv9vMvQY]{Elixir do Toque do Mar (Maior)}</p>\n<p>Você recebe uma Velocidade de natação de 6 metros (20 pés).</p>"
     },
     "Effect: Sea Touch Elixir (Lesser)": {
@@ -2441,7 +2441,7 @@
       "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.2hc1EEcb3pfr7Hac]{Elixir do Toque do Mar (Moderado)}</p>\n<p>Você recebe uma Velocidade de natação de 6 metros (20 pés).</p>"
     },
     "Effect: Searing Blade (Greater)": {
-      "name": "Efeito: Lâmina Cauterizante (Maior)",
+      "name": "Efeito: Lâmina Calcinante (Maior)",
       "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.pvxRcuBexbFawjCg]{Lâmina Calcinante (Maior)}</p>\n<p>Todos os ataques com armas e desarmados feitos por você e seus aliados dentro da área recebem o efeito da runa de propriedade <em>flamejante</em>.</p>"
     },
     "Effect: Season of Grit": {
@@ -2487,14 +2487,14 @@
     },
     "Effect: Seventh Prism (Pentagonal)": {
       "name": "Efeito: Sétimo Prisma (Pentagonal)",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.B3zoAu9NpUEHGe22]{Sétimo Prisma (Pentagonal)}</p>\n<p>A área de @UUID[Compendium.pf2e.spells-srd.Item.UKsIOWmMx4hSpafl]{Cores Vertiginosas} aumenta para um cone de 6 metros (20 pés).</p>"
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.B3zoAu9NpUEHGe22]{Sétimo Prisma (Pentagonal)}</p>\n<p>A área de @UUID[Compendium.pf2e.spells-srd.Item.UKsIOWmMx4hSpafl]{Cores Estonteantes} aumenta para um cone de 6 metros (20 pés).</p>"
     },
     "Effect: Shadowpiercer": {
       "name": "Efeito: Shadowpiercer",
       "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.ehvsr3D5tgdyUF4E]{Perfurador de Sombras}</p>\n<p>Você recebe +2 de bônus de estado em salvamentos contra efeitos de escuridão e sombra.</p>"
     },
     "Effect: Shark Tooth Charm": {
-      "name": "Efeito: Amuleto de Dente de Tubarão",
+      "name": "Efeito: Berloque de Dente de Tubarão",
       "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.Tj4uaNw2lgevxGl7]{Berloque de Dente de Tubarão}</p>\n<p>Você recebe +1 de bônus de item em sua tentativa de Escapar usando Acrobatismo. Se jogar um sucesso, trate como um sucesso crítico (se for uma falha crítica, trate como uma falha).</p>"
     },
     "Effect: Sharkskin Robe": {
@@ -2526,7 +2526,7 @@
       "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.ZiD7kDxU4KEkO6XH]{Poeira Cintilante}</p>\n<p>A criatura emite luz fraca em um raio de 6 metros (20 pés) e sofre –2 de penalidade de circunstância em Furtividade.</p>"
     },
     "Effect: Shining Ammunition": {
-      "name": "Efeito: Munição Reluzente",
+      "name": "Efeito: Munição Brilhante",
       "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.NI7twU2G6UCDmvCO]{Munição Brilhante}</p>\n<p>Você emite luz forte em um raio de 6 metros (20 pés) e luz fraca pelos próximos 6 metros (20 pés).</p>"
     },
     "Effect: Shining Symbol": {
@@ -2562,8 +2562,8 @@
       "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.Pjxotvrj7uXe92Qc]{Crescente de Prata (Menor)}, @UUID[Compendium.pf2e.equipment-srd.Item.2wV9SHAWbC4rUlcc]{Crescente de Prata (Moderado)}, @UUID[Compendium.pf2e.equipment-srd.Item.XWO5pMQcYNybqWzf]{Crescente de Prata (Maior)}</p>\n<p>Você emite uma luz branca e fria como uma tocha e recebe um bônus de item em salvamentos contra efeitos olfativos.</p>"
     },
     "Effect: Silver Salve": {
-      "name": "Efeito: Unguento de Prata",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.8fbsKEEbZ0CfBMIr]{Unguento de Prata}</p>\n<p>A arma ou munição é considerada de prata em vez de seu material normal (como ferro frio) para qualquer dano físico que causar.</p>"
+      "name": "Efeito: Unguento Argênteo",
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.8fbsKEEbZ0CfBMIr]{Unguento Argênteo}</p>\n<p>A arma ou munição é considerada de prata em vez de seu material normal (como ferro frio) para qualquer dano físico que causar.</p>"
     },
     "Effect: Silver Tongue - Armor": {
       "name": "Efeito: Língua de Prata - Armadura",
@@ -2642,7 +2642,7 @@
       "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.5BzfYgmQ4m39R4wz]{Cachimbo Errante}</p>\n<p>Você recebe uma Velocidade de voo igual à sua Velocidade em terra.</p>"
     },
     "Effect: Sneaky Key": {
-      "name": "Efeito: Chave Furtiva",
+      "name": "Efeito: Chave Sorrateira",
       "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.1v1OK06JxdXn6MP4]{Chave Sorrateira}</p>\n<p>Você recebe +1 de bônus de estado em testes de Ladroagem para Abrir Fechadura.</p>"
     },
     "Effect: Soaring Wings": {
@@ -2699,7 +2699,7 @@
       }
     },
     "Effect: Spellguard Shield": {
-      "name": "Efeito: Escudo Guarda-Magia",
+      "name": "Efeito: Escudo de Guarda de Magia",
       "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.OqDAx4HJ39ojVtvg]{Escudo de Guarda de Magia}</p>\n<p>Você recebe +2 de bônus de circunstância em salvamentos contra magias que o tenham como alvo (assim como na CA) e pode usar Bloqueio com Escudo contra magias que o tenham como alvo, caso possua essa ação.</p>",
       "rules": {
         "0": {
@@ -2813,7 +2813,7 @@
       "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.FZ6SMwiei6NnEp3e]{Mutagênico de Corpo de Pedra (Moderado)}</p>\n<p><strong>Benefício</strong> Você recebe resistência 5 a dano físico (exceto contundente).</p>\n<p><strong>Desvantagem</strong> Suas Velocidades são reduzidas em 3 metros (10 pés), até um mínimo de 1,5 metro (5 pés), e você sofre –2 de penalidade em salvamentos de Reflexos.</p>"
     },
     "Effect: Stone Fist Elixir": {
-      "name": "Efeito: Elixir de Punho de Pedra",
+      "name": "Efeito: Elixir do Punho de Pedra",
       "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.YcvSw7Zn3oyqlJaw]{Elixir do Punho de Pedra}</p>\n<p>Seus punhos causam 1d6 de dano contundente e perdem o traço não letal.</p>"
     },
     "Effect: Stonethroat Ammunition (Success)": {
@@ -2993,7 +2993,7 @@
       "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.xaWuuQoBJiMLzggR]{Turíbulo da Revelação (Menor)}, @UUID[Compendium.pf2e.equipment-srd.Item.QEPx1fCf74xdpXBH]{Turíbulo da Revelação (Moderado)}, @UUID[Compendium.pf2e.equipment-srd.Item.VBCk7JXGsuG0cug1]{Turíbulo da Revelação (Maior)}</p>\n<p>Você recebe um bônus de item em testes de Religião e qualquer falha crítica que obtiver ao Decifrar Escrita de natureza religiosa se torna uma falha.</p>"
     },
     "Effect: Tiger Menuki": {
-      "name": "Efeito: Menuki Tigre",
+      "name": "Efeito: Menuki de Tigre",
       "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.zrZ1FaaqW6VIajj7]{Menuki de Tigre}</p>\n<p>A arma recebe os traços Enérgica e Amplitude no Golpe acionador e em todos os demais Golpes.</p>"
     },
     "Effect: Timepiece Standard": {

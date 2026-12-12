@@ -105,7 +105,7 @@
     },
     "Cavernstalker Kobold": {
       "name": "Kobold Caçador de Cavernas",
-      "description": "<p>Você nasceu em uma toca com túneis estreitos que também era o lar de um ser de energia primal da terra, o que o tornou ágil e flexível. Ao @UUID[Compendium.pf2e.actionspf2e.Item.pprgrYQ1QnIDGZiy]{Escalar} paredes de rocha, estalactites e outras características de pedra natural, você se move a metade da sua Velocidade com sucesso e à Velocidade plena com sucesso crítico (e se move à Velocidade plena com sucesso se tiver @UUID[Compendium.pf2e.feats-srd.Item.P04Hw8E6WAWARKHP]{Escalada Rápida}). Isso não o afeta se você estiver usando uma velocidade de escalada. Se você obtiver sucesso em um teste de Acrobatismo para @UUID[Compendium.pf2e.actionspf2e.Item.kMcV8e5EZUxa6evt]{Apertar}, você obtém sucesso crítico em vez disso.</p>"
+      "description": "<p>Você nasceu em uma toca com túneis estreitos que também era o lar de um ser de energia primal da terra, o que o tornou ágil e flexível. Ao @UUID[Compendium.pf2e.actionspf2e.Item.pprgrYQ1QnIDGZiy]{Escalar} paredes de rocha, estalactites e outras características de pedra natural, você se move a metade da sua Velocidade com sucesso e à Velocidade plena com sucesso crítico (e se move à Velocidade plena com sucesso se tiver @UUID[Compendium.pf2e.feats-srd.Item.P04Hw8E6WAWARKHP]{Erguer-Se Rápido}). Isso não o afeta se você estiver usando uma velocidade de escalada. Se você obtiver sucesso em um teste de Acrobatismo para @UUID[Compendium.pf2e.actionspf2e.Item.kMcV8e5EZUxa6evt]{Apertar}, você obtém sucesso crítico em vez disso.</p>"
     },
     "Liminal Catfolk": {
       "name": "Povo-Felino Liminar",
@@ -1053,7 +1053,7 @@
     },
     "Gandharva": {
       "name": "Gandharva",
-      "description": "<p>Você descende dos autoproclamados músicos, poetas e dançarinos dos deuses, com um corpo que é parte humanoide e parte cavalo ou pássaro. Se você ganhar asas, elas vêm em muitas cores brilhantes diferentes. Devido à sua conexão celestial, a tradição de quaisquer magias ou habilidades mágicas que você ganha de uma herança ou talento de ancestralidade sprite é divino em vez de sua tradição normal.</p>\n<p>Você se torna treinado em Performance (ou em outra perícia à sua escolha se já fosse treinado em Performance), e você pode conjurar @UUID[Compendium.pf2e.spells-srd.Item.yvs1zN5Pai5U4CJX]{Invocar Instrumento} como um truque inato divino.</p>"
+      "description": "<p>Você descende dos autoproclamados músicos, poetas e dançarinos dos deuses, com um corpo que é parte humanoide e parte cavalo ou pássaro. Se você ganhar asas, elas vêm em muitas cores brilhantes diferentes. Devido à sua conexão celestial, a tradição de quaisquer magias ou habilidades mágicas que você ganha de uma herança ou talento de ancestralidade sprite é divino em vez de sua tradição normal.</p>\n<p>Você se torna treinado em Performance (ou em outra perícia à sua escolha se já fosse treinado em Performance), e você pode conjurar @UUID[Compendium.pf2e.spells-srd.Item.yvs1zN5Pai5U4CJX]{Convocar Instrumento} como um truque inato divino.</p>"
     },
     "Stonestep Shisk": {
       "name": "Shisk Passo de Pedra",
@@ -1097,7 +1097,7 @@
     },
     "Woodland Elf": {
       "name": "Elfo das Florestas",
-      "description": "<p>Você é adaptado à vida nas florestas, em selvas profundas ou ambientes parecidos, e sabe como subir em árvores e se beneficiar da folhagem. Ao @UUID[Compendium.pf2e.actionspf2e.Item.pprgrYQ1QnIDGZiy]{Escalar} árvores, cipós ou outros tipos de folhagem, você move-se até metade da sua Velocidade no caso de um sucesso e até sua Velocidade completa em um sucesso crítico (e, se tiver @UUID[Compendium.pf2e.feats-srd.Item.P04Hw8E6WAWARKHP]{Escalada Rápida}, se move até a Velocidade completa quando obtiver um sucesso). Esta habilidade não o afeta se estiver usando uma Velocidade de escalada.</p>\n<p>Você sempre pode usar a ação @UUID[Compendium.pf2e.actionspf2e.Item.ust1jJSCZQUhBZIz]{Usar Cobertura} quando estiver em terreno de floresta para ganhar cobertura, mesmo que não esteja próximo a um obstáculo atrás do qual possa Usar Cobertura.</p>"
+      "description": "<p>Você é adaptado à vida nas florestas, em selvas profundas ou ambientes parecidos, e sabe como subir em árvores e se beneficiar da folhagem. Ao @UUID[Compendium.pf2e.actionspf2e.Item.pprgrYQ1QnIDGZiy]{Escalar} árvores, cipós ou outros tipos de folhagem, você move-se até metade da sua Velocidade no caso de um sucesso e até sua Velocidade completa em um sucesso crítico (e, se tiver @UUID[Compendium.pf2e.feats-srd.Item.P04Hw8E6WAWARKHP]{Erguer-Se Rápido}, se move até a Velocidade completa quando obtiver um sucesso). Esta habilidade não o afeta se estiver usando uma Velocidade de escalada.</p>\n<p>Você sempre pode usar a ação @UUID[Compendium.pf2e.actionspf2e.Item.ust1jJSCZQUhBZIz]{Usar Cobertura} quando estiver em terreno de floresta para ganhar cobertura, mesmo que não esteja próximo a um obstáculo atrás do qual possa Usar Cobertura.</p>"
     },
     "Battle-Ready Orc": {
       "name": "Orc Bélico",
