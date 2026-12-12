@@ -1,5 +1,8 @@
 {
   "label": "Características de Ancestralidade",
+  "types": [
+    "feat"
+  ],
   "mapping": {
     "description": "system.description.value",
     "name": {
@@ -22,11 +25,11 @@
     },
     "Glowing Horn": {
       "name": "Chifre Luminescente",
-      "description": "<p>Seu chifre reage à energia psíquica brilhando suavemente. O chifre emana luz fraca em uma @Template[emanation|distance:10] até o início de seu próximo turno sempre que você usar uma ação ocultista que obteve de um talento de ancestralidade, conjurar uma magia ocultista inata ou Conjurar uma Magia que tenha o traço mental.</p>"
+      "description": "<p>Seu chifre reage à energia psíquica brilhando suavemente. O chifre emana luz fraca em uma @Template[emanation|distance:10]{emanação de 3 metros (10 pés)} até o início de seu próximo turno sempre que você usar uma ação ocultista que obteve de um talento de ancestralidade, conjurar uma magia ocultista inata ou Conjurar uma Magia que tenha o traço mental.</p>"
     },
     "Eyes in Back": {
       "name": "Olhos Atrás",
-      "description": "<p>Você tem olhos voltados para várias direções diferentes e percebe instintivamente movimentos nas periferias de sua visão. Quando usa a ação básica Buscar, você pode procurar criaturas em duas áreas em vez de uma. Se precisão for necessária, você pode selecionar dois @Template[cone|distance:30]s ou @Template[burst|distance:15]s dentro de sua linha de visão em vez de um.</p>"
+      "description": "<p>Você tem olhos voltados para várias direções diferentes e percebe instintivamente movimentos nas periferias de sua visão. Quando usa a ação básica Buscar, você pode procurar criaturas em duas áreas em vez de uma. Se precisão for necessária, você pode selecionar dois @Template[cone|distance:30]{cone de 9 metros (30 pés)}s ou @Template[burst|distance:15]{explosão de 4,5 metros (15 pés)}s dentro de sua linha de visão em vez de um.</p>"
     },
     "Aquatic Adaptation": {
       "name": "Adaptação Aquática",
@@ -235,6 +238,10 @@
     "Keen Eyes": {
       "name": "Olhos Aguçados",
       "description": "<p>Sua visão é aguçada, permitindo que perceba detalhes pequenos sobre criaturas @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{ocultadas} — ou até mesmo @UUID[Compendium.pf2e.conditionitems.Item.zJxUflt9np0q4yML]{invisíveis} — que poderiam passar despercebidos para outras pessoas. Você recebe +2 de bônus de circunstância ao utilizar a ação @UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{Buscar} para encontrar criaturas @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{escondidas} ou @UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{indetectadas} que estejam a até 9 metros (30 pés). Quando visar um alvo que esteja ocultado ou escondido, reduza a CD do teste simples para 3, no caso de um alvo ocultado, ou 9, no caso de um escondido.</p>"
+    },
+    "Bonded Item": {
+      "name": "Item Ligado",
+      "description": "<p>Você deve carregar uma porção magicamente aprimorada do terreno de seu lar para poder deixá-lo confortavelmente. Se seu item ligado for perdido ou destruído, você fica @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Drenado 1}. Essa condição só pode ser removida ao concluir um ritual de 24 horas para criar um novo objeto ligado.</p>"
     }
   }
 }

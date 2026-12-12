@@ -1,0 +1,199 @@
+{
+  "label": "Glossário de Habilidades do Bestiário — SRD",
+  "types": [
+    "action"
+  ],
+  "mapping": {
+    "description": "system.description.value",
+    "name": {
+      "converter": "translateDualLanguage",
+      "path": "name"
+    },
+    "rules": {
+      "converter": "translateRules",
+      "path": "system.rules"
+    },
+    "source": {
+      "converter": "translateSource",
+      "path": "system.publication.title"
+    }
+  },
+  "entries": {
+    "+1 Status to All Saves vs. Magic": {
+      "name": "+1 de bônus de estado em todos os salvamentos contra magia"
+    },
+    "All-Around Vision": {
+      "name": "Visão 360º"
+    },
+    "Aquatic Ambush": {
+      "name": "Emboscada Aquática"
+    },
+    "At-Will Spells": {
+      "name": "Magias à Vontade"
+    },
+    "Attack of Opportunity": {
+      "name": "Ataque de Oportunidade"
+    },
+    "Aura": {
+      "name": "Aura"
+    },
+    "Buck": {
+      "name": "Pinote",
+      "description": "<p>@Check[reflex|dc:]</p>\n<p>@Localize[PF2E.NPC.Abilities.Glossary.Buck]</p>"
+    },
+    "Catch Rock": {
+      "name": "Pegar Rocha"
+    },
+    "Change Formation": {
+      "name": "Trocar Formação"
+    },
+    "Change Shape": {
+      "name": "Trocar Forma"
+    },
+    "Constant Spells": {
+      "name": "Magias Constantes"
+    },
+    "Constrict": {
+      "name": "Constringir",
+      "description": "<p>@Damage[(0)[bludgeoning]], @Check[fortitude|dc:|basic]</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.Constrict]</p>"
+    },
+    "Coven": {
+      "name": "Conventículo"
+    },
+    "Darkvision": {
+      "name": "Visão no Escuro"
+    },
+    "Disease": {
+      "name": "Doença"
+    },
+    "Engulf": {
+      "name": "Engolfar",
+      "description": "<p>@Check[reflex|dc:|options:damaging-effect,inflicts:grabbed,inflicts:slowed], @Damage[(0)[damageType]] de dano, [[/act escape dc=0]], Ruptura [0]</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.Engulf]</p>"
+    },
+    "Fast Healing": {
+      "name": "Cura Acelerada"
+    },
+    "Ferocity": {
+      "name": "Ferocidade"
+    },
+    "Form Up": {
+      "name": "Formar"
+    },
+    "Frightful Presence": {
+      "name": "Presença Aterradora",
+      "description": "<p>0 metros (0 pés). @Check[will|dc:|options:area-effect,inflicts:frightened]</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.FrightfulPresence]</p>"
+    },
+    "Grab": {
+      "name": "Atracar"
+    },
+    "Greater Constrict": {
+      "name": "Constrição Maior",
+      "description": "<p>@Damage[(0)[bludgeoning]], @Check[fortitude|dc:|basic|options:inflicts:unconscious]</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.GreaterConstrict]</p>"
+    },
+    "Greater Darkvision": {
+      "name": "Visão no Escuro Maior"
+    },
+    "Improved Grab": {
+      "name": "Atracar Aprimorado"
+    },
+    "Improved Knockdown": {
+      "name": "Tombar Aprimorado"
+    },
+    "Improved Push": {
+      "name": "Impelir Aprimorado"
+    },
+    "Knockdown": {
+      "name": "Jogar no Chão"
+    },
+    "Lifesense": {
+      "name": "Sentido Vital"
+    },
+    "Light Blindness": {
+      "name": "Cegueira à Luz"
+    },
+    "Low-Light Vision": {
+      "name": "Visão na Penumbra"
+    },
+    "Master's Eye": {
+      "name": "Olho do Mestre",
+      "description": "<p>O mestre observa o mundo pelos olhos do raktavarna em vez dos próprios, usando a Percepção e a visão no escuro do raktavarna. Isso dura até o final do próximo turno do mestre, mas ele pode Sustentar a atividade.</p>\n<p>Esta habilidade funciona a qualquer distância, mesmo em planos de existência diferentes. Se o raktavarna morrer enquanto seu mestre estiver usando esta habilidade, o mestre fica @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{atordoado 5}.</p>"
+    },
+    "Nimble Dodge": {
+      "name": "Esquiva Ágil",
+      "description": "<p><strong>Acionamento</strong> Uma criatura visa você com um ataque e você consegue vê-la.</p>\n<p><strong>Requerimentos</strong> Você não está sobrecarregado</p>\n<hr />\n<p>Você esquiva habilmente, recebendo +2 de bônus de circunstância na CA contra o ataque acionador.</p>"
+    },
+    "Poison": {
+      "name": "Veneno"
+    },
+    "Power Attack": {
+      "name": "Ataque Poderoso"
+    },
+    "Pull": {
+      "name": "Puxar"
+    },
+    "Push": {
+      "name": "Impelir"
+    },
+    "Reactive Strike": {
+      "name": "Golpe Reativo"
+    },
+    "Regeneration": {
+      "name": "Regeneração"
+    },
+    "Rend": {
+      "name": "Despedaçar"
+    },
+    "Retributive Strike": {
+      "name": "Golpe Retributivo"
+    },
+    "Scent": {
+      "name": "Faro"
+    },
+    "Shield Block": {
+      "name": "Bloqueio com Escudo"
+    },
+    "Sneak Attack": {
+      "name": "Ataque Furtivo",
+      "description": "<p>Os Golpes da criatura causam 1d6 de dano de precisão adicional a criaturas @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Desprevenidas}.</p>"
+    },
+    "Stench": {
+      "name": "Fedor",
+      "description": "<p>0 metros (0 pés). @Check[fortitude|dc:|options:area-effect,inflicts:sickened,inflicts:slowed]</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.Stench]</p>"
+    },
+    "Swallow Whole": {
+      "name": "Engolir Inteiro",
+      "description": "<p>[Listed Size], @Damage[(0)[bludgeoning]], Ruptura [0]</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.SwallowWhole]</p>"
+    },
+    "Swarm Mind": {
+      "name": "Mente de Enxame"
+    },
+    "Telepathy": {
+      "name": "Telepatia"
+    },
+    "Thoughtsense": {
+      "name": "Sentido de Pensamentos"
+    },
+    "Throw Rock": {
+      "name": "Arremessar Rocha"
+    },
+    "Trample": {
+      "name": "Atropelar",
+      "description": "<p>[Size], [Listed Strike], @Check[reflex|dc:|basic]</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.Trample]</p>"
+    },
+    "Tremorsense": {
+      "name": "Sentido Sísmico"
+    },
+    "Troop Defenses": {
+      "name": "Defesas de Tropa"
+    },
+    "Troop Movement": {
+      "name": "Movimento de Tropa"
+    },
+    "Void Healing": {
+      "name": "Cura por Eversão"
+    },
+    "Wavesense": {
+      "name": "Sentido de Onda"
+    }
+  }
+}

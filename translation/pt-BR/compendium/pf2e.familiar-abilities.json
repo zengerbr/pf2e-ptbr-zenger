@@ -1,5 +1,8 @@
 {
   "label": "Habilidades de Familiar",
+  "types": [
+    "action"
+  ],
   "mapping": {
     "description": "system.description.value",
     "name": {
@@ -18,7 +21,7 @@
   "entries": {
     "Lightning Needles": {
       "name": "Agulhas Relampejantes",
-      "description": "<p><strong>Requerimentos</strong> Você Conjurou uma Magia que tinha os traços ar ou eletricidade neste turno;</p><hr /><p><strong>Efeito</strong> Seu familiar absorve a carga elétrica excedente e libera uma @Template[type:emanation|distance:5] de eletricidade estática que flui para os meridianos das criaturas. Criaturas na emanação que falhem em um salvamento @Check[fortitude|options:area-effect,damaging-effect] contra sua CD de magia ficam @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Desajeitadas 1} até o final do próximo turno delas. Se uma criatura estiver encharcada ou sobre ou dentro de água na emanação, ela também sofre @Damage[1d4[persistent,electricity]|options:area-damage] de dano em uma falha no salvamento.</p>"
+      "description": "<p><strong>Requerimentos</strong> Você Conjurou uma Magia que tinha os traços ar ou eletricidade neste turno;</p><hr /><p><strong>Efeito</strong> Seu familiar absorve a carga elétrica excedente e libera uma @Template[type:emanation|distance:5]{emanação de 1,5 metro (5 pés)} de eletricidade estática que flui para os meridianos das criaturas. Criaturas na emanação que falhem em um salvamento @Check[fortitude|options:area-effect,damaging-effect] contra sua CD de magia ficam @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Desajeitadas 1} até o final do próximo turno delas. Se uma criatura estiver encharcada ou sobre ou dentro de água na emanação, ela também sofre @Damage[1d4[persistent,electricity]|options:area-damage] de dano em uma falha no salvamento.</p>"
     },
     "Darkvision": {
       "name": "Visão no Escuro",
@@ -46,11 +49,11 @@
     },
     "Purify Air": {
       "name": "Purificar Ar",
-      "description": "<p><strong>Pré-requisitos</strong> @UUID[Compendium.pf2e.feats-srd.Item.baz18CdB13DVMHV9]{Segredos de Familiar Leshy}</p>\n<p>Seu familiar recicla ar, fornecendo oxigênio suficiente para uma criatura Média em áreas com ar viciado, como uma câmara selada ou espaço extradimensional. Se o leshy estiver dentro da área de um efeito de veneno inalado ou de um efeito que dependa de olfato, criaturas a até uma @Template[emanation|distance:15] do leshy recebem +2 de bônus de circunstância em seus salvamentos contra o efeito.</p>"
+      "description": "<p><strong>Pré-requisitos</strong> @UUID[Compendium.pf2e.feats-srd.Item.baz18CdB13DVMHV9]{Segredos de Familiar Leshy}</p>\n<p>Seu familiar recicla ar, fornecendo oxigênio suficiente para uma criatura Média em áreas com ar viciado, como uma câmara selada ou espaço extradimensional. Se o leshy estiver dentro da área de um efeito de veneno inalado ou de um efeito que dependa de olfato, criaturas a até uma @Template[emanation|distance:15]{emanação de 4,5 metros (15 pés)} do leshy recebem +2 de bônus de circunstância em seus salvamentos contra o efeito.</p>"
     },
     "Elemental Familiar (Fire)": {
       "name": "Familiar Elemental (Fogo)",
-      "description": "<p>Seu familiar recebe o traço elemental do fogo.</p>\n<p>Seu familiar emite luz forte em um raio de 6 metros (20 pés) (e luz fraca pelos próximos 6 metros [20 pés]) e emite calor. Criaturas que permaneçam dentro de uma @Template[emanation|distance:15] não sofrem dano de frio ambiental severo.</p>"
+      "description": "<p>Seu familiar recebe o traço elemental do fogo.</p>\n<p>Seu familiar emite luz forte em um raio de 6 metros (20 pés) (e luz fraca pelos próximos 6 metros [20 pés]) e emite calor. Criaturas que permaneçam dentro de uma @Template[emanation|distance:15]{emanação de 4,5 metros (15 pés)} não sofrem dano de frio ambiental severo.</p>"
     },
     "Plant Form": {
       "name": "Forma de Planta",
@@ -90,7 +93,7 @@
     },
     "Familiar of Freezing Rime": {
       "name": "Familiar da Geada Congelante",
-      "description": "<p>Seu familiar é frio ao toque, sua respiração sempre visível. Quando você Conjura ou Sustenta uma bruxaria, pode fazer gelo se formar em uma @Template[burst|distance:5] centrada em um quadrado do espaço do seu familiar. Esses quadrados são terreno difícil até o início do seu próximo turno.</p>"
+      "description": "<p>Seu familiar é frio ao toque, sua respiração sempre visível. Quando você Conjura ou Sustenta uma bruxaria, pode fazer gelo se formar em uma @Template[burst|distance:5]{explosão de 1,5 metro (5 pés)} centrada em um quadrado do espaço do seu familiar. Esses quadrados são terreno difícil até o início do seu próximo turno.</p>"
     },
     "Familiar of Flowing Script": {
       "name": "Familiar da Escrita Fluente",
@@ -130,7 +133,7 @@
     },
     "Familiar of Obscuring Snowfall": {
       "name": "Familiar da Nevasca Obscurecente",
-      "description": "<p>Seu familiar está sempre coberto por uma fina camada de neve, que desprende conforme necessário. Quando você Conjura ou Sustenta uma bruxaria, pode fazer neve aderente cair em uma @Template[type:burst|distance:5] centrada em um quadrado do espaço do seu familiar. Esta nevasca permanece até o início do seu próximo turno, e inimigos que entrem nesses quadrados durante esse período ficam @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{Ofuscados} até o início do seu próximo turno.</p><hr /><p><em>Nota da PFS:</em> Para esta habilidade, escolha um canto do quadrado do familiar como centro da explosão.</p>"
+      "description": "<p>Seu familiar está sempre coberto por uma fina camada de neve, que desprende conforme necessário. Quando você Conjura ou Sustenta uma bruxaria, pode fazer neve aderente cair em uma @Template[type:burst|distance:5]{explosão de 1,5 metro (5 pés)} centrada em um quadrado do espaço do seu familiar. Esta nevasca permanece até o início do seu próximo turno, e inimigos que entrem nesses quadrados durante esse período ficam @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{Ofuscados} até o início do seu próximo turno.</p><hr /><p><em>Nota da PFS:</em> Para esta habilidade, escolha um canto do quadrado do familiar como centro da explosão.</p>"
     },
     "Familiar of Bolstering Aid": {
       "name": "Familiar do Auxílio Fortalecedor",
@@ -178,7 +181,7 @@
     },
     "Kick Up Dust": {
       "name": "Levantar Poeira",
-      "description": "<p><strong>Frequência</strong> uma vez por hora</p><hr /><p><strong>Efeito</strong> Seu coelho de pelúcia sacode e chuta para levantar poeira em uma @Template[type:emanation|distance:5]. Cada criatura na área deve tentar um salvamento de Fortitude contra o maior entre sua CD de classe ou CD de magia. Uma criatura que falhar em seu salvamento começa a espirrar incontrolavelmente e fica @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Desacelerada 1} e não pode usar reações por 1 rodada; em uma falha crítica fica @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Desacelerada 2}.</p>"
+      "description": "<p><strong>Frequência</strong> uma vez por hora</p><hr /><p><strong>Efeito</strong> Seu coelho de pelúcia sacode e chuta para levantar poeira em uma @Template[type:emanation|distance:5]{emanação de 1,5 metro (5 pés)}. Cada criatura na área deve tentar um salvamento de Fortitude contra o maior entre sua CD de classe ou CD de magia. Uma criatura que falhar em seu salvamento começa a espirrar incontrolavelmente e fica @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Desacelerada 1} e não pode usar reações por 1 rodada; em uma falha crítica fica @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Desacelerada 2}.</p>"
     },
     "Restorative Familiar": {
       "name": "Familiar Restaurador",
@@ -342,7 +345,7 @@
     },
     "Dazzling Show": {
       "name": "Exibição Ofuscante",
-      "description": "<p><strong>Frequência</strong> uma vez por minuto</p><hr /><p><strong>Efeito</strong> Seu kinnara exibe suas penas brilhantes. Cada criatura dentro de uma @Template[type:emanation|distance:30] deve tentar um salvamento @Check[will|against:class-spell] contra sua CD de classe ou CD de magia, a que for maior, ou fica @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{Ofuscada} por 2 rodadas.</p>"
+      "description": "<p><strong>Frequência</strong> uma vez por minuto</p><hr /><p><strong>Efeito</strong> Seu kinnara exibe suas penas brilhantes. Cada criatura dentro de uma @Template[type:emanation|distance:30]{emanação de 9 metros (30 pés)} deve tentar um salvamento @Check[will|against:class-spell] contra sua CD de classe ou CD de magia, a que for maior, ou fica @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{Ofuscada} por 2 rodadas.</p>"
     },
     "Elemental Familiar (Water)": {
       "name": "Familiar Elemental (Água)",
@@ -362,7 +365,7 @@
     },
     "Vina Song": {
       "name": "Canção da Vina",
-      "description": "<p><strong>Frequência</strong> uma vez por hora; veja abaixo</p><hr /><p><strong>Efeito</strong> Sua kinnari toca elegantemente seu instrumento. Cada criatura dentro de uma @Template[type:emanation|distance:30] deve tentar um salvamento de Vontade contra sua CD de classe ou CD de magia, a que for maior, ou fica @UUID[Compendium.pf2e.conditionitems.Item.AdPVz7rbaVSRxHFg]{Fascinada} por 1 rodada. Um kinnar pode usar esta habilidade novamente na rodada seguinte para continuar a canção e forçar criaturas afetadas a tentar outro salvamento de Vontade; em uma falha, uma criatura fica fascinada por uma rodada adicional. Quando o kinnar para de tocar, ele não pode usar esta habilidade novamente por 1 hora. Uma criatura que obtenha sucesso em qualquer salvamento ou tenha sua fascinação quebrada fica temporariamente imune à Canção da Vina desse kinnar por 24 horas. Kinnars são imunes a esta habilidade.</p>"
+      "description": "<p><strong>Frequência</strong> uma vez por hora; veja abaixo</p><hr /><p><strong>Efeito</strong> Sua kinnari toca elegantemente seu instrumento. Cada criatura dentro de uma @Template[type:emanation|distance:30]{emanação de 9 metros (30 pés)} deve tentar um salvamento de Vontade contra sua CD de classe ou CD de magia, a que for maior, ou fica @UUID[Compendium.pf2e.conditionitems.Item.AdPVz7rbaVSRxHFg]{Fascinada} por 1 rodada. Um kinnar pode usar esta habilidade novamente na rodada seguinte para continuar a canção e forçar criaturas afetadas a tentar outro salvamento de Vontade; em uma falha, uma criatura fica fascinada por uma rodada adicional. Quando o kinnar para de tocar, ele não pode usar esta habilidade novamente por 1 hora. Uma criatura que obtenha sucesso em qualquer salvamento ou tenha sua fascinação quebrada fica temporariamente imune à Canção da Vina desse kinnar por 24 horas. Kinnars são imunes a esta habilidade.</p>"
     },
     "Spirit Touch": {
       "name": "Toque Espiritual",
@@ -374,7 +377,7 @@
     },
     "Stunning Flare": {
       "name": "Clarão Atordoante",
-      "description": "<p><strong>Frequência</strong> uma vez a cada 10 minutos;</p><hr /><p><strong>Efeito</strong> Seu fogo-fátuo de lanterna libera uma grande explosão de chamas, conjurando uma luz antinaturalmente brilhante. Cada criatura dentro de uma @Template[type:emanation|distance:15] deve tentar um salvamento @Check[fortitude|against:class-spell] contra sua CD de classe ou CD de magia, a que for maior, ou fica @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{Cegada} por 1 rodada e então @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{Ofuscada} por 2 rodadas depois disso.</p>"
+      "description": "<p><strong>Frequência</strong> uma vez a cada 10 minutos;</p><hr /><p><strong>Efeito</strong> Seu fogo-fátuo de lanterna libera uma grande explosão de chamas, conjurando uma luz antinaturalmente brilhante. Cada criatura dentro de uma @Template[type:emanation|distance:15]{emanação de 4,5 metros (15 pés)} deve tentar um salvamento @Check[fortitude|against:class-spell] contra sua CD de classe ou CD de magia, a que for maior, ou fica @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{Cegada} por 1 rodada e então @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{Ofuscada} por 2 rodadas depois disso.</p>"
     },
     "Familiar of Keen Senses": {
       "name": "Familiar dos Sentidos Aguçados",
@@ -459,6 +462,30 @@
     "Speech": {
       "name": "Fala",
       "description": "<p>Seu familiar compreende e fala um idioma que você conhece.</p>"
+    },
+    "Anchored Incorporeality": {
+      "name": "Incorporeidade Ancorada",
+      "description": "<p>Embora a maioria dos fantasmas esteja ligada ao local onde morreu ou foi sepultada, alguns ficam ligados a itens específicos, como uma determinada joia, peça de roupa, coleira de um animal de estimação ou pedra de uma construção onde viviam. Esses itens, conhecidos como âncoras, eram importantes para o fantasma em vida ou foram fundamentais nos acontecimentos que levaram à sua morte e assombração.</p>\n<p>Uma criatura com incorporeidade ancorada possui o traço Incorpóreo, o que significa que ela pode atravessar criaturas físicas e essas criaturas podem atravessá-la. Ela não pode tentar testes baseados em Força (como [[/act grapple]]) contra criaturas corpóreas, e criaturas corpóreas não podem tentar esses testes contra ela. Embora seja incorpórea, uma criatura com incorporeidade ancorada não pode se afastar mais de 18 metros (60 pés) de sua âncora e deve manter linha de efeito até ela. Normalmente, isso a impede de atravessar paredes. Diferentemente de muitas outras criaturas incorpóreas, uma criatura com incorporeidade ancorada não possui resistência a todo dano nem imunidade a dano de precisão.</p>\n<p>Um personagem com um companheiro animal ou familiar que possua incorporeidade ancorada pode transferir a âncora para um novo item com um ritual especial. Isso exige passar 1 semana trabalhando em conjunto com o companheiro para criar uma nova âncora. Um personagem que conheça essa técnica talvez possa adaptá-la para transferir a habilidade Ligado ao Lugar de um fantasma (ou uma restrição semelhante), ligando-o a uma âncora em vez de um lugar.</p>"
+    },
+    "Heads Will Roll": {
+      "name": "Cabeças Vão Rolar",
+      "description": "<p>A menos que seu mestre conceda à cabeça falante a habilidade voador, ela só pode se mover rolando pelo chão, o que reduz sua Velocidade para 4,5 metros (15 pés). Como alternativa, uma criatura pode, com uma ação única, chutar ou arremessar a cabeça a 9 metros (30 pés). Isso não pode ser usado como um ataque; a cabeça ricocheteia sem causar dano em qualquer coisa que atingir.</p>"
+    },
+    "Invisibility": {
+      "name": "Invisibilidade",
+      "description": "<p>Uma vez por hora, seu familiar pode conjurar @UUID[Compendium.pf2e.spells-srd.Item.XXqE1eY3w3z6xJCB]{Invisibilidade} de 2º ranque sobre si como uma magia divina inata.</p>"
+    },
+    "Lend a Hand": {
+      "name": "Dar uma Mão",
+      "description": "<p>A mão rastejante ajuda um aliado no mesmo espaço a atacar um adversário, rastejando sobre o inimigo e agarrando-o para distraí-lo. Apesar de ser um lacaio, ela recebe 1 reação no início de seus turnos, que só pode usar para Auxiliar um teste de ataque de um aliado que compartilhe seu espaço (ela ainda precisa se preparar para ajudar, como normalmente exigido pela reação Auxiliar). Essa tentativa obtém um sucesso automaticamente. Se a mão rastejante possuir uma habilidade semelhante, como parceiro no crime, ela ainda recebe apenas 1 reação e pode escolher como gastá-la.</p>"
+    },
+    "Polong Possession": {
+      "name": "Possessão do Polong",
+      "description": "<p>O polong tenta possuir uma criatura corpórea adjacente. A criatura deve tentar um salvamento de @Check[will|against:class-spell] contra sua CD de classe ou CD de magia, o que for maior. Em uma falha, o polong se funde ao corpo da criatura por 1 minuto (24 horas em uma falha crítica). O polong pode observar pelos sentidos da criatura, mas não pode controlá-la. A criatura possuída fica @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{drenada 1} enquanto a possessão durar. Enquanto possui uma criatura, um polong pode ignorar as limitações de distância e linha de efeito de sua habilidade incorporeidade ancorada; quando a possessão termina, ele retorna imediatamente à garrafa se estiver além da distância permitida.</p>"
+    },
+    "Undead": {
+      "name": "Morto-vivo",
+      "description": "<p>Seu familiar é um morto-vivo. Ele possui cura eversiva e é imune a efeitos de morte, doença, veneno e à condição @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{inconsciente}. Ele é destruído ao chegar a 0 PV.</p>"
     }
   }
 }

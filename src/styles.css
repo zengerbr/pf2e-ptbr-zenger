@@ -20,3 +20,13 @@ section.level-bump .toggle::before {
 section.level-bump .toggle::after {
     content: "NÃO" !important;
 }
+/* Janela "Traduzir pelo bestiário" */
+table.ptbr-bestiario { width: 100%; border-collapse: collapse; }
+table.ptbr-bestiario td, table.ptbr-bestiario th { padding: 2px 6px; vertical-align: middle; text-align: left; }
+table.ptbr-bestiario tr.ptbr-diferente td:last-child,
+table.ptbr-bestiario tr.ptbr-glossario td:last-child { color: #c9822b; }
+table.ptbr-bestiario tr.ptbr-sem-traducao,
+table.ptbr-bestiario tr.ptbr-ja-traduzido { opacity: 0.6; }
+table.ptbr-bestiario tr.ptbr-grupo th { padding-top: 8px; border-bottom: 1px solid var(--color-border-light-2, #999); }
+table.ptbr-bestiario tr.ptbr-nome-proprio td:last-child,
+table.ptbr-bestiario tr.ptbr-texto-mudado td:last-child { color: #c9822b; }

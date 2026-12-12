@@ -652,13 +652,13 @@
     }
   },
   "folders": {
-    "Army Conditions": "Army Conditions",
-    "Army Tactics": "Army Tactics",
+    "Kingdom Features": "Kingdom Features",
     "Army War Actions (Basic)": "Army War Actions (Basic)",
+    "Army Tactics": "Army Tactics",
     "Army War Actions (Tactical)": "Army War Actions (Tactical)",
-    "Effects": "Effects",
-    "Kingdom Activities": "Kingdom Activities",
+    "Army Conditions": "Army Conditions",
     "Kingdom Feats": "Kingdom Feats",
-    "Kingdom Features": "Kingdom Features"
+    "Kingdom Activities": "Kingdom Activities",
+    "Effects": "Effects"
   }
 }

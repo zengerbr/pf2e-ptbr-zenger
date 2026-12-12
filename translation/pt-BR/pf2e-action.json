@@ -1,0 +1,1235 @@
+{
+  "PF2E": {
+    "Action": {
+      "ApplyEffect": "Aplicar Efeito",
+      "ExpandDescription": "Expandir Descrição",
+      "Range": {
+        "IncrementN": "Incremento de Alcance de {n} pés",
+        "MaxN": "Alcance de {n} pés"
+      },
+      "Use": "Usar"
+    },
+    "Actions": {
+      "AccessInfosphere": {
+        "Description": "<p>Você tenta acessar uma rede local, conhecida como infosfera, para obter informações sobre um assunto. Isto normalmente leva 10 minutos de pesquisa para encontrar informações, com resultados semelhantes aos de Recordar Conhecimento sobre um assunto. Investigações mais extensas ou assuntos mais abrangentes podem exigir várias horas, enquanto respostas de uma única palavra sobre informações comuns à infosfera desse assentamento podem levar apenas um minuto, a critério do Mestre. Investigações significativas e mais longas devem usar o subsistema de pesquisa. O Mestre determina a CD com base no assunto que você está pesquisando. Isto também pode ser influenciado pela qualidade da infosfera local, pelas informações que ela possa conter sobre o assunto e por sua organização.</p><p><strong>Sucesso Crítico</strong> Você encontra as informações que estava procurando. Se você usou esta ação para um assunto sobre o qual poderia ter usado Recordar Conhecimento, encontra essas informações em 1 minuto.<br><strong>Sucesso</strong> Você encontra as informações que estava procurando.<br><strong>Falha Crítica</strong> Você encontra informações enganosas devido a dados incorretos ou a brincalhões na rede. O Mestre fornece informações falsas sobre o assunto de sua investigação (ou decide não fornecer informações, como em uma falha).</p>",
+        "Notes": {
+          "criticalFailure": "<strong>Falha Crítica</strong> Você encontra informações enganosas devido a dados incorretos ou a brincalhões na rede. O Mestre fornece informações falsas sobre o assunto de sua investigação (ou decide não fornecer informações, como em uma falha).",
+          "criticalSuccess": "<strong>Sucesso Crítico</strong> Você encontra as informações que estava procurando. Se você usou esta ação para um assunto sobre o qual poderia ter usado Recordar Conhecimento, encontra essas informações em 1 minuto.",
+          "success": "<strong>Sucesso</strong> Você encontra as informações que estava procurando."
+        },
+        "Title": "Acessar Infosfera"
+      },
+      "AdministerFirstAid": {
+        "Description": "<p><strong>Requerimentos</strong> Você está vestindo ou segurando um @UUID[Compendium.pf2e.equipment-srd.Item.s1vB3HdXjMigYAnY]{Kit de Curandeiro}.</p><hr /><p>Você realiza primeiros socorros em uma criatura adjacente que esteja @UUID[Compendium.pf2e.conditionitems.Item.yZRUzMqrMmfLu0V1]{morrendo} ou @UUID[Compendium.pf2e.conditionitems.Item.lDVqvLKA6eF3Df60]{sangrando}. Se uma criatura estiver tanto morrendo quanto sangrando, escolha qual aflição está tentando tratar antes de jogar. Você pode Prestar Primeiros Socorros novamente para tentar remediar o outro efeito.</p><ul><li><strong>Estabilizar</strong> Tente um teste de [[/act administer-first-aid variant=stabilize]]{Medicina} em uma criatura que tenha 0 Pontos de Vida e a condição morrendo. A CD é igual a 5 + a CD da jogada de recuperação dessa criatura (normalmente 15 + seu valor de morrendo).</li><li><strong>Estancar Sangramento</strong> Tente um teste de [[/act administer-first-aid variant=stop-bleeding]]{Medicina} em uma criatura que esteja sofrendo dano persistente de sangramento. A CD normalmente é a CD do efeito que causou o sangramento.</li></ul><hr /><p><strong>Sucesso</strong> Se você está tentando estabilizar, o alvo perde a condição morrendo (mas permanece @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{inconsciente}). Se você está tentando estancar sangramento, o alvo se beneficia de uma recuperação auxiliada com a CD reduzida por ajuda particularmente apropriada.</p>\n<p><strong>Falha Crítica</strong> Se você estava tentando estabilizar, o valor de morrendo do alvo aumenta em 1. Se você estava tentando estancar sangramento, o alvo sofre imediatamente uma quantidade de dano igual ao seu dano persistente de sangramento.</p>",
+        "Stabilize": {
+          "Description": "<p>Tente um teste de [[/act administer-first-aid variant=stabilize]]{Medicina} em uma criatura que tenha 0 Pontos de Vida e a condição morrendo. A CD é igual a 5 + a CD da jogada de recuperação dessa criatura (normalmente 15 + seu valor de morrendo).</p><p><strong>Sucesso</strong> O alvo perde a condição morrendo (mas permanece @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{inconsciente}).<br><strong>Falha Crítica</strong> O valor de morrendo do alvo aumenta em 1.</p>",
+          "DifficultyClass": {
+            "Label": "CD de Prestar Primeiros Socorros"
+          },
+          "Notes": {
+            "criticalFailure": "<strong>Falha Crítica</strong> O valor de morrendo do alvo aumenta em 1.",
+            "success": "<strong>Sucesso</strong> O alvo perde a condição morrendo (mas permanece inconsciente)."
+          },
+          "Title": "Estabilizar"
+        },
+        "StopBleeding": {
+          "Description": "<p>Tente um teste de [[/act administer-first-aid variant=stop-bleeding]]{Medicina} em uma criatura que esteja sofrendo dano persistente de sangramento. A CD normalmente é a CD do efeito que causou o sangramento.</p><p><strong>Sucesso</strong> O alvo se beneficia de uma recuperação auxiliada com a CD reduzida por ajuda particularmente apropriada.<br><strong>Falha Crítica</strong> O alvo sofre imediatamente uma quantidade de dano igual ao seu dano persistente de sangramento.</p>",
+          "Notes": {
+            "criticalFailure": "<strong>Falha Crítica</strong> O alvo sofre imediatamente uma quantidade de dano igual ao seu dano persistente de sangramento.",
+            "success": "<strong>Sucesso</strong> O alvo se beneficia de uma recuperação auxiliada com a CD reduzida por ajuda particularmente apropriada."
+          },
+          "Title": "Estancar Sangramento"
+        },
+        "Title": "Prestar Primeiros Socorros",
+        "Warning": {
+          "TargetNotDying": "A criatura alvo não está morrendo.",
+          "UnknownVariant": "Variante desconhecida {variant} usada para Prestar Primeiros Socorros. Use uma destas: {variants}."
+        }
+      },
+      "AffixATalisman": {
+        "Description": "<p><strong>Requerimentos</strong> Você deve usar um @UUID[Compendium.pf2e.equipment-srd.Item.vLGDUFrg4yGzpTQX]{Kit de Reparos}</p><hr /><p>Você passa 10 minutos afixando um talismã a um item, colocando o item em uma superfície estável e usando o kit de reparos com ambas as mãos. Você também pode usar esta atividade para remover um talismã. Anexar mais de um talismã a um item desativa todos os talismãs. Eles devem ser removidos e afixados novamente antes de poderem ser usados de novo.</p>",
+        "Title": "Afixar um talismã"
+      },
+      "Aid": {
+        "Description": "<p><strong>Acionamento</strong> Um aliado está prestes a usar uma ação que requer um teste de perícia ou de ataque.</p>\n<p><strong>Requerimentos</strong> O aliado está disposto a aceitar seu auxílio, e você se preparou para auxiliá-lo (ver a seguir).</p>\n<hr />\n<p>Você tenta ajudar seu aliado em uma tarefa. Para usar esta reação, primeiro você precisa se preparar para ajudar, geralmente usando uma ação durante seu turno. Você precisa explicar ao Mestre exatamente como está tentando ajudar, e ele determinará se você pode Auxiliar seu aliado.</p>\n<p>Quando você usar sua reação Auxiliar, faça um teste de perícia ou de ataque do tipo determinado pelo Mestre. A CD costuma ser 15, mas o Mestre pode ajustar isso para tarefas difíceis ou fáceis. Dependendo da situação, o Mestre pode adicionar quaisquer traços relevantes à sua ação preparatória ou à sua reação de Auxiliar, ou até mesmo permitir que Auxilie em outras coisas que não um teste de perícia ou de ataque.</p>\n<hr />\n<p><strong>Sucesso Crítico</strong> Você concede +2 de bônus de circunstância ao teste acionador do seu aliado. Se você for mestre no teste que fez, o bônus aumenta para +3; se for lendário, aumenta para +4.</p>\n<p><strong>Sucesso</strong> Você concede +1 de bônus de circunstância ao teste acionador do seu aliado.</p>\n<p><strong>Falha Crítica</strong> Seu aliado sofre –1 de penalidade de circunstância no teste acionador dele.</p>\n<p>@UUID[Compendium.pf2e.other-effects.Item.AHMUpMbaVkZ5A1KX]{Efeito: Auxiliar}</p>",
+        "Notes": {
+          "criticalFailure": "Seu aliado sofre –1 de penalidade de circunstância no teste acionador dele.",
+          "criticalSuccess": "Você concede +2 de bônus de circunstância ao teste acionador do seu aliado. Se você for mestre no teste que fez, o bônus aumenta para +3; se for lendário, aumenta para +4.",
+          "success": "Você concede +1 de bônus de circunstância ao teste acionador do seu aliado."
+        },
+        "Title": "Auxiliar",
+        "Warning": {
+          "NoStatistic": "A ação Auxiliar pode ser usada com diferentes estatísticas, e nenhuma estatística foi especificada."
+        }
+      },
+      "ArcaneSlam": {
+        "Modifier": {
+          "SizeDifference": "Diferença de Tamanho"
+        },
+        "Notes": {
+          "NoTarget": "<strong>Diferença de Tamanho</strong> Você sofre -2 de penalidade de circunstância em seu teste se o alvo for um tamanho maior que você e -4 de penalidade de circunstância se for ainda maior. Você recebe +2 de bônus de circunstância em seu teste se o alvo for um tamanho menor que você e +4 de bônus de circunstância se for ainda menor.",
+          "criticalFailure": "<strong>Falha Crítica</strong> A criatura se liberta e não está mais @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{agarrada} ou @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{restringida} por você.",
+          "criticalSuccess": "<strong>Sucesso Crítico</strong> Você arremessa o inimigo ao chão, e a energia mágica o subjuga. A criatura fica @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{prostrada}, fica @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{ofuscada} por 1 rodada e sofre dano igual a [[/r 2d6 + @abilities.str.mod # Damage: Arcane Slam]]{2d6 mais seu modificador de Força}. O inimigo não está mais @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{agarrado} ou @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{restringido} por você.",
+          "failure": "<strong>Falha</strong> Você não consegue arremessar a criatura ao chão, mas mantém sua empunhadura sobre ela.",
+          "success": "<strong>Sucesso</strong> Você arremessa o inimigo ao chão. A criatura fica @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{prostrada} e sofre dano igual ao seu [[/r @abilities.str.mod # Damage: Arcane Slam]]{modificador de Força}. O inimigo não está mais @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{agarrado} ou @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{restringido} por você."
+        },
+        "Title": "Impacto Arcano"
+      },
+      "AreaFire": {
+        "Description": "Você atinge cada criatura na área designada com alcance igual ao incremento de alcance da arma (para cone ou linha) ou ao raio designado da explosão (para explosão). Para explosão, você pode posicionar o ponto central em qualquer lugar dentro de seu primeiro incremento de alcance. Quaisquer criaturas na área devem obter sucesso em um salvamento básico de Reflexos contra sua CD de classe mais o valor de rastreamento da arma. Este dano é dano em área. Criaturas que obtiverem uma falha crítica neste salvamento estão sujeitas aos efeitos que ocorrem em um acerto crítico com esta arma, incluindo o efeito de especialização de crítico da arma. Disparo em Área tem um gasto igual ao valor listado na arma.",
+        "Title": "Disparo em Área"
+      },
+      "ArrestAFall": {
+        "Description": "<p><strong>Acionamento</strong> Você cai.</p>\n<p><strong>Requerimentos</strong> Você tem Velocidade de voo.</p>\n<hr />\n<p>Você tenta um teste de Acrobatismo ou um salvamento de Reflexos para desacelerar sua queda. A CD normalmente é 15, mas pode ser maior devido à turbulência do ar ou a outras circunstâncias.</p>\n<hr />\n<p><strong>Sucesso</strong> Você não sofre dano pela queda.</p>",
+        "Notes": {
+          "success": "<strong>Sucesso</strong> Você não sofre dano pela queda."
+        },
+        "Title": "Atenuar Queda"
+      },
+      "AutoFire": {
+        "Description": "Você atinge cada criatura em um cone com alcance igual à metade do incremento de alcance da arma sem fazer uma jogada de ataque. Quaisquer criaturas na área sofrem dano igual ao dano da arma (salvamento básico de Reflexos contra sua CD de classe mais o valor de rastreamento da arma). Este dano é dano em área. Criaturas que obtiverem uma falha crítica neste salvamento estão sujeitas aos efeitos que ocorrem em um acerto crítico com esta arma, incluindo o efeito de especialização de crítico da arma. Disparo Automático tem um gasto igual ao número de alvos na área × 2.",
+        "Title": "Disparo Automático"
+      },
+      "AvertGaze": {
+        "Description": "<p>Você desvia seu olhar de um perigo, como os olhos de uma medusa. Você recebe +2 de bônus de circunstância em salvamentos contra habilidades visuais que requeiram que você olhe para uma criatura ou objeto, como o olhar petrificante de uma medusa. Seu olhar permanece desviado até o início do seu próximo turno.</p>",
+        "Title": "Desviar Olhar"
+      },
+      "AvoidNotice": {
+        "Description": "<p>Você tenta um teste de [[/act avoid-notice]]{Furtividade} para evitar ser percebido enquanto viaja à metade da velocidade. Se estiver Evitando ser percebido no início de um encontro, você normalmente joga um teste de Furtividade em vez de um teste de Percepção tanto para determinar sua iniciativa quanto para ver se os inimigos percebem você (com base nas CDs de Percepção deles, como normal para @UUID[Compendium.pf2e.actionspf2e.Item.VMozDqMMuK5kpoX4]{Esgueirar-se}, independentemente dos resultados dos testes de iniciativa deles).</p>",
+        "Notes": {
+          "criticalSuccess": "<strong>Sucesso Crítico</strong> Você está @UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{indetectado} pela criatura durante seu movimento e permanece indetectado por ela ao final dele.<br/>Veja a ação @UUID[Compendium.pf2e.actionspf2e.Item.VMozDqMMuK5kpoX4]{Esgueirar-se} para detalhes.",
+          "success": "<strong>Sucesso</strong> Você está @UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{indetectado} pela criatura durante seu movimento e permanece indetectado por ela ao final dele.<br/>Veja a ação @UUID[Compendium.pf2e.actionspf2e.Item.VMozDqMMuK5kpoX4]{Esgueirar-se} para detalhes."
+        },
+        "Title": "Evitar Detecção"
+      },
+      "Balance": {
+        "Description": "<p><strong>Requerimentos</strong> Você está em um quadrado que contém uma superfície estreita, solo irregular ou outra característica semelhante.</p><hr /><p>Você se move por uma superfície estreita ou chão irregular, tentando um teste de [[/act balance]]{Acrobatismo} contra a CD de Equilibrar dela. Você fica @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenido} enquanto estiver em uma superfície estreita ou solo irregular.</p><hr /><p><strong>Sucesso Crítico</strong> Você se move até a sua Velocidade.</p>\n<p><strong>Sucesso</strong> Você se move até a sua Velocidade, tratando o quadrado como terreno difícil (cada 1,5 metro (5 pés) custa 3 metros (10 pés) de movimento).</p>\n<p><strong>Falha</strong> Você deve permanecer parado para manter seu equilíbrio (desperdiçando a ação) ou cair. Se cair, seu turno termina.</p>\n<p><strong>Falha Crítica</strong> Você cai e seu turno termina.</p>",
+        "Notes": {
+          "criticalFailure": "<strong>Falha Crítica</strong> Você cai e seu turno termina.",
+          "criticalSuccess": "<strong>Sucesso Crítico</strong> Você se move até a sua Velocidade.",
+          "failure": "<strong>Falha</strong> Você deve permanecer parado para manter seu equilíbrio (desperdiçando a ação) ou cair. Se cair, seu turno termina.",
+          "success": "<strong>Sucesso</strong> Você se move até a sua Velocidade, tratando o quadrado como terreno difícil (cada 1,5 metro (5 pés) custa 3 metros (10 pés) de movimento)."
+        },
+        "SampleTasks": {
+          "Untrained": "raízes emaranhadas, paralelepípedos irregulares",
+          "Trained": "viga de madeira",
+          "Expert": "cascalho profundo e solto",
+          "Master": "corda bamba, lâmina lisa de gelo",
+          "Legendary": "fio de navalha, pedaços de piso caindo no ar"
+        },
+        "Title": "Equilibrar-se"
+      },
+      "BonMot": {
+        "Notes": {
+          "criticalFailure": "<strong>Falha Crítica</strong> Sua tirada é atroz. Você sofre a mesma penalidade que um inimigo sofreria se você tivesse obtido sucesso. Isto termina após 1 minuto ou se você usar outro Bon Mot e obtiver sucesso. @UUID[Compendium.pf2e.feat-effects.Item.GoSls6SKCFmSoDxT]{Efeito: Bon Mot}",
+          "criticalSuccess": "<strong>Sucesso Crítico</strong> O alvo se distrai e sofre -3 de penalidade de estado em Percepção e salvamentos de Vontade por 1 minuto. O alvo pode encerrar o efeito antecipadamente com uma réplica ao seu Bon Mot. Isto pode ser uma ação única com o traço concentração ou uma ação de perícia apropriada para formular sua réplica. O Mestre determina quais ações de perícia se qualificam, embora elas devam exigir pelo menos 1 ação. Normalmente, a réplica precisa usar uma ação de perícia linguística baseada em Carisma. @UUID[Compendium.pf2e.feat-effects.Item.GoSls6SKCFmSoDxT]{Efeito: Bon Mot}",
+          "success": "<strong>Sucesso</strong> O alvo se distrai e sofre -2 de penalidade de estado em Percepção e salvamentos de Vontade por 1 minuto. O alvo pode encerrar o efeito antecipadamente com uma réplica ao seu Bon Mot. Isto pode ser uma ação única com o traço concentração ou uma ação de perícia apropriada para formular sua réplica. O Mestre determina quais ações de perícia se qualificam, embora elas devam exigir pelo menos 1 ação. Normalmente, a réplica precisa usar uma ação de perícia linguística baseada em Carisma. @UUID[Compendium.pf2e.feat-effects.Item.GoSls6SKCFmSoDxT]{Efeito: Bon Mot}"
+        },
+        "Title": "Bon Mot"
+      },
+      "Burrow": {
+        "Description": "<p><strong>Requerimentos</strong> Você tem Velocidade de escavação.</p>\n<hr />\n<p>Você escava através de terra, areia ou outro material semelhante a uma taxa igual à sua Velocidade de escavação. Você não pode escavar através de pedra ou outras substâncias mais densas que terra, a menos que tenha uma habilidade que permita isso.</p>",
+        "Title": "Escavar"
+      },
+      "Climb": {
+        "Description": "<p><strong>Requerimentos</strong> Você tem ambas as mãos livres</p><hr /><p>Você tenta um teste de [[/act climb]]{Atletismo} para se mover uma distância máxima de 1,5 metro (5 pés) para cima, para baixo ou através de uma inclinação. Você fica @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenido} enquanto escala, a menos que tenha uma Velocidade de escalada. O Mestre determina a CD com base na natureza da inclinação e nas circunstâncias ambientais; você pode obter sucesso crítico automático em uma inclinação que seja trivial de escalar. Se sua Velocidade terrestre for 12 metros (40 pés) ou maior, aumente a distância máxima em 1,5 metro (5 pés) para cada 6 metros (20 pés) de Velocidade acima de 6 metros (20 pés).</p><hr /><p><strong>Sucesso Crítico</strong> Você se move ao longo da inclinação, aumentando a distância máxima em 1,5 metro (5 pés).</p>\n<p><strong>Sucesso</strong> Você se move ao longo da inclinação.</p>\n<p><strong>Falha Crítica</strong> Você cai. Se começou a escalada em chão estável, você cai e aterrissa @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{prostrado}.</p>",
+        "Modifier": {
+          "ClimbSpeed": "Velocidade de Escalada"
+        },
+        "Notes": {
+          "criticalFailure": "<strong>Falha Crítica</strong> Você cai. Se começou a escalada em chão estável, você cai e aterrissa @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{prostrado}.",
+          "criticalSuccess": "<strong>Sucesso Crítico</strong> Você se move ao longo da inclinação, aumentando a distância máxima em 1,5 metro (5 pés).",
+          "success": "<strong>Sucesso</strong> Você se move ao longo da inclinação."
+        },
+        "SampleTasks": {
+          "Untrained": "escada, encosta íngreme, árvore com galhos baixos",
+          "Trained": "cordame, corda, árvore típica",
+          "Expert": "parede com pequenos apoios para mãos e pés",
+          "Master": "teto com apoios para mãos e pés, parede de rocha",
+          "Legendary": "superfície lisa"
+        },
+        "Title": "Escalar"
+      },
+      "Coerce": {
+        "Description": "<p>Através de ameaças implícitas ou explícitas, você tenta intimidar uma criatura a fazer o que você quer. Você deve passar pelo menos 1 minuto conversando com a criatura. Ao fim da conversa, tente um teste de [[/act coerce]]{Intimidação} contra a CD de Vontade do alvo, modificado por quaisquer circunstâncias determinadas pelo Mestre.</p><hr /><p><strong>Sucesso Crítico</strong> O alvo revela a informação que você procura ou concorda em seguir suas ordens, desde que elas não representem perigo para ele de qualquer forma. O alvo continua obedecendo por um período determinado pelo Mestre, mas não superior a 1 dia, momento em que o alvo se torna inamistoso (se já não era inamistoso ou hostil). Entretanto, o alvo está com medo demais de você para retaliar - pelo menos no curto prazo.</p>\n<p><strong>Sucesso</strong> Como sucesso crítico, mas assim que o alvo se tornar inamistoso, ele pode decidir agir contra você - por exemplo, denunciando você às autoridades ou auxiliando seus inimigos.</p>\n<p><strong>Falha</strong> O alvo não faz o que você diz e, se já não era inamistoso ou hostil, torna-se inamistoso.</p>\n<p><strong>Falha Crítica</strong> O alvo se recusa a obedecer, torna-se hostil se já não era, e fica temporariamente imune à sua Coerção por pelo menos 1 semana.</p>",
+        "Notes": {
+          "criticalFailure": "<strong>Falha Crítica</strong> O alvo se recusa a obedecer, torna-se hostil se já não era, e fica temporariamente imune à sua Coerção por pelo menos 1 semana.",
+          "criticalSuccess": "<strong>Sucesso Crítico</strong> O alvo revela a informação que você procura ou concorda em seguir suas ordens, desde que elas não representem perigo para ele de qualquer forma. O alvo continua obedecendo por um período determinado pelo Mestre, mas não superior a 1 dia, momento em que o alvo se torna inamistoso (se já não era inamistoso ou hostil). Entretanto, o alvo está com medo demais de você para retaliar - pelo menos no curto prazo.",
+          "failure": "<strong>Falha</strong> O alvo não faz o que você diz e, se já não era inamistoso ou hostil, torna-se inamistoso.",
+          "success": "<strong>Sucesso</strong> Como sucesso crítico, mas assim que o alvo se tornar inamistoso, ele pode decidir agir contra você - por exemplo, denunciando você às autoridades ou auxiliando seus inimigos."
+        },
+        "Title": "Coagir"
+      },
+      "CommandAnAnimal": {
+        "Description": "<p>Você emite uma ordem a um animal. Tente um teste de [[/act command-an-animal]]{Natureza} contra a CD de Vontade do animal. O Mestre pode ajustar a CD se o animal tiver uma boa atitude em relação a você, se você sugerir um curso de ação ao qual ele já estava predisposto, ou se oferecer um agrado a ele.</p>\n<p>Você falha automaticamente se o animal for hostil ou inamistoso a você. Se o animal for prestativo a você, aumente seu grau de sucesso em um passo. Você pode conseguir Comandar Animal mais facilmente com um talento como @UUID[Compendium.pf2e.feats-srd.Item.Rq5wkA8DtsmbzoGV]{Cavalgar}.</p>\n<p>A maioria dos animais conhece as ações básicas @UUID[Compendium.pf2e.actionspf2e.Item.HYNhdaPtF1QmQbR3]{Prostrar-se}, @UUID[Compendium.pf2e.actionspf2e.Item.d5I6018Mci2SWokk]{Pular}, @UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{Buscar}, @UUID[Compendium.pf2e.actionspf2e.Item.OdIUybJ3ddfL7wzj]{Levantar-se}, @UUID[Compendium.pf2e.actionspf2e.Item.Bcxarzksqt9ezrs6]{Andar} e @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Golpe}. Se um animal conhece uma atividade, como o Galope de um cavalo, você pode Comandar o Animal para realizar a atividade, mas deve gastar tantas ações em Comandar Animal quanto o número de ações da atividade. Você também pode gastar múltiplas ações para Comandar o Animal a realizar esse número de ações básicas em seu próximo turno; por exemplo, poderia gastar 3 ações para Comandar Animal a Andar três vezes ou a Andar duas vezes e então fazer um Golpe.</p><hr /><p><strong>Sucesso</strong> O animal faz o que você comanda no próximo turno dele.</p>\n<p><strong>Falha</strong> O animal hesita ou resiste, e não faz nada.</p>\n<p><strong>Falha Crítica</strong> O animal se comporta mal ou entende errado, e realiza outra ação determinada pelo Mestre.</p>",
+        "Notes": {
+          "criticalFailure": "<strong>Falha Crítica</strong> O animal se comporta mal ou entende errado, e realiza outra ação determinada pelo Mestre.",
+          "failure": "<strong>Falha</strong> O animal hesita ou resiste, e não faz nada.",
+          "success": "<strong>Sucesso</strong> O animal faz o que você comanda no próximo turno dele."
+        },
+        "Title": "Comandar Animal"
+      },
+      "ConcealAnObject": {
+        "Description": "<p>Você esconde um objeto pequeno em sua pessoa (como uma arma de Volume leve). Quando você tentar passar um objeto ocultado por alguém que possa notá-lo, o Mestre precisa fazer um teste de [[/act conceal-an-object]]{Furtividade} e compará-lo com a CD de Percepção do espectador passivo. Após isso, esse mesmo resultado é usado contra as CDs de todos os observadores passivos — não importa quais criaturas observem esse objeto passivamente. Se uma criatura estiver especificamente revistando você em busca de um item, ela pode fazer um teste de Percepção contra a sua CD de Furtividade (se for bem-sucedida, ela encontra o objeto).</p>\n<p>Você também pode ocultar um objeto em outro lugar sem ser consigo mesmo, como dentro de um arbusto ou em um compartimento secreto em um móvel. Nesse caso, personagens que estiverem Buscando na área precisam comparar os resultados dos testes de Percepção deles com a sua CD de Furtividade para determinar se encontram o objeto.</p><hr /><p><strong>Sucesso</strong> O objeto permanece indetectado.</p>\n<p><strong>Falha</strong> Quem estiver procurando encontra o objeto.</p>",
+        "Notes": {
+          "failure": "<strong>Falha</strong> Quem estiver procurando encontra o objeto.",
+          "success": "<strong>Sucesso</strong> O objeto permanece indetectado."
+        },
+        "Title": "Ocultar Objeto"
+      },
+      "CoverTracks": {
+        "Description": "<p>Você cobre seus rastros, movendo-se até metade da sua Velocidade de viagem, conforme as regras de @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.DUOb8QrlC5t0adkL]{Velocidade de Viagem}. Você não precisa tentar um teste de Sobrevivência para cobrir seus rastros, mas qualquer um rastreando você deve obter sucesso em um teste de Sobrevivência contra sua CD de Sobrevivência se ela for maior que a CD normal para @UUID[Compendium.pf2e.actionspf2e.Item.EA5vuSgJfiHH7plD]{Rastrear}.</p>\n<p>Em alguns casos, você pode Cobrir Rastros durante um encontro. Nesse caso, Cobrir Rastros é uma ação única sem o traço exploração.</p>",
+        "Title": "Cobrir Rastros"
+      },
+      "Craft": {
+        "Details": {
+          "DaysForNoCost": "Dias até não Haver Custo Adicional:",
+          "Discount": "Desconto por Dia:",
+          "LostMaterials": "Perder {cost} em Materiais",
+          "PayFull": "Pagar {cost} em Custos Totais e Manufaturar",
+          "PayMaterials": "Pagar {cost} em Materiais e Manufaturar",
+          "ReceiveItem": "Receber Item"
+        },
+        "Error": {
+          "ItemReferenceMismatch": "Manufaturar aceita apenas itens físicos de um compêndio ou do Diretório de Itens do mundo."
+        },
+        "Information": {
+          "LoseMaterials": "{actorName} perde {cost} em materiais.",
+          "PayAndReceive": "{actorName} paga {cost} em custos de manufatura e recebe {quantity}x {itemName}.",
+          "ReceiveItem": "{actorName} recebe {quantity}x {itemName}."
+        },
+        "Notes": {
+          "criticalFailure": "<strong>Falha Crítica</strong> Você falha em completar o item. Você arruína 10% das matérias-primas que forneceu, mas pode recuperar o restante. Se quiser tentar novamente, deve recomeçar.",
+          "criticalSuccess": "<strong>Sucesso Crítico</strong> Sua tentativa é bem-sucedida. Cada dia adicional gasto Manufaturando reduz os materiais necessários para completar o item em uma quantidade baseada em seu nível + 1 e em seu grau de proficiência em Manufatura.",
+          "failure": "<strong>Falha</strong> Você falha em completar o item. Você pode recuperar as matérias-primas que forneceu pelo valor total delas. Se quiser tentar novamente, deve recomeçar.",
+          "success": "<strong>Sucesso</strong> Sua tentativa é bem-sucedida. Cada dia adicional gasto Manufaturando reduz os materiais necessários para completar o item em uma quantidade baseada em seu nível e em seu grau de proficiência."
+        },
+        "SelectItemDialog": {
+          "CancelButtonLabel": "Cancelar",
+          "CraftButtonLabel": "Manufaturar",
+          "DropItemZoneLabel": "Arraste um item aqui...",
+          "Title": "Selecionar item para Manufaturar"
+        },
+        "SelectSpellDialog": {
+          "CraftButtonLabel": "Manufaturar",
+          "Title": "Selecionar Magia"
+        },
+        "Title": "Manufaturar",
+        "Warning": {
+          "CantAddItem": "Não foi possível adicionar itens",
+          "InsufficientCoins": "Moedas insuficientes",
+          "MissingItem": "Não é possível Manufaturar o item desconhecido de ID {uuid}.",
+          "NotPhysicalItem": "O item especificado {item} não é um item físico."
+        }
+      },
+      "Crawl": {
+        "Description": "<p><strong>Requerimentos</strong> Você está prostrado e sua Velocidade é de pelo menos 3 metros (10 pés).</p>\n<hr />\n<p>Você se move 1,5 metro (5 pés) rastejando e continua @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{prostrado}.</p>",
+        "Title": "Rastejar"
+      },
+      "CreateADiversion": {
+        "Description": "<p>Com um [[/act create-a-diversion variant=gesture]]{gesto}, um [[/act create-a-diversion variant=trick]]{truque}, ou algumas [[/act create-a-diversion variant=distracting-words]]{palavras distrativas}, você pode criar uma distração que atrai a atenção das criaturas para outro lugar. Se usar um gesto ou truque, esta ação ganha o traço manuseio. Se usar palavras distrativas, ela ganha os traços auditivo e linguístico.</p>\n<p>Tente um único teste de Dissimulação e compare-o às CDs de Percepção das criaturas cuja atenção você está tentando desviar. Tendo sucesso ou não, as criaturas que você tentar distrair recebem +4 de bônus de circunstância em suas CDs de Percepção contra suas tentativas de Criar Distração por 1 minuto.</p><hr /><p><strong>Sucesso</strong> Você fica @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{escondido} para cada criatura cuja CD de Percepção seja menor ou igual ao seu resultado. (A condição escondido permite que você @UUID[Compendium.pf2e.actionspf2e.Item.VMozDqMMuK5kpoX4]{Esgueire-se} para longe.) Isto dura até o fim de seu turno ou até você fazer qualquer coisa exceto Dar um Passo ou usar a perícia Furtividade para Esconder-se ou Esgueirar-se. Se Golpear uma criatura, ela permanece @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenida} contra esse ataque, e você então se torna observado. Se fizer qualquer outra coisa, você se torna observado imediatamente antes de agir, a menos que o Mestre determine o contrário.</p>\n<p><strong>Falha</strong> Você não desvia a atenção de quaisquer criaturas cuja CD de Percepção exceda seu resultado, e essas criaturas estão cientes de que você estava tentando enganá-las.</p>",
+        "DistractingWords": {
+          "Title": "Palavras Distrativas"
+        },
+        "Gesture": {
+          "Title": "Gesto"
+        },
+        "Notes": {
+          "failure": "<strong>Falha</strong> Você não desvia a atenção de quaisquer criaturas cuja CD de Percepção exceda seu resultado, e essas criaturas estão cientes de que você estava tentando enganá-las.",
+          "success": "<strong>Sucesso</strong> Você fica @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{escondido} para cada criatura cuja CD de Percepção seja menor ou igual ao seu resultado. (A condição escondido permite que você @UUID[Compendium.pf2e.actionspf2e.Item.VMozDqMMuK5kpoX4]{Esgueire-se} para longe.) Isto dura até o fim de seu turno ou até você fazer qualquer coisa exceto @UUID[Compendium.pf2e.actionspf2e.Item.UHpkTuCtyaPqiCAB]{Dar um Passo} ou usar a perícia Furtividade para @UUID[Compendium.pf2e.actionspf2e.Item.XMcnh4cSI32tljXa]{Esconder-se} ou Esgueirar-se. Se @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Golpear} uma criatura, ela permanece @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenida} contra esse ataque, e você então se torna @UUID[Compendium.pf2e.conditionitems.Item.1wQY3JYyhMYeeV2G]{observado}. Se fizer qualquer outra coisa, você se torna observado imediatamente antes de agir, a menos que o Mestre determine o contrário."
+        },
+        "Title": "Criar Distração",
+        "Trick": {
+          "Title": "Truque"
+        },
+        "Warning": {
+          "UnknownVariant": "Variante desconhecida {variant} usada para Criar Distração. Use uma destas: {variants}."
+        }
+      },
+      "CreateForgery": {
+        "Description": "<p><strong>Requerimentos</strong> Você possui os materiais de escrita adequados para a sua falsificação.</p><hr /><p>Você cria um documento forjado, geralmente ao longo de um dia ou semana. O Mestre faz um teste secreto de [[/act create-forgery]]{Sociedade} CD 20. Se você precisar forjar a caligrafia de uma pessoa específica, precisará de uma amostra da letra dela. Caso contrário, você precisa apenas ter visto um documento semelhante e recebe até +4 de bônus de circunstância no teste (bônus determinado pelo Mestre).</p><hr /><p><strong>Sucesso</strong> A falsificação é boa o suficiente para que espectadores passivos não notem que é falsa (mas consulte “Examinando falsificações”).</p>\n<p><strong>Falha</strong> A falsificação tem alguns sinais óbvios de que é falsa, possivelmente permitindo que espectadores passivos a identifiquem como tal. Sempre que um espectador passivo vir o documento, o Mestre compara o resultado do seu teste com a CD de Percepção ou CD de Sociedade do espectador, o que for mais alto. Se o seu resultado não exceder a CD do espectador passivo, ele sabe que o documento é uma falsificação.</p><hr /><h2>Examinando Falsificações</h2><p>Uma criatura atenta a falsificações, mesmo uma que foi enganada em uma olhada passiva, pode gastar tempo para examinar de perto um documento para ver se é uma falsificação. Ela aplica técnicas e métodos de análise diferentes para olhar além dos elementos superficiais e tenta um teste secreto de Percepção ou Sociedade contra a CD de Sociedade do falsificador; qualquer bônus que você teve para criar a falsificação inicialmente se aplica a esta CD. Em um sucesso, o examinador sabe que o documento é uma falsificação. Em uma falha, ele acredita que o documento é autêntico e não pode tentar novamente a menos que tenha um novo motivo para suspeitar do documento. Se um personagem jogador examinar um documento autêntico, o Mestre ainda pode fingir jogar um teste secreto antes de revelar que o documento é autêntico.</p>",
+        "ForgedDocument": {
+          "Description": "<p>Uma criatura atenta a falsificações, mesmo uma que foi enganada em uma olhada passiva, pode gastar tempo para examinar de perto um documento para ver se é uma falsificação. Ela aplica técnicas e métodos de análise diferentes para olhar além dos elementos superficiais e tenta um teste secreto de @Check[perception|dc:{societyDC}|traits:secret] ou @Check[society|dc:{societyDC}|traits:secret]; qualquer bônus que você teve para criar a falsificação inicialmente se aplica a esta CD. Em um sucesso, o examinador sabe que o documento é uma falsificação. Em uma falha, ele acredita que o documento é autêntico e não pode tentar novamente a menos que tenha um novo motivo para suspeitar do documento. Se um personagem jogador examinar um documento autêntico, o Mestre ainda pode fingir jogar um teste secreto antes de revelar que o documento é autêntico.</p>",
+          "FailureGmNote": "<p>A falsificação tem alguns sinais óbvios de que é falsa, então o Mestre compara o resultado de {total} com a CD de Percepção ou CD de Sociedade de cada espectador passivo, o que for mais alto, usando os resultados de sucesso ou falha abaixo. O mesmo resultado é usado contra as CDs de todos os espectadores passivos, independentemente de quantas criaturas observem esse documento passivamente.</p>\n<p>{success}</p>\n<p>{failure}</p>",
+          "Name": "Documento Forjado",
+          "SuccessGmNote": "<p>A falsificação é boa o suficiente para que espectadores passivos não notem que é falsa. Somente quem examinar cuidadosamente o documento e tentar um teste de @Check[perception|dc:{societyDC}|showDC:gm] ou @Check[society|dc:{societyDC}|showDC:gm] contra sua CD de Sociedade pode fazê-lo.</p>"
+        },
+        "ForgedDocumentCreatedNotification": "Um documento forjado foi adicionado ao inventário de {name}.",
+        "Notes": {
+          "criticalFailure": "<strong>Falha</strong> O observador sabe que seu documento é uma falsificação.",
+          "criticalSuccess": "<strong>Sucesso</strong> O observador não detecta a falsificação.",
+          "failure": "<strong>Falha</strong> O observador sabe que seu documento é uma falsificação.",
+          "success": "<strong>Sucesso</strong> O observador não detecta a falsificação."
+        },
+        "Title": "Criar Falsificação",
+        "UnspecificHandwriting": "Caligrafia Não Específica"
+      },
+      "DecipherWriting": {
+        "Description": "<p>Você tenta decifrar uma escrita ou texto complicado sobre um assunto obscuro. Isso costuma levar 1 minuto por página, mas pode demorar mais (geralmente 1 hora por página para decifrar códigos e coisas parecidas). O texto deve estar em um idioma que você seja capaz de ler, embora o Mestre possa permitir que você use [[/act decipher-writing statistic=society]]{Sociedade} para tentar decifrar textos escritos em idiomas não familiares.</p>\n<p>A CD é determinada pelo Mestre, de acordo com o estado ou complexidade do documento. O Mestre pode fazer você jogar um teste para um texto curto ou um teste para cada seção de um texto maior.</p><hr /><p><strong>Sucesso Crítico</strong> Você entende o verdadeiro significado do texto.</p>\n<p><strong>Sucesso</strong> Você entende o verdadeiro significado do texto. Se era um documento codificado, você sabe o significado geral, mas talvez não tenha uma tradução palavra por palavra.</p>\n<p><strong>Falha</strong> Você não consegue entender o texto e sofre -2 de penalidade de circunstância em testes adicionais para decifrá-lo.</p>\n<p><strong>Falha Crítica</strong> Você acredita entender o texto nessa página, mas na verdade interpretou mal sua mensagem.</p>",
+        "Notes": {
+          "criticalFailure": "<strong>Falha Crítica</strong> Você acredita entender o texto nessa página, mas na verdade interpretou mal sua mensagem.",
+          "criticalSuccess": "<strong>Sucesso Crítico</strong> Você entende o verdadeiro significado do texto.",
+          "failure": "<strong>Falha</strong> Você não consegue entender o texto e sofre -2 de penalidade de circunstância em testes adicionais para decifrá-lo.",
+          "success": "<strong>Sucesso</strong> Você entende o verdadeiro significado do texto. Se era um documento codificado, você sabe o significado geral, mas talvez não tenha uma tradução palavra por palavra."
+        },
+        "SampleTasks": {
+          "Trained": "tratado introdutório de filosofia",
+          "Expert": "código complexo, como uma cifra",
+          "Master": "código de um mestre espião ou notas de pesquisa avançada",
+          "Legendary": "texto planar esotérico escrito em metáforas por um celestial antigo"
+        },
+        "Title": "Decifrar Escrita",
+        "Warning": {
+          "NoSkill": "A ação Decifrar Escrita pode ser usada com diferentes perícias, e nenhuma perícia foi especificada. As perícias usadas para Decifrar Escrita e os tipos de textos que elas normalmente decifram são: Arcanismo para escrita sobre magia ou ciência, Ocultismo para textos esotéricos sobre mistérios e filosofia, Religião para escritura ou Sociedade para mensagens codificadas ou documentos arcaicos."
+        }
+      },
+      "Delay": {
+        "Description": "<p><strong>Acionamento</strong> Seu turno começa.</p>\n<hr />\n<p>Você aguarda o momento certo para agir. O restante do seu turno não ocorre agora. Em vez disso, você é removido da ordem de iniciativa. Você pode retornar à ordem de iniciativa como uma ação livre acionada pelo fim do turno de qualquer outra criatura. Isso altera a sua iniciativa para a nova posição permanentemente. Você não pode usar reações até retornar à ordem de iniciativa. Se você Adiar por uma rodada inteira sem retornar à ordem de iniciativa, as ações do turno Adiado são perdidas, sua iniciativa não muda e seu próximo turno ocorre na sua posição original da ordem de iniciativa.</p>\n<p>Quando você usar Adiar, todo @UUID[Compendium.pf2e.conditionitems.Item.lDVqvLKA6eF3Df60]{dano persistente} e outros efeitos negativos que normalmente ocorreriam no início ou fim do seu turno ocorrem no momento em que você usar a ação Adiar. Quaisquer efeitos benéficos que terminariam em algum momento do seu turno também terminam. O Mestre pode determinar que outros efeitos também terminam quando você usar Adiar. Em outras palavras, você não pode Adiar para evitar consequências negativas que aconteceriam no seu turno ou para estender efeitos benéficos que se encerrariam no seu turno.</p>",
+        "Title": "Adiar"
+      },
+      "Demoralize": {
+        "Description": "<p>Com um grito repentino, uma provocação bem cronometrada ou uma humilhação cortante, você pode abalar a determinação de um inimigo. Escolha uma criatura a até 9 metros (30 pés) de você da qual esteja ciente. Tente um teste de [[/act demoralize]]{Intimidação} contra a CD de Vontade desse alvo. Se o alvo não compreender o idioma que você está falando, ou se você não estiver falando um idioma, você sofre -4 de penalidade de circunstância no teste. Independentemente de seu resultado, o alvo fica temporariamente imune às suas tentativas de Desmoralizá-lo por 10 minutos.</p><hr /><p><strong>Sucesso Crítico</strong> O alvo fica @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{assustado 2}.</p>\n<p><strong>Sucesso</strong> O alvo fica @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{assustado 1}.</p>",
+        "Notes": {
+          "criticalSuccess": "<strong>Sucesso Crítico</strong> O alvo fica @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{assustado 2}.",
+          "success": "<strong>Sucesso</strong> O alvo fica @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{assustado 1}."
+        },
+        "Title": "Desmoralizar",
+        "Unintelligible": "Ininteligível"
+      },
+      "DisableDevice": {
+        "Description": "<p>Esta ação permite que você desarme uma armadilha ou outro dispositivo complexo. Alguns dispositivos exigem múltiplos sucessos para serem desabilitados, dependendo de seu estilo e complexidade. Um @UUID[Compendium.pf2e.equipment-srd.Item.zvLyCVD8g2PdHJAc]{Kit de Ladrão} é útil e às vezes necessário para Desabilitar Dispositivo, conforme determinado pelo Mestre, e alguns dispositivos podem exigir um grau de proficiência maior em Ladroagem para serem desabilitados.</p>\n<p>O resultado de seu teste de [[/act disable-device]]{Ladroagem} determina seu progresso.</p>\n<hr>\n<p><strong>Sucesso Crítico</strong> Você desabilita o dispositivo, ou alcança dois sucessos para desabilitar um dispositivo que exige mais de um sucesso. Você não deixa quaisquer vestígios da sua adulteração e pode rearmar o dispositivo mais tarde, se o tipo dele permitir.</p>\n<p><strong>Sucesso</strong> Você desabilita o dispositivo, ou alcança um sucesso para desabilitar um dispositivo que exige mais de um sucesso.</p>\n<p><strong>Falha Crítica</strong> Você aciona o dispositivo.</p>",
+        "Notes": {
+          "criticalFailure": "<strong>Falha Crítica</strong> Você aciona o dispositivo.",
+          "criticalSuccess": "<strong>Sucesso Crítico</strong> Você desabilita o dispositivo, ou alcança dois sucessos para desabilitar um dispositivo que exige mais de um sucesso. Você não deixa quaisquer vestígios da sua adulteração e pode rearmar o dispositivo mais tarde, se o tipo dele permitir.",
+          "success": "<strong>Sucesso</strong> Você desabilita o dispositivo, ou alcança um sucesso para desabilitar um dispositivo que exige mais de um sucesso."
+        },
+        "Title": "Desabilitar Dispositivo"
+      },
+      "Disarm": {
+        "Description": "<p><strong>Requerimentos</strong> Você tem pelo menos uma mão livre. Seu alvo não pode ser mais de um tamanho maior que você.</p><hr /><p>Você tenta derrubar um item das mãos de uma criatura. Faça um teste de [[/act disarm]]{Atletismo} contra a CD de Reflexos do alvo.</p><hr /><p><strong>Sucesso Crítico</strong> Você derruba o item das mãos da criatura. Ele cai no chão no espaço do alvo.</p>\n<p><strong>Sucesso</strong> Você enfraquece a empunhadura do alvo sobre o item. Tentativas futuras de Desarmar o item dessa criatura recebem +2 de bônus de circunstância, e o alvo sofre –2 de penalidade de circunstância em ataques com esse item, ou em outros testes que exijam empunhá-lo com firmeza. A criatura pode encerrar esse efeito ao Interagir para ajustar a empunhadura dela sobre o item; caso contrário, o efeito permanece enquanto ela o empunhar.</p>\n<p>@UUID[Compendium.pf2e.other-effects.Item.PuDS0DEq0CnaSIFV]{Efeito: Desarmar (Sucesso)}</p>\n<p><strong>Falha Crítica</strong> Você perde o equilíbrio e fica @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenido} até o início do seu próximo turno.</p>",
+        "Notes": {
+          "criticalFailure": "<strong>Falha Crítica</strong> Você perde o equilíbrio e fica @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenido} até o início do seu próximo turno.",
+          "criticalSuccess": "<strong>Sucesso Crítico</strong> Você derruba o item das mãos da criatura. Ele cai no chão no espaço do alvo.",
+          "success": "<strong>Sucesso</strong> Você enfraquece a empunhadura do alvo sobre o item. Tentativas futuras de Desarmar o item dessa criatura recebem +2 de bônus de circunstância, e o alvo sofre –2 de penalidade de circunstância em ataques com esse item, ou em outros testes que exijam empunhá-lo com firmeza. A criatura pode encerrar esse efeito ao Interagir para ajustar a empunhadura dela sobre o item; caso contrário, o efeito permanece enquanto ela o empunhar.<br>@UUID[Compendium.pf2e.other-effects.Item.PuDS0DEq0CnaSIFV]{Efeito: Desarmar (Sucesso)}"
+        },
+        "Title": "desarmar"
+      },
+      "Dismiss": {
+        "Description": "<p>Você encerra um efeito que diga que você pode Dispensá-lo. Dispensar encerra o efeito como um todo, a menos que especificado o contrário.</p>",
+        "Title": "Dispensar"
+      },
+      "Drive": {
+        "Description": "<p><strong>Requerimentos</strong> Você está pilotando um veículo.</p>\n<p>Você pilota seu veículo para se mover. Decida quantas ações pretende gastar antes de começar a Conduzir. Os efeitos dependem do número de ações gastas. Você não pode Conduzir através de espaços ocupados por criaturas, mesmo se elas forem aliadas.</p>\n<p><span class=\"action-glyph\">1</span> Tente um teste de pilotagem. Em um sucesso, o veículo se move até sua Velocidade e pode virar normalmente. Em uma falha, o veículo se move sua Velocidade em linha reta. Em uma falha crítica, o veículo se move sua Velocidade em linha reta e fica descontrolado</p>\n<p><span class=\"action-glyph\">2</span> (imprudente) O veículo se move até duas vezes sua Velocidade em linha reta na direção atual do veículo.</p>\n<p><span class=\"action-glyph\">3</span> (imprudente) Você sofre -5 de penalidade em seu teste de pilotagem para manter o controle do veículo. O veículo se move até três vezes sua Velocidade em linha reta na direção atual do veículo.</p>",
+        "Drive1": {
+          "Description": "<p>Tente um teste de Pilotagem. Em um sucesso, o veículo se move até sua Velocidade e pode virar normalmente. Em uma falha, o veículo se move sua Velocidade em linha reta. Em uma falha crítica, o veículo se move sua Velocidade em linha reta e fica descontrolado.</p>",
+          "Notes": {
+            "criticalFailure": "<strong>Falha Crítica</strong> O veículo se move sua Velocidade em linha reta e fica descontrolado.",
+            "failure": "<strong>Falha</strong> O veículo se move sua Velocidade em linha reta.",
+            "success": "<strong>Sucesso</strong> O veículo se move até sua Velocidade e pode virar normalmente."
+          },
+          "Title": "Conduzir1"
+        },
+        "Drive2": {
+          "Description": "<p>(imprudente) O veículo se move até duas vezes sua Velocidade em linha reta na direção atual do veículo.</p>",
+          "Notes": {
+            "failure": "<strong>Falha</strong> O veículo se move sua Velocidade em linha reta na direção mais recente, desviando até 45 graus a critério do Mestre, e fica descontrolado.",
+            "success": "<strong>Sucesso</strong> O veículo se move até duas vezes sua Velocidade em linha reta na direção atual do veículo."
+          },
+          "Title": "Conduzir2"
+        },
+        "Drive3": {
+          "Description": "<p>(imprudente) Você sofre -5 de penalidade em seu teste de pilotagem para manter o controle do veículo. O veículo se move até três vezes sua Velocidade em linha reta na direção atual do veículo.</p>",
+          "Notes": {
+            "failure": "<strong>Falha</strong> O veículo se move sua Velocidade em linha reta na direção mais recente, desviando até 45 graus a critério do Mestre, e fica descontrolado.",
+            "success": "<strong>Sucesso</strong> O veículo se move até três vezes sua Velocidade em linha reta na direção atual do veículo."
+          },
+          "Title": "Conduzir3"
+        },
+        "Title": "Conduzir"
+      },
+      "DropProne": {
+        "Description": "<p>Você cai @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{prostrado}.</p>",
+        "Title": "Prostrar-se"
+      },
+      "EarnIncome": {
+        "Description": "<p>Você usa uma de suas perícias para ganhar dinheiro durante o recesso. O Mestre atribui um nível de tarefa representando o trabalho mais lucrativo disponível. Você pode procurar tarefas de nível inferior, com o Mestre determinando se encontra alguma. Às vezes, você pode tentar encontrar um trabalho melhor que as ofertas iniciais, embora isto leve tempo e exija usar a perícia Diplomacia para Obter Informação, fazer alguma pesquisa ou socializar.</p>\n<p>Quando você aceita um trabalho, o Mestre define secretamente a CD de seu teste de perícia. Após seu primeiro dia de trabalho, você joga para determinar seus ganhos. Você recebe uma quantidade de proventos baseada em seu resultado, no nível da tarefa e em seu grau de proficiência (conforme listado na tabela Proventos Ganhos).</p>\n<p>Você pode continuar trabalhando na tarefa nos dias seguintes sem precisar jogar novamente. Para cada dia que gastar após o primeiro, você ganha a mesma quantidade do primeiro dia, até concluir a tarefa. O Mestre determina por quanto tempo você pode trabalhar na tarefa. A maioria das tarefas dura uma ou duas semanas, embora algumas possam levar meses ou até anos.</p><hr /><p><strong>Sucesso Crítico</strong> Você faz um trabalho excepcional. Receba a quantidade de moedas listada para o nível da tarefa + 1 e seu grau de proficiência.</p>\n<p><strong>Sucesso</strong> Você faz um trabalho competente. Receba a quantidade de moedas listada para o nível da tarefa e seu grau de proficiência.</p>\n<p><strong>Falha</strong> Você faz um trabalho de má qualidade e recebe o mínimo possível pelo seu tempo. Receba a quantidade de moedas listada na coluna de falha para o nível da tarefa. O Mestre provavelmente reduzirá o tempo que você pode continuar na tarefa.</p>\n<p><strong>Falha Crítica</strong> Você não ganha nada pelo seu trabalho e é demitido imediatamente. Você não pode continuar na tarefa. Sua reputação é prejudicada, o que pode dificultar encontrar trabalhos lucrativos nessa comunidade no futuro.</p>",
+        "ShortDescription": "Você usa uma de suas perícias para ganhar dinheiro durante o recesso. O Mestre atribui um nível de tarefa representando o trabalho mais lucrativo disponível. Você pode procurar tarefas de nível inferior, com o Mestre determinando se encontra alguma.",
+        "Result": {
+          "DaysSpent": {
+            "Label": "Dias Gastos",
+            "one": "1 Dia",
+            "other": "{days} Dias"
+          },
+          "IncomeEarned": "Proventos Ganhos",
+          "PerDay": "{income} por dia",
+          "TaskLevel": "Nível da Tarefa",
+          "Title": "Resultado de Ganhar Proventos"
+        },
+        "Notes": {
+          "criticalFailure": "<strong>Falha Crítica</strong> Você não ganha nada pelo seu trabalho e é demitido imediatamente. Você não pode continuar na tarefa. Sua reputação é prejudicada, o que pode dificultar encontrar trabalhos lucrativos nessa comunidade no futuro.",
+          "criticalSuccess": "<strong>Sucesso Crítico</strong> Você faz um trabalho excepcional. Receba a quantidade de moedas listada para o nível da tarefa + 1 e seu grau de proficiência.",
+          "failure": "<strong>Falha</strong> Você faz um trabalho de má qualidade e recebe o mínimo possível pelo seu tempo. Receba a quantidade de moedas listada na coluna de falha para o nível da tarefa. O Mestre provavelmente reduzirá o tempo que você pode continuar na tarefa.",
+          "success": "<strong>Sucesso</strong> Você faz um trabalho competente. Receba a quantidade de moedas listada para o nível da tarefa e seu grau de proficiência."
+        },
+        "SampleTasks": {
+          "Caption": "Estes exemplos usam Saber de Álcool para trabalhar em um bar ou Saber Jurídico para realizar trabalho jurídico.",
+          "Trained": "trabalhar como atendente de bar, fazer pesquisa jurídica",
+          "Expert": "selecionar bebidas, defender causas judiciais menores",
+          "Master": "administrar uma grande cervejaria, defender causas judiciais importantes",
+          "Legendary": "administrar uma franquia internacional de cervejarias, defender uma causa nos tribunais do Inferno"
+        },
+        "Submit": "Jogar",
+        "Title": "Ganhar Proventos"
+      },
+      "EncouragingWords": {
+        "BadArgs": "Esta ação deve ser realizada com exatamente um personagem ou PdM.",
+        "Content": "Selecione uma CD alvo. Lembre-se de que você não pode tentar uma cura acima de sua proficiência. Se tentar, a CD e a quantidade curada serão reduzidas ao máximo que você é capaz de realizar.",
+        "CritFailure": "Falha Crítica",
+        "CritSuccess": "Sucesso Crítico",
+        "DC": {
+          "Expert": "Especialista CD 20, +5 Estamina",
+          "Label": "CD de Diplomacia",
+          "Legendary": "Lendário CD 40, +25 Estamina",
+          "Master": "Mestre CD 30, +15 Estamina",
+          "Mod": "Modificador de CD",
+          "Trained": "Treinado CD 15"
+        },
+        "Damage": "Dano",
+        "Description": "<p><strong>Pré-requisitos</strong> Treinado em Diplomacia</p>\n<p><strong>Requerimentos</strong> O aliado alvo perdeu Pontos de Vigor na última rodada</p>\n<hr />\n<p>Você dá a um aliado a até 9 metros (30 pés) uma rápida conversa motivadora, ajudando-o a se recuperar. Tente um teste de Diplomacia. A CD normalmente é 15, embora o Mestre possa ajustá-la com base nas circunstâncias. Se tiver proficiência especialista em Diplomacia, você pode em vez disso tentar um teste CD 20 para aumentar em 5 os Pontos de Vigor recuperados; se tiver proficiência mestre, pode tentar um teste CD 30 para aumentar os Pontos de Vigor em 15; se tiver proficiência lendária, pode tentar um teste CD 40 para aumentar os Pontos de Vigor em 25. Independentemente do resultado, o aliado fica temporariamente imune a Palavras Encorajadoras até ele @UUID[Compendium.pf2e.actionspf2e.Item.qc0VsZ0UesnurUUB]{Tomar Fôlego} ou descansar pelo dia.</p>",
+        "Failure": "Falha",
+        "NotTrained": "{name} não é treinado em Diplomacia e não sabe usar Palavras Encorajadoras.",
+        "Recovery": "Recuperação de Estamina",
+        "Success": "Sucesso",
+        "Title": "Palavras Encorajadoras"
+      },
+      "EndCover": {
+        "TowerShield": {
+          "Description": "{actor} sai de trás de seu {weapon}.",
+          "Title": "Encerrar Cobertura"
+        },
+        "ShortTitle": "Encerrar Cobertura",
+        "Title": "Encerrar Cobertura"
+      },
+      "Escape": {
+        "Description": "<p>Você tenta escapar do que estiver deixando-o @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{agarrado}, @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{imobilizado} ou @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{restringido}. Escolha uma criatura, objeto, efeito de magia, perigo ou outro impedimento que esteja impondo alguma dessas condições a você. Tente um teste usando seu [[/act escape statistic=unarmed]]{modificador de ataque desarmado} contra a CD do efeito. Isso costuma ser a CD de Atletismo de uma criatura que está agarrando você, a CD de Ladroagem de uma criatura que o amarrou, a CD de um efeito de magia, ou a CD de Escapar listada em um objeto, perigo ou outro impedimento. Você pode fazer um teste de [[/act escape statistic=acrobatics]]{Acrobatismo} ou [[/act escape statistic=athletics]]{Atletismo} em vez de usar seu modificador de ataque, se preferir (mas a ação ainda terá o traço ataque).</p><hr /><p><strong>Sucesso Crítico</strong> Você se liberta e remove as condições agarrado, imobilizado e restringido impostas pelo alvo escolhido. Depois disso, você pode Andar até 1,5 metro (5 pés).</p>\n<p><strong>Sucesso</strong> Você se liberta e remove as condições agarrado, imobilizado e restringido impostas pelo alvo escolhido.</p>\n<p><strong>Falha Crítica</strong> Você não se liberta e só poderá tentar Escapar outra vez a partir do seu próximo turno.</p>",
+        "Notes": {
+          "criticalFailure": "<strong>Falha Crítica</strong> Você não se liberta e só poderá tentar Escapar outra vez a partir do seu próximo turno.",
+          "criticalSuccess": "<strong>Sucesso Crítico</strong> Você se liberta e remove as condições agarrado, imobilizado e restringido impostas pelo alvo escolhido. Depois disso, você pode Andar até 1,5 metro (5 pés).",
+          "success": "<strong>Sucesso</strong> Você se liberta e remove as condições agarrado, imobilizado e restringido impostas pelo alvo escolhido."
+        },
+        "Title": "Escapar"
+      },
+      "Feint": {
+        "Description": "<p><strong>Requerimentos</strong> O alvo que você tentará Fintar está ao seu alcance.</p><hr /><p>Com um floreio ardiloso, você deixa um oponente despreparado contra o seu verdadeiro ataque. Faça um teste de [[/act feint]]{Dissimulação} contra a CD de Percepção do alvo.</p><hr /><p><strong>Sucesso Crítico</strong> Você desestabiliza completamente as defesas do inimigo contra você. O alvo fica @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenido} contra os seus ataques corpo a corpo até o fim do seu próximo turno.</p>\n<p><strong>Sucesso</strong> Seu inimigo é enganado, mas só por um instante. O alvo fica desprevenido contra o próximo ataque corpo a corpo que você tentar contra ele antes do fim do seu turno atual.</p>\n<p><strong>Falha Crítica</strong> Sua finta sai pela culatra. Você fica desprevenido contra os ataques corpo a corpo do alvo até o fim do seu próximo turno.</p>",
+        "Notes": {
+          "criticalFailure": "<strong>Falha Crítica</strong> Sua finta sai pela culatra. Você fica @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenido} contra os ataques corpo a corpo do alvo até o fim do seu próximo turno.",
+          "criticalSuccess": "<strong>Sucesso Crítico</strong> Você desestabiliza completamente as defesas do inimigo contra você. O alvo fica @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenido} contra os seus ataques corpo a corpo até o fim do seu próximo turno.",
+          "success": "<strong>Sucesso</strong> Seu inimigo é enganado, mas só por um instante. O alvo fica @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenido} contra o próximo ataque corpo a corpo que você tentar contra ele antes do fim do seu turno atual."
+        },
+        "Title": "Fintar"
+      },
+      "Fly": {
+        "Description": "<p><strong>Requerimentos</strong> Você tem Velocidade de voo.</p>\n<hr />\n<p>Você se move pelo ar usando sua Velocidade de voo. Mover-se para cima (diretamente para cima ou na diagonal) usa as regras para se mover através de terreno difícil. Você pode se mover diretamente para baixo 3 metros (10 pés) para cada 1,5 metro (5 pés) de movimento que gastar. Se você Voar até o chão, não sofre dano de queda. Você pode usar uma ação para Voar 0 metro (0 pé) e pairar no lugar. Se estiver no ar ao fim de seu turno e não tiver usado uma ação Voar nesta rodada, você cai.</p>",
+        "Title": "Voar"
+      },
+      "ForceOpen": {
+        "Description": "<p>Utilizando seu próprio corpo, uma alavanca ou outra ferramenta, você tenta abrir à força uma porta, janela, recipiente ou portão pesado. Com um resultado alto o suficiente, você pode até mesmo atravessar paredes. Sem um pé de cabra, forçar algo aberto sofre -2 de penalidade de item no teste de [[/act force-open]]{Atletismo} para Forçar.</p><hr /><p><strong>Sucesso Crítico</strong> Você abre a porta, janela, recipiente ou portão e pode evitar danificar o objeto no processo.</p>\n<p><strong>Sucesso</strong> Você quebra a porta, janela, recipiente ou portão, que sofre a condição @UUID[Compendium.pf2e.conditionitems.Item.6dNUvdb1dhToNDj3]{quebrado}. Se o objeto for especialmente resistente, o Mestre pode determinar que ele sofreu dano, mas não está quebrado.</p>\n<p><strong>Falha Crítica</strong> Sua tentativa emperra a porta, janela, recipiente ou portão, impondo –2 de penalidade de circunstância em tentativas futuras de Forçá-la.</p>",
+        "NoCrowbarPenalty": "Sem Pé de Cabra",
+        "Notes": {
+          "criticalFailure": "<strong>Falha Crítica</strong> Sua tentativa emperra a porta, janela, recipiente ou portão, impondo –2 de penalidade de circunstância em tentativas futuras de Forçá-la.",
+          "criticalSuccess": "<strong>Sucesso Crítico</strong> Você abre a porta, janela, recipiente ou portão e pode evitar danificar o objeto no processo.",
+          "success": "<strong>Sucesso</strong> Você quebra a porta, janela, recipiente ou portão, que sofre a condição @UUID[Compendium.pf2e.conditionitems.Item.6dNUvdb1dhToNDj3]{quebrado}. Se o objeto for especialmente resistente, o Mestre pode determinar que ele sofreu dano, mas não está quebrado."
+        },
+        "SampleTasks": {
+          "Untrained": "tecido, vidro frágil",
+          "Trained": "gelo, vidro resistente",
+          "Expert": "porta de madeira frágil, rastrilho de madeira",
+          "Master": "porta de madeira resistente, rastrilho de ferro, barra de metal",
+          "Legendary": "porta de pedra ou ferro"
+        },
+        "Title": "Forçar"
+      },
+      "GatherInformation": {
+        "Description": "<p>Você ronda mercados locais, tavernas e pontos de encontro na tentativa de obter informações sobre uma pessoa ou assunto específico. O Mestre determina a CD do teste de [[/act gather-information]]{Diplomacia} e a quantidade de tempo que ele leva (normalmente 2 horas, mas às vezes mais), junto com qualquer benefício que você possa ganhar ao gastar moedas em subornos, bebidas ou presentes.</p>\n<p><strong>Sucesso</strong> Você reúne informações sobre a pessoa ou assunto. O Mestre determina os detalhes.</p>\n<p><strong>Falha Crítica</strong> Você reúne informações incorretas sobre a pessoa ou assunto.</p>",
+        "Notes": {
+          "criticalFailure": "<strong>Falha Crítica</strong> Você reúne informações incorretas sobre a pessoa ou assunto.",
+          "success": "<strong>Sucesso</strong> Você reúne informações sobre a pessoa ou assunto. O Mestre determina os detalhes."
+        },
+        "SampleTasks": {
+          "Untrained": "conversa da cidade",
+          "Trained": "rumor comum",
+          "Expert": "rumor obscuro, segredo mal guardado",
+          "Master": "informação bem guardada ou esotérica",
+          "Legendary": "informação conhecida apenas por pouquíssimos selecionados, ou apenas por seres extraordinários"
+        },
+        "Title": "Obter Informação"
+      },
+      "GrabAnEdge": {
+        "Description": "<p><strong>Acionamento</strong> Você cai de uma borda ou apoio para as mãos, ou passa por um deles durante uma queda.</p>\n<p><strong>Requerimentos</strong> Suas mãos não estão amarradas atrás de suas costas nem @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{restringidas} de outra forma.</p>\n<hr />\n<p>Quando você cai de uma borda ou outro apoio para as mãos, ou passa por um deles durante uma queda, pode tentar agarrá-lo, potencialmente interrompendo sua queda. Você deve obter sucesso em um teste de Acrobatismo ou um salvamento de Reflexos, à sua escolha, normalmente contra a CD de Escalar. Se agarrar a borda ou apoio, você pode então @UUID[Compendium.pf2e.actionspf2e.Item.pprgrYQ1QnIDGZiy]{Escalar} para cima usando Atletismo.</p>\n<hr />\n<p><strong>Sucesso Crítico</strong> Você agarra a borda ou apoio, tendo ou não uma mão livre, normalmente usando um item apropriado que esteja segurando para se prender (por exemplo, enganchando um machado de batalha em uma saliência). Você ainda sofre dano pela distância que caiu até agora, mas trata a queda como se fosse 9 metros (30 pés) menor.</p>\n<p><strong>Sucesso</strong> Se tiver pelo menos uma mão livre, você agarra a borda ou apoio, interrompendo sua queda. Você ainda sofre dano pela distância que caiu até agora, mas trata a queda como se fosse 6 metros (20 pés) menor. Se não tiver mãos livres, você continua caindo como se tivesse falhado no teste.</p>\n<p><strong>Falha Crítica</strong> Você continua caindo e, se tiver caído 6 metros (20 pés) ou mais antes de usar esta reação, sofre @Damage[10[bludgeoning]|options:fall-damage] de dano pelo impacto para cada 6 metros (20 pés) de queda.</p>",
+        "Notes": {
+          "criticalFailure": "<strong>Falha Crítica</strong> Você continua caindo e, se tiver caído 6 metros (20 pés) ou mais antes de usar esta reação, sofre @Damage[10[bludgeoning]|options:fall-damage] de dano pelo impacto para cada 6 metros (20 pés) de queda.",
+          "criticalSuccess": "<strong>Sucesso Crítico</strong> Você agarra a borda ou apoio, tendo ou não uma mão livre, normalmente usando um item apropriado que esteja segurando para se prender (por exemplo, enganchando um machado de batalha em uma saliência). Você ainda sofre dano pela distância que caiu até agora, mas trata a queda como se fosse 9 metros (30 pés) menor.",
+          "success": "<strong>Sucesso</strong> Se tiver pelo menos uma mão livre, você agarra a borda ou apoio, interrompendo sua queda. Você ainda sofre dano pela distância que caiu até agora, mas trata a queda como se fosse 6 metros (20 pés) menor. Se não tiver mãos livres, você continua caindo como se tivesse falhado no teste."
+        },
+        "Title": "Segurar Beirada"
+      },
+      "Grapple": {
+        "Description": "<p><strong>Requerimentos</strong> Você tem pelo menos uma mão livre e o alvo é até um tamanho maior que você.</p><hr /><p>Você tenta agarrar uma criatura ou objeto com a sua mão livre. Faça um teste de [[/act grapple]]{Atletismo} contra a CD de Fortitude do alvo. Você pode agarrar um alvo que já esteja @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{agarrado} ou @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{restringido} por você sem precisar de uma mão livre.</p><hr /><p><strong>Sucesso Crítico</strong> O alvo fica restringido até o fim do seu próximo turno, a menos que você se mova ou ele Escape.</p>\n<p><strong>Sucesso</strong> O alvo fica agarrado até o fim do seu próximo turno, a menos que você se mova ou ele Escape.</p>\n<p><strong>Falha</strong> Você falha em agarrar seu alvo. Se você já estiver agarrando ou restringindo o alvo usando Agarrar, ele se liberta dessas condições.</p>\n<p><strong>Falha Crítica</strong> Se você já estiver agarrando ou restringindo o alvo usando Agarrar, ele se liberta. O alvo pode agarrar você (como se tivesse sido bem-sucedido em uma ação de Agarrar contra você), ou forçá-lo a cair @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{prostrado}.</p>",
+        "Notes": {
+          "criticalFailure": "<strong>Falha Crítica</strong> Se o alvo já estiver @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{agarrado} ou @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{restringido} por você, ele se liberta. O alvo pode agarrar você (como se tivesse sido bem-sucedido em uma ação de Agarrar contra você), ou forçá-lo a cair @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{prostrado}.",
+          "criticalSuccess": "<strong>Sucesso Crítico</strong> O alvo fica @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{restringido} até o fim do seu próximo turno, a menos que você se mova ou ele @UUID[Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9]{Escape}.",
+          "failure": "<strong>Falha</strong> Você falha em agarrar seu alvo. Se o alvo já estiver @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{agarrado} ou @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{restringido} por você usando Agarrar, ele se liberta dessas condições.",
+          "success": "<strong>Sucesso</strong> O alvo fica @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{agarrado} até o fim do seu próximo turno, a menos que você se mova ou ele @UUID[Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9]{Escape}."
+        },
+        "Title": "agarrar"
+      },
+      "Hack": {
+        "Description": "<p>Você tenta acessar, controlar ou modificar um sistema ativo e protegido. Na maioria dos casos, esta será uma tentativa contra um sistema de computador local que você acessa direta ou indiretamente usando um kit de invasão. Tente um teste de Computação para determinar se consegue acessar o sistema alvo. Computadores com sistemas aprimorados podem exigir múltiplos sucessos para serem acessados.</p><p><strong>Sucesso Crítico</strong> Você acessa o sistema, ou alcança dois sucessos para acessar um sistema que exige mais de um sucesso. Você não deixa quaisquer vestígios da sua adulteração.<br><strong>Sucesso</strong> Você acessa o sistema, ou alcança um sucesso para acessar um sistema que exige mais de um sucesso.<br><strong>Falha</strong> Você falha em acessar o sistema ou em alcançar qualquer sucesso para acessar um sistema que exige mais de um sucesso. Alguns sistemas computadorizados podem ter medidas de segurança que são ativadas em uma falha.<br><strong>Falha Crítica</strong> Você ativa protocolos de segurança especialmente incorporados ao sistema ou bloqueia completamente seu próprio acesso a ele. Ter seu acesso bloqueado impede que você tente outro teste para acessar o sistema pela próxima hora.</p>",
+        "Notes": {
+          "criticalFailure": "<strong>Falha Crítica</strong> Você ativa protocolos de segurança especialmente incorporados ao sistema ou bloqueia completamente seu próprio acesso a ele. Ter seu acesso bloqueado impede que você tente outro teste para acessar o sistema pela próxima hora.",
+          "criticalSuccess": "<strong>Sucesso Crítico</strong> Você acessa o sistema, ou alcança dois sucessos para acessar um sistema que exige mais de um sucesso. Você não deixa quaisquer vestígios da sua adulteração.",
+          "failure": "<strong>Falha</strong> Você falha em acessar o sistema ou em alcançar qualquer sucesso para acessar um sistema que exige mais de um sucesso. Alguns sistemas computadorizados podem ter medidas de segurança que são ativadas em uma falha.",
+          "success": "<strong>Sucesso</strong> Você acessa o sistema, ou alcança um sucesso para acessar um sistema que exige mais de um sucesso."
+        },
+        "Title": "Hackear"
+      },
+      "Hide": {
+        "Description": "<p>Você se encolhe atrás de uma cobertura, cobertura maior, ou outro meio de ocultação para ficar @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{escondido}, em vez de @UUID[Compendium.pf2e.conditionitems.Item.1wQY3JYyhMYeeV2G]{observado}. O Mestre joga seu teste de [[/act hide]]{Furtividade} em segredo e compara o resultado à CD de Percepção de cada criatura por quem você está observado, mas contra a qual você tem cobertura ou cobertura maior, ou da qual está @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{ocultado}. Você recebe +2 de bônus de circunstância em seu teste se tiver cobertura padrão (ou +4 de cobertura maior).</p><hr /><p><strong>Sucesso</strong> Se a criatura podia ver você, agora você fica @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{escondido} dela em vez de observado. Se você estava escondido ou @UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{indetectado} pela criatura, mantém essa condição.</p>\n<p>Se você se tornar escondido de uma criatura com sucesso, mas depois deixar de ter cobertura ou cobertura maior contra ela ou deixar de estar ocultado dela, volta a ficar observado. Você deixa de estar escondido se fizer qualquer coisa exceto Esconder-se, @UUID[Compendium.pf2e.actionspf2e.Item.VMozDqMMuK5kpoX4]{Esgueirar-se} ou @UUID[Compendium.pf2e.actionspf2e.Item.UHpkTuCtyaPqiCAB]{Dar um Passo}. Se tentar Golpear uma criatura, a criatura permanece desprevenida contra esse ataque, e então você fica observado. Se fizer qualquer outra coisa, você fica observado imediatamente antes de agir, a menos que o Mestre determine o contrário. O Mestre pode permitir que você realize uma ação particularmente discreta sem ser percebido, possivelmente exigindo outro teste de Furtividade.</p>\n<p>Se uma criatura usar @UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{Buscar} para deixar você observado por ela, você deve Esconder-se com sucesso para ficar escondido dela novamente.</p>",
+        "Notes": {
+          "success": "<strong>Sucesso</strong> Se a criatura podia ver você, agora você fica @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{escondido} dela em vez de observado. Se você estava escondido ou @UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{indetectado} pela criatura, mantém essa condição."
+        },
+        "Title": "Esconder-se"
+      },
+      "HighJump": {
+        "Description": "<p>Você Anda e então tenta um teste de [[/act high-jump]]{Atletismo} CD 30 para saltar verticalmente. Se não tiver Andado pelo menos 3 metros (10 pés), você falha automaticamente. Esta CD pode ser aumentada ou diminuída devido à situação, conforme determinado pelo Mestre.</p><hr /><p><strong>Sucesso Crítico</strong> Você @UUID[Compendium.pf2e.actionspf2e.Item.d5I6018Mci2SWokk]{Salta} até 2,4 metros (8 pés) verticalmente e 3 metros (10 pés) horizontalmente.</p>\n<p><strong>Sucesso</strong> Você Salta até 1,5 metro (5 pés) verticalmente e 1,5 metro (5 pés) horizontalmente.</p>\n<p><strong>Falha</strong> Você Salta normalmente.</p>\n<p><strong>Falha Crítica</strong> Você fica @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{prostrado} em seu espaço.</p>",
+        "Notes": {
+          "criticalFailure": "<strong>Falha Crítica</strong> Você fica @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{prostrado} em seu espaço.",
+          "criticalSuccess": "<strong>Sucesso Crítico</strong> Você @UUID[Compendium.pf2e.actionspf2e.Item.d5I6018Mci2SWokk]{Salta} até 2,4 metros (8 pés) verticalmente e 3 metros (10 pés) horizontalmente.",
+          "failure": "<strong>Falha</strong> Você @UUID[Compendium.pf2e.actionspf2e.Item.d5I6018Mci2SWokk]{Salta} normalmente.",
+          "success": "<strong>Sucesso</strong> Você @UUID[Compendium.pf2e.actionspf2e.Item.d5I6018Mci2SWokk]{Salta} até 1,5 metro (5 pés) verticalmente e 1,5 metro (5 pés) horizontalmente."
+        },
+        "Title": "Salto em Altura"
+      },
+      "IdentifyAlchemy": {
+        "Description": "<p><strong>Requerimentos</strong> Você está segurando ou vestindo um @UUID[Compendium.pf2e.equipment-srd.Item.4ftXXUCBHcf4b0MH]{Kit de Alquimista}.</p>\n<hr />\n<p>Você pode identificar a natureza de um item alquímico com 10 minutos de testes usando um kit de alquimista. Se sua tentativa for interrompida de qualquer forma, você deve recomeçar.</p>\n<hr />\n<p><strong>Sucesso</strong> Você identifica o item e o meio de ativá-lo.</p>\n<p><strong>Falha</strong> Você falha em identificar o item, mas pode tentar novamente.</p>\n<p><strong>Falha Crítica</strong> Você identifica incorretamente o item como outro item à escolha do Mestre.</p>",
+        "Notes": {
+          "criticalFailure": "<strong>Falha Crítica</strong> Você identifica incorretamente o item como outro item à escolha do Mestre.",
+          "failure": "<strong>Falha</strong> Você falha em identificar o item, mas pode tentar novamente.",
+          "success": "<strong>Sucesso</strong> Você identifica o item e o meio de ativá-lo."
+        },
+        "Title": "Identificar Alquimia"
+      },
+      "IdentifyMagic": {
+        "Description": "<p>Após descobrir que um item, local ou efeito contínuo é mágico, você pode gastar 10 minutos para tentar identificar as particularidades dessa magia. Se a sua tentativa for interrompida, você precisa recomeçar. O Mestre determina a CD desse teste. Magia amaldiçoada e temas esotéricos costumam ter CDs maiores e podem até mesmo ser impossíveis de identificar usando somente esta atividade. Elevar uma magia não aumenta a CD para identificá-la.</p>\n<hr />\n<p><strong>Sucesso Crítico</strong> Você descobre todas as propriedades da magia, incluindo seu nome (para um efeito), o que ela faz, quais as formas de ativá-la (para um item ou local) e se ela está amaldiçoada.</p>\n<p><strong>Sucesso</strong> Para um item ou local, você obtém uma ideia geral do que a magia faz e descobre como ativá-la. Para um efeito contínuo (como uma magia com duração), você descobre o nome do efeito e o que ele faz. Você não pode tentar novamente na esperança de obter um sucesso crítico.</p>\n<p><strong>Falha</strong> Você falha em identificar a magia e não pode tentar novamente por 1 dia.</p>\n<p><strong>Falha Crítica</strong> Você identifica a magia incorretamente como algo diferente à escolha do Mestre.</p>",
+        "Notes": {
+          "criticalFailure": "<strong>Falha Crítica</strong> Você identifica a magia incorretamente como algo diferente à escolha do Mestre.",
+          "criticalSuccess": "<strong>Sucesso Crítico</strong> Você descobre todas as propriedades da magia, incluindo seu nome (para um efeito), o que ela faz, quais as formas de ativá-la (para um item ou local) e se ela está amaldiçoada.",
+          "failure": "<strong>Falha</strong> Você falha em identificar a magia e não pode tentar novamente por 1 dia.",
+          "success": "<strong>Sucesso</strong> Para um item ou local, você obtém uma ideia geral do que a magia faz e descobre como ativá-la. Para um efeito contínuo (como uma magia com duração), você descobre o nome do efeito e o que ele faz. Você não pode tentar novamente na esperança de obter um sucesso crítico."
+        },
+        "Title": "Identificar Magia",
+        "Warning": {
+          "NoStatistic": "A ação Identificar Magia pode ser usada com diferentes estatísticas, e nenhuma estatística foi especificada."
+        }
+      },
+      "Impersonate": {
+        "Description": "<p>Você cria um disfarce para se passar por outra pessoa ou por algo que você não é. Montar um disfarce convincente leva 10 minutos e exige um @UUID[Compendium.pf2e.equipment-srd.Item.Jvp0x2Sc82WVpExT]{kit de disfarce}, mas um disfarce mais simples e rápido pode servir caso você não esteja tentando imitar um indivíduo específico, ao critério do Mestre.</p>\n<p>Na maioria dos casos, outras criaturas só terão a chance de detectar o seu disfarce se usarem a ação @UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{Buscar} para fazer testes de Percepção contra a sua CD de Dissimulação. Se você tentar interagir diretamente com alguém enquanto estiver disfarçado, em vez disso, o Mestre deve fazer um teste secreto de [[/act impersonate]]{Dissimulação} por você contra a CD de Percepção da criatura.</p>\n<p>Se você estiver disfarçado como um indivíduo específico, o Mestre pode conceder um bônus de circunstância às criaturas com quem você interagir, de acordo com o quão bem elas conhecem a pessoa que você está imitando, ou pode fazer um teste secreto de Dissimulação mesmo se você não estiver interagindo diretamente com outras criaturas.</p><hr /><p><strong>Sucesso</strong> A criatura acredita que você é a pessoa na qual está disfarçado. Você pode precisar fazer um novo teste caso mude seu próprio comportamento.</p>\n<p><strong>Falha</strong> A criatura percebe que você não é quem diz ser.</p>\n<p><strong>Falha Crítica</strong> A criatura percebe que você não é quem diz ser e reconhece sua verdadeira identidade caso já a conheça.</p>",
+        "Notes": {
+          "criticalFailure": "<strong>Falha Crítica</strong> A criatura percebe que você não é quem diz ser e reconhece sua verdadeira identidade caso já a conheça.",
+          "failure": "<strong>Falha</strong> A criatura percebe que você não é quem diz ser.",
+          "success": "<strong>Sucesso</strong> A criatura acredita que você é a pessoa na qual está disfarçado. Você pode precisar fazer um novo teste caso mude seu próprio comportamento."
+        },
+        "Title": "Personificar"
+      },
+      "Interact": {
+        "Description": "<p>Você usa sua mão ou mãos para manipular um objeto ou o terreno. Você pode pegar um objeto desapossado ou guardado, sacar uma arma, trocar um item segurado por outro, abrir uma porta ou obter outro efeito semelhante. Algumas vezes pode ser necessário fazer um teste de perícia para determinar se a sua ação de Interagir foi bem-sucedida.</p>",
+        "Draw": {
+          "Title": "Sacar"
+        },
+        "Draw1H": {
+          "Description": "{actor} saca seu {weapon}.",
+          "Title": "Sacar (1M)"
+        },
+        "Draw2H": {
+          "Description": "{actor} saca seu {weapon}.",
+          "Title": "Sacar (2M)"
+        },
+        "ExchangeItems": {
+          "Description": "{actor} e {other} trocam itens.",
+          "Title": "Trocar Itens"
+        },
+        "GiveItem": {
+          "AnItem": "um item",
+          "Description": "{actor} dá {item} a {other}.",
+          "Title": "Dar Item"
+        },
+        "Grip": {
+          "Description": "{actor} empunha seu {weapon} com duas mãos.",
+          "Title": "Mudar Empunhadura (2M)"
+        },
+        "Modular": {
+          "Description": "{actor} ajusta seu {weapon} para {modularConfig}.",
+          "Title": "Modular"
+        },
+        "Parenthetical": "Interagir {purpose}",
+        "PickUp1H": {
+          "Description": "{actor} pega {weapon} do chão.",
+          "Title": "Pegar (1M)"
+        },
+        "PickUp2H": {
+          "Description": "{actor} pega {weapon} do chão.",
+          "Title": "Pegar (2M)"
+        },
+        "Reload": {
+          "Description": "{actor} carrega {weapon} com {ammo}.",
+          "Title": "Recarregar"
+        },
+        "Retrieve1H": {
+          "Description": "{actor} retira seu {weapon}.",
+          "Title": "Retirar (1M)"
+        },
+        "Retrieve2H": {
+          "Description": "{actor} retira seu {weapon}.",
+          "Title": "Retirar (1M)"
+        },
+        "Sheathe": {
+          "Description": "{actor} embainha seu {weapon}.",
+          "Title": "Embainhar"
+        },
+        "Boost": {
+          "Description": "{actor} potencializa seu {weapon}.",
+          "Title": "Potencializar"
+        },
+        "Title": "Interagir"
+      },
+      "Leap": {
+        "Description": "<p>Você dá um salto curto horizontal ou vertical. Saltar uma distância maior exige usar a perícia Atletismo para um @UUID[Compendium.pf2e.actionspf2e.Item.2HJ4yuEFY1Cast4h]{Salto em Altura} ou @UUID[Compendium.pf2e.actionspf2e.Item.JUvAvruz7yRQXfz2]{Salto em Distância}.</p><ul><li><strong>Horizontal</strong> Salte até 3 metros (10 pés) horizontalmente se sua Velocidade for de pelo menos 4,5 metros (15 pés), ou até 4,5 metros (15 pés) horizontalmente se sua Velocidade for de pelo menos 9 metros (30 pés). Você aterrissa no espaço onde seu Salto termina (o que significa que normalmente pode transpor um vão de 1,5 metro (5 pés), ou um vão de 3 metros (10 pés) se sua Velocidade for de 9 metros (30 pés) ou mais). Você não pode fazer um Salto horizontal se sua Velocidade for menor que 4,5 metros (15 pés).</li><li><strong>Vertical</strong> Salte até 90 centímetros (3 pés) verticalmente e 1,5 metro (5 pés) horizontalmente para uma superfície elevada.</li></ul>",
+        "Title": "Pular"
+      },
+      "LearnASpell": {
+        "Description": "<p><strong>Requerimentos</strong> Você tem uma característica de classe de conjuração, e a magia que quer aprender está na lista de magias de sua tradição mágica.</p><hr /><p>Você pode obter acesso a uma nova magia de sua tradição com alguém que conheça essa magia ou a partir de escrita mágica, como um grimório ou pergaminho. Se puder conjurar magias de múltiplas tradições, você pode Aprender Magia de qualquer uma dessas tradições, mas deve usar a perícia correspondente para isso. Por exemplo, se você fosse um clérigo com o arquétipo de multiclasse bardo, não poderia usar Religião para adicionar uma magia oculta ao seu repertório bárdico.</p>\n<p>Para aprender a magia, você deve fazer o seguinte:</p><ul><li>Gastar 1 hora por ranque da magia, durante a qual deve permanecer em conversa com uma pessoa que conheça a magia ou ter a escrita mágica em sua posse.</li><li>Ter materiais com o Preço indicado na tabela Aprendendo uma Magia.</li><li>Tentar um teste de perícia para a perícia correspondente à sua tradição (CD determinada pelo Mestre, frequentemente próxima à CD na tabela Aprendendo uma Magia). Magias incomuns ou raras têm CDs maiores; orientações completas para o Mestre aparecem na página 52 do Livro do Mestre.</li></ul><hr /><p><strong>Sucesso Crítico</strong> Você gasta metade dos materiais e aprende a magia.</p>\n<p><strong>Sucesso</strong> Você gasta os materiais e aprende a magia.</p>\n<p><strong>Falha</strong> Você falha em aprender a magia, mas pode tentar novamente após subir de nível. Os materiais não são gastos.</p>\n<p><strong>Falha Crítica</strong> Como falha, mas você gasta metade dos materiais.</p>",
+        "Notes": {
+          "criticalFailure": "<strong>Falha Crítica</strong> Você falha em aprender a magia, mas pode tentar novamente após subir de nível. Você gasta metade dos materiais.",
+          "criticalSuccess": "<strong>Sucesso Crítico</strong> Você gasta metade dos materiais e aprende a magia.",
+          "failure": "<strong>Falha</strong> Você falha em aprender a magia, mas pode tentar novamente após subir de nível. Os materiais não são gastos.",
+          "success": "<strong>Sucesso</strong> Você gasta os materiais e aprende a magia."
+        },
+        "Title": "Aprender Magia",
+        "Warning": {
+          "NoSkill": "A ação Aprender Magia pode ser usada com diferentes perícias, e nenhuma perícia foi especificada. Cada tradição mágica tem uma perícia correspondente: Arcanismo para a tradição arcana, Natureza para a tradição primal, Ocultismo para a tradição oculta e Religião para a tradição divina."
+        }
+      },
+      "Lie": {
+        "Description": "<p>Você tenta enganar alguém com uma mentira. Fazer isso leva pelo menos 1 rodada (ou mais, se a mentira for elaborada). Você faz um único teste de [[/act lie]]{Dissimulação} e o compara contra a CD de Percepção de cada criatura que está tentando enganar. O Mestre pode conceder um bônus de circunstância às criaturas, de acordo com a situação e a natureza da sua mentira. Mentiras elaboradas ou altamente inacreditáveis são muito mais difíceis de fazer uma criatura acreditar do que mentiras mais simples e plausíveis, e algumas mentiras são tão grandes que é impossível fazer qualquer um acreditar nelas.</p>\n<p>A critério do Mestre, se uma criatura inicialmente acredita em sua mentira, ela pode tentar um teste de Percepção depois para @UUID[Compendium.pf2e.actionspf2e.Item.1xRFPTFtWtGJ9ELw]{Sentir Motivação} contra sua CD de Dissimulação para perceber que é mentira. Isto normalmente acontece se a criatura descobrir evidência suficiente para contradizer suas afirmações.</p><hr /><p><strong>Sucesso</strong> O alvo acredita em sua mentira.</p>\n<p><strong>Falha</strong> O alvo não acredita em sua mentira e recebe +4 de bônus de circunstância contra suas tentativas de Mentir pela duração de sua conversa. O alvo também tem maior probabilidade de suspeitar de você no futuro.</p>",
+        "Notes": {
+          "failure": "<strong>Falha</strong> O alvo não acredita em sua mentira e recebe +4 de bônus de circunstância contra suas tentativas de Mentir pela duração de sua conversa. O alvo também tem maior probabilidade de suspeitar de você no futuro.",
+          "success": "<strong>Sucesso</strong> O alvo acredita em sua mentira."
+        },
+        "Title": "Mentir"
+      },
+      "LongJump": {
+        "Description": "<p>Você Anda e então tenta um teste de [[/act long-jump]]{Atletismo} CD 15 para fazer um salto em distância na direção em que estava Andando. Se você não Andou pelo menos 3 metros (10 pés), falha automaticamente em seu teste. O Mestre pode aumentar ou diminuir esta CD dependendo da situação.</p><hr /><p><strong>Sucesso</strong> Você @UUID[Compendium.pf2e.actionspf2e.Item.d5I6018Mci2SWokk]{Salta} até uma distância igual ao resultado de seu teste arredondado para baixo para os 1,5 metro (5 pés) mais próximos. Você não pode saltar além de sua Velocidade terrestre.</p>\n<p><strong>Falha</strong> Você faz um Salto horizontal normal.</p>\n<p><strong>Falha Crítica</strong> Você faz um Salto horizontal normal, então cai e aterrissa @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{prostrado}.</p>",
+        "Notes": {
+          "criticalFailure": "<strong>Falha Crítica</strong> Você faz um @UUID[Compendium.pf2e.actionspf2e.Item.d5I6018Mci2SWokk]{Salto} horizontal normal, então cai e aterrissa @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{prostrado}.",
+          "failure": "<strong>Falha</strong> Você faz um @UUID[Compendium.pf2e.actionspf2e.Item.d5I6018Mci2SWokk]{Salto} horizontal normal.",
+          "success": "<strong>Sucesso</strong> Você @UUID[Compendium.pf2e.actionspf2e.Item.d5I6018Mci2SWokk]{Salta} até uma distância igual ao resultado de seu teste arredondado para baixo para os 1,5 metro (5 pés) mais próximos. Você não pode saltar além de sua Velocidade terrestre."
+        },
+        "Title": "Salto em Distância"
+      },
+      "LowerShield": {
+        "Content": "{actor} abaixa seu {shield}.",
+        "ShortTitle": "Abaixar",
+        "Title": "Abaixar Escudo"
+      },
+      "MakeAnImpression": {
+        "Description": "<p>Ao passar pelo menos 1 minuto conversando, durante o qual você utiliza abordagens carismáticas, lisonjas e outros gestos de boa vontade, você tenta causar uma boa impressão em alguém, tornando essa pessoa temporariamente mais receptiva. Ao fim da conversa, faça um teste de [[/act make-an-impression]]{Diplomacia} contra a CD de Vontade do alvo. Em vez disso, você pode escolher até cinco alvos, mas sofre –2 de penalidade. O Mestre pode adicionar outros bônus ou penalidades de acordo com a situação. Qualquer impressão que você causar dura somente pela interação social atual, a menos que o Mestre decida o contrário.</p><hr /><p><strong>Sucesso Crítico</strong> A atitude do alvo em relação a você melhora em dois passos.</p>\n<p><strong>Sucesso</strong> A atitude do alvo em relação a você melhora em um passo.</p>\n<p><strong>Falha Crítica</strong> A atitude do alvo em relação a você diminui em um passo.</p>",
+        "Notes": {
+          "criticalFailure": "<strong>Falha Crítica</strong> A atitude do alvo em relação a você diminui em um passo.",
+          "criticalSuccess": "<strong>Sucesso Crítico</strong> A atitude do alvo em relação a você melhora em dois passos.",
+          "success": "<strong>Sucesso</strong> A atitude do alvo em relação a você melhora em um passo."
+        },
+        "Title": "Impressionar"
+      },
+      "ManeuverInFlight": {
+        "Description": "<p><strong>Requerimentos</strong> Você tem Velocidade de voo.</p><hr /><p>Você tenta uma manobra difícil enquanto voa. Tente um teste de [[/act maneuver-in-flight]]{Acrobatismo}. O Mestre determina quais manobras são possíveis, mas este tipo de ação raramente permite que você se mova além da sua Velocidade de voo.</p><hr /><p><strong>Sucesso</strong> Você obtém sucesso na manobra.</p>\n<p><strong>Falha</strong> Sua manobra falha. O Mestre determina se você simplesmente não consegue se mover ou se ocorre algum outro efeito nocivo. O resultado deve ser apropriado para a manobra que você tentou (por exemplo, ser desviado da rota se estiver tentando voar contra ventos fortes).</p>\n<p><strong>Falha Crítica</strong> Como falha, mas a consequência é mais grave.</p>",
+        "Notes": {
+          "criticalFailure": "<strong>Falha Crítica</strong> Como falha, mas a consequência é mais grave.",
+          "failure": "<strong>Falha</strong> Sua manobra falha. O Mestre determina se você simplesmente não consegue se mover ou se ocorre algum outro efeito nocivo. O resultado deve ser apropriado para a manobra que você tentou (por exemplo, ser desviado da rota se estiver tentando voar contra ventos fortes).",
+          "success": "<strong>Sucesso</strong> Você obtém sucesso na manobra."
+        },
+        "SampleTasks": {
+          "Trained": "subida ou descida íngreme",
+          "Expert": "voar contra o vento, pairar no ar",
+          "Master": "inverter direção",
+          "Legendary": "voar através de ventos de vendaval"
+        },
+        "Title": "Manobrar em Voo"
+      },
+      "Mount": {
+        "Description": "<p><strong>Requerimentos</strong> Você está adjacente a uma criatura que é pelo menos um tamanho maior do que você e que está disposta a ser sua montaria.</p>\n<hr />\n<p>Você se move até a criatura e a monta. Se você já estiver montado, pode usar esta ação para desmontar, movendo-se para fora da montaria e ficando em um espaço adjacente a ela.</p>",
+        "Title": "montaria"
+      },
+      "Navigate": {
+        "Description": "<p>Você planeja uma viagem curta. Embora isso seja mais comum ao viajar com um meca, veículo ou espaçonave, a mesma perícia pode ser usada para determinar a melhor rota ao viajar a pé. Isso permite planejar um rumo geral em um planetoide ou guiar sua espaçonave em uma viagem dentro de um sistema. Se estiver navegando em uma viagem curta, você normalmente tenta um teste de Pilotagem apenas uma vez por dia, mas alguns ambientes ou mudanças podem exigir jogadas mais frequentes. O Mestre determina a CD e quanto tempo essa atividade leva (geralmente por volta de um minuto). Locais mais incomuns ou com os quais você não esteja familiarizado podem exigir uma graduação de proficiência mínima para Navegar.</p><p><strong>Sucesso Crítico</strong> Você tem uma noção excelente de onde está. Se estiver em um ambiente com direções cardeais, você as sabe com exatidão.<br><strong>Sucesso</strong> Você consegue se orientar o suficiente para evitar se perder por completo. Se estiver em um ambiente com direções cardeais, você tem uma noção geral sobre elas.</p>",
+        "Notes": {
+          "criticalSuccess": "<strong>Sucesso Crítico</strong> Você tem uma noção excelente de onde está. Se estiver em um ambiente com direções cardeais, você as sabe com exatidão.",
+          "success": "<strong>Sucesso</strong> Você consegue se orientar o suficiente para evitar se perder por completo. Se estiver em um ambiente com direções cardeais, você tem uma noção geral sobre elas."
+        },
+        "Title": "Navegar"
+      },
+      "OperateDevice": {
+        "Description": "<p>Você realiza uma tarefa básica usando um dispositivo digital, como operar um programa básico ou jogar um videogame. Você também pode usar esta ação se o dispositivo tiver um componente físico, como rastreamento 3D ou a exigência de movimentos específicos para ativar funções. O Mestre determina a CD com base na ação que você está realizando.</p>",
+        "Notes": {
+          "criticalFailure": "<strong>Falha Crítica</strong> Você não consegue acessar o jogo ou comete um erro que impede seu acesso ao programa (como esquecer uma senha e bloquear seu próprio acesso ao programa) pelo próximo dia.",
+          "criticalSuccess": "<strong>Sucesso Crítico</strong> Você se destaca no que está fazendo, descobrindo segredos do programa ou funções avançadas. Se for um jogo, você o vence em tempo recorde em comparação com o tempo médio de conclusão.",
+          "failure": "<strong>Falha</strong> Você não consegue entender o programa ou jogo e sofre –2 de penalidade de circunstância em novas tentativas de acessá-lo ou jogá-lo pelo próximo dia.",
+          "success": "<strong>Sucesso</strong> Você consegue operar o dispositivo da maneira necessária, incluindo suas funções básicas. Você obtém informações gerais do programa."
+        },
+        "Title": "Operar Dispositivo"
+      },
+      "PalmAnObject": {
+        "Description": "<p>Você pega um objeto desapossado pequeno e tenta não ser notado. Faça um único teste de [[/act palm-an-object]]{Ladroagem} contra as CDs de Percepção de todas as criaturas que estiverem observando você no momento. Normalmente só é possível Empalmar Objetos de Volume insignificante, embora o Mestre possa determinar o contrário dependendo da situação.</p><hr /><p><strong>Sucesso</strong> A criatura não nota você Empalmando o Objeto.</p>\n<p><strong>Falha</strong> A criatura nota você Empalmando o Objeto.</p>",
+        "Notes": {
+          "failure": "<strong>Falha</strong> A criatura nota você Empalmando o Objeto, e o Mestre determina a reação dela.",
+          "success": "<strong>Sucesso</strong> A criatura não nota você Empalmando o Objeto."
+        },
+        "Title": "Empalmar Objeto"
+      },
+      "Parry": {
+        "ShortTitle": "Aparagem",
+        "Content": "{actor} começa a aparar.",
+        "Title": "aparagem"
+      },
+      "Perform": {
+        "Description": "<p>Ao realizar uma breve performance — uma canção, dança rápida ou algumas piadas — você usa a ação Performar. Esta ação é especialmente útil quando você quiser provar sua capacidade ou impressionar alguém rapidamente. Performar raramente tem impacto por si só, mas pode influenciar as CDs de testes subsequentes de Diplomacia contra os observadores, ou até mudar suas atitudes se o Mestre considerar apropriado.</p><hr /><p><strong>Sucesso Crítico</strong> Sua performance impressiona os observadores, e eles provavelmente compartilharão histórias de sua habilidade.</p>\n<p><strong>Sucesso</strong> Você prova seu valor, e os observadores apreciam a qualidade de sua performance.</p>\n<p><strong>Falha</strong> Sua performance não impressiona.</p>\n<p><strong>Falha Crítica</strong> Você demonstra apenas incompetência.</p>",
+        "Notes": {
+          "criticalFailure": "<strong>Falha Crítica</strong> Você demonstra apenas incompetência.",
+          "criticalSuccess": "<strong>Sucesso Crítico</strong> Sua performance impressiona os observadores, e eles provavelmente compartilharão histórias de sua habilidade.",
+          "failure": "<strong>Falha</strong> Sua performance não impressiona.",
+          "success": "<strong>Sucesso</strong> Você prova seu valor, e os observadores apreciam a qualidade de sua performance."
+        },
+        "SampleTasks": {
+          "Untrained": "público de plebeus",
+          "Trained": "público de artesãos",
+          "Expert": "público de mercadores ou nobres menores",
+          "Master": "público da alta nobreza ou de membros menores da realeza",
+          "Legendary": "público de grandes monarcas ou seres de outros mundos"
+        },
+        "Acting": {
+          "Title": "Atuação"
+        },
+        "Comedy": {
+          "Title": "Comédia"
+        },
+        "Dance": {
+          "Title": "Dança"
+        },
+        "Keyboards": {
+          "Title": "Tocar Teclado"
+        },
+        "Oratory": {
+          "Title": "Oratória"
+        },
+        "Percussion": {
+          "Title": "Tocar Percussão"
+        },
+        "Singing": {
+          "Title": "Canto"
+        },
+        "Strings": {
+          "Title": "Tocar Cordas"
+        },
+        "Winds": {
+          "Title": "Tocar Sopros"
+        },
+        "Title": "Performar",
+        "Warning": {
+          "UnknownVariant": "Variante desconhecida '{variant}' usada para Performar; use atuação, comédia, dança, teclado, oratória, percussão, canto, cordas ou sopros."
+        }
+      },
+      "PickALock": {
+        "Description": "<p><strong>Requerimentos</strong> Você está segurando ou vestindo um @UUID[Compendium.pf2e.equipment-srd.Item.zvLyCVD8g2PdHJAc]{Kit de Ladrão}.</p><hr /><p>Abrir Fechadura sem chave é muito semelhante a @UUID[Compendium.pf2e.actionspf2e.Item.cYdz2grcOcRt4jk6]{Desabilitar um Dispositivo}, mas a CD do teste é determinada pela complexidade e construção da fechadura que você está tentando abrir. Fechaduras de qualidade superior podem exigir múltiplos sucessos para serem destrancadas. Se não tiver as ferramentas adequadas, o Mestre pode permitir que você use gazuas improvisadas, que são tratadas como um kit precário.</p><hr /><p><strong>Sucesso Crítico</strong> Você destranca a fechadura, ou alcança dois sucessos para abrir uma fechadura que exige mais de um sucesso. Você não deixa vestígio de sua adulteração.</p>\n<p><strong>Sucesso</strong> Você abre a fechadura, ou alcança um sucesso para abrir uma fechadura que exige mais de um sucesso. Você deixa dano que indica que a fechadura foi aberta com gazuas sob inspeção cuidadosa.</p>\n<p><strong>Falha Crítica</strong> Você quebra seu kit e deixa dano óbvio. Consertar um kit quebrado exige usar Manufatura para @UUID[Compendium.pf2e.actionspf2e.Item.bT3skovyLUtP22ME]{Reparar} ou então trocar por @UUID[Compendium.pf2e.equipment-srd.Item.Sw7MBLASN3xK4Y44]{apetrechos de reposição} (custando 3 pp, ou 3 po para um @UUID[Compendium.pf2e.equipment-srd.Item.BznmPaRjI4Orb0IH]{kit de ladrão de infiltrador}).</p>",
+        "Notes": {
+          "criticalFailure": "<strong>Falha Crítica</strong> Você quebra seu kit e deixa dano óbvio. Consertar um kit quebrado exige usar Manufatura para @UUID[Compendium.pf2e.actionspf2e.Item.bT3skovyLUtP22ME]{Reparar} ou então trocar por @UUID[Compendium.pf2e.equipment-srd.Item.Sw7MBLASN3xK4Y44]{apetrechos de reposição}.",
+          "criticalSuccess": "<strong>Sucesso Crítico</strong> Você destranca a fechadura, ou alcança dois sucessos para abrir uma fechadura que exige mais de um sucesso. Você não deixa vestígio de sua adulteração.",
+          "success": "<strong>Sucesso</strong> Você abre a fechadura, ou alcança um sucesso para abrir uma fechadura que exige mais de um sucesso. Você deixa dano que indica que a fechadura foi aberta com gazuas sob inspeção cuidadosa."
+        },
+        "Title": "Abrir Fechadura"
+      },
+      "PlotCourse": {
+        "Description": "<p>Você se prepara para uma viagem mais longa pelas estrelas, provavelmente usando o motor de Deriva de sua espaçonave (ou um dispositivo similar de viagem mais rápida que a luz). Tente um teste de Pilotagem para determinar se consegue traçar uma rota adequada até seu destino final. O Mestre determina quanto tempo essa atividade leva e a CD.</p><p><strong>Sucesso Crítico</strong> Você consegue chegar ao seu destino na metade do tempo previsto (mínimo de 1 dia).<br><strong>Sucesso</strong> Você cria um plano de navegação viável que o leva ao destino pretendido no prazo.<br><strong>Falha</strong> Seu plano tem vários problemas, e você acaba chegando atrasado ao seu destino.<br><strong>Falha Crítica</strong> Você chega a um sistema estelar desconhecido, o que exige traçar uma nova rota até seu destino (provavelmente com uma CD maior devido ao ponto de partida desconhecido).</p>",
+        "Notes": {
+          "criticalFailure": "<strong>Falha Crítica</strong> Você chega a um sistema estelar desconhecido, o que exige traçar uma nova rota até seu destino (provavelmente com uma CD maior devido ao ponto de partida desconhecido).",
+          "criticalSuccess": "<strong>Sucesso Crítico</strong> Você consegue chegar ao seu destino na metade do tempo previsto (mínimo de 1 dia).",
+          "failure": "<strong>Falha</strong> Seu plano tem vários problemas, e você acaba chegando atrasado ao seu destino.",
+          "success": "<strong>Sucesso</strong> Você cria um plano de navegação viável que o leva ao destino pretendido no prazo."
+        },
+        "Title": "Traçar Rota"
+      },
+      "PointOut": {
+        "Description": "<p><strong>Requerimentos</strong> Uma criatura está indetectada por um ou mais dos seus aliados, mas não por você.</p>\n<hr />\n<p>Você indica para um ou mais aliados uma criatura que você pode ver, gesticulando em direção a ela e descrevendo sua distância verbalmente. Essa criatura fica @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{escondida} para seus aliados, em vez de @UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{indetectada}. Isso só funciona para aliados que possam vê-lo e que estejam em uma posição em que poderiam detectar o alvo. Se seus aliados não puderem ouvir ou entender você, eles devem obter sucesso em um teste de @Check[perception|defense:stealth]{Percepção} contra a CD de Furtividade da criatura ou entendem errado e acreditam que o alvo está em outro local.</p>",
+        "Title": "Apontar"
+      },
+      "RaiseAShield": {
+        "BadArgs": "Esta ação deve ser realizada com exatamente um personagem ou PdM.",
+        "Content": "{actor} ergue seu {shield}.",
+        "Description": "<p><strong>Requerimentos</strong> Você está empunhando um escudo.</p>\n<hr />\n<p>Você posiciona seu escudo para se proteger. Quando tiver Erguido um Escudo, você recebe o bônus de circunstância dele na CA. Seu escudo permanece erguido até o início do seu próximo turno.</p>",
+        "LowerTitle": "Abaixar Escudo",
+        "NoShieldEquipped": "{actor} deve ter um escudo equipado.",
+        "ReactionTitle": "Escudo Reativo",
+        "ShieldIsBroken": "O {shield} de {actor} está quebrado.",
+        "ShieldIsDestroyed": "O {shield} de {actor} está destruído.",
+        "ShortTitle": "Erguer",
+        "SingleActionTitle": "Erguer Escudo",
+        "Title": "Erguer Escudo"
+      },
+      "Ready": {
+        "Description": "<p>Você se prepara para usar uma ação que ocorrerá fora do seu turno. Escolha uma ação única ou ação livre que você pode usar e determine um acionamento. Seu turno termina imediatamente. Se o acionamento determinado ocorrer antes do início do seu próximo turno, você pode usar a ação escolhida como uma reação (desde que ainda cumpra os requerimentos para usá-la). Você não pode Preparar uma ação livre que já tem um acionamento.</p>\n<p>Se você estiver sofrendo uma penalidade por ataques múltiplos e preparar uma ação de ataque, seu ataque preparado sofre a penalidade que você tinha no momento em que usou Preparar. Esse é um dos poucos casos em que a penalidade por ataques múltiplos é aplicada fora do seu turno.</p>",
+        "Title": "Preparar"
+      },
+      "RecallKnowledge": {
+        "Description": "<p>Você faz um teste de perícia para tentar se lembrar de alguma informação sobre um assunto relacionado à perícia. Sugira qual perícia você gostaria de usar e faça uma pergunta ao Mestre. Ele determina a CD. Você pode precisar colaborar com o Mestre para deixar a pergunta mais específica ou escolher a perícia, e caso não goste das opções, você pode decidir não Recordar Conhecimento antes de se comprometer com a ação.</p>\n<p><strong>Sucesso Crítico</strong> Você se recorda da informação corretamente. O Mestre responde à sua pergunta com sinceridade e compartilha informações ou contexto adicionais, ou responde a uma segunda pergunta.</p>\n<p><strong>Sucesso</strong> Você se recorda da informação corretamente. O Mestre responde à sua pergunta com sinceridade.</p>\n<p><strong>Falha Crítica</strong> Você se recorda da informação incorretamente. O Mestre responde à sua pergunta com uma mentira (ou decide não conceder informação, como em uma falha).</p>",
+        "Notes": {
+          "criticalFailure": "<strong>Falha Crítica</strong> Você se recorda da informação incorretamente. O Mestre responde à sua pergunta com uma mentira (ou decide não conceder informação, como em uma falha).",
+          "criticalSuccess": "<strong>Sucesso Crítico</strong> Você se recorda da informação corretamente. O Mestre responde à sua pergunta com sinceridade e compartilha informações ou contexto adicionais, ou responde a uma segunda pergunta.",
+          "success": "<strong>Sucesso</strong> Você se recorda da informação corretamente. O Mestre responde à sua pergunta com sinceridade."
+        },
+        "SampleTasks": {
+          "Caption": "Os exemplos a seguir usam Sociedade ou Religião.",
+          "Untrained": "nome de um governante, chefe de estado, nobre importante ou divindade maior",
+          "Trained": "linha de sucessão de uma família nobre importante, doutrinas centrais de uma divindade maior",
+          "Expert": "genealogia de um nobre menor, ensinamentos de um sacerdote antigo",
+          "Master": "hierarquia da corte nobre de um gênio, principais templos extraplanares de uma divindade",
+          "Legendary": "existência de um herdeiro nobre há muito desaparecido, doutrinas secretas de uma religião"
+        },
+        "Title": "Recordar Conhecimento",
+        "Warning": {
+          "NoSkill": "A ação Recordar Conhecimento pode ser usada com diferentes perícias, e nenhuma perícia foi especificada."
+        }
+      },
+      "Release": {
+        "Description": "<p>Você solta algo que está segurando na mão ou mãos. Isso pode ser soltar um item, remover uma mão da arma enquanto continua segurando-a com a outra, largar uma corda presa a um candelabro ou outra ação parecida. Ao contrário da maioria das ações de manuseio, Largar não aciona reações que podem ser acionadas por ações com o traço manuseio (como Golpe Reativo).</p>\n<p>Se quiser preparar-se para Largar algo fora de seu turno, use a atividade @UUID[Compendium.pf2e.actionspf2e.Item.dLgAMt3TbkmLkUqE]{Preparar}.</p>",
+        "Drop": {
+          "Description": "{actor} larga sua {weapon} no chão.",
+          "Title": "Largar"
+        },
+        "Grip": {
+          "Description": "{actor} solta uma mão de sua {weapon}.",
+          "Title": "Mudar Empunhadura (1M)"
+        },
+        "Title": "Largar"
+      },
+      "Repair": {
+        "Chat": {
+          "ItemDamaged": "{itemName} sofreu {damageDealt} pontos de dano e agora tem {afterDamageHitPoints} de {maximumHitPoints} Pontos de Vida.",
+          "ItemRepaired": "{itemName} teve {repairedDamage} pontos de dano reparados e agora tem {afterRepairHitPoints} de {maximumHitPoints} Pontos de Vida."
+        },
+        "Error": {
+          "ItemReferenceMismatch": "Reparar aceita apenas itens físicos de um ator."
+        },
+        "Labels": {
+          "DamageMitigatedByHardness": "A tentativa de Reparar com falha crítica não causou dano ao item devido à Dureza.",
+          "DealItemDamage": "Causar {value} de dano ao item",
+          "Hardness": "Dureza",
+          "ItemLevelRepairDC": "CD para Reparar item de nível {level}",
+          "RestoreItemHitPoints": "Restaurar {value} Pontos de Vida do item",
+          "RollItemDamage": "Jogar {value} de dano"
+        },
+        "Notes": {
+          "criticalFailure": "<strong>Falha Crítica</strong> Você causa 2d6 de dano ao item. Aplique a Dureza do item a este dano.",
+          "criticalSuccess": "<strong>Sucesso Crítico</strong> Você restaura 10 Pontos de Vida do item, mais 10 Pontos de Vida adicionais por grau de proficiência que tiver em Manufatura (um total de 20 PV se for treinado, 30 PV se for especialista, 40 PV se for mestre ou 50 PV se for lendário).",
+          "success": "<strong>Sucesso</strong> Você restaura 5 Pontos de Vida do item, mais 5 adicionais por grau de proficiência que tiver em Manufatura (um total de 10 PV se for treinado, 15 PV se for especialista, 20 PV se for mestre ou 25 PV se for lendário)."
+        },
+        "SelectItemDialog": {
+          "CancelButtonLabel": "Cancelar",
+          "DropItemZoneLabel": "Arraste o item aqui...",
+          "RepairButtonLabel": "Reparar",
+          "Title": "Selecionar item para Reparar"
+        },
+        "Title": "Reparar",
+        "Warning": {
+          "NotPhysicalItem": "O item especificado {item} não é um item físico."
+        }
+      },
+      "Reposition": {
+        "Description": "<p><strong>Requerimentos</strong> Você tem uma mão livre, ou está agarrando ou restringindo o alvo. Seu alvo não pode ser mais de um tamanho maior que você.</p><hr /><p>Você move uma criatura ou objeto para outro espaço. Faça um teste de [[/act reposition]]{Atletismo} contra a CD de Fortitude do alvo.</p><hr /><p><strong>Sucesso Crítico</strong> Você move a criatura até 3 metros (10 pés). Ela deve permanecer ao seu alcance durante todo o movimento, e você não pode movê-la contra ou através de obstáculos.</p>\n<p><strong>Sucesso</strong> Você move o alvo até 1,5 metro (5 pés). Ele deve permanecer ao seu alcance durante todo o movimento, e você não pode movê-lo contra ou através de obstáculos.</p>\n<p><strong>Falha Crítica</strong> O alvo pode mover você até 1,5 metro (5 pés), como se tivesse sido bem-sucedido em Reposicioná-lo.</p>",
+        "Notes": {
+          "criticalFailure": "<strong>Falha Crítica</strong> O alvo pode mover você até 1,5 metro (5 pés), como se tivesse sido bem-sucedido em Reposicioná-lo.",
+          "criticalSuccess": "<strong>Sucesso Crítico</strong> Você move a criatura até 3 metros (10 pés). Ela deve permanecer ao seu alcance durante todo o movimento, e você não pode movê-la contra ou através de obstáculos.",
+          "success": "<strong>Sucesso</strong> Você move o alvo até 1,5 metro (5 pés). Ele deve permanecer ao seu alcance durante todo o movimento, e você não pode movê-lo contra ou através de obstáculos."
+        },
+        "Title": "Reposicionar"
+      },
+      "Request": {
+        "Description": "<p>Você pode fazer um pedido a uma criatura que seja amistosa ou prestativa com você. É necessário formular o pedido de uma forma que o alvo aceitaria, considerando a atitude dele em relação a você. O Mestre define a CD do teste de [[/act request]]{Diplomacia} com base na dificuldade do pedido. Alguns pedidos são tão desagradáveis ou impossíveis que até mesmo um PdM prestativo jamais concordaria.</p><hr /><p><strong>Sucesso Crítico</strong> O alvo concorda com o pedido sem ressalvas.</p>\n<p><strong>Sucesso</strong> O alvo concorda com o pedido, mas pode exigir mais provisões ou alterações no pedido.</p>\n<p><strong>Falha</strong> O alvo rejeita o pedido, mas pode propor uma alternativa menos extrema.</p>\n<p><strong>Falha Crítica</strong> O alvo não apenas recusa o pedido, como a atitude dele em relação a você diminui em um passo devido à temeridade do pedido.</p>",
+        "Notes": {
+          "criticalFailure": "<strong>Falha Crítica</strong> O alvo não apenas recusa o pedido, como a atitude dele em relação a você diminui em um passo devido à temeridade do pedido.",
+          "criticalSuccess": "<strong>Sucesso Crítico</strong> O alvo concorda com o pedido sem ressalvas.",
+          "failure": "<strong>Falha</strong> O alvo rejeita o pedido, mas pode propor uma alternativa menos extrema.",
+          "success": "<strong>Sucesso</strong> O alvo concorda com o pedido, mas pode exigir mais provisões ou alterações no pedido."
+        },
+        "Title": "Pedir"
+      },
+      "RunOver": {
+        "Description": "<p><strong>Requerimentos</strong> Você está pilotando um veículo.</p>\n<p>(imprudente) Você tenta atropelar criaturas com seu veículo, possivelmente também abalroando uma criatura ou objeto maior. Se mantiver o controle de seu veículo, o veículo se move até duas vezes sua Velocidade em linha reta no rumo atual do veículo. Você tenta atropelar quaisquer criaturas em seu caminho dois tamanhos menores que o veículo ou menores, e pode tentar abalroar uma criatura ou objeto alvo em seu caminho um tamanho menor que o veículo ou maior.</p>\n<p>Cada criatura em seu caminho, incluindo um alvo abalroado, sofre o dano de colisão do veículo (salvamento básico de Reflexos na CD de colisão do veículo). Se o alvo abalroado for um veículo, seu piloto pode tentar um teste de pilotagem no lugar deste salvamento de Reflexos, com os mesmos resultados. Se o alvo de seu abalroamento sofrer dano, você e seu veículo sofrem dano de colisão (sem salvamento) e seu movimento termina.</p>",
+        "Notes": {
+          "failure": "<strong>Falha</strong> O veículo se move até sua Velocidade em linha reta no rumo mais recente, desviando até 45 graus a critério do Mestre, e fica descontrolado."
+        },
+        "Title": "Atropelar"
+      },
+      "Seek": {
+        "Description": "<p>Você procura por sinais de criaturas ou objetos em uma área, possivelmente incluindo portas secretas ou perigos. Escolha uma área para examinar. O Mestre determina a área que você pode analisar com uma ação Buscar — quase sempre é 9 metros (30 pés) ou menos, em qualquer dimensão. O Mestre pode impor uma penalidade se você estiver procurando algo longe de você ou ajustar a quantidade de ações necessárias para Buscar em uma área particularmente lotada de coisas.</p>\n<p>O Mestre fará um único teste secreto de [[/act seek]]{Percepção} por você e vai comparar o resultado com as CDs de Furtividade de quaisquer criaturas @UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{indetectadas} ou @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{escondidas} na área, ou com a CD para detectar cada objeto na área (conforme determinado pelo Mestre ou por alguém que esteja @UUID[Compendium.pf2e.actionspf2e.Item.qVNVSmsgpKFGk9hV]{Ocultando o Objeto}). Uma criatura que você detectar pode permanecer escondida, em vez de se tornar @UUID[Compendium.pf2e.conditionitems.Item.1wQY3JYyhMYeeV2G]{observada}, se você estiver usando um sentido impreciso ou se um efeito (como @UUID[Compendium.pf2e.spells-srd.Item.XXqE1eY3w3z6xJCB]{Invisibilidade}) impedir que o sujeito seja observado.</p><hr /><p><strong>Sucesso Crítico</strong> Qualquer criatura indetectada ou escondida contra a qual você obteve sucesso crítico se torna observada por você. Você descobre a localização de objetos na área contra os quais obteve sucesso crítico.</p>\n<p><strong>Sucesso</strong> Qualquer criatura indetectada contra a qual você obteve sucesso fica escondida para você em vez de indetectada, e qualquer criatura escondida contra a qual você obteve sucesso se torna observada por você. Você descobre a localização de qualquer objeto ou recebe uma pista de onde ele está, conforme determinado pelo Mestre.</p>",
+        "Notes": {
+          "criticalSuccess": "<strong>Sucesso Crítico</strong> Qualquer criatura @UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{indetectada} ou @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{escondida} contra a qual você obteve sucesso crítico se torna @UUID[Compendium.pf2e.conditionitems.Item.1wQY3JYyhMYeeV2G]{observada} por você. Você descobre a localização de objetos na área contra os quais obteve sucesso crítico.",
+          "success": "<strong>Sucesso</strong> Qualquer criatura @UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{indetectada} contra a qual você obteve sucesso fica @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{escondida} para você em vez de indetectada, e qualquer criatura escondida contra a qual você obteve sucesso se torna @UUID[Compendium.pf2e.conditionitems.Item.1wQY3JYyhMYeeV2G]{observada} por você. Você descobre a localização de qualquer objeto ou recebe uma pista de onde ele está, conforme determinado pelo Mestre."
+        },
+        "Title": "Buscar"
+      },
+      "SenseDirection": {
+        "Description": "<p>Baseando-se nas estrelas, na posição do sol, características da geografia ou flora e comportamentos da fauna, você consegue manter-se orientado nos ermos. Isso normalmente requer um único teste de [[/act sense-direction]]{Sobrevivência} por dia, mas alguns ambientes ou circunstâncias podem exigir testes com maior frequência. O Mestre determina a CD e quanto tempo essa atividade leva (geralmente por volta de um minuto). Locais mais incomuns ou com os quais você não esteja familiarizado podem exigir uma graduação de proficiência mínima para Intuir Direção. Se não tiver uma @UUID[Compendium.pf2e.equipment-srd.Item.wob6DB1FFdWs0mbp]{bússola}, você sofre –2 de penalidade de item em testes para Intuir Direção.</p><hr /><p><strong>Sucesso Crítico</strong> Você tem uma noção excelente de onde está. Se estiver em um ambiente com direções cardeais, você as sabe com exatidão.</p>\n<p><strong>Sucesso</strong> Você consegue se orientar o suficiente para evitar se perder por completo. Se estiver em um ambiente com direções cardeais, você tem uma noção geral sobre elas.</p>",
+        "Modifier": {
+          "NoCompass": "Sem Bússola"
+        },
+        "Notes": {
+          "criticalSuccess": "<strong>Sucesso Crítico</strong> Você tem uma noção excelente de onde está. Se estiver em um ambiente com direções cardeais, você as sabe com exatidão.",
+          "success": "<strong>Sucesso</strong> Você consegue se orientar o suficiente para evitar se perder por completo. Se estiver em um ambiente com direções cardeais, você tem uma noção geral sobre elas."
+        },
+        "SampleTasks": {
+          "Untrained": "determinar uma direção cardeal usando o sol",
+          "Trained": "encontrar um caminho coberto de vegetação em uma floresta",
+          "Expert": "navegar por um labirinto de sebes",
+          "Master": "navegar por um labirinto bizantino ou deserto relativamente sem marcos",
+          "Legendary": "navegar por um reino onírico em constante mudança"
+        },
+        "Title": "Intuir Direção"
+      },
+      "SenseMotive": {
+        "Description": "<p>Você tenta determinar se há algo de errado com o comportamento de uma criatura. Escolha uma criatura e procure indícios de linguagem corporal estranha, sinais de nervosismo e outros indicadores de que ela possa estar tentando enganar alguém. O Mestre fará um único teste secreto de [[/act sense-motive]]{Percepção} por você e vai comparar o resultado com a CD de Dissimulação da criatura, a CD de uma magia que esteja afetando o estado mental dela, ou outra CD que ele considere apropriada. Geralmente, você não pode tentar Sentir a Motivação da mesma criatura outra vez até que a situação tenha mudado de forma significativa.</p><hr /><p><strong>Sucesso Crítico</strong> Você determina as verdadeiras intenções da criatura e tem uma boa noção sobre a magia mental que está afetando-a.</p>\n<p><strong>Sucesso</strong> Você consegue determinar se a criatura está se comportando normalmente ou não, mas não descobre as verdadeiras intenções dela ou que magia pode estar afetando-a.</p>\n<p><strong>Falha</strong> Você detecta o que uma criatura que está enganando-o quer que você acredite. Se ela não estiver tentando o enganar, você acredita que ela está se comportando normalmente.</p>\n<p><strong>Falha Crítica</strong> Você obtém uma impressão equivocada sobre as intenções da criatura.</p>",
+        "Notes": {
+          "criticalFailure": "<strong>Falha Crítica</strong> Você obtém uma impressão equivocada sobre as intenções da criatura.",
+          "criticalSuccess": "<strong>Sucesso Crítico</strong> Você determina as verdadeiras intenções da criatura e tem uma boa noção sobre a magia mental que está afetando-a.",
+          "failure": "<strong>Falha</strong> Você detecta o que uma criatura que está enganando-o quer que você acredite. Se ela não estiver tentando o enganar, você acredita que ela está se comportando normalmente.",
+          "success": "<strong>Sucesso</strong> Você consegue determinar se a criatura está se comportando normalmente ou não, mas não descobre as verdadeiras intenções dela ou que magia pode estar afetando-a."
+        },
+        "Title": "Sentir Motivação"
+      },
+      "ShieldBlock": {
+        "SelectAShield": "Selecionar um escudo"
+      },
+      "Shove": {
+        "Description": "<p><strong>Requerimentos</strong> Você tem pelo menos uma mão livre. Seu alvo não pode ser mais de um tamanho maior que você.</p><hr /><p>Você empurra uma criatura para longe de você. Faça um teste de [[/act shove]]{Atletismo} contra a CD de Fortitude do alvo.</p><hr /><p><strong>Sucesso Crítico</strong> Você empurra o alvo até 3 metros (10 pés) para longe de você. Você pode Andar atrás dele, mas precisa se mover a mesma distância e na mesma direção que ele.</p>\n<p><strong>Sucesso</strong> Você empurra o alvo 1,5 metro (5 pés) para longe de você. Você pode Andar atrás dele, mas precisa se mover a mesma distância e na mesma direção que ele.</p>\n<p><strong>Falha Crítica</strong> Você perde o equilíbrio e cai @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{prostrado}.</p>",
+        "Notes": {
+          "criticalFailure": "<strong>Falha Crítica</strong> Você perde o equilíbrio e cai @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{prostrado}.",
+          "criticalSuccess": "<strong>Sucesso Crítico</strong> Você empurra o alvo até 3 metros (10 pés) para longe de você. Você pode Andar atrás dele, mas precisa se mover a mesma distância e na mesma direção que ele.",
+          "success": "<strong>Sucesso</strong> Você empurra o alvo 1,5 metro (5 pés) para longe de você. Você pode Andar atrás dele, mas precisa se mover a mesma distância e na mesma direção que ele."
+        },
+        "Title": "empurrar"
+      },
+      "Sneak": {
+        "Description": "<p>Você tenta se mover para outro local ao mesmo tempo que fica ou permanece indetectado. Ande até metade de sua Velocidade. (Você pode usar Esgueirar-se ao Escavar, Escalar, Voar ou Nadar, em vez de Andar, se tiver o tipo de movimento correspondente, mas move-se até metade da Velocidade utilizada.)</p>\n<p>No fim de seu movimento, o Mestre joga seu teste de [[/act sneak]] em segredo e compara o resultado à CD de Percepção de cada criatura de quem você estava @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{escondido} ou por quem estava @UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{indetectado} no início de seu movimento. Se você tiver cobertura ou cobertura maior contra a criatura ao longo do movimento, recebe o +2 de bônus de circunstância da cobertura (ou +4, se tiver cobertura maior) nesse teste de Furtividade. Por estar se movendo, o aumento no bônus de Obter Cobertura não se aplica. Você não pode fazer esse teste contra uma criatura se, ao fim do seu movimento, não estiver @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{ocultado} ou tiver cobertura ou cobertura maior contra ela. Nesse caso, você automaticamente se torna observado por ela.</p>\n<hr />\n<p><strong>Sucesso</strong> Você fica indetectado pela criatura durante o seu movimento e permanece indetectado por ela após mover-se.</p>\n<p>Você se torna observado assim que fizer qualquer coisa além de Esconder-se, Esgueirar-se ou Dar um Passo. Se você tentar Golpear uma criatura, ela permanece @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenida} contra esse ataque, e então você se torna observado. Se fizer qualquer outra coisa, você se torna observado logo antes de agir, a menos que o Mestre determine o contrário. O Mestre pode permitir que você realize uma ação particularmente discreta sem ser notado, possivelmente exigindo outro teste de Furtividade. Se falar ou fizer um barulho alto deliberadamente, você fica escondido em vez de indetectado.</p>\n<p>Se uma criatura usar @UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{Buscar} e você ficar escondido para ela como resultado, deve Esgueirar-se se quiser ficar indetectado por essa criatura novamente.</p>\n<p><strong>Falha</strong> Um som revelador ou outro sinal denuncia sua posição, embora você ainda não seja visto. Você fica escondido da criatura durante todo o seu movimento e permanece assim.</p>\n<p><strong>Falha Crítica</strong> Você é avistado! Você fica observado pela criatura durante todo o seu movimento e permanece assim. Se estiver @UUID[Compendium.pf2e.conditionitems.Item.zJxUflt9np0q4yML]{invisível} e estava escondido da criatura, em vez de ficar observado, você fica escondido durante todo o seu movimento e permanece assim.</p>",
+        "Notes": {
+          "criticalFailure": "<strong>Falha Crítica</strong> Você é avistado! Você fica observado pela criatura durante todo o seu movimento e permanece assim. Se estiver invisível e estava escondido da criatura, em vez de ficar observado, você fica escondido durante todo o seu movimento e permanece assim.",
+          "failure": "<strong>Falha</strong> Um som revelador ou outro sinal denuncia sua posição, embora você ainda não seja visto. Você fica escondido da criatura durante todo o seu movimento e permanece assim.",
+          "success": "<strong>Sucesso</strong> Você fica indetectado pela criatura durante o seu movimento e permanece indetectado por ela após mover-se."
+        },
+        "Title": "Esgueirar-se"
+      },
+      "Squeeze": {
+        "Description": "<p>Você contorce seu corpo para [[/act squeeze]]{Espremer-se} através de um espaço tão pequeno que mal consegue passar. Esta ação é para espaços excepcionalmente pequenos; muitos espaços apertados são terreno difícil pelo qual você pode se mover mais rapidamente e sem um teste.</p><hr /><p><strong>Sucesso Crítico</strong> Você se espreme pelo espaço apertado em 1 minuto por 3 metros (10 pés) de passagem espremida.</p>\n<p><strong>Sucesso</strong> Você se espreme em 1 minuto por 1,5 metro (5 pés).</p>\n<p><strong>Falha Crítica</strong> Você fica preso no espaço apertado. Enquanto estiver preso, pode gastar 1 minuto tentando outro teste de Acrobatismo com a mesma CD. Qualquer resultado nesse teste que não seja uma falha crítica faz você se soltar.</p>",
+        "Notes": {
+          "criticalFailure": "<strong>Falha Crítica</strong> Você fica preso no espaço apertado. Enquanto estiver preso, pode gastar 1 minuto tentando outro teste de Acrobatismo com a mesma CD. Qualquer resultado nesse teste que não seja uma falha crítica faz você se soltar.",
+          "criticalSuccess": "<strong>Sucesso Crítico</strong> Você se espreme pelo espaço apertado em 1 minuto por 3 metros (10 pés) de passagem espremida.",
+          "success": "<strong>Sucesso</strong> Você se espreme em 1 minuto por 1,5 metro (5 pés)."
+        },
+        "SampleTasks": {
+          "Trained": "espaço em que seus ombros mal cabem",
+          "Master": "espaço em que sua cabeça mal cabe"
+        },
+        "Title": "Espremer-se"
+      },
+      "Stand": {
+        "Description": "<p>Você se levanta se estiver @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{prostrado}.</p>",
+        "Title": "Levantar-se"
+      },
+      "Steal": {
+        "Description": "<p>Você tenta pegar um objeto pequeno de outra criatura sem ser notado. Normalmente, você só pode Furtar objetos de Volume insignificante e falha automaticamente se a criatura estiver em combate ou em guarda, além de precisar de uma mão livre para realizar a ação.</p>\n<p>Tente um teste de [[/act steal]]{Ladroagem} para determinar se consegue Furtar o objeto. A CD costuma ser a CD de Percepção da criatura que está equipada com o objeto. É mais fácil furtar um objeto que está vestido, mas não cuidadosamente guardado (como uma bolsa frouxamente carregada cheia de moedas, ou um objeto dentro de tal bolsa). O Mestre pode aumentar a CD se o objeto estiver protegido ou se a natureza do objeto torná-lo mais difícil de furtar (como um item muito pequeno em uma mochila grande, ou uma folha de pergaminho misturada com outros documentos). Por exemplo, a CD normalmente é 5 maior se o objeto estiver em um bolso, segurado na mão de uma criatura ou protegido de modo similar.</p>\n<p>Você também pode precisar comparar o resultado de seu teste de Ladroagem contra as CDs de Percepção de observadores além da pessoa usando o objeto. O Mestre pode impor uma penalidade de circunstância às CDs de observadores que estejam distraídos.</p><hr /><p><strong>Sucesso</strong> Você furta o item sem que o portador perceba, ou um observador não vê você tomar ou tentar tomar o item.</p>\n<p><strong>Falha</strong> O portador do item percebe sua tentativa antes que você consiga tomar o objeto, ou um observador vê você tomar ou tentar tomar o item. O Mestre determina a reação de qualquer criatura que perceba seu furto.</p>",
+        "Notes": {
+          "failure": "<strong>Falha</strong> O portador do item percebe sua tentativa antes que você consiga tomar o objeto, ou um observador vê você tomar ou tentar tomar o item. O Mestre determina a reação de qualquer criatura que perceba seu furto.",
+          "success": "<strong>Sucesso</strong> Você furta o item sem que o portador perceba, ou um observador não vê você tomar ou tentar tomar o item."
+        },
+        "Pocketed": "Objeto no bolso ou protegido",
+        "Title": "Furtar"
+      },
+      "SteelYourResolve": {
+        "BadArgs": "Esta ação deve ser realizada com exatamente um personagem ou PdM.",
+        "Content": "Gastar um Ponto de Determinação e recuperar estamina?",
+        "NoStamina": "{name} está cansado e precisa ir para a cama! Não restam Pontos de Determinação.",
+        "RecoverStamina": "{name} tem {ratio} Pontos de Estamina e gasta um Ponto de Determinação, recuperando metade de sua Estamina máxima.",
+        "StaminaNotEnabled": "A variante de Estamina não está habilitada.",
+        "Title": "Fortalecer sua Determinação"
+      },
+      "Step": {
+        "Description": "<p><strong>Requerimentos</strong> Sua Velocidade é de pelo menos 3 metros (10 pés).</p>\n<hr />\n<p>Você se move 1,5 metro (5 pés) com cuidado. Diferente da maioria dos tipos de movimento, Dar um Passo não aciona reações que possam ser acionadas por ações de movimento ou por sair ou entrar em um quadrado, como @UUID[Compendium.pf2e.actionspf2e.Item.KAVf7AmRnbCAHrkT]{Golpe Reativo}.</p>\n<p>Você não pode Dar um Passo para um quadrado de terreno difícil nem utilizando uma Velocidade que não seja a sua Velocidade terrestre.</p>",
+        "Title": "Dar um Passo"
+      },
+      "Stop": {
+        "Description": "<p><strong>Requerimentos</strong> Você está pilotando um veículo em movimento.</p>\n<p>Você faz o veículo parar.</p>",
+        "Title": "Parar"
+      },
+      "Stride": {
+        "Description": "<p>Você se move até sua Velocidade.</p>",
+        "Title": "Andar"
+      },
+      "Strike": {
+        "Description": "<p>Você ataca com uma arma que está empunhando ou faz um ataque desarmado, visando uma criatura ao seu alcance (para um ataque corpo a corpo) ou dentro da distância (para um ataque à distância). Faça um teste de ataque usando o modificador de ataque da arma ou ataque desarmado que está usando e compare o resultado com a CA do alvo para determinar o efeito.</p>\n<hr />\n<p><strong>Sucesso Crítico</strong> Você faz a jogada de dano correspondente à sua arma ou ataque desarmado e causa o dobro do dano.</p>\n<p><strong>Sucesso</strong> Você faz a jogada de dano correspondente à sua arma ou ataque desarmado e causa dano.</p>",
+        "Notes": {
+          "criticalSuccess": "<strong>Sucesso Crítico</strong> Você faz a jogada de dano correspondente à sua arma ou ataque desarmado e causa o dobro do dano.",
+          "success": "<strong>Sucesso</strong> Você faz a jogada de dano correspondente à sua arma ou ataque desarmado e causa dano."
+        },
+        "Title": "Golpear"
+      },
+      "Stunt": {
+        "BackOff": {
+          "Notes": {
+            "success": "<strong>Sucesso</strong> Mova-se para trás até metade da Velocidade."
+          },
+          "Title": "Recuar"
+        },
+        "BarrelRoll": {
+          "Notes": {
+            "success": "<strong>Sucesso</strong> Mova-se até metade da Velocidade para receber +2 de bônus de estado na CA."
+          },
+          "Title": "Rolamento"
+        },
+        "Description": "<p>Você realiza uma manobra arriscada enquanto Conduz seu veículo, aprimorando temporariamente suas capacidades efetivas sob o risco de perder o controle. Conduza seu veículo e escolha uma manobra arriscada. Todos os testes de Pilotagem tentados como parte de sua Manobra Arriscada sofrem a penalidade indicada, incluindo testes de Pilotagem feitos para realizar uma ação imprudente. Se a ação Conduzir e a Manobra Arriscada forem ambas imprudentes, você deve tentar o teste de Pilotagem para manter o controle do veículo duas vezes.</p>\n<table class=\"pf2e\"><caption>Manobras Arriscadas</caption><thead><tr><th>Manobra Arriscada</th><th>Penalidade</th><th>Benefício</th></tr></thead><tbody><tr><td>Recuar</td><td>–1</td><td>Mova-se para trás até metade da Velocidade.</td></tr><tr><td>Evadir</td><td>–1</td><td>Mova-se até metade da Velocidade para receber +1 de bônus de estado na CA.</td></tr><tr><td>Girar e Acelerar</td><td>–1</td><td>Mova-se até metade da Velocidade e então vire em qualquer direção.</td></tr><tr><td>Rolamento</td><td>–2</td><td>Mova-se até metade da Velocidade para receber +2 de bônus de estado na CA.</td></tr><tr><td>Passagem Rasante</td><td>–2</td><td>Mova-se até metade da Velocidade através de um quadrado inimigo.</td></tr><tr><td>Derrapar</td><td>–2</td><td>Mova-se lateralmente até metade da Velocidade sem virar.</td></tr><tr><td>Virar no Lugar</td><td>–2</td><td>Vire e então mova-se até sua Velocidade total.</td></tr></tbody></table>",
+        "Drift": {
+          "Notes": {
+            "success": "<strong>Sucesso</strong> Mova-se lateralmente até metade da Velocidade sem virar."
+          },
+          "Title": "Derrapar"
+        },
+        "Evade": {
+          "Notes": {
+            "success": "<strong>Sucesso</strong> Mova-se até metade da Velocidade para receber +1 de bônus de estado na CA."
+          },
+          "Title": "Evadir"
+        },
+        "FlipAndBurn": {
+          "Notes": {
+            "success": "<strong>Sucesso</strong> Mova-se até metade da Velocidade e então vire em qualquer direção."
+          },
+          "Title": "Girar e Acelerar"
+        },
+        "Flyby": {
+          "Notes": {
+            "success": "<strong>Sucesso</strong> Mova-se até metade da Velocidade através de um quadrado inimigo."
+          },
+          "Title": "Passagem Rasante"
+        },
+        "Modifiers": {
+          "RecklessPiloting": "Pilotagem Imprudente"
+        },
+        "Notes": {
+          "failure": "<strong>Falha</strong> O veículo se move até sua Velocidade em linha reta no rumo mais recente, desviando até 45 graus a critério do Mestre, e fica descontrolado."
+        },
+        "Title": "Manobra Arriscada",
+        "TurnInPlace": {
+          "Notes": {
+            "success": "<strong>Sucesso</strong> Vire e então mova-se até sua Velocidade total."
+          },
+          "Title": "Virar no Lugar"
+        }
+      },
+      "Subsist": {
+        "AfterExplorationPenalty": "Após Exploração",
+        "Description": "<p>Você tenta encontrar comida e abrigo para si mesmo e possivelmente outras pessoas, com um padrão de vida. Isto normalmente usa [[/act subsist statistic=society]]{Sociedade} se você estiver em um assentamento ou [[/act subsist statistic=survival]]{Sobrevivência} se estiver em ambiente selvagem. O Mestre determina a CD de acordo com a natureza do lugar onde você está tentando Subsistir. Você pode precisar de uma graduação de proficiência mínima para Subsistir em ambientes particularmente estranhos. Ao contrário da maioria das atividades de recesso, você pode Subsistir após 8 horas ou menos de exploração, mas sofre –5 de penalidade se fizer isso.</p><hr /><p><strong>Sucesso Crítico</strong> Você fornece subsistência para si mesmo e mais uma criatura, ou aprimora o seu próprio alimento e abrigo, beneficiando-se de um padrão de vida confortável.</p>\n<p><strong>Sucesso</strong> Você encontra alimento o suficiente para si mesmo e abrigo com proteção básica contra os elementos, beneficiando-se de um padrão de vida de subsistência.</p>\n<p><strong>Falha</strong> Você fica exposto aos elementos e não consegue alimento o suficiente, ficando @UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{fatigado} até conseguir alimento e abrigo o suficiente.</p>\n<p><strong>Falha Crítica</strong> Você atrai problemas, come algo que não deveria ou piora sua situação de outra forma. Você sofre –2 de penalidade de circunstância em testes para Subsistir por 1 semana. Você não encontra alimento algum; se não tiver reservas, corre o risco de morrer de fome ou sede se continuar falhando.</p>\n<p>@UUID[Compendium.pf2e.other-effects.Item.wHWWHkjDXmJl4Ia6]{Efeito: Situação Adversa para Subsistir}</p>",
+        "Notes": {
+          "criticalFailure": "<strong>Falha Crítica</strong> Você atrai problemas, come algo que não deveria ou piora sua situação de outra forma. Você sofre –2 de penalidade de circunstância em testes para Subsistir por 1 semana. Você não encontra alimento algum; se não tiver reservas, corre o risco de morrer de fome ou sede se continuar falhando. @UUID[Compendium.pf2e.other-effects.Item.wHWWHkjDXmJl4Ia6]{Efeito: Situação Adversa para Subsistir}",
+          "criticalSuccess": "<strong>Sucesso Crítico</strong> Você fornece subsistência para si mesmo e mais uma criatura, ou aprimora o seu próprio alimento e abrigo, beneficiando-se de um padrão de vida confortável.",
+          "failure": "<strong>Falha</strong> Você fica exposto aos elementos e não consegue alimento o suficiente, ficando @UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{fatigado} até conseguir alimento e abrigo o suficiente.",
+          "success": "<strong>Sucesso</strong> Você encontra alimento o suficiente para si mesmo e abrigo com proteção básica contra os elementos, beneficiando-se de um padrão de vida de subsistência."
+        },
+        "SampleTasks": {
+          "Untrained": "uma floresta exuberante com clima calmo ou uma cidade grande com recursos abundantes",
+          "Trained": "colinas ou aldeia típicas",
+          "Expert": "montanhas típicas ou vilarejo isolado",
+          "Master": "deserto típico ou cidade sob cerco",
+          "Legendary": "ermo árido ou cidade de mortos-vivos"
+        },
+        "Title": "Subsistir",
+        "Warning": {
+          "NoSkill": "A ação Subsistir pode ser usada com diferentes perícias, e nenhuma perícia foi especificada. Isto normalmente usa Sociedade se você estiver em um assentamento ou Sobrevivência se estiver em ambiente selvagem."
+        }
+      },
+      "Sustain": {
+        "Description": "<p>Escolha um dos seus efeitos de duração sustentada ou que liste um benefício especial quando você o Sustenta. A maioria desses efeitos é concedida por magias ou ativações de itens mágicos. Se o efeito tiver duração sustentada, ela é estendida até o fim do seu próximo turno (Sustentar mais de uma vez no mesmo turno não estende a duração para turnos subsequentes). Se uma habilidade puder ser sustentada, mas não indicar por quanto tempo, ela pode ser sustentada por até 10 minutos.</p>\n<p>Alguns efeitos podem listar benefícios adicionais que ocorrem se você Sustentá-los, e isso pode aparecer até mesmo em efeitos que não têm duração sustentada. Se o efeito tiver um benefício especial e duração sustentada, a sua ação Sustentar estende a duração dele e concede o benefício especial.</p>\n<p>Se sua ação Sustentar for interrompida, a habilidade é encerrada.</p>",
+        "Title": "Sustentar"
+      },
+      "Swim": {
+        "Description": "<p>Você tenta um teste de [[/act swim]]{Atletismo} para se mover uma distância máxima de 3 metros (10 pés) pela água. O Mestre determina a CD com base na turbulência ou perigo da água; na maioria das ocorrências de água calma, você obtém sucesso crítico automático. Se sua Velocidade terrestre for 12 metros (40 pés) ou maior, aumente a distância máxima possível em 1,5 metro (5 pés) para cada 6 metros (20 pés) de Velocidade acima de 6 metros (20 pés).</p>\n<p>Se você encerrar seu turno na água e não tiver obtido sucesso em uma ação Nadar nesse turno, afunda 3 metros (10 pés) ou é movido pela corrente, conforme determinado pelo Mestre. Isto não se aplica se sua última ação no turno foi entrar na água.</p><hr /><p><strong>Sucesso Crítico</strong> Você se move pela água, aumentando a distância máxima em 1,5 metro (5 pés).</p>\n<p><strong>Sucesso</strong> Você se move pela água.</p>\n<p><strong>Falha Crítica</strong> Você não faz progresso. Se estiver prendendo a respiração, perde 1 rodada de ar.</p>",
+        "Modifier": {
+          "SwimSpeed": "Velocidade de natação"
+        },
+        "Notes": {
+          "criticalFailure": "<strong>Falha Crítica</strong> Você não faz progresso. Se estiver prendendo a respiração, perde 1 rodada de ar.",
+          "criticalSuccess": "<strong>Sucesso Crítico</strong> Você se move pela água, aumentando a distância máxima em 1,5 metro (5 pés).",
+          "success": "<strong>Sucesso</strong> Você se move pela água."
+        },
+        "SampleTasks": {
+          "Untrained": "lago ou outra água parada",
+          "Trained": "água corrente, como um rio",
+          "Expert": "rio de correnteza rápida",
+          "Master": "mar tempestuoso",
+          "Legendary": "voragem, cachoeira"
+        },
+        "Title": "Nadar"
+      },
+      "TakeControl": {
+        "Description": "<p><strong>Requerimentos</strong> Você está a bordo do veículo e adjacente aos controles dele.</p>\n<p>Você pega as rédeas, o volante ou algum outro mecanismo para controlar o veículo. Tente um teste de pilotagem; em um sucesso, você se torna o piloto do veículo, ou recupera o controle do veículo se ele estava descontrolado. Alguns veículos têm controles complicados que fazem esta ação se tornar uma atividade de várias ações.</p>",
+        "Notes": {
+          "success": "<strong>Sucesso</strong> Você se torna o piloto do veículo, ou recupera o controle do veículo se ele estava descontrolado."
+        },
+        "Title": "Assumir Controle"
+      },
+      "TakeCover": {
+        "Description": "<p><strong>Requerimentos</strong> Você está se beneficiando de cobertura, está perto de uma característica que permita obter cobertura ou está @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{prostrado}.</p>\n<hr />\n<p>Você se pressiona contra uma parede ou se abaixa atrás de um obstáculo para tirar melhor proveito da cobertura. Se teria cobertura padrão, em vez disso recebe cobertura maior, que fornece +4 de bônus de circunstância na CA; em salvamentos de Reflexos contra efeitos de área; e em testes de Furtividade para @UUID[Compendium.pf2e.actionspf2e.Item.XMcnh4cSI32tljXa]{Esconder-se}, @UUID[Compendium.pf2e.actionspf2e.Item.VMozDqMMuK5kpoX4]{Esgueirar-se} ou evitar detecção de outra forma. Caso contrário, você recebe cobertura padrão (um bônus de circunstância de +2 em vez disso). Obter Cobertura dura até você se mover de seu espaço atual, usar uma ação de ataque, ficar @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{inconsciente} ou encerrá-la como uma ação livre.</p>",
+        "TowerShield": {
+          "Description": "{actor} obtém cobertura atrás de seu {shield}."
+        },
+        "ShortTitle": "Obter Cobertura",
+        "Title": "Obter Cobertura"
+      },
+      "Tamper": {
+        "Notes": {
+          "criticalFailure": "<strong>Falha Crítica</strong> Sua sabotagem dá terrivelmente errado, provocando uma pequena explosão em suas próprias ferramentas ou equipamentos. Você sofre [[/r (@actor.level)[fire] #Tamper Backfire]]{dano de fogo igual ao seu nível}.",
+          "criticalSuccess": "<strong>Sucesso Crítico</strong> Sua sabotagem é incrivelmente eficaz. Se sabotou uma arma, o inimigo sofre -2 de penalidade de circunstância em jogadas de ataque e jogadas de dano com essa arma. Se sabotou uma armadura, ela atrapalha o movimento do inimigo, deixando-o desprevenido e impondo -3 metros (-10 pés) de penalidade às Velocidades dele. O efeito dura até o inimigo Interagir para removê-lo, independentemente de qual opção você usou. @UUID[Compendium.pf2e.feat-effects.Item.rzcpTJU9MvW1x1gz]{Efeito: Armadura Sabotada (Sucesso Crítico)} @UUID[Compendium.pf2e.feat-effects.Item.o7qm13OmaYOMwgib]{Efeito: Arma Sabotada (Sucesso Crítico)}",
+          "success": "<strong>Sucesso</strong> Sua sabotagem é temporariamente eficaz. Como sucesso crítico, mas o efeito termina no início do seu próximo turno, mesmo que o inimigo não Interaja para encerrá-lo. @UUID[Compendium.pf2e.feat-effects.Item.IfRkgjyh0JzGalIy]{Efeito: Armadura Sabotada (Sucesso)} @UUID[Compendium.pf2e.feat-effects.Item.4QWayYR3JSL9bk2T]{Efeito: Arma Sabotada (Sucesso)}"
+        },
+        "Title": "Sabotar"
+      },
+      "Track": {
+        "Description": "<p>Você segue rastros, movendo-se até metade da sua Velocidade de viagem, conforme as regras de @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.DUOb8QrlC5t0adkL]{Velocidade de viagem}. Após ser bem-sucedido em um teste para Rastrear, você pode continuar seguindo os rastros sem precisar fazer novos testes por até 1 hora, movendo-se à metade da sua Velocidade.</p>\n<p>Em alguns casos, você pode Rastrear durante um encontro. Nesse caso, Rastrear é uma ação única sem o traço exploração, mas você pode precisar fazer testes com maior frequência por estar em uma situação tensa. O Mestre determina com que frequência você deve tentar este teste.</p>\n<p>Você tenta seu teste de [[/act track]]{Sobrevivência} quando começa a Rastrear, uma vez a cada hora que continuar rastreando, e sempre que algo significativo mudar na trilha. O Mestre determina as CDs desses testes de acordo com o clima, o tipo do terreno e o quão recentes são os rastros.</p<hr /><p><strong>Sucesso</strong> Você encontra a trilha ou continua seguindo a que já estava seguindo.</p>\n<p><strong>Falha</strong> Você perde a trilha, mas pode tentar novamente após 1 hora.</p>\n<p><strong>Falha Crítica</strong> Você perde a trilha e não pode tentar novamente por 24 horas.</p>",
+        "Notes": {
+          "criticalFailure": "<strong>Falha Crítica</strong> Você perde a trilha e não pode tentar novamente por 24 horas.",
+          "failure": "<strong>Falha</strong> Você perde a trilha, mas pode tentar novamente após 1 hora.",
+          "success": "<strong>Sucesso</strong> Você encontra a trilha ou continua seguindo a que já estava seguindo."
+        },
+        "SampleTasks": {
+          "Untrained": "o caminho de um grande exército seguindo uma estrada",
+          "Trained": "rastros relativamente recentes de um urso em fúria pelas planícies",
+          "Expert": "rastros de uma pantera ágil por uma selva, rastros obscurecidos por chuva",
+          "Master": "rastros obscurecidos por neve de inverno, rastros de um camundongo ou criatura menor, rastros deixados em superfícies que não retêm pegadas, como rocha nua",
+          "Legendary": "rastros antigos pelas areias de um deserto ventoso, rastros obscurecidos por uma forte nevasca ou furacão"
+        },
+        "Title": "Rastrear"
+      },
+      "TreatDisease": {
+        "Description": "<p><strong>Requerimentos</strong> Você está vestindo ou segurando um @UUID[Compendium.pf2e.equipment-srd.Item.s1vB3HdXjMigYAnY]{Kit de Curandeiro}</p><hr /><p>Você passa pelo menos 8 horas cuidando de uma criatura doente. Tente um teste de [[/act treat-disease]]{Medicina} contra a CD da doença. Após tentar Tratar uma Doença para uma criatura, você não pode tentar novamente até depois do próximo salvamento dessa criatura contra a doença.</p><hr /><p><strong>Sucesso Crítico</strong> Você concede à criatura +4 de bônus de circunstância no próximo salvamento dela contra a doença.</p>\n<p><strong>Sucesso</strong> Você concede à criatura +2 de bônus de circunstância no próximo salvamento dela contra a doença.</p>\n<p><strong>Falha Crítica</strong> Seus esforços fazem a criatura sofrer −2 de penalidade de circunstância no próximo salvamento dela contra a doença.</p>\n<p>@UUID[Compendium.pf2e.other-effects.Item.TGGdM7XnjQkkijK7]{Efeito: Tratar doenças}</p>",
+        "Notes": {
+          "criticalFailure": "<strong>Falha Crítica</strong> Seus esforços fazem a criatura sofrer −2 de penalidade de circunstância no próximo salvamento dela contra a doença.<br/>@UUID[Compendium.pf2e.other-effects.Item.TGGdM7XnjQkkijK7]{Efeito: Tratar doenças}",
+          "criticalSuccess": "<strong>Sucesso Crítico</strong> Você concede à criatura +4 de bônus de circunstância no próximo salvamento dela contra a doença.<br/>@UUID[Compendium.pf2e.other-effects.Item.TGGdM7XnjQkkijK7]{Efeito: Tratar doenças}",
+          "success": "<strong>Sucesso</strong> Você concede à criatura +2 de bônus de circunstância no próximo salvamento dela contra a doença.<br/>@UUID[Compendium.pf2e.other-effects.Item.TGGdM7XnjQkkijK7]{Efeito: Tratar doenças}"
+        },
+        "Title": "Tratar Doença"
+      },
+      "TreatPoison": {
+        "Description": "<p><strong>Requerimentos</strong> Você está vestindo ou segurando um @UUID[Compendium.pf2e.equipment-srd.Item.s1vB3HdXjMigYAnY]{Kit de Curandeiro}</p><hr /><p>Você trata um paciente para impedir a propagação do veneno. Tente um teste de [[/act treat-poison]]{Medicina} contra a CD do veneno. Após tentar Tratar um Veneno para uma criatura, você não pode tentar novamente até depois da próxima vez que essa criatura tentar um salvamento contra o veneno.</p><hr /><p><strong>Sucesso Crítico</strong> Você concede à criatura +4 de bônus de circunstância no próximo salvamento dela contra o veneno.</p>\n<p><strong>Sucesso</strong> Você concede à criatura +2 de bônus de circunstância no próximo salvamento dela contra o veneno.</p>\n<p><strong>Falha Crítica</strong> Seus esforços fazem a criatura sofrer −2 de penalidade de circunstância no próximo salvamento dela contra o veneno.</p>\n<p>@UUID[Compendium.pf2e.other-effects.Item.1FrAlPeNseApVrX3]{Efeito: Tratar venenos}</p>",
+        "Notes": {
+          "criticalFailure": "<strong>Falha Crítica</strong> Seus esforços fazem a criatura sofrer −2 de penalidade de circunstância no próximo salvamento dela contra o veneno.<br/>@UUID[Compendium.pf2e.other-effects.Item.1FrAlPeNseApVrX3]{Efeito: Tratar venenos}",
+          "criticalSuccess": "<strong>Sucesso Crítico</strong> Você concede à criatura +4 de bônus de circunstância no próximo salvamento dela contra o veneno.<br/>@UUID[Compendium.pf2e.other-effects.Item.1FrAlPeNseApVrX3]{Efeito: Tratar venenos}",
+          "success": "<strong>Sucesso</strong> Você concede à criatura +2 de bônus de circunstância no próximo salvamento dela contra o veneno.<br/>@UUID[Compendium.pf2e.other-effects.Item.1FrAlPeNseApVrX3]{Efeito: Tratar venenos}"
+        },
+        "Title": "Tratar Veneno"
+      },
+      "TreatWounds": {
+        "Content": "Selecione uma CD alvo. Lembre-se de que você não pode tentar uma cura acima de sua proficiência. Se tentar, a CD e a quantidade curada serão reduzidas ao máximo de que você é capaz.",
+        "DC": {
+          "Expert": "Especialista CD 20, +10 de Cura",
+          "Legendary": "Lendário CD 40, +50 de Cura",
+          "Master": "Mestre CD 30, +30 de Cura",
+          "Mod": "Modificador de CD",
+          "Trained": "Treinado CD 15"
+        },
+        "Description": "<p><strong>Requerimentos</strong> Você está vestindo ou segurando um @UUID[Compendium.pf2e.equipment-srd.Item.s1vB3HdXjMigYAnY]{Kit de Curandeiro}.</p>\n<hr />\n<p>Você passa 10 minutos tratando uma criatura viva ferida (podendo escolher a si mesmo como alvo). O alvo fica temporariamente @UUID[Compendium.pf2e.feat-effects.Item.Lb4q2bBAgxamtix5]{imune} a ações Tratar Ferimentos por 1 hora, mas esse intervalo se sobrepõe ao tempo que você passou tratando (portanto, um paciente pode ser tratado uma vez por hora, e não uma vez a cada 70 minutos).</p>\n<p>A CD do teste de Medicina normalmente é 15, embora o Mestre possa ajustá-la de acordo com as circunstâncias, como tratar um paciente ao ar livre durante uma tempestade ou tratar ferimentos magicamente amaldiçoados. Se for especialista em Medicina, você pode, em vez disso, tentar um teste CD 20 para aumentar os Pontos de Vida recuperados em 10; se for mestre em Medicina, pode, em vez disso, tentar um teste CD 30 para aumentar os Pontos de Vida recuperados em 30; e, se for lendário, pode, em vez disso, tentar um teste CD 40 para aumentar os Pontos de Vida recuperados em 50. O dano causado em uma falha crítica permanece o mesmo.</p>\n<p>Se obtiver sucesso no teste, você pode continuar tratando o alvo para conceder cura adicional. Se o tratar por um total de 1 hora, dobre os Pontos de Vida que ele recupera com Tratar Ferimentos.</p>\n<p>O resultado de seu teste de Medicina determina quantos Pontos de Vida o alvo recupera.</p>",
+        "Error": "{name} não é treinado em {skill}.",
+        "Feats": {
+          "MortalHealing": "Cura Mortal",
+          "RiskySurgery": "Cirurgia Arriscada"
+        },
+        "Label": "Tratar Ferimentos",
+        "Rolls": {
+          "RiskySurgery": "Jogada de Dano: Cirurgia Arriscada",
+          "TreatWounds": "Jogada de Cura: Tratar Ferimentos",
+          "TreatWoundsCriticalFailure": "Jogada de Dano: Tratar Ferimentos"
+        },
+        "SkillSelect": "Perícia de Tratar Ferimentos"
+      },
+      "Trip": {
+        "Description": "<p><strong>Requerimentos</strong> Você tem pelo menos uma mão livre. O alvo precisa ser no máximo um tamanho maior que você.</p><hr /><p>Você tenta derrubar o alvo ao chão. Faça um teste de [[/act trip]]{Atletismo} contra a CD de Reflexos do alvo.</p><hr /><p><strong>Sucesso Crítico</strong> O alvo cai @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{prostrado} e sofre @Damage[1d6[bludgeoning]] de dano.</p>\n<p><strong>Sucesso</strong> O alvo cai prostrado.</p>\n<p><strong>Falha Crítica</strong> Você perde o equilíbrio e cai prostrado.</p>",
+        "Notes": {
+          "criticalFailure": "<strong>Falha Crítica</strong> Você perde o equilíbrio e cai @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{prostrado}.",
+          "criticalSuccess": "<strong>Sucesso Crítico</strong> O alvo cai @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{prostrado} e sofre @Damage[1d6[bludgeoning]] de dano.",
+          "success": "<strong>Sucesso</strong> O alvo cai @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{prostrado}."
+        },
+        "Title": "derrubar"
+      },
+      "TumbleThrough": {
+        "Description": "<p>Você Anda até a sua Velocidade. Durante esse movimento, você pode tentar se mover através do espaço de um inimigo. Faça um teste de [[/act tumble-through]]{Acrobatismo} contra a CD de Reflexos do inimigo assim que tentar entrar no espaço dele. Você pode Atravessar Acrobaticamente usando Escalar, Voar, Nadar ou outra ação em vez de Andar no ambiente apropriado.</p>\n<p><strong>Sucesso</strong> Você se move através do espaço do inimigo, tratando os quadrados no espaço dele como terreno difícil (cada 1,5 metro (5 pés) custa 3 metros (10 pés) de movimento). Se não tiver Velocidade suficiente para se mover completamente através do espaço dele, você obtém o mesmo efeito de uma falha.</p>\n<p><strong>Falha</strong> Seu movimento termina, e você aciona reações como se tivesse se movido para fora do quadrado onde começou.</p>",
+        "Notes": {
+          "failure": "<strong>Falha</strong> Seu movimento termina, e você aciona reações como se tivesse se movido para fora do quadrado onde começou.",
+          "success": "<strong>Sucesso</strong> Você se move através do espaço do inimigo, tratando os quadrados no espaço dele como terreno difícil (cada 1,5 metro (5 pés) custa 3 metros (10 pés) de movimento). Se não tiver Velocidade suficiente para se mover completamente através do espaço dele, você obtém o mesmo efeito de uma falha."
+        },
+        "Title": "Atravessar Acrobaticamente"
+      },
+      "WhirlingThrow": {
+        "Notes": {
+          "criticalFailure": "<strong>Falha Crítica</strong> Você não arremessa a criatura, e ela não está mais @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{agarrada} ou @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{restringida} por você.",
+          "criticalSuccess": "<strong>Sucesso Crítico</strong> Você arremessa a criatura até [[/r 10+(5*@actor.abilities.str.mod)]] pés, causando @Damage[((floor((10+(5*@actor.abilities.str.mod))/10))d6 + @actor.abilities.str.mod)[bludgeoning]] de dano, e ela aterrissa @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{prostrada}.",
+          "failure": "<strong>Falha</strong> Você não arremessa a criatura.",
+          "success": "<strong>Sucesso</strong> Você arremessa a criatura até [[/r 10+(5*@actor.abilities.str.mod)]] pés e causa @Damage[((floor((10+(5*@actor.abilities.str.mod))/10))d6 + @actor.abilities.str.mod)[bludgeoning]] de dano."
+        },
+        "Title": "Arremesso Giratório"
+      }
+    },
+    "ActionsCheck": {
+      "acrobatics": "Teste de Acrobatismo",
+      "arcana": "Teste de Arcanismo",
+      "athletics": "Teste de Atletismo",
+      "computers": "Teste de Computação",
+      "crafting": "Teste de Manufatura",
+      "deception": "Teste de Dissimulação",
+      "diplomacy": "Teste de Diplomacia",
+      "fortitude": "Salvamento de Fortitude",
+      "intimidation": "Teste de Intimidação",
+      "medicine": "Teste de Medicina",
+      "nature": "Teste de Natureza",
+      "occultism": "Teste de Ocultismo",
+      "perception": "Teste de Percepção",
+      "performance": "Teste de Performance",
+      "piloting": "Teste de Pilotagem",
+      "reflex": "Salvamento de Reflexos",
+      "religion": "Teste de Religião",
+      "society": "Teste de Sociedade",
+      "spell": "Ataque de Magia de {type}",
+      "stealth": "Teste de Furtividade",
+      "survival": "Teste de Sobrevivência",
+      "thievery": "Teste de Ladroagem",
+      "unarmed": "Jogada de Ataque Desarmado",
+      "will": "Salvamento de Vontade",
+      "x-attack-roll": "Jogada de Ataque de {type}",
+      "x": "Teste de {type}"
+    },
+    "ActionsSampleTasks": {
+      "Title": "Exemplos de Tarefas de {action}"
+    },
+    "ActionsWarning": {
+      "NoActor": "Selecione pelo menos um token antes de jogar ou atribua um personagem padrão.",
+      "NoStatistic": "O ator {name} ({id}) não tem uma estatística para {statistic}.",
+      "Variants": {
+        "None": "A ação '{action}' não tem variantes, mas a variante '{variant}' foi solicitada.",
+        "Multiple": "A ação '{action}' tem várias variantes, mas nenhuma variante foi solicitada.",
+        "Nonexistent": "A variante especificada '{variant}' não existe para a ação '{action}'"
+      }
+    }
+  }
+}

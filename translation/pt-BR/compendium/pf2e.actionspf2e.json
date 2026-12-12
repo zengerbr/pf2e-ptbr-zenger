@@ -1,5 +1,8 @@
 {
   "label": "Ações",
+  "types": [
+    "action"
+  ],
   "mapping": {
     "description": "system.description.value",
     "name": {
@@ -223,7 +226,7 @@
     },
     "Thundering Roar": {
       "name": "Rugido Trovejante",
-      "description": "<p>O alvo libera uma vocalização poderosa. Cada inimigo em uma @Template[type:emanation|distance:10] sofre @Damage[4d8[sonic]|options:area-damage] de dano com um salvamento de @Check[will|basic|against:spell|options:area-effect] contra sua CD de magia. Uma criatura que falhe em seu salvamento de Vontade também fica @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Assustada 1}.</p>"
+      "description": "<p>O alvo libera uma vocalização poderosa. Cada inimigo em uma @Template[type:emanation|distance:10]{emanação de 3 metros (10 pés)} sofre @Damage[4d8[sonic]|options:area-damage] de dano com um salvamento de @Check[will|basic|against:spell|options:area-effect] contra sua CD de magia. Uma criatura que falhe em seu salvamento de Vontade também fica @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Assustada 1}.</p>"
     },
     "Pop, Drop, and Lock": {
       "name": "Travar, Derrubar e Finalizar",
@@ -435,7 +438,7 @@
     },
     "Heavy is the Crown": {
       "name": "Pesada é a Coroa",
-      "description": "<p>O peso da autoridade recai pesadamente sobre você, bem como sobre criaturas próximas. Todos os inimigos em uma @Template[type:burst|distance:15] a até 18 metros (60 pés) sofrem @Damage[(@actor.level)[spirit]|options:area-damage]{dano espiritual igual ao seu nível} com um salvamento @Check[will|against:exemplar|basic|options:area-effect] contra sua CD de classe. Qualquer inimigo que falhe em seu salvamento deve se ajoelhar imediatamente, ficando @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Prostrado} como uma ação livre.</p>"
+      "description": "<p>O peso da autoridade recai pesadamente sobre você, bem como sobre criaturas próximas. Todos os inimigos em uma @Template[type:burst|distance:15]{explosão de 4,5 metros (15 pés)} a até 18 metros (60 pés) sofrem @Damage[(@actor.level)[spirit]|options:area-damage]{dano espiritual igual ao seu nível} com um salvamento @Check[will|against:exemplar|basic|options:area-effect] contra sua CD de classe. Qualquer inimigo que falhe em seu salvamento deve se ajoelhar imediatamente, ficando @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Prostrado} como uma ação livre.</p>"
     },
     "Reactive Falsehood": {
       "name": "Falsidade Reativa",
@@ -447,7 +450,7 @@
     },
     "Elemental Burst": {
       "name": "Explosão Elemental",
-      "description": "<p><strong>Frequência</strong> uma vez a cada 10 minutos</p>\n<hr />\n<p>Seu eidolon arranca um pedaço de matéria elemental da própria forma e o arremessa contra um grupo de adversários. Seu eidolon perde uma quantidade de Pontos de Vida igual ao seu nível. Todas as criaturas em uma @Template[type:burst|distance:20] a até 18 metros (60 pés) sofrem @Damage[(max(6,(@actor.level - 1)))d6|options:area-damage] de dano com um salvamento @Check[reflex|basic|options:area-effect] contra sua CD de magia. O dano aumenta em 1d6 para cada nível que você tiver além do 7º. O tipo do dano é dano de fogo se seu eidolon for um elemental do fogo, ou o mesmo tipo de dano físico do ataque desarmado primário de seu eidolon se ele não for um elemental do fogo. Explosão Elemental ganha quaisquer traços que os ataques desarmados de seu eidolon ganhem de núcleo elemental.</p>"
+      "description": "<p><strong>Frequência</strong> uma vez a cada 10 minutos</p>\n<hr />\n<p>Seu eidolon arranca um pedaço de matéria elemental da própria forma e o arremessa contra um grupo de adversários. Seu eidolon perde uma quantidade de Pontos de Vida igual ao seu nível. Todas as criaturas em uma @Template[type:burst|distance:20]{explosão de 6 metros (20 pés)} a até 18 metros (60 pés) sofrem @Damage[(max(6,(@actor.level - 1)))d6|options:area-damage] de dano com um salvamento @Check[reflex|basic|options:area-effect] contra sua CD de magia. O dano aumenta em 1d6 para cada nível que você tiver além do 7º. O tipo do dano é dano de fogo se seu eidolon for um elemental do fogo, ou o mesmo tipo de dano físico do ataque desarmado primário de seu eidolon se ele não for um elemental do fogo. Explosão Elemental ganha quaisquer traços que os ataques desarmados de seu eidolon ganhem de núcleo elemental.</p>"
     },
     "Channel Draconic Essence": {
       "name": "Canalizar Essência Dracônica",
@@ -755,7 +758,7 @@
     },
     "Feral Swing": {
       "name": "Balanço Feral",
-      "description": "<p>Você ataca com ambos os braços, dilacerando tudo diante de si. Cada criatura em um @Template[type:cone|distance:15] deve obter sucesso em um salvamento @Check[reflex|against:exemplar|basic] contra sua CD de classe ou sofrer dano espiritual igual ao dano de seu Golpe normal com suas @UUID[Compendium.pf2e.classfeatures.Item.MhM6u4Stl0jV6CF2]{Mãos do Selvagem}.</p>\n<p>Você pode escolher balançar-se sem cautela, o que impõe -2 de penalidade de circunstância aos salvamentos dos inimigos, mas faz com que você fique @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Desprevenido} até o início de seu próximo turno.</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.raZ8SIBYyFux8L3U]{Efeito: Balanço Feral}</p>"
+      "description": "<p>Você ataca com ambos os braços, dilacerando tudo diante de si. Cada criatura em um @Template[type:cone|distance:15]{cone de 4,5 metros (15 pés)} deve obter sucesso em um salvamento @Check[reflex|against:exemplar|basic] contra sua CD de classe ou sofrer dano espiritual igual ao dano de seu Golpe normal com suas @UUID[Compendium.pf2e.classfeatures.Item.MhM6u4Stl0jV6CF2]{Mãos do Selvagem}.</p>\n<p>Você pode escolher balançar-se sem cautela, o que impõe -2 de penalidade de circunstância aos salvamentos dos inimigos, mas faz com que você fique @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Desprevenido} até o início de seu próximo turno.</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.raZ8SIBYyFux8L3U]{Efeito: Balanço Feral}</p>"
     },
     "Confident Finisher": {
       "name": "Finalização Confiante",
@@ -879,7 +882,7 @@
     },
     "Survive the Wilds": {
       "name": "Sobreviver às Ermas",
-      "description": "<p>Você envolve a pele em torno de si. Você pode escolher mudar o tipo de dano ao qual a pele está sintonizada. A pele brilha dourada, atraindo as energias ofensivas para si.</p>\n<p>Até o início de seu próximo turno, este brilho cria uma aura em uma @Template[type:emanation|distance:15]. Você e todos os aliados na emanação recebem +2 de bônus de circunstância na CA e em salvamentos contra efeitos com esse traço.</p>"
+      "description": "<p>Você envolve a pele em torno de si. Você pode escolher mudar o tipo de dano ao qual a pele está sintonizada. A pele brilha dourada, atraindo as energias ofensivas para si.</p>\n<p>Até o início de seu próximo turno, este brilho cria uma aura em uma @Template[type:emanation|distance:15]{emanação de 4,5 metros (15 pés)}. Você e todos os aliados na emanação recebem +2 de bônus de circunstância na CA e em salvamentos contra efeitos com esse traço.</p>"
     },
     "Reload!": {
       "name": "Recarregar!",
@@ -915,7 +918,7 @@
     },
     "Fleeting Arc through Heaven and Earth": {
       "name": "Arco Fugaz por Céu e Terra",
-      "description": "<p>Você balança sua arma em um arco amplo, liberando um arco-íris flamejante que causa @Damage[9d6[spirit]|options:area-damage] de dano e @Damage[9d6[untyped]|options:area-damage] de dano do mesmo tipo de sua arma a todos os inimigos em um @Template[type:cone|distance:60], com um salvamento @Check[fortitude|against:exemplar|basic|options:area-effect] contra sua CD de classe. Conforme o arco-íris ondula para fora, você o usa como ponte para se teleportar para qualquer local dentro da área do efeito.</p>"
+      "description": "<p>Você balança sua arma em um arco amplo, liberando um arco-íris flamejante que causa @Damage[9d6[spirit]|options:area-damage] de dano e @Damage[9d6[untyped]|options:area-damage] de dano do mesmo tipo de sua arma a todos os inimigos em um @Template[type:cone|distance:60]{cone de 18 metros (60 pés)}, com um salvamento @Check[fortitude|against:exemplar|basic|options:area-effect] contra sua CD de classe. Conforme o arco-íris ondula para fora, você o usa como ponte para se teleportar para qualquer local dentro da área do efeito.</p>"
     },
     "Stand": {
       "name": "Levantar-se",
@@ -1019,7 +1022,7 @@
     },
     "Decompose": {
       "name": "Decompor",
-      "description": "<p><strong>Frequência</strong> uma vez por dia</p>\n<hr />\n<p><strong>Efeito</strong> Energia de vazio escoa de você, deteriorando tudo dentro de uma @Template[emanation|distance:5] e fazendo plantas e folhagens envelhecerem e se decomporem. Terreno difícil natural é destruído, e criaturas na área com o traço planta ou madeira sofrem @Damage[1d6[void]|options:area-damage] de dano com um salvamento @Check[fortitude|against:class-spell|basic|options:area-effect] contra sua CD de classe ou CD de magia, o que for maior.</p>"
+      "description": "<p><strong>Frequência</strong> uma vez por dia</p>\n<hr />\n<p><strong>Efeito</strong> Energia de vazio escoa de você, deteriorando tudo dentro de uma @Template[emanation|distance:5]{emanação de 1,5 metro (5 pés)} e fazendo plantas e folhagens envelhecerem e se decomporem. Terreno difícil natural é destruído, e criaturas na área com o traço planta ou madeira sofrem @Damage[1d6[void]|options:area-damage] de dano com um salvamento @Check[fortitude|against:class-spell|basic|options:area-effect] contra sua CD de classe ou CD de magia, o que for maior.</p>"
     },
     "Earn Income": {
       "name": "Ganhar Proventos",
@@ -1179,7 +1182,7 @@
     },
     "Patron's Presence": {
       "name": "Presença do Patrono",
-      "description": "<p><strong>Frequência</strong> uma vez por hora</p>\n<hr />\n<p><strong>Efeito</strong> Um peso palpável se estende de seu familiar em uma @Template[emanation|distance:15]. Inimigos que entrem ou comecem o turno dentro da aura devem obter sucesso em um salvamento de Vontade contra sua CD de magia ou ficam @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Estupefatos 2} enquanto permanecerem dentro da aura, ou @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Estupefatos 3} em uma falha crítica. A aura dura até o fim de seu próximo turno, mas o familiar pode Sustentá-la por até 1 minuto.</p>"
+      "description": "<p><strong>Frequência</strong> uma vez por hora</p>\n<hr />\n<p><strong>Efeito</strong> Um peso palpável se estende de seu familiar em uma @Template[emanation|distance:15]{emanação de 4,5 metros (15 pés)}. Inimigos que entrem ou comecem o turno dentro da aura devem obter sucesso em um salvamento de Vontade contra sua CD de magia ou ficam @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Estupefatos 2} enquanto permanecerem dentro da aura, ou @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Estupefatos 3} em uma falha crítica. A aura dura até o fim de seu próximo turno, mas o familiar pode Sustentá-la por até 1 minuto.</p>"
     },
     "Sever Conduit": {
       "name": "Romper Conduto",
@@ -1279,7 +1282,7 @@
     },
     "Blazing Conflagration": {
       "name": "Conflagração Ardente",
-      "description": "<p><strong>Requerimentos</strong> Você está transformado em forma de fênix pela magia forma de monstruosidade concedida por este talento</p><hr /><p><strong>Efeito</strong> Você dispensa a forma de fênix enquanto uma coroa flamejante irrompe de você como luz abrasadora. Cada criatura em uma @Template[type:burst|distance:10] sofre @Damage[max(16,(2*(floor(@actor.level/2))))d6[fire]|options:area-damage] de dano com um salvamento @Check[fortitude|against:spell|basic|options:area-effect] contra sua CD de magia; criaturas que falharem criticamente ficam @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{Cegadas} por 1 rodada. Você ganha 8d6 Pontos de Vida temporários. No 18º nível e novamente no 20º nível, a explosão causa 2d6 de dano de fogo adicional, e você ganha 1d6 Pontos de Vida temporários adicionais.</p>"
+      "description": "<p><strong>Requerimentos</strong> Você está transformado em forma de fênix pela magia forma de monstruosidade concedida por este talento</p><hr /><p><strong>Efeito</strong> Você dispensa a forma de fênix enquanto uma coroa flamejante irrompe de você como luz abrasadora. Cada criatura em uma @Template[type:burst|distance:10]{explosão de 3 metros (10 pés)} sofre @Damage[max(16,(2*(floor(@actor.level/2))))d6[fire]|options:area-damage] de dano com um salvamento @Check[fortitude|against:spell|basic|options:area-effect] contra sua CD de magia; criaturas que falharem criticamente ficam @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{Cegadas} por 1 rodada. Você ganha 8d6 Pontos de Vida temporários. No 18º nível e novamente no 20º nível, a explosão causa 2d6 de dano de fogo adicional, e você ganha 1d6 Pontos de Vida temporários adicionais.</p>"
     },
     "Blinding of the Needle": {
       "name": "Cegar pela Agulha",
@@ -1287,7 +1290,7 @@
     },
     "Break the Sun's Legs": {
       "name": "Quebrar as Pernas do Sol",
-      "description": "<p>Você faz um movimento cortante sobre a fonte de luz mais brilhante, seja uma tocha ou o sol no céu. Um talho aparece sobre a fonte de luz, visível a todos, e devora a luz. Toda a área em uma @Template[type:burst|distance:120] ao seu redor é afetada por uma magia @UUID[Compendium.pf2e.spells-srd.Item.4GE2ZdODgIQtg51c]{Escuridão} de 9º ranque por 1 minuto. A luz roubada é canalizada para seus olhos, concedendo a você visão no escuro maior pela duração do efeito.</p>"
+      "description": "<p>Você faz um movimento cortante sobre a fonte de luz mais brilhante, seja uma tocha ou o sol no céu. Um talho aparece sobre a fonte de luz, visível a todos, e devora a luz. Toda a área em uma @Template[type:burst|distance:120]{explosão de 36 metros (120 pés)} ao seu redor é afetada por uma magia @UUID[Compendium.pf2e.spells-srd.Item.4GE2ZdODgIQtg51c]{Escuridão} de 9º ranque por 1 minuto. A luz roubada é canalizada para seus olhos, concedendo a você visão no escuro maior pela duração do efeito.</p>"
     },
     "Drifter's Wake": {
       "name": "Rastro do Errante",
@@ -1311,7 +1314,7 @@
     },
     "Topple the Pillar of Heaven": {
       "name": "Derrubar o Pilar do Céu",
-      "description": "<p>Seu ícone se estende a um comprimento impossível, atingindo todos em seu caminho. Você causa @Damage[(max(6,floor(@actor.level / 2)))d8[untyped]|options:area-damage] de dano a todas as criaturas em uma @Template[type:line|distance:60], com um salvamento @Check[reflex|against:exemplar|basic|options:area-effect] contra sua CD de classe. O tipo de dano corresponde ao de sua arma. No 14º nível e a cada dois níveis depois disso, o dano aumenta em 1d8.</p>"
+      "description": "<p>Seu ícone se estende a um comprimento impossível, atingindo todos em seu caminho. Você causa @Damage[(max(6,floor(@actor.level / 2)))d8[untyped]|options:area-damage] de dano a todas as criaturas em uma @Template[type:line|distance:60]{linha de 18 metros (60 pés)}, com um salvamento @Check[reflex|against:exemplar|basic|options:area-effect] contra sua CD de classe. O tipo de dano corresponde ao de sua arma. No 14º nível e a cada dois níveis depois disso, o dano aumenta em 1d8.</p>"
     },
     "Hunt the Razer's Pawn": {
       "name": "Caçar o Peão do Razer",
@@ -1339,7 +1342,7 @@
     },
     "Sanguine Revitalization": {
       "name": "Revitalização Sanguínea",
-      "description": "<p><strong>Frequência</strong> uma vez por dia</p><hr /><p>Seu esquadrão é rejuvenescido pelo jorro arterial de seus inimigos. Escolha uma criatura dentro da aura do estandarte de seu comandante e sinalize todos os colegas de esquadrão dentro da aura que estejam empunhando uma arma corpo a corpo perfurante ou cortante, ou que tenham um ataque desarmado corpo a corpo perfurante ou cortante. Esses aliados podem Andar até metade de sua Velocidade como uma ação livre. Se encerrarem esse movimento dentro do alcance do alvo designado, podem Golpear o alvo com a arma ou ataque desarmado requerido como uma reação.</p>\n<p>Depois que todos os Golpes forem concluídos, se o alvo sofreu dano e não for imune a dano de sangramento, ele deve obter sucesso em um salvamento de @Check[fortitude|against:commander|options:damaging-effect,inflicts:bleed] contra sua CD de classe ou sofrer @Damage[10[persistent,bleed]]{10 pontos de sangramento persistente}. O alvo sofre uma penalidade de circunstância no salvamento igual ao número de Golpes bem-sucedidos feitos como parte desta tática (até o máximo de -4 de penalidade de circunstância).</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.kJndFOHNBH8SR5IM]{Efeito: Revitalização Sanguínea}</p>\n<p>Seus colegas de esquadrão são energizados pela demonstração da derrota iminente de seu inimigo; cada colega de esquadrão em uma @Template[type:emanation|distance:20] é curado em @Damage[10d6[healing]] Pontos de Vida.</p>"
+      "description": "<p><strong>Frequência</strong> uma vez por dia</p><hr /><p>Seu esquadrão é rejuvenescido pelo jorro arterial de seus inimigos. Escolha uma criatura dentro da aura do estandarte de seu comandante e sinalize todos os colegas de esquadrão dentro da aura que estejam empunhando uma arma corpo a corpo perfurante ou cortante, ou que tenham um ataque desarmado corpo a corpo perfurante ou cortante. Esses aliados podem Andar até metade de sua Velocidade como uma ação livre. Se encerrarem esse movimento dentro do alcance do alvo designado, podem Golpear o alvo com a arma ou ataque desarmado requerido como uma reação.</p>\n<p>Depois que todos os Golpes forem concluídos, se o alvo sofreu dano e não for imune a dano de sangramento, ele deve obter sucesso em um salvamento de @Check[fortitude|against:commander|options:damaging-effect,inflicts:bleed] contra sua CD de classe ou sofrer @Damage[10[persistent,bleed]]{10 pontos de sangramento persistente}. O alvo sofre uma penalidade de circunstância no salvamento igual ao número de Golpes bem-sucedidos feitos como parte desta tática (até o máximo de -4 de penalidade de circunstância).</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.kJndFOHNBH8SR5IM]{Efeito: Revitalização Sanguínea}</p>\n<p>Seus colegas de esquadrão são energizados pela demonstração da derrota iminente de seu inimigo; cada colega de esquadrão em uma @Template[type:emanation|distance:20]{emanação de 6 metros (20 pés)} é curado em @Damage[10d6[healing]] Pontos de Vida.</p>"
     },
     "Amassed Assault": {
       "name": "Assalto Acumulado",
@@ -1395,11 +1398,11 @@
     },
     "Lantern Strobe": {
       "name": "Estroboscópio da Lanterna",
-      "description": "<p><strong>Frequência</strong> uma vez por hora</p>\n<hr />\n<p><strong>Efeito</strong> Conforme você pulsa sua lanterna, seus emissores piscam erraticamente, desorientando seus oponentes que a veem. Cada oponente em um @Template[cone|distance:15] deve tentar um salvamento de @Check[fortitude|against:class-spell] contra sua CD de classe ou CD de magia (o que for maior). Em uma falha, a criatura fica @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{Ofuscado} por 1 rodada. Em uma falha crítica, a criatura fica @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{Cegado} por 1 rodada e ofuscada pela rodada seguinte.</p>"
+      "description": "<p><strong>Frequência</strong> uma vez por hora</p>\n<hr />\n<p><strong>Efeito</strong> Conforme você pulsa sua lanterna, seus emissores piscam erraticamente, desorientando seus oponentes que a veem. Cada oponente em um @Template[cone|distance:15]{cone de 4,5 metros (15 pés)} deve tentar um salvamento de @Check[fortitude|against:class-spell] contra sua CD de classe ou CD de magia (o que for maior). Em uma falha, a criatura fica @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{Ofuscado} por 1 rodada. Em uma falha crítica, a criatura fica @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{Cegado} por 1 rodada e ofuscada pela rodada seguinte.</p>"
     },
     "Lantern Beam": {
       "name": "Feixe da Lanterna",
-      "description": "<p><strong>Requerimentos</strong> A luz de sua lanterna está brilhando</p><hr /><p><strong>Efeito</strong> Suas lentes focam sua luz em um feixe abrasador. Você causa @Damage[((max(5,ceil(@actor.level/2)))d4)[fire]|options:area-damage] de dano a todas as criaturas em uma @Template[line|distance:30], com um salvamento @Check[reflex|against:class-spell|basic|options:area-effect] contra a maior entre sua CD de classe ou CD de magia. A luz de sua lanterna então se apaga, e você não pode usar esta habilidade nem usar a luz de sua lanterna novamente por [[/r 1d4 #Recharge Lantern Beam]]{1d4 rodadas}. No 11º nível e a cada dois níveis depois disso, o dano aumenta em 1d4.</p>"
+      "description": "<p><strong>Requerimentos</strong> A luz de sua lanterna está brilhando</p><hr /><p><strong>Efeito</strong> Suas lentes focam sua luz em um feixe abrasador. Você causa @Damage[((max(5,ceil(@actor.level/2)))d4)[fire]|options:area-damage] de dano a todas as criaturas em uma @Template[line|distance:30]{linha de 9 metros (30 pés)}, com um salvamento @Check[reflex|against:class-spell|basic|options:area-effect] contra a maior entre sua CD de classe ou CD de magia. A luz de sua lanterna então se apaga, e você não pode usar esta habilidade nem usar a luz de sua lanterna novamente por [[/r 1d4 #Recharge Lantern Beam]]{1d4 rodadas}. No 11º nível e a cada dois níveis depois disso, o dano aumenta em 1d4.</p>"
     },
     "Spirit Sanctification": {
       "name": "Santificação Espiritual",
@@ -1499,7 +1502,7 @@
     },
     "Thermal Eruption": {
       "name": "Erupção Térmica",
-      "description": "<p><strong>Frequência</strong> uma vez por dia</p><hr /><p><strong>Efeito</strong> Você concentra sua energia térmica e a explode para fora. Todas as criaturas em uma @Template[type:emanation|distance:20] sofrem @Damage[14d6[fire]|options:area-damage] de dano com um salvamento básico de Reflexos. Depois, você perde todos os efeitos do talento Erupção Dormente até suas próximas preparações diárias.</p>"
+      "description": "<p><strong>Frequência</strong> uma vez por dia</p><hr /><p><strong>Efeito</strong> Você concentra sua energia térmica e a explode para fora. Todas as criaturas em uma @Template[type:emanation|distance:20]{emanação de 6 metros (20 pés)} sofrem @Damage[14d6[fire]|options:area-damage] de dano com um salvamento básico de Reflexos. Depois, você perde todos os efeitos do talento Erupção Dormente até suas próximas preparações diárias.</p>"
     },
     "Swift Choreography": {
       "name": "Coreografia Veloz",
@@ -1671,11 +1674,11 @@
     },
     "Goblin Jubilee": {
       "name": "Jubileu Goblin",
-      "description": "<p>Caos preenche uma @Template[burst|distance:20] a até 36 metros (120 pés). Todas as criaturas na área sofrem @Damage[(max(3,(3 + floor((@actor.level - 10)/ 3))))d6[fire],(max(3,(3 + floor((@actor.level - 10)/ 3))))d6[sonic]|options:area-damage] de dano e devem tentar um salvamento de @Check[fortitude|against:class-spell|options:area-effect,damaging-effect,inflicts:blinded,inflicts:dazzled,inflicts:deafened]. A cada 3 níveis, o dano de fogo e o dano sônico aumentam cada um em 1d6. Você pode gastar 2 frascos versáteis em vez de 1 para aumentar o dano de fogo e sônico em 1d6 cada, ou em 2d6 cada no 16º nível.</p><hr /><p><strong>Sucesso Crítico</strong> A criatura não é afetada.</p>\n<p><strong>Sucesso</strong> A criatura fica @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{Ofuscado} e @UUID[Compendium.pf2e.conditionitems.Item.9PR9y0bi4JPKnHPR]{Ensurdecido} até o fim do próximo turno dela e sofre metade do dano.</p>\n<p><strong>Falha</strong> A criatura fica Ofuscado e Ensurdecido por 1 minuto e sofre dano completo.</p>\n<p><strong>Falha Crítica</strong> A criatura fica @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{Cegado} por 1 rodada, Ofuscado e Ensurdecido por 1 minuto, e sofre dano dobrado.</p>"
+      "description": "<p>Caos preenche uma @Template[burst|distance:20]{explosão de 6 metros (20 pés)} a até 36 metros (120 pés). Todas as criaturas na área sofrem @Damage[(max(3,(3 + floor((@actor.level - 10)/ 3))))d6[fire],(max(3,(3 + floor((@actor.level - 10)/ 3))))d6[sonic]|options:area-damage] de dano e devem tentar um salvamento de @Check[fortitude|against:class-spell|options:area-effect,damaging-effect,inflicts:blinded,inflicts:dazzled,inflicts:deafened]. A cada 3 níveis, o dano de fogo e o dano sônico aumentam cada um em 1d6. Você pode gastar 2 frascos versáteis em vez de 1 para aumentar o dano de fogo e sônico em 1d6 cada, ou em 2d6 cada no 16º nível.</p><hr /><p><strong>Sucesso Crítico</strong> A criatura não é afetada.</p>\n<p><strong>Sucesso</strong> A criatura fica @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{Ofuscado} e @UUID[Compendium.pf2e.conditionitems.Item.9PR9y0bi4JPKnHPR]{Ensurdecido} até o fim do próximo turno dela e sofre metade do dano.</p>\n<p><strong>Falha</strong> A criatura fica Ofuscado e Ensurdecido por 1 minuto e sofre dano completo.</p>\n<p><strong>Falha Crítica</strong> A criatura fica @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{Cegado} por 1 rodada, Ofuscado e Ensurdecido por 1 minuto, e sofre dano dobrado.</p>"
     },
     "Mark the Center": {
       "name": "Marcar o Centro",
-      "description": "<p>Você leva uma mão aos lábios e exala, liberando cinzas vermelhas encantadas em uma @Template[type:cone|distance:15]. As cinzas aderem às áreas vitais de cada inimigo na área por 1 minuto. Quando uma criatura marcada pelas cinzas é acertada e sofre dano por um Golpe, ela sofre 4d6 de dano de precisão ou vitalidade adicional, então sua marca termina. O tipo de dano é o que for pior para a criatura, conforme determinado pelo Mestre. No 13º nível e a cada 3 níveis depois disso, o dano aumenta em 1d6.</p>"
+      "description": "<p>Você leva uma mão aos lábios e exala, liberando cinzas vermelhas encantadas em uma @Template[type:cone|distance:15]{cone de 4,5 metros (15 pés)}. As cinzas aderem às áreas vitais de cada inimigo na área por 1 minuto. Quando uma criatura marcada pelas cinzas é acertada e sofre dano por um Golpe, ela sofre 4d6 de dano de precisão ou vitalidade adicional, então sua marca termina. O tipo de dano é o que for pior para a criatura, conforme determinado pelo Mestre. No 13º nível e a cada 3 níveis depois disso, o dano aumenta em 1d6.</p>"
     },
     "Reloading Strike": {
       "name": "Golpe Recarregador",
@@ -1799,7 +1802,7 @@
     },
     "Ringing Challenge": {
       "name": "Desafio Retumbante",
-      "description": "<p>Você bate seu ícone contra uma arma, escudo ou o chão, emitindo uma onda de choque que causa @Damage[(max(1,(floor((@actor.level - 2)/2))))d4[spirit],(max(1,(floor((@actor.level - 2)/2))))d4[sonic]|options:area-damage] de dano a todas as criaturas em um @Template[type:cone|distance:30] ou @Template[type:emanation|distance:15] (salvamento @Check[fortitude|against:exemplar|basic|options:area-effect]). Uma criatura que falhe criticamente em seu salvamento fica @UUID[Compendium.pf2e.conditionitems.Item.9PR9y0bi4JPKnHPR]{Ensurdecido} por 1 minuto.</p>\n<p>No 6º nível e a cada 2 níveis depois disso, o dano aumenta em 1d4 de dano espiritual e 1d4 de dano sônico.</p>"
+      "description": "<p>Você bate seu ícone contra uma arma, escudo ou o chão, emitindo uma onda de choque que causa @Damage[(max(1,(floor((@actor.level - 2)/2))))d4[spirit],(max(1,(floor((@actor.level - 2)/2))))d4[sonic]|options:area-damage] de dano a todas as criaturas em um @Template[type:cone|distance:30]{cone de 9 metros (30 pés)} ou @Template[type:emanation|distance:15]{emanação de 4,5 metros (15 pés)} (salvamento @Check[fortitude|against:exemplar|basic|options:area-effect]). Uma criatura que falhe criticamente em seu salvamento fica @UUID[Compendium.pf2e.conditionitems.Item.9PR9y0bi4JPKnHPR]{Ensurdecido} por 1 minuto.</p>\n<p>No 6º nível e a cada 2 níveis depois disso, o dano aumenta em 1d4 de dano espiritual e 1d4 de dano sônico.</p>"
     },
     "Soaring Flight": {
       "name": "Voo Elevado",
@@ -1811,7 +1814,7 @@
     },
     "Coughing Dragon": {
       "name": "Dragão Tossegante",
-      "description": "<p>Escolha efeitos auditivos ou visuais. A exibição ganha esse traço, e você tenta neutralizar um ou mais efeitos em uma @Template[emanation|distance:60] que tenham esse traço. Em um sucesso, o efeito é suprimido até o início de seu próximo turno, em vez de terminar completamente. Use seu modificador de @Check[fireworks-lore] como seu modificador de neutralização, e seu ranque de neutralização é igual à metade de seu nível (arredondada para cima). Você pode gastar 2 frascos versáteis e 3 ações (em vez do Custo e ações usuais) para criar uma exibição de dragão tossegante ainda maior que tenta neutralizar efeitos auditivos e visuais ao mesmo tempo.</p>"
+      "description": "<p>Escolha efeitos auditivos ou visuais. A exibição ganha esse traço, e você tenta neutralizar um ou mais efeitos em uma @Template[emanation|distance:60]{emanação de 18 metros (60 pés)} que tenham esse traço. Em um sucesso, o efeito é suprimido até o início de seu próximo turno, em vez de terminar completamente. Use seu modificador de @Check[fireworks-lore] como seu modificador de neutralização, e seu ranque de neutralização é igual à metade de seu nível (arredondada para cima). Você pode gastar 2 frascos versáteis e 3 ações (em vez do Custo e ações usuais) para criar uma exibição de dragão tossegante ainda maior que tenta neutralizar efeitos auditivos e visuais ao mesmo tempo.</p>"
     },
     "Call Upon the Brightness": {
       "name": "Recorrer ao Brilho",
@@ -1839,7 +1842,7 @@
     },
     "Explode": {
       "name": "Explodir",
-      "description": "<p>Você intencionalmente leva sua inovação além dos limites normais de segurança, fazendo-a explodir e causar dano a criaturas próximas sem danificar a inovação... espera-se. A explosão causa @Damage[max(2, @actor.level)d6[@actor.flags.system.inventor.explode]|options:area-damage] de dano com um @Check[reflex|against:inventor|basic|options:area-effect] a todas as criaturas em uma @Template[emanation|distance:5] ao seu redor (se você estiver vestindo ou segurando a inovação) ou ao redor de sua inovação (se sua inovação for um lacaio).</p>\n<p>No 3º nível e a cada nível depois disso, aumente o dano de sua explosão em 1d6.</p>\n<p>Se você tiver a característica de classe inovação de ruptura, pode escolher uma @Template[emanation|distance:10] ou de 1,5 metro (5 pés) para a área quando usar Explodir; se tiver a característica de classe inovação revolucionária, pode escolher uma @Template[emanation|distance:15], de 3 metros (10 pés) ou de 1,5 metro (5 pés).</p>"
+      "description": "<p>Você intencionalmente leva sua inovação além dos limites normais de segurança, fazendo-a explodir e causar dano a criaturas próximas sem danificar a inovação... espera-se. A explosão causa @Damage[max(2, @actor.level)d6[@actor.flags.system.inventor.explode]|options:area-damage] de dano com um @Check[reflex|against:inventor|basic|options:area-effect] a todas as criaturas em uma @Template[emanation|distance:5]{emanação de 1,5 metro (5 pés)} ao seu redor (se você estiver vestindo ou segurando a inovação) ou ao redor de sua inovação (se sua inovação for um lacaio).</p>\n<p>No 3º nível e a cada nível depois disso, aumente o dano de sua explosão em 1d6.</p>\n<p>Se você tiver a característica de classe inovação de ruptura, pode escolher uma @Template[emanation|distance:10]{emanação de 3 metros (10 pés)} ou de 1,5 metro (5 pés) para a área quando usar Explodir; se tiver a característica de classe inovação revolucionária, pode escolher uma @Template[emanation|distance:15]{emanação de 4,5 metros (15 pés)}, de 3 metros (10 pés) ou de 1,5 metro (5 pés).</p>"
     },
     "Flurry of Blows": {
       "name": "Rajada de golpes",
@@ -1863,7 +1866,7 @@
     },
     "Dragon Breath": {
       "name": "Sopro de dragão",
-      "description": "<p><strong>Frequência</strong> uma vez por hora</p><hr /><p><strong>Efeito</strong> Você respira fundo e exala uma linha ou cone de sopro poderoso, muito parecido com o dragão com quem fez o pacto. Se o dragão tinha um sopro em forma de cone, seu sopro é um @Template[type:cone|distance:30]. Se tinha um sopro em forma de linha, seu sopro é uma @Template[type:line|distance:60]. Se tinha um sopro em forma de explosão, seu sopro é uma @Template[type:burst|distance:10] a até 18 metros (60 pés). Independentemente da forma, causa 1d6 de dano por nível (@Damage[(@actor.level)d6[untyped]|options:area-damage]), do mesmo tipo de dano que o sopro do dragão, com um salvamento @Check[reflex|basic|against:class-spell|options:area-effect], usando a maior entre sua CD de classe ou CD de magia. Esta ação tem os mesmos traços que o sopro do dragão com quem você fez o pacto.</p>"
+      "description": "<p><strong>Frequência</strong> uma vez por hora</p><hr /><p><strong>Efeito</strong> Você respira fundo e exala uma linha ou cone de sopro poderoso, muito parecido com o dragão com quem fez o pacto. Se o dragão tinha um sopro em forma de cone, seu sopro é um @Template[type:cone|distance:30]{cone de 9 metros (30 pés)}. Se tinha um sopro em forma de linha, seu sopro é uma @Template[type:line|distance:60]{linha de 18 metros (60 pés)}. Se tinha um sopro em forma de explosão, seu sopro é uma @Template[type:burst|distance:10]{explosão de 3 metros (10 pés)} a até 18 metros (60 pés). Independentemente da forma, causa 1d6 de dano por nível (@Damage[(@actor.level)d6[untyped]|options:area-damage]), do mesmo tipo de dano que o sopro do dragão, com um salvamento @Check[reflex|basic|against:class-spell|options:area-effect], usando a maior entre sua CD de classe ou CD de magia. Esta ação tem os mesmos traços que o sopro do dragão com quem você fez o pacto.</p>"
     },
     "Mark for Death": {
       "name": "Marcar para a Morte",
@@ -2027,7 +2030,7 @@
     },
     "Giant-Felling Comet": {
       "name": "Cometa Derrubador de Gigantes",
-      "description": "<p>Você dispara a @UUID[Compendium.pf2e.classfeatures.Item.LC8i3ZJjhhKEHSLI]{Estrela Cadente}, causando uma detonação em uma @Template[type:burst|distance:5] a até 18 metros (60 pés). Cada criatura na área deve obter sucesso em um salvamento básico de @Check[reflex|against:exemplar|basic|options:area-effect] contra sua CD de classe ou sofrer dano espiritual igual ao dano normal de seu Golpe com a estrela cadente. Criaturas maiores que você sofrem -2 de penalidade de circunstância em seus salvamentos. Este disparo requer qualquer munição que normalmente seria requerida pela arma.</p>"
+      "description": "<p>Você dispara a @UUID[Compendium.pf2e.classfeatures.Item.LC8i3ZJjhhKEHSLI]{Estrela Cadente}, causando uma detonação em uma @Template[type:burst|distance:5]{explosão de 1,5 metro (5 pés)} a até 18 metros (60 pés). Cada criatura na área deve obter sucesso em um salvamento básico de @Check[reflex|against:exemplar|basic|options:area-effect] contra sua CD de classe ou sofrer dano espiritual igual ao dano normal de seu Golpe com a estrela cadente. Criaturas maiores que você sofrem -2 de penalidade de circunstância em seus salvamentos. Este disparo requer qualquer munição que normalmente seria requerida pela arma.</p>"
     },
     "Draconic Frenzy": {
       "name": "Frenesi Dracônico",
@@ -2123,7 +2126,7 @@
     },
     "Primal Howl": {
       "name": "Uivo Primal",
-      "description": "<p><strong>Frequência</strong> uma vez por hora</p><hr /><p><strong>Efeito</strong> Seu companheiro animal guincha e uiva, fortalecido com magia natural. Todas as criaturas em um @Template[cone|distance:30] sofrem @Damage[(floor(@actor.level/2))d6[sonic]|options:area-damage] de dano sônico para cada 2 níveis que seu companheiro possui, com um salvamento básico de @Check[fortitude|against:spell|basic|options:area-effect] contra sua CD de magia. Criaturas que falharem ficam @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Assustado 1}, e criaturas que falharem criticamente ficam @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Assustado 2}. O medo é um efeito de emoção, medo e mental.</p>"
+      "description": "<p><strong>Frequência</strong> uma vez por hora</p><hr /><p><strong>Efeito</strong> Seu companheiro animal guincha e uiva, fortalecido com magia natural. Todas as criaturas em um @Template[cone|distance:30]{cone de 9 metros (30 pés)} sofrem @Damage[(floor(@actor.level/2))d6[sonic]|options:area-damage] de dano sônico para cada 2 níveis que seu companheiro possui, com um salvamento básico de @Check[fortitude|against:spell|basic|options:area-effect] contra sua CD de magia. Criaturas que falharem ficam @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Assustado 1}, e criaturas que falharem criticamente ficam @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Assustado 2}. O medo é um efeito de emoção, medo e mental.</p>"
     },
     "Jumping Jenny": {
       "name": "Jenny Saltitante",
@@ -2167,7 +2170,7 @@
     },
     "Dragon Breath (Dragon Form)": {
       "name": "Sopro de Dragão (Forma de Dragão)",
-      "description": "<p>Você exala energia mágica mortal em uma área, causando @Damage[10d6[untyped]|options:area-damage] de dano a cada criatura na área com um salvamento básico contra sua CD de magia. A forma, tipo de dano e tipo de salvamento correspondem aos do sopro do dragão escolhido. Se o sopro do dragão escolhido puder causar mais de um tipo de dano, escolha um quando conjurar <em>forma de dragão</em>. A forma é um @Template[type:cone|distance:30] ou uma @Template[type:line|distance:100]. Uma vez ativado, Sopro de Dragão não pode ser usado novamente por [[/gmr 1d4 #Recharge Dragon Breath]]{1d4 rodadas}. Sopro de Dragão tem o traço de tradição correspondente ao tipo de dragão e o traço de dano correspondente ao tipo de dano que causa, se aplicável.</p>"
+      "description": "<p>Você exala energia mágica mortal em uma área, causando @Damage[10d6[untyped]|options:area-damage] de dano a cada criatura na área com um salvamento básico contra sua CD de magia. A forma, tipo de dano e tipo de salvamento correspondem aos do sopro do dragão escolhido. Se o sopro do dragão escolhido puder causar mais de um tipo de dano, escolha um quando conjurar <em>forma de dragão</em>. A forma é um @Template[type:cone|distance:30]{cone de 9 metros (30 pés)} ou uma @Template[type:line|distance:100]{linha de 30 metros (100 pés)}. Uma vez ativado, Sopro de Dragão não pode ser usado novamente por [[/gmr 1d4 #Recharge Dragon Breath]]{1d4 rodadas}. Sopro de Dragão tem o traço de tradição correspondente ao tipo de dragão e o traço de dano correspondente ao tipo de dano que causa, se aplicável.</p>"
     },
     "Shielding Wave": {
       "name": "Onda Protetora",
@@ -2179,11 +2182,11 @@
     },
     "Launch Fireworks": {
       "name": "Lançar Fogos de Artifício",
-      "description": "<p><strong>Custo</strong> 1 frasco versátil</p>\n<p><strong>Requerimentos</strong> Você está segurando ou vestindo um @UUID[Compendium.pf2e.equipment-srd.Item.4ftXXUCBHcf4b0MH]{Kit de Alquimista} e tem uma mão livre</p><hr /><p><strong>Efeito</strong> Você dispara uma exibição de fogos de artifício. Você pode lançar um fogo de artifício normal para simplesmente criar um sinal visual ou audível a até 6 metros (20 pés), ou pode escolher um dos seguintes efeitos especiais. Você também pode usar as exibições de fogos de artifício cometa, flor ou saudação, e talentos podem adicionar mais opções. Uma exibição específica de fogos de artifício leva o número listado de ações para lançar e possui os traços listados.</p>\n<p><strong>Cometa</strong> <span class=\"action-glyph\">1</span> (visual) Você dispara um rastro de luz forte em uma @Template[line|distance:60]. Todos os espaços nessa linha ficam iluminados com luz forte até o começo de seu próximo turno. Como parte desta ação, você também pode @UUID[Compendium.pf2e.actionspf2e.Item.sn2hIy1iIJX9Vpgj]{Apontar} uma única criatura na linha, e seus aliados não precisam ouvir ou entender você.</p>\n<p><strong>Flor</strong> <span class=\"action-glyph\">1</span> (visual) Você acende um anel de faíscas, criando uma forma que pode lembrar uma flor desabrochando no céu. Cada inimigo em uma @Template[emanation|distance:20] deve tentar um salvamento de @Check[fortitude|against:class-spell|options:area-effect,inflicts:dazzled]. Em uma falha, o inimigo fica @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{Ofuscado} por 1 rodada, e em uma falha crítica fica ofuscado por 2 rodadas.</p>\n<p><strong>Saudação</strong> <span class=\"action-glyph\">1</span> (auditivo) Você cria um estrondo ou assobio assustador. Quando lança uma exibição de saudação, você pode escolher um aliado @UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{Confuso} ou @UUID[Compendium.pf2e.conditionitems.Item.AdPVz7rbaVSRxHFg]{Fascinado} a até 18 metros (60 pés). Se o aliado escolhido estiver fascinado, o ruído é tão violento que age como um efeito hostil para fins da condição fascinado dele (embora não tenha repercussões negativas), encerrando automaticamente a maioria das aplicações da condição fascinado. Se ele estiver confuso, o som é tão alto e violento que pode tirá-lo da confusão. Ele pode tentar imediatamente o teste simples para remover a condição confuso que normalmente ocorre quando uma criatura sofre dano. Se a condição confuso tiver regras especiais que removem o teste simples ao sofrer dano ou tornam o teste simples mais difícil, essas regras também se aplicam à saudação.</p>"
+      "description": "<p><strong>Custo</strong> 1 frasco versátil</p>\n<p><strong>Requerimentos</strong> Você está segurando ou vestindo um @UUID[Compendium.pf2e.equipment-srd.Item.4ftXXUCBHcf4b0MH]{Kit de Alquimista} e tem uma mão livre</p><hr /><p><strong>Efeito</strong> Você dispara uma exibição de fogos de artifício. Você pode lançar um fogo de artifício normal para simplesmente criar um sinal visual ou audível a até 6 metros (20 pés), ou pode escolher um dos seguintes efeitos especiais. Você também pode usar as exibições de fogos de artifício cometa, flor ou saudação, e talentos podem adicionar mais opções. Uma exibição específica de fogos de artifício leva o número listado de ações para lançar e possui os traços listados.</p>\n<p><strong>Cometa</strong> <span class=\"action-glyph\">1</span> (visual) Você dispara um rastro de luz forte em uma @Template[line|distance:60]{linha de 18 metros (60 pés)}. Todos os espaços nessa linha ficam iluminados com luz forte até o começo de seu próximo turno. Como parte desta ação, você também pode @UUID[Compendium.pf2e.actionspf2e.Item.sn2hIy1iIJX9Vpgj]{Apontar} uma única criatura na linha, e seus aliados não precisam ouvir ou entender você.</p>\n<p><strong>Flor</strong> <span class=\"action-glyph\">1</span> (visual) Você acende um anel de faíscas, criando uma forma que pode lembrar uma flor desabrochando no céu. Cada inimigo em uma @Template[emanation|distance:20]{emanação de 6 metros (20 pés)} deve tentar um salvamento de @Check[fortitude|against:class-spell|options:area-effect,inflicts:dazzled]. Em uma falha, o inimigo fica @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{Ofuscado} por 1 rodada, e em uma falha crítica fica ofuscado por 2 rodadas.</p>\n<p><strong>Saudação</strong> <span class=\"action-glyph\">1</span> (auditivo) Você cria um estrondo ou assobio assustador. Quando lança uma exibição de saudação, você pode escolher um aliado @UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{Confuso} ou @UUID[Compendium.pf2e.conditionitems.Item.AdPVz7rbaVSRxHFg]{Fascinado} a até 18 metros (60 pés). Se o aliado escolhido estiver fascinado, o ruído é tão violento que age como um efeito hostil para fins da condição fascinado dele (embora não tenha repercussões negativas), encerrando automaticamente a maioria das aplicações da condição fascinado. Se ele estiver confuso, o som é tão alto e violento que pode tirá-lo da confusão. Ele pode tentar imediatamente o teste simples para remover a condição confuso que normalmente ocorre quando uma criatura sofre dano. Se a condição confuso tiver regras especiais que removem o teste simples ao sofrer dano ou tornam o teste simples mais difícil, essas regras também se aplicam à saudação.</p>"
     },
     "Mobbing Assault": {
       "name": "Assalto em Turba",
-      "description": "<p><strong>Requerimentos</strong> Sua horda foi erguida</p><hr /><p><strong>Efeito</strong> Cada inimigo em uma @Template[type:emanation|distance:5] ao redor de sua horda sofre @Damage[(ternary(gte(@actor.level,18),8,ternary(gte(@actor.level,14),6,ternary(gte(@actor.level,10),4,2))))d6[bludgeoning]|options:area-damage] de dano contundente (se sua horda for de zumbis) ou @Damage[(ternary(gte(@actor.level,18),8,ternary(gte(@actor.level,14),6,ternary(gte(@actor.level,10),4,2))))d6[slashing]|options:area-damage] de dano cortante (se sua horda for de esqueletos) com um salvamento básico de @Check[reflex|against:spell|basic|options:area-effect] contra sua CD de magia. No 10º nível e a cada 4 níveis subsequentes, o dano aumenta em 2d6.</p>"
+      "description": "<p><strong>Requerimentos</strong> Sua horda foi erguida</p><hr /><p><strong>Efeito</strong> Cada inimigo em uma @Template[type:emanation|distance:5]{emanação de 1,5 metro (5 pés)} ao redor de sua horda sofre @Damage[(ternary(gte(@actor.level,18),8,ternary(gte(@actor.level,14),6,ternary(gte(@actor.level,10),4,2))))d6[bludgeoning]|options:area-damage] de dano contundente (se sua horda for de zumbis) ou @Damage[(ternary(gte(@actor.level,18),8,ternary(gte(@actor.level,14),6,ternary(gte(@actor.level,10),4,2))))d6[slashing]|options:area-damage] de dano cortante (se sua horda for de esqueletos) com um salvamento básico de @Check[reflex|against:spell|basic|options:area-effect] contra sua CD de magia. No 10º nível e a cada 4 níveis subsequentes, o dano aumenta em 2d6.</p>"
     },
     "Host Spirit": {
       "name": "Hospedar Espírito",
@@ -2220,6 +2223,198 @@
     "Naval Training": {
       "name": "Treinamento Naval",
       "description": "<p>Suas instruções tornam mais fácil para você e seus aliados nadarem por águas perigosas. Sinalize todos os colegas de esquadrão; até o fim de seu próximo turno, você e cada aliado recebem uma Velocidade de natação de 6 metros (20 pés).</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.LCU3Lv6ojuTl4DSY]{Efeito: Treinamento Naval}</p><hr /><p><strong>Especial</strong> Se você tiver esta tática preparada, pode usar [[/act swim skill=warfare-lore]]{Saber de Guerra} no lugar de Atletismo para testes que fizer para Nadar.</p>"
+    },
+    "Absorb Magic": {
+      "name": "Absorver Magia",
+      "description": "<p><strong>Requerimentos</strong> Você não está transbordante</p>\n<p><strong>Acionamento</strong> Outra criatura a até 9 metros (30 pés) Conjura uma Magia ou usa uma ação, atividade ou reação com o traço arcano, divino, mágico, ocultista ou primal</p>\n<hr />\n<p><strong>Efeito</strong> Você inala uma pequena fração da magia produzida pelo efeito acionador, armazenando-a em seu nexo interno. Você fica transbordante. Você permanece transbordante por até 1 minuto, quando a energia mágica armazenada se dissipa. Enquanto estiver transbordante, você recebe +1 de bônus de estado em salvamentos contra efeitos com os traços arcano, divino, mágico, ocultista e primal. Este bônus aumenta para +2 no 15º nível.</p>",
+      "selfEffect": "Effect: Overflowing"
+    },
+    "Command a Thrall": {
+      "name": "Comandar um Servo",
+      "description": "<p>Você faz um de seus servos Rastejar, Prostrar-se, Escapar, Interagir, Levantar-se, Andar ou Golpear. Um servo pode realizar apenas ações Interagir simples, que não exijam testes de perícia ou movimentos complicados. Entretanto, ele pode realizar testes para @UUID[Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9]{Escapar} usando seu modificador de ataque com magia. Escapar desta forma usa sua penalidade por ataques múltiplos e conta para ela.</p>"
+    },
+    "Consume Thrall": {
+      "name": "Consumir Servo",
+      "description": "<p><strong>Frequência</strong> uma vez por dia</p>\n<p><strong>Requerimentos</strong> Você tem 0 Pontos de Foco e pelo menos um servo a até 9 metros (30 pés) de você</p>\n<hr />\n<p><strong>Efeito</strong> Você destrói um servo a até 9 metros (30 pés) de você e recupera 1 Ponto de Foco. Você pode gastar este Ponto de Foco somente para conjurar uma magia sepulcral.</p>"
+    },
+    "Corpse Crenellation": {
+      "name": "Ameias de Cadáveres",
+      "description": "<p><strong>Frequência</strong> uma vez a cada 10 minutos</p>\n<hr />\n<p>Com uma eficiência metódica e chocante, alguns esquadrões chelaxianos e de Cavaleiros Infernais conseguem transformar os cadáveres de seus inimigos em fortificações temporárias. Sinalize para até dois companheiros de esquadrão na aura de seu estandarte do comandante. Como uma reação, estes companheiros de esquadrão podem Andar até metade da própria Velocidade e tentar um Golpe corpo a corpo ou à distância contra um inimigo que você designar. Se estes Golpes reduzirem o inimigo a 0 Pontos de Vida, o corpo dele fornece cobertura menor a todos os companheiros de esquadrão no espaço do inimigo ou adjacentes a ele até o final de seu próximo turno ou até que o inimigo não esteja mais @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{inconsciente} ou morto. Durante este período, qualquer companheiro de esquadrão que Obtiver Cobertura também pode primeiro Andar até metade da própria Velocidade, mas deve encerrar este movimento no espaço do inimigo abatido ou adjacente a ele. Um companheiro de esquadrão pelo menos duas categorias de tamanho menor que o inimigo abatido recebe cobertura padrão em vez disso.</p>\n<hr />\n<p><strong>Especial</strong> Se um de seus companheiros de esquadrão conhecer ou tiver preparado um truque mágico que cause dano e exija 2 ações ou menos para ser conjurado, ele pode conjurá-lo tendo o inimigo designado como alvo em vez de realizar as outras ações normalmente concedidas por esta tática, recebendo todos os outros benefícios listados.</p>"
+    },
+    "Disengage": {
+      "name": "Desengajar",
+      "description": "<p><strong>Requerimentos</strong> Você está pilotando um veículo marítimo durante um combate de abordagem.</p>\n<hr />\n<p>Você tenta libertar seu navio e escapar da batalha. Faça um teste para pilotar contra uma CD muito difícil. Normalmente, este é um teste de Saber (Navegação) contra a CD padrão do nível da embarcação + 5 (pelo ajuste muito difícil).</p>\n<p><strong>Sucesso</strong> O veículo se liberta e se move até sua Velocidade. Ele pode fazer curvas normalmente, desde que se afaste do navio do qual se desengajou.</p>\n<p><strong>Falha</strong> O combate de abordagem continua.</p>"
+    },
+    "Double Spellstrike": {
+      "name": "Golpe Mágico Duplo",
+      "description": "<p><strong>Frequência</strong> uma vez por dia</p>\n<p><strong>Requerimentos</strong> Seu @UUID[Compendium.pf2e.actionspf2e.Item.QDW9H8XLIjuW2fE4]{Golpe Mágico} está carregado.</p>\n<hr />\n<p>Você usa Golpe Mágico, mas conjura duas magias em vez de uma. A soma dos ranques das magias deve ser 10 ou menos, e ambas devem atender aos critérios normais das magias que você pode conjurar em um Golpe Mágico.</p>"
+    },
+    "Dragon Breath (Eidolon)": {
+      "name": "Sopro de Dragão (Eidolon)",
+      "description": "<p>Seu eidolon expele uma rajada de energia destrutiva que causa @Damage[(ceil(@actor.level / 2))d6[untyped]|options:area-damage] de dano a todas as criaturas em uma área, com um salvamento básico de Reflexos contra sua CD de magia. Seu eidolon não pode usar Sopro de Dragão novamente pelos próximos [[/r 1d4 #rounds]]{1d4 turnos de combate}. No 3º nível e a cada 2 níveis subsequentes, o dano aumenta em 1d6.</p>\n<p>Quando o eidolon recebe esta habilidade, você escolhe a área — uma @Template[type:line|distance:60]{linha de 18 metros (60 pés)} ou um @Template[type:cone|distance:30]{cone de 9 metros (30 pés)} — e o tipo de dano — ácido, frio, eletricidade, fogo, perfurante, veneno ou eversivo. Em vez disso, você pode escolher força se seu eidolon tiver o traço arcano, espiritual se ele tiver o traço divino ou mental se ele tiver o traço ocultista. Se você criar seu eidolon com base em um tipo específico de dragão, seu Mestre pode permitir que você escolha entre tipos de dano adicionais.</p>\n<p>Sopro de Dragão tem o traço de tradição de seu eidolon e o traço correspondente ao tipo de dano escolhido (a menos que você escolha dano perfurante).</p>"
+    },
+    "Echoing Call": {
+      "name": "Chamado Ecoante",
+      "description": "<p><strong>Frequência</strong> uma vez por dia</p>\n<hr />\n<p><strong>Efeito</strong> Sua voz ou música ecoa mais longe que a dos outros. Se sua próxima ação tiver o traço auditivo, aumente a distância dela em 9 metros (30 pés).</p>"
+    },
+    "Empower Breath": {
+      "name": "Fortalecer Sopro",
+      "description": "<p><strong>Frequência</strong> uma vez por minuto</p>\n<hr />\n<p><strong>Efeito</strong> Seu eidolon reúne o poder dos mais poderosos arquidragões para tornar seu sopro mágico ainda mais espetacular. Se a próxima ação de seu eidolon for usar @UUID[Compendium.pf2e.actionspf2e.Item.Vr3w3t028ZKDg0mO]{Sopro de Dragão}, tanto o número de dados de dano quanto a área de Sopro de Dragão são dobrados.</p>"
+    },
+    "Flowing Engulf": {
+      "name": "Engolfar Fluido",
+      "description": "<p>Seu eidolon Anda até o dobro da própria Velocidade e pode se mover pelos espaços de quaisquer criaturas em seu caminho. Qualquer criatura do tamanho do eidolon ou menor cujo espaço ele atravesse é engolfada, a menos que obtenha sucesso em um salvamento de @Check[reflex|options:inflicts:grabbed,inflicts:slowed] contra sua CD de magia. Seu eidolon pode tentar engolfar a mesma criatura apenas uma vez a cada uso de Engolfar Fluido e pode conter tantas criaturas quantas couberem em seu espaço.</p>\n<p>Uma criatura engolfada é puxada para dentro do corpo de seu eidolon. Ela fica @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{agarrada}, @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{desacelerada 1} e se move junto com seu eidolon enquanto estiver engolfada. Ela pode se libertar ao @UUID[Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9]{Escapar} contra sua CD de magia, movendo-se para um espaço à escolha dela adjacente a seu eidolon.</p>"
+    },
+    "For My House!": {
+      "name": "Pela Minha Casa!",
+      "description": "<p><strong>Frequência</strong> uma vez por minuto</p>\n<hr />\n<p><strong>Efeito</strong> Você anuncia sua afiliação a uma casa, declarando-a em voz alta (concedendo a esta habilidade o traço auditivo) ou exibindo abertamente a heráldica de sua casa (concedendo a esta habilidade o traço visual). Até o início de seu próximo turno, seus Golpes com armas e suas magias causam 1 de dano adicional a qualquer criatura que tenha testemunhado a demonstração. Se você for especialista em Saber (Cheliax), Saber (Genealogia), Saber (Heráldica), Performance ou Saber (Guerra), o dano adicional aumenta para 2. O dano aumenta para 3 se você for mestre na perícia ou 4 se for lendário nela.</p>"
+    },
+    "For Talmandor! For Freedom!": {
+      "name": "Por Talmandor! Pela Liberdade!",
+      "description": "<p><strong>Frequência</strong> uma vez por dia</p>\n<hr />\n<p>Você ergue seu estandarte bem alto e relembra o verdadeiro motivo pelo qual você e seus aliados lutam, concedendo-lhes uma convicção inabalável. Para você e cada companheiro de esquadrão na aura de seu estandarte quando usar esta tática, você pode tentar neutralizar um efeito que afete aquela criatura. Seu modificador de neutralização é seu modificador de Saber (Guerra). O efeito deve ter o traço mental ou impor a condição desajeitado, controlado, @UUID[Compendium.pf2e.conditionitems.Item.sDPxOjQ9kx2RZE8D]{fugindo}, assustado, @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{agarrado}, @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{imobilizado}, @UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{paralisado}, @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{restringido}, desacelerado ou atordoado.</p>"
+    },
+    "Forged in Fire": {
+      "name": "Forjado no Fogo",
+      "description": "<p><strong>Acionamento</strong> Você sofre dano de fogo</p>\n<p><strong>Frequência</strong> uma vez por dia</p>\n<hr />\n<p><strong>Efeito</strong> Você recebe resistência a fogo igual à metade de seu nível (mínimo 1) contra o dano acionador.</p>"
+    },
+    "Fuel Impossible Spell": {
+      "name": "Alimentar Magia Impossível",
+      "description": "<p>Você se arrisca ainda mais para liberar o potencial oculto de uma magia impossível. Você fortalece ainda mais o efeito de uma de suas magias impossíveis ativas, conforme detalhado na descrição da magia. Sempre que Alimentar uma Magia Impossível, você fica @UUID[Compendium.pf2e.conditionitems.Item.3uh1r86TzbQvosxv]{condenado 1} ou aumenta sua condição condenado em 1 se já estiver condenado.</p>"
+    },
+    "Green Thumb": {
+      "name": "Mão Verde",
+      "description": "<p><strong>Frequência</strong> uma vez por dia</p>\n<hr />\n<p><strong>Efeito</strong> Você toca uma planta adjacente, fazendo-a crescer rapidamente e florescer. Pétalas e esporos enchem o ar ao seu redor, deixando você @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{ocultado} até o início de seu próximo turno. Como a natureza deste efeito mantém sua localização evidente, você não pode usar esta ocultação para Esconder-se ou Esgueirar-se.</p>"
+    },
+    "Gremlin Lice": {
+      "name": "Piolhos de Gremlin",
+      "description": "<p><strong>Frequência</strong> uma vez por hora</p>\n<p><strong>Acionamento</strong> Uma criatura toca você, por exemplo, ao acertá-lo com um ataque desarmado, obter sucesso ao Agarrá-lo ou usar uma magia com distância de toque contra você</p>\n<hr />\n<p><strong>Efeito</strong> Alguns dos piolhos que infestam você saltam para seu atacante. A criatura acionadora deve obter sucesso em um salvamento de @Check[reflex|against:class-spell|options:inflicts:stupefied] contra sua CD de classe ou CD de magia, a que for maior, ou fica @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{estupefata 1} devido à distração causada pelos piolhos (@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{estupefata 2} em uma falha crítica). A criatura pode usar uma ação Interagir para se coçar e suprimir a condição estupefato causada pelos piolhos por 1 turno de combate. A infestação termina após 24 horas ou se a criatura for completamente submersa em água ou exposta a um ambiente de frio severo, o que ocorrer primeiro.</p>"
+    },
+    "Hellish Impression": {
+      "name": "Impressão Infernal",
+      "description": "<p><strong>Acionamento</strong> Você falha em um teste de Diplomacia para [[/act make-an-impression]]</p>\n<p><strong>Frequência</strong> uma vez por dia</p>\n<hr />\n<p><strong>Efeito</strong> Você conjura @UUID[Compendium.pf2e.spells-srd.Item.vLA0q0WOK2YPuJs6]{Cativar} de 1º ranque como uma magia divina inata no alvo da ação acionadora.</p>"
+    },
+    "Hilarious Insult": {
+      "name": "Insulto Hilário",
+      "description": "<p><strong>Frequência</strong> uma vez por dia</p>\n<hr />\n<p><strong>Efeito</strong> Você tenta [[/act demoralize]] uma criatura. Se obtiver sucesso, o alvo fica com a condição @UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{confuso} durante a primeira ação de seu próximo turno. Se obtiver um sucesso crítico, a criatura fica confusa até o final de seu próximo turno em vez disso.</p>"
+    },
+    "Inevitable Return": {
+      "name": "Retorno Inevitável",
+      "description": "<p><strong>Acionamento</strong> Um inimigo Pequeno ou Médio a até 9 metros (30 pés) morre.</p>\n<hr />\n<p>As mortes daqueles ao seu redor apenas alimentam seu exército de mortos-vivos. Você cria um servo no espaço do cadáver acionador. Esse servo tem o mesmo tamanho da criatura acionadora.</p>"
+    },
+    "Inflict Punishment": {
+      "name": "Infligir Punição",
+      "description": "<p><strong>Acionamento</strong> Você é atingido por um Golpe desarmado ou um Golpe com uma arma corpo a corpo sem o traço alcance</p>\n<p><strong>Frequência</strong> uma vez por dia</p>\n<hr />\n<p><strong>Efeito</strong> Você contorce seu corpo para que o atacante atinja uma borda rígida de osso ou armadura, ferindo a si mesmo. Você causa @Damage[(floor(@actor.level/2))d8[piercing]] de dano à criatura acionadora (salvamento básico de Reflexos contra sua CD de classe ou CD de magia, a que for maior). No 3º nível e a cada 2 níveis subsequentes, esse dano aumenta em 1d8.</p>"
+    },
+    "Invoke Blessing": {
+      "name": "Invocar Bênção",
+      "description": "<p><strong>Frequência</strong> uma vez por dia</p>\n<p><strong>Acionamento</strong> Você está prestes a tentar um salvamento</p>\n<hr />\n<p><strong>Efeito</strong> Você pede silenciosamente a bênção de seu padrinho feérico, que usa sua magia para alterar o destino a seu favor. Faça seu teste duas vezes e use o melhor resultado.</p>",
+      "selfEffect": "Effect: Invoke Blessing"
+    },
+    "Invoke Infernal Bargain": {
+      "name": "Invocar Barganha Infernal",
+      "description": "<p><strong>Requerimentos</strong> Você não está condenado</p>\n<hr />\n<p><strong>Efeito</strong> Você recorre a seu pacto infernal para se imbuir de poder diabólico. Você recebe +2 de bônus de estado no próximo teste de ataque, teste de perícia ou salvamento que tentar antes do final de seu próximo turno. Então, você fica @UUID[Compendium.pf2e.conditionitems.Item.3uh1r86TzbQvosxv]{condenado 1}.</p>",
+      "selfEffect": "Effect: Invoke Infernal Bargain"
+    },
+    "Invoke Infernal Flames": {
+      "name": "Invocar Chamas Infernais",
+      "description": "<p><strong>Acionamento</strong> Você acerta criticamente uma criatura com um ataque desarmado concedido por este talento</p>\n<p><strong>Requerimentos</strong> Você está condenado</p>\n<hr />\n<p><strong>Efeito</strong> Você causa um dado adicional de dano de arma e @Damage[1d4[persistent,fire]] de dano. Então, aumente o valor de sua condição condenado em 1.</p>"
+    },
+    "Invoke Infernal Focus": {
+      "name": "Invocar Foco Infernal",
+      "description": "<p><strong>Frequência</strong> uma vez por dia</p>\n<p><strong>Requerimentos</strong> Você está condenado</p>\n<hr />\n<p><strong>Efeito</strong> Você recupera 1 Ponto de Foco e, então, aumenta o valor de sua condição condenado em 1.</p>"
+    },
+    "Invoke Infernal Potency": {
+      "name": "Invocar Potência Infernal",
+      "description": "<p><strong>Requerimentos</strong> Você está condenado</p>\n<hr />\n<p><strong>Efeito</strong> Se sua próxima ação for conjurar medo ou armamento espiritual como uma magia inata, você pode elevar a magia a um ranque igual à metade de seu nível, arredondada para cima, menos 1. Então, você aumenta o valor de sua condição condenado em 1.</p>"
+    },
+    "Invoke Rune": {
+      "name": "Invocar Runa",
+      "description": "<p>Você pronuncia os nomes de até duas de suas runas a até 9 metros (30 pés), e cada uma delas resplandece com poder, aplicando o efeito de sua seção Invocação. Uma runa invocada então desaparece, tendo cumprido sua tarefa. Embora você possa invocar até duas runas com uma única ação Invocar Runa, criaturas que seriam afetadas por várias cópias da mesma runa são afetadas apenas uma vez, conforme as regras normais para efeitos duplicados.</p>"
+    },
+    "Overflowing Blade": {
+      "name": "Lâmina Transbordante",
+      "description": "<p><strong>Requerimentos</strong> Você está transbordando</p>\n<hr />\n<p><strong>Efeito</strong> Você canaliza a magia de seu nexo interno para revestir sua arma ou ataque desarmado, imbuindo-o de energia mágica para um ataque devastador. Faça um Golpe corpo a corpo. Se o Golpe acertar, você causa 1d4 de dano de força adicional. No 10º nível, o dano adicional aumenta para 2d4 de dano de força. No 18º nível, o dano adicional aumenta para 3d4 de dano de força. Você deixa de transbordar.</p>"
+    },
+    "Part the Veil": {
+      "name": "Abrir o Véu",
+      "description": "<p><strong>Requerimentos</strong> Você não está observado por nenhum inimigo</p>\n<hr />\n<p><strong>Efeito</strong> Você se desloca para os interstícios, ocultando-se da realidade física. Você fica @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{ocultado}. Você pode usar essa ocultação para [[/act hide]] ou [[/act sneak]], pois sua dissociação da realidade dificulta que se concentrem em você. Se usar uma ação hostil, este efeito termina após a conclusão da ação; caso contrário, ele dura 1 minuto.</p>"
+    },
+    "Plaintive Plea": {
+      "name": "Súplica Lastimosa",
+      "description": "<p><strong>Frequência</strong> uma vez por dia</p>\n<hr />\n<p><strong>Efeito</strong> Você faz um apelo emocional para convencer alguém durante um encontro diplomático. Se sua próxima atividade for tentar um teste de Diplomacia para [[/act make-an-impression]] ou Pedir, ou tentar influenciar uma criatura durante um encontro de influência, você pode fazer o teste duas vezes e usar o melhor resultado.</p>"
+    },
+    "Relentless Assault": {
+      "name": "Assalto Implacável",
+      "description": "<p><strong>Frequência</strong> uma vez por dia</p>\n<p><strong>Acionamento</strong> Uma criatura obteria um sucesso ou sucesso crítico em um salvamento contra uma habilidade ofensiva de uma tropa que você comanda</p>\n<hr />\n<p><strong>Efeito</strong> Com uma ordem encorajadora, você orienta sua tropa a fazer alguns ataques adicionais. A criatura acionadora refaz seu salvamento e usa o pior resultado.</p>"
+    },
+    "Reloading Cascade": {
+      "name": "Cascata de Recarga",
+      "description": "<p>Você usa @UUID[Compendium.pf2e.actionspf2e.Item.HbejhIywqIufrmVM]{Cascata Arcana} e Interage para recarregar uma arma de fogo.</p>"
+    },
+    "Rouse the World": {
+      "name": "Despertar o Mundo",
+      "description": "<p>A flora, a fauna e os elementos em uma @Template[type:burst|distance:10]{explosão de 3 metros (10 pés)} a até 9 metros (30 pés) despertam, auxiliando você e seus aliados e sussurrando em seu ouvido. Essa área é conhecida como seu mundo desperto. Enquanto estiverem em seu mundo desperto, você e seus aliados recebem +1 de bônus de circunstância em testes de Atletismo e Acrobatismo, e você recebe +1 de bônus de circunstância em testes de Natureza para @UUID[Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo]{Recordar Conhecimento} sobre criaturas e perigos na área.</p>\n<p>O efeito dura 10 minutos, mas você pode Dispensá-lo. Uma vez por turno de combate, em turnos subsequentes, você pode Sustentar esta habilidade para aumentar o tamanho da explosão em 3 metros (10 pés). Você pode Despertar o Mundo em apenas uma área por vez; se usar esta habilidade novamente, a primeira área volta ao normal.</p>"
+    },
+    "Scrappy Defiance": {
+      "name": "Resistência Obstinada",
+      "description": "<p><strong>Frequência</strong> uma vez por dia</p>\n<p><strong>Acionamento</strong> Seu turno começa e você está comandando uma tropa</p>\n<hr />\n<p><strong>Efeito</strong> Você encoraja seus seguidores a perseverarem diante de todas as adversidades. A tropa que você comanda recebe Pontos de Vida temporários iguais ao dobro de seu nível, que duram 1 minuto. Se o tamanho de sua tropa fosse reduzido devido a dano, você pode tentar um @Check[flat|dc:16]; em um sucesso, o tamanho de sua tropa não é reduzido naquele limiar até o final de seu próximo turno.</p>"
+    },
+    "Seek and Destroy": {
+      "name": "Buscar e Destruir",
+      "description": "<p><strong>Frequência</strong> uma vez a cada 10 minutos</p>\n<hr />\n<p>Você orienta sua equipe a revelar inimigos escondidos e explorar fraquezas recém-descobertas. Sinalize para até dois companheiros de esquadrão na aura de seu estandarte do comandante; eles podem imediatamente [[/act seek]] como uma ação livre. Em seguida, cada um pode gastar uma reação para Apontar um inimigo, Andar em direção a um inimigo que esteja observando ou tentar Golpear um inimigo que esteja observando. Cada um desses companheiros de esquadrão causa dano de precisão adicional igual à metade de seu nível com seu próximo Golpe bem-sucedido antes do final de seu próximo turno contra uma criatura que tenha se tornado observada por ele devido a um teste bem-sucedido de Percepção para Buscar.</p>"
+    },
+    "Shadows in the Moonlight": {
+      "name": "Sombras ao Luar",
+      "description": "<p>Suas ordens ajudam sua equipe a passar despercebida. Sinalize para todos os companheiros de esquadrão na aura de seu estandarte; até o final de seu próximo turno, você e cada aliado são considerados como se estivessem Seguindo o Especialista em quaisquer testes para [[/act hide]] ou [[/act sneak]] e podem ignorar o traço barulhenta de qualquer armadura que estejam vestindo. Se você gastar 2 ações para usar esta tática, até dois companheiros de esquadrão na aura de seu estandarte também podem Esconder-se ou Esgueirar-se como uma ação livre.</p>\n<hr />\n<p><strong>Especial</strong> Se você tiver esta tática preparada, pode usar Saber de Guerra no lugar de Furtividade nos testes que tentar para Esconder-se e Esgueirar-se.</p>"
+    },
+    "Shift Spell": {
+      "name": "Alterar Magia",
+      "description": "<p><strong>Requerimentos</strong> Você está na área afetada por uma magia em andamento ou pode tocar fisicamente um objeto ou criatura sob os efeitos de uma magia, e está segurando seu conduíte</p>\n<hr />\n<p><strong>Efeito</strong> Escolha uma alteração de magia e tente um teste de Arcanismo contra a CD da magia (ou a CD de magia do conjurador, se a magia normalmente não tiver uma CD). O conjurador percebe imediatamente que você está tentando alterar a magia dele e sabe intuitivamente os possíveis efeitos da alteração, mas não o resultado de seu teste de perícia. Um conjurador voluntário pode permitir que você obtenha um grau de sucesso acima do resultado de seu teste. Os efeitos do teste dependem da alteração de magia escolhida. Independentemente do resultado, a magia fica imune a Alterar Magia por 24 horas.</p>"
+    },
+    "Sibilant Whispers": {
+      "name": "Sussurros Sibilantes",
+      "description": "<p><strong>Frequência</strong> uma vez por dia</p>\n<hr />\n<p><strong>Efeito</strong> Pelos próximos 10 minutos, você pode ler e compreender Sakvroth, e qualquer criatura que o ouvir falar ou se comunicar telepaticamente com você ouve suas palavras magicamente traduzidas para Sakvroth, independentemente do idioma que você estiver falando. Este efeito o impede de se comunicar em qualquer idioma que não seja Sakvroth, mas você pode Dispensar o efeito a qualquer momento. Enquanto o efeito durar, você recebe +2 de bônus de estado em testes de Dissimulação, Diplomacia e Intimidação para influenciar o povo-serpente.</p>",
+      "selfEffect": "Effect: Sibilant Whispers"
+    },
+    "Solitary Invocation": {
+      "name": "Invocação Solitária",
+      "description": "<p>Você pronuncia o nome de uma de suas runas a até 9 metros (30 pés), que resplandece com poder, aplicando o efeito descrito na entrada Invocação dela. Uma runa invocada então desaparece, tendo cumprido sua tarefa.</p>"
+    },
+    "Spiritual Scar": {
+      "name": "Cicatriz Espiritual",
+      "description": "<p><strong>Frequência</strong> uma vez por dia</p>\n<p><strong>Acionamento</strong> Você sofreria dano espiritual de um ínfero</p>\n<hr />\n<p><strong>Efeito</strong> Você recebe resistência a dano espiritual igual ao dobro de seu nível mais seu modificador de Carisma contra o dano acionador. Se esta resistência impedir todo o dano que você sofreria, o ínfero que tentou feri-lo sofre uma retaliação espiritual e deve tentar um salvamento de @Check[will|against:class|options:inflicts:slowed] contra sua CD de classe para evitar ficar @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{desacelerado 1} por um turno de combate.</p>"
+    },
+    "Stellar Dance Stance": {
+      "name": "Postura da Dança Estelar",
+      "description": "<p><strong>Requerimentos</strong> Você não está sobrecarregado nem vestindo armadura média ou pesada</p>\n<hr />\n<p><strong>Efeito</strong> Você dança tão livremente quanto as estrelas no céu. Enquanto estiver nesta postura, você pode tentar um teste de Performance em vez de um teste de Acrobatismo para [[/act escape skill=performance]] ou [[/act tumble-through skill=performance]]. Quando obtém um sucesso em um desses testes, sua postura atinge o zênite. Enquanto sua dança estiver no zênite, seus Golpes com armas ágeis ou de acuidade e ataques desarmados causam dano de força adicional igual ao número de dados de dano da arma.</p>\n<p>Sua postura permanece no zênite até o início de seu próximo turno ou até você sair da postura, o que ocorrer primeiro, e você não pode levar sua postura ao zênite se ela já estiver no zênite. Se você adquirir outras formas de atingir o zênite por meio de outros talentos, estas restrições também se aplicam a esses métodos.</p>"
+    },
+    "Surprising Anatomy": {
+      "name": "Anatomia Surpreendente",
+      "description": "<p><strong>Acionamento</strong> Um inimigo adjacente a seu eidolon causa dano a ele</p>\n<hr />\n<p><strong>Efeito</strong> A forma de seu eidolon se altera de maneira horrenda para retaliar contra o atacante. Seu eidolon faz um Golpe desarmado corpo a corpo contra o inimigo acionador.</p>"
+    },
+    "Swing the Censer": {
+      "name": "Balançar o Incensário",
+      "description": "<p><strong>Frequência</strong> uma vez a cada 10 minutos</p>\n<p><strong>Requerimentos</strong> Você está segurando seu implemento incensário.</p>\n<hr />\n<p>Você balança seu incensário em um arco amplo, adensando a fumaça que ele exala. Até o início de seu próximo turno, as criaturas dentro da fumaça ficam @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{ocultadas}, e todas as criaturas fora da fumaça ficam ocultadas para as que estiverem dentro dela.</p>"
+    },
+    "Trace Rune": {
+      "name": "Traçar Runa",
+      "description": "<p><span class=\"action-glyph\">1</span> ou <span class=\"action-glyph\">2</span></p>\n<hr />\n<p>Seus dedos dançam, deixando um rastro de luz que forma a imagem de uma runa. Você aplica uma runa a um alvo adjacente que corresponda à entrada Uso da runa. Você pode manter qualquer número de runas traçadas ao mesmo tempo, mas cada runa permanece somente até o final de seu próximo turno.</p>\n<p>Se gastar 2 ações para Traçar Runa, você desenha a runa no ar, fazendo com que ela apareça em um alvo a até 9 metros (30 pés).</p>"
+    },
+    "Unluck": {
+      "name": "Azar",
+      "description": "<p><strong>Frequência</strong> uma vez por dia</p>\n<hr />\n<p><strong>Efeito</strong> Você impõe um azar peculiar a todos ao seu redor. Cada criatura, exceto animais, gremlins e kholos, em uma @Template[emanation|distance:10]{emanação de 3 metros (10 pés)} deve tentar um salvamento de @Check[will|against:class-spell] contra sua CD de classe ou CD de magia, o que for maior. Se a criatura falhar, deve jogar duas vezes e usar o pior resultado no próximo teste que tentar no próximo minuto.</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.bC5B8nxWxYtBlWqv]{Efeito: Azar}</p>"
+    },
+    "Wait For It...": {
+      "name": "Esperem...",
+      "description": "<p>Sua equipe intuitivamente mantém a guarda erguida mesmo enquanto espera o momento ideal para agir. Sinalize para até dois companheiros de esquadrão na aura de seu Estandarte do Comandante; enquanto esses companheiros Adiam ou Preparam uma ação, eles recebem +1 de bônus de circunstância na CA e em salvamentos. O bônus de um companheiro de esquadrão dura até o final de seu próximo turno, até ele parar de Adiar ou até o final do turno da criatura atual quando o companheiro usar a ação designada que Preparou, o que ocorrer primeiro. Além disso, você pode conceder a um dos companheiros de esquadrão uma reação extra de sua característica de classe Reações Treinadas, mas ela só pode ser usada para executar uma ação designada que ele Preparou.</p>"
+    },
+    "Widdershins Thrice": {
+      "name": "Três Voltas Anti-horárias",
+      "description": "<p><strong>Frequência</strong> uma vez por dia</p>\n<hr />\n<p><strong>Efeito</strong> Você fecha os olhos e gira três vezes no sentido anti-horário. Quando abre os olhos, você pode sentir a direção do portal mais próximo para o Primeiro Mundo a até 1,6 quilômetro (1 milha).</p>"
+    },
+    "Witticism": {
+      "name": "Tirada Espirituosa",
+      "description": "<p><strong>Frequência</strong> uma vez por hora</p>\n<hr />\n<p><strong>Efeito</strong> Você faz um comentário mordaz sobre um adversário, dificultando a concentração dele. Tente um teste de @Check[performance|against:will] contra a CD de Vontade de uma criatura a até 9 metros (30 pés). Em um sucesso, essa criatura fica @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{estupefata 1} até o final do próximo turno dela ou até ela causar dano a você, o que ocorrer primeiro.</p>"
     }
   }
 }

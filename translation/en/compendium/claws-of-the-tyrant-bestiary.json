@@ -742,7 +742,7 @@
         },
         "action->Holy Armaments": {
           "name": "Holy Armaments",
-          "description": "<p>Any weapon gains the effect of a holy property rune while the angel wields it.</p>"
+          "description": "<p>Any weapon gains the effect of a <em>@UUID[Compendium.pf2e.equipment-srd.Item.DH0kB9Wbr5pDeunX]{Holy}</em> property rune while the angel wields it.</p>"
         }
       }
     },
@@ -1326,8 +1326,8 @@
     }
   },
   "folders": {
-    "1 - Gravelands Survivors": "1 - Gravelands Survivors",
     "2 - Ashes for Ozem": "2 - Ashes for Ozem",
-    "3 - Of Blood and Faith": "3 - Of Blood and Faith"
+    "3 - Of Blood and Faith": "3 - Of Blood and Faith",
+    "1 - Gravelands Survivors": "1 - Gravelands Survivors"
   }
 }

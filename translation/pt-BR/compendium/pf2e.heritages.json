@@ -1,5 +1,8 @@
 {
   "label": "Heranças",
+  "types": [
+    "heritage"
+  ],
   "mapping": {
     "description": "system.description.value",
     "name": {
@@ -942,7 +945,7 @@
     },
     "Nyktera": {
       "name": "Nyktera",
-      "description": "<p>Você tem características de morcego, uma afinidade com os morcegos e uma audição sem igual. Enquanto você puder ouvir normalmente, você pode usar a ação Buscar para detectar criaturas @UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{Não Detectadas} em um @Template[cone|distance:60] em vez de um @Template[cone|distance:30]. Você também recebe +2 de bônus de circunstância para localizar criaturas não detectadas que você pudesse ouvir a até 9 metros (30 pés) com a ação Buscar.</p>"
+      "description": "<p>Você tem características de morcego, uma afinidade com os morcegos e uma audição sem igual. Enquanto você puder ouvir normalmente, você pode usar a ação Buscar para detectar criaturas @UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{Não Detectadas} em um @Template[cone|distance:60]{cone de 18 metros (60 pés)} em vez de um @Template[cone|distance:30]{cone de 9 metros (30 pés)}. Você também recebe +2 de bônus de circunstância para localizar criaturas não detectadas que você pudesse ouvir a até 9 metros (30 pés) com a ação Buscar.</p>"
     },
     "Versatile Human": {
       "name": "Humano Versátil",
@@ -1299,6 +1302,174 @@
     "Draxie": {
       "name": "Draxie",
       "description": "<p>Você é parente dos dragões feéricos, remontando sua herança à morte do mais poderoso dragão feérico no Primeiro Mundo. Você obtém telepatia de toque, o que lhe permite comunicar-se silenciosamente e de forma puramente mental com qualquer criatura que você esteja tocando, desde que vocês compartilhem um idioma.</p>"
+    },
+    "Ambitious Human": {
+      "name": "Humano Ambicioso",
+      "description": "<p>Você é ambicioso, realizou mais que seus pares e está sempre avançando. Você recebe duas habilidades de classe antes do que normalmente poderia. Como recebe essas habilidades antecipadamente, não pode selecioná-las novamente em um nível posterior. Uma dessas habilidades é o talento geral @UUID[Compendium.pf2e.feats-srd.Item.Ux73dmoF8KnavyUD]{Veloz}. A segunda habilidade depende da sua classe.</p>\n<ul>\n<li><strong>Bárbaro:</strong> @UUID[Compendium.pf2e.feats-srd.Item.XseJI9XhKNtZN8pv]{Intimidação Enfurecida}</li>\n<li><strong>Bardo:</strong> @UUID[Compendium.pf2e.feats-srd.Item.iX5HEqRImhKzfPR2]{Bem-Versado}</li>\n<li><strong>Monge:</strong> @UUID[Compendium.pf2e.feats-srd.Item.AmP0qu7c5dlBSath]{Vitalidade}</li>\n<li><strong>Feiticeiro:</strong> @UUID[Compendium.pf2e.feats-srd.Item.A7ofsoPva0UtjqrX]{Expansão de Truque Mágico}</li>\n</ul>\n<p><em>Nota: Esta herança é da Caixa Introdutória e apresenta características diferentes das heranças convencionais</em></p>"
+    },
+    "Aquatic Elf": {
+      "name": "Elfo Aquático",
+      "description": "<p>Você é um elfo aquático que passa a maior parte da vida debaixo d'água. Você pode respirar tanto ar quanto água, mas não pode viver indefinidamente na superfície. Você recebe o traço anfíbio e tem uma Velocidade de natação de 9 metros (30 pés). Pelo menos uma vez por semana, você deve passar um período de 8 horas descansando debaixo d'água. Caso contrário, você fica @UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{fatigado} e não pode se recuperar dessa fadiga até descansar debaixo d'água.</p>"
+    },
+    "Asterid Nymph": {
+      "name": "Ninfa Astéride",
+      "description": "<p>Você tem uma afinidade natural com céus estrelados, animais noturnos e vastos espaços abertos. Seu item ligado é uma lente ou um telescópio que você pode usar para observar melhor o céu noturno. Seu cabelo e sua pele emitem um brilho suave, fornecendo luz fraca em um raio de 3 metros (10 pés). Essa luz não mágica pode ser escondida com uma capa ou roupas pesadas, ou suprimida por escuridão mágica, mas, fora isso, nunca se apaga enquanto você viver.</p>"
+    },
+    "Benthic Athamaru": {
+      "name": "Athamaru Bentônico",
+      "description": "<p>Você está acostumado a subir e descer rapidamente pelas profundezas do oceano, controlando cuidadosamente sua bexiga natatória. Nadar para cima ou para baixo não conta como terreno difícil para você. Além disso, sua visão se adaptou às águas escuras, concedendo-lhe visão no escuro.</p>"
+    },
+    "Camouflage Tripkee": {
+      "name": "Tripkee Camuflado",
+      "description": "<p>O padrão da sua pele imita naturalmente o terreno e a folhagem. Escolha um tipo de terreno: aquático, floresta ou pântano. No terreno escolhido, você pode [[/act hide]] ou [[/act sneak]] sem cobertura ou sem estar @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{ocultado}.</p>"
+    },
+    "Cecaelia Merfolk": {
+      "name": "Povo-sereia Cecaelia",
+      "description": "<p>Enquanto a metade inferior do corpo da maioria dos integrantes do povo-sereia se assemelha à de um peixe, a sua lembra um cefalópode. Você tem vários tentáculos em vez de pernas ou de uma cauda de peixe, e esses tentáculos são cobertos de ventosas. Sua Velocidade em terra se torna 3 metros (10 pés), e você recebe uma Velocidade de escalada de 3 metros (10 pés). Além disso, suas numerosas pernas permitem que você Dê um Passo para entrar em terreno difícil não mágico.</p>"
+    },
+    "Defensive Automaton": {
+      "name": "Autômato Defensivo",
+      "description": "<p>Você foi construído para ser especialmente resistente. Você pode suportar mais dano que a maioria dos outros autômatos. Você recebe 10 Pontos de Vida de sua ancestralidade em vez de 8. Você também recebe o talento Vitalidade.</p>"
+    },
+    "Draxie Sprite": {
+      "name": "Sprite Draxie",
+      "description": "<p>Você tem características dracônicas e é aparentado aos dragonetes feéricos, com uma herança que remonta à morte do mais poderoso dragonete feérico do Primeiro Mundo. Você recebe telepatia por toque, que permite se comunicar silenciosa e mentalmente com qualquer criatura que esteja tocando, desde que compartilhem um idioma.</p>"
+    },
+    "Dreaming Faun": {
+      "name": "Fauno Sonhador",
+      "description": "<p>Você se sente mais à vontade em ambientes nostálgicos e paisagens oníricas, onde é comum passar a tarde dormindo. Se possível, você convence outros a compartilhar esse sonho. Quando descansa por 8 horas ou mais, você recupera Pontos de Vida adicionais iguais ao seu nível. Você recebe +2 de bônus de circunstância em salvamentos contra sono e efeitos que causam sonhos ou pesadelos (como a magia @UUID[Compendium.pf2e.spells-srd.Item.Uqj344bezBq3ESdq]{Pesadelo}).</p>"
+    },
+    "Dryad Nymph": {
+      "name": "Ninfa Dríade",
+      "description": "<p>Você nasceu com uma afinidade por árvores, lugares arborizados e animais da floresta. Como as dríades são o tipo mais comum de ninfa, também apresentam a maior diversidade de aparência e comportamento. Antes de se tornar um aventureiro, você tinha um vínculo com uma única árvore grandiosa, da qual veio seu item ligado. Você recebe os traços planta e madeira. Além disso, você recebe +1 de bônus de circunstância em salvamentos contra venenos e doenças.</p>"
+    },
+    "Echoing Faun": {
+      "name": "Fauno Ecoante",
+      "description": "<p>Suas canções alcançam grandes distâncias, como as vastidões de brejos ou montanhas isoladas. Aqueles que vagam perto do seu lar ouvem trechos delas muito antes de avistá-lo. Você aprendeu a reconhecer as formas do mundo e a usá-las para projetar melhor sua voz. Você recebe a ação livre @UUID[Compendium.pf2e.actionspf2e.Item.wLhMVUsE3dkDm21O]{Chamado Ecoante}.</p>"
+    },
+    "Fadrim": {
+      "name": "Fadrim",
+      "description": "<p>Você tem uma conexão com os poderes do Primeiro Mundo, que lhe concede características e habilidades de outro mundo. Você recebe o traço fadrim. Você recebe fraqueza a ferro frio igual à metade do seu nível (mínimo 1). Você pode conjurar @UUID[Compendium.pf2e.spells-srd.Item.WBmvzNDfpwka3qT4]{Luz} como uma magia inata primal à vontade, embora essa magia possa mudar se você selecionar um talento de linhagem. Um truque é elevado à metade do seu nível, arredondada para cima. Você também recebe visão na penumbra, ou visão no escuro se sua ancestralidade já tiver visão na penumbra. Sempre que receber um talento de ancestralidade, você pode selecionar entre talentos de fadrim e talentos da sua ancestralidade.</p>"
+    },
+    "Firefly Sprite": {
+      "name": "Sprite Vaga-lume",
+      "description": "<p>Você é um sprite comum, especialmente atraído pela magia e que emite um suave brilho mágico. Você emite naturalmente luz forte em uma emanação de 6 metros (20 pés), além de luz fraca pelos próximos 6 metros (20 pés). Essa luz tem os traços luz e primal. Você pode apagar, reacender ou mudar a cor dessa luz usando uma ação única, que tem o traço concentração.</p>"
+    },
+    "Fuath Gremlin": {
+      "name": "Gremlin Fuath",
+      "description": "<p>Seu rosto lembra o de um cavalo-marinho, e suas mãos são pinças de lagosta surpreendentemente flexíveis. Você tem o traço anfíbio. Como todas as criaturas com o traço anfíbio, você pode respirar tanto água quanto ar. Além disso, você recebe um ataque desarmado de garra que causa 1d4 de dano cortante. Suas garras pertencem ao grupo pugilato e têm os traços ágil, acuidade e desarmado.</p>"
+    },
+    "Gazing Faun": {
+      "name": "Fauno Contemplativo",
+      "description": "<p>Você observa reflexos atentamente, seja em rios tranquilos ou nas vitrines de uma cidade. Embora isso lhe permita compreender melhor aqueles ao seu redor, essa compreensão vem de um espelho do mundo, que frequentemente distorce intenções de maneiras que você não entende. Ainda assim, muitas vezes você consegue perceber quando algo foge do normal. Você recebe +2 de bônus de circunstância em testes para [[/act sense-motive]] ou desacreditar ilusões visuais e, quando Desvia o Olhar, recebe +4 de bônus de circunstância em vez de +2.</p>"
+    },
+    "Grimple Gremlin": {
+      "name": "Gremlin Grimple",
+      "description": "<p>Você se parece com um gambá sarnento e cheio de piolhos que, por acaso, anda sobre as patas traseiras. Os gambás de verdade, nas raras ocasiões em que são consultados sobre o assunto, ficam ofendidos com a comparação. Alguns grimples têm largas membranas de pele entre os membros que lhes permitem voar (com o talento Voo de Gremlin). Você recebe a reação @UUID[Compendium.pf2e.actionspf2e.Item.BB2t1swwqFmObRzr]{Piolhos de Gremlin}.</p>"
+    },
+    "Handcrafting Faun": {
+      "name": "Fauno Artesão",
+      "description": "<p>Criar é uma forma de performance por si só, e você sabe disso melhor que a maioria. Você sempre faz seus melhores trabalhos quando tem uma plateia. Se pelo menos uma criatura observar você enquanto Manufatura ou Repara, você recebe +1 de bônus de circunstância em seu teste de Manufatura e, se obtiver uma falha crítica, obtém uma falha em vez disso. Quem observa você pode realizar suas próprias atividades de recesso ou exploração enquanto o acompanha, mas deve permanecer no mesmo local que você durante toda a sua atividade.</p>"
+    },
+    "Haniver Gremlin": {
+      "name": "Gremlin Haniver",
+      "description": "<p>Você se parece com um peixe em decomposição de aspecto particularmente suspeito, mas, apesar disso, hanivers como você provavelmente são os mais amigáveis e menos nocivos de todos os gremlins. Você recebe uma Velocidade de natação de 3 metros (10 pés) e o traço anfíbio. Como todas as criaturas com o traço anfíbio, você pode respirar tanto água quanto ar.</p>"
+    },
+    "Hesperid Nymph": {
+      "name": "Ninfa Hespéride",
+      "description": "<p>Como guardiã do pôr do sol e dos espaços liminares, você é uma raridade entre as ninfas. Você tem afinidade com animais ativos durante o crepúsculo. Seu item ligado é igualmente singular, representando sua relação com o pôr do sol e a passagem do tempo, em vez do próprio sol. Uma vez por dia, como uma atividade de 3 ações, você pode armazenar um objeto não mágico de Volume 5 ou inferior, entrelaçando-o em uma maçã dourada de luz. A maçã é um objeto de Volume leve. O objeto retorna ao estado original quando esta habilidade é usada para armazenar um novo objeto, quando você Dispensa o efeito ou quando uma criatura que esteja tocando o item Interage para encerrar o efeito. Ele aparece na mão ou nas mãos de quem estiver segurando a maçã, se possível, ou no espaço desocupado mais próximo se ninguém a estiver segurando ou se o objeto for grande demais para ser segurado.</p>"
+    },
+    "Horned Faun": {
+      "name": "Fauno Chifrudo",
+      "description": "<p>Seus chifres se desenvolveram mais fortes que o normal, adaptados para golpear árvores e derrubar frutos ou bater contra pedras e soltar minerais. Em alguns casos, você usa esses chifres para expulsar intrusos de seu território. Você recebe um ataque desarmado de chifres que causa 1d8 de dano perfurante. Seus chifres pertencem ao grupo pugilato e possuem o traço desarmado.</p>"
+    },
+    "Jinkin Gremlin": {
+      "name": "Gremlin Jinkin",
+      "description": "<p>Você é o gremlin por excelência, o tipo que a maioria das pessoas imagina quando pensa em um \"gremlin\". Como tal, você sabe tanto construir quanto quebrar coisas. Você se torna treinado em Manufatura (ou em outra perícia, se já for treinado em Manufatura). Você recebe o talento @UUID[Compendium.pf2e.feats-srd.Item.DMetdzt1VJL2Y62i]{Manufatura de Arapuca}, aprende as fórmulas de seis arapucas comuns de 1º nível em vez de quatro e consegue memorizar fórmulas de arapucas sem precisar de um livro de fórmulas para elas.</p>"
+    },
+    "Kardan Bugbear": {
+      "name": "Bugbear Kardan",
+      "description": "<p>Sua pelagem cinza-escura ajuda você a se mover furtivamente. Sempre que adquirir a condição escondido, como ao obter sucesso em um teste de perícia para [[/act create-a-diversion]] ou [[/act hide]], você pode Dar um Passo como uma ação livre. A critério do Mestre, esse movimento pode fazer você se tornar observado (por exemplo, se você entrar em uma área de luz forte ou em um espaço que não forneça cobertura).</p>"
+    },
+    "Kaztili Sprite": {
+      "name": "Sprite Kaztili",
+      "description": "<p>Você é um kaztili e aprecia especialmente insultos, piadas e comentários espirituosos. Você sempre tem uma resposta sagaz na ponta da língua para deixar seus adversários nervosos. Você recebe a ação @UUID[Compendium.pf2e.actionspf2e.Item.jNigfdtjiRBLiSLh]{Tirada Espirituosa}.</p>"
+    },
+    "Kirakor Sprite": {
+      "name": "Sprite Kirakor",
+      "description": "<p>Você tem a parte posterior do corpo de um grilo e pele brilhante que parece quitinosa, embora possa ser macia ao toque. Você adora arte e música. Suas pernas de grilo concedem +2 de bônus de circunstância em testes de Atletismo para [[/act high-jump]] ou [[/act long-jump]]. Você também recebe @UUID[Compendium.pf2e.spells-srd.Item.0zU8CPejjQFnhZFI]{Figmento} como um truque mágico primal inato, embora possa usá-lo apenas para criar sons ilusórios, e não imagens. Truques mágicos são elevados a um ranque de magia igual a metade do seu nível, arredondado para cima.</p>"
+    },
+    "Koblak Bugbear": {
+      "name": "Bugbear Koblak",
+      "description": "<p>Você nasceu morto e, de alguma forma, retornou à vida, ficando entre a vida e a não-morte, com menos capacidade de sentir ou se importar. Você recebe resistência a eversão igual à metade de seu nível (mínimo 1). Quando obtiver um sucesso em um salvamento contra um efeito de emoção, em vez disso, obtém um sucesso crítico.</p>"
+    },
+    "Lampad Nymph": {
+      "name": "Ninfa Lâmpade",
+      "description": "<p>Você nasceu nas profundezas do subsolo e tem afinidade com cavernas, cristais e criaturas escavadoras. Seu objeto ligado é feito de um mineral ou cristal significativo para você. Você recebe o traço terra. Uma vez por dia, como uma atividade de 3 ações, você pode transformar uma pedra do tamanho de um punho em um objeto não mágico de Volume leve ou inferior. O objeto deve ser comum, de nível igual ou inferior à metade de seu nível, e não pode ter partes móveis complexas. Esta habilidade não pode ser usada para reproduzir um objeto específico (por exemplo, a chave de uma fechadura específica), a menos que você já tenha interagido com esse objeto. Objetos criados dessa forma se desfazem em pó após 24 horas.</p>"
+    },
+    "Melixie Sprite": {
+      "name": "Sprite Melixie",
+      "description": "<p>Você tem características de abelha, borboleta, mariposa ou outro inseto que adora doces. Você pode fazer perguntas a artrópodes, receber respostas deles e usar a perícia Diplomacia com eles (incluindo insetos, aranhas, escorpiões, caranguejos e animais invertebrados semelhantes). Na maioria dos casos, artrópodes selvagens darão tempo para você se explicar. Você recebe +1 de bônus de circunstância para [[/act make-an-impression]] em artrópodes.</p>"
+    },
+    "Mitflit Gremlin": {
+      "name": "Gremlin Mitflite",
+      "description": "<p>Você é considerado o mais patético e desprezado de todos os gremlins, tendo perdido a maior parte de sua magia feérica ancestral. Por outro lado, você consegue ver o que há sobre uma mesa de jantar comum. Você é Pequeno em vez de Minúsculo e recebe 8 Pontos de Vida de sua ancestralidade em vez de 6.</p>"
+    },
+    "Murd Bugbear": {
+      "name": "Bugbear Murd",
+      "description": "<p>Sua pelagem marrom-azulada ajuda você a se camuflar em pântanos, rios e regiões costeiras. Suas mãos e pés palmados permitem que você se mova por esses mesmos terrenos. Você recebe uma Velocidade de natação de 3 metros (10 pés). Além disso, você recebe +2 de bônus de circunstância para [[/act hide]] ou [[/act sneak]] em ambientes aquáticos.</p>"
+    },
+    "Murxie Sprite": {
+      "name": "Sprite Murxie",
+      "description": "<p>Como um murxie (também chamado de sprite do éter) das Terras Sombrias, sua crueldade é mais mordaz que a da maioria dos sprites. Você recebe a ação @UUID[Compendium.pf2e.actionspf2e.Item.wn0j1lyfzUzF58hI]{Insulto Hilário}.</p>"
+    },
+    "Naiad Nymph": {
+      "name": "Ninfa Náiade",
+      "description": "<p>Você tem uma afinidade natural com rios, lagos e as criaturas aquáticas que vivem neles. Seu item ligado provavelmente é um frasco de água de seu lar ou uma pedra desgastada pela correnteza de um rio. Você recebe os traços anfíbio e água. Como todas as criaturas com o traço anfíbio, você pode respirar tanto na água quanto no ar. Ao descansar, você recupera Pontos de Vida adicionais iguais ao seu nível se descansar completamente submerso em uma nascente, lagoa ou rio.</p>"
+    },
+    "Newly Minted Automaton": {
+      "name": "Autômato Recém-Criado",
+      "description": "<p>Você é um autômato recém-criado, provavelmente construído na cidade de Quantium. Embora seu corpo seja praticamente igual ao dos autômatos criados há muitos anos, sua mente é nova e você aprende novas informações rapidamente. Você recebe o talento de perícia Saber Adicional para um Saber à sua escolha. Você conhece um idioma adicional dentre os idiomas aos quais tem acesso.</p>"
+    },
+    "Nyktera Sprite": {
+      "name": "Sprite Nyktera",
+      "description": "<p>Você tem características de morcego, afinidade com esses animais e uma audição inigualável. Enquanto puder ouvir normalmente, você pode [[/act seek]] para perceber criaturas indetectadas em um @Template[type:cone|distance:60]{cone de 18 metros (60 pés)}, em vez de o Mestre escolher uma área de 9 metros (30 pés) ou menos, como de costume. Você também recebe +2 de bônus de circunstância para localizar criaturas indetectadas que possa ouvir a até 9 metros (30 pés) com uma ação Buscar.</p>"
+    },
+    "Oceanid Nymph": {
+      "name": "Ninfa Oceânide",
+      "description": "<p>Você tem uma afinidade natural com oceanos, mares e as criaturas aquáticas que vivem neles. Seu item ligado provavelmente é uma tira de alga ou um pedaço de coral. Você recebe os traços anfíbio e água. Como todas as criaturas com o traço anfíbio, você pode respirar tanto na água quanto no ar. Você também recebe uma Velocidade de natação de 4,5 metros (15 pés).</p>"
+    },
+    "Pixie Sprite": {
+      "name": "Sprite Pixie",
+      "description": "<p>Você é um pixie, com a aparência de uma figura elegante semelhante a um elfo, de traços delicados e orelhas pontudas. Você é maior que os outros sprites. Em vez de Minúsculo, seu tamanho é Pequeno.</p>"
+    },
+    "Prancing Faun": {
+      "name": "Fauno Saltitante",
+      "description": "<p>Suas pernas poderosas permitem saltar grandes distâncias e alturas, ajudando você a dançar alegremente em prados ou florestas. Você recebe +2 de bônus de circunstância em testes de Atletismo para [[/act high-jump]] e [[/act long-jump]]. Aumente a distância que você percorre horizontalmente ao [[/act leap]] em 1,5 metro (5 pés).</p>"
+    },
+    "Pugwampi Gremlin": {
+      "name": "Gremlin Pugwampi",
+      "description": "<p>Você parece um cão particularmente mal-humorado que alguém resolveu vestir com roupas e, como a maioria dos pugwampis, vive de mau humor. Felizmente, o azar que você emana garante que nunca faltem alvos para seu mau humor. Você fala kholo e recebe a ação @UUID[Compendium.pf2e.actionspf2e.Item.19I4ejyjHnt1VDkt]{Azar}.</p>"
+    },
+    "Slate-Stalker Bugbear": {
+      "name": "Bugbear Espreitador dos Telhados",
+      "description": "<p>Você descende dos bugbears mais ousados, aqueles que se escondem nas ruas e vielas de grandes povoados. Sua pelagem tem manchas cinzentas, negras e marrons, perfeitas para se camuflar em ambientes urbanos e especialmente úteis ao descer por chaminés domésticas e industriais. Você recebe +1 de bônus de circunstância em salvamentos de Fortitude contra efeitos inalados (como venenos inalados). Além disso, você recebe +2 de bônus de circunstância para [[/act hide]] ou [[/act sneak]] em ambientes urbanos.</p>"
+    },
+    "Towering Bugbear": {
+      "name": "Bugbear Agigantado",
+      "description": "<p>Alguns bugbears simplesmente nascem maiores. Você aprendeu a usar seu tamanho imponente para se erguer ameaçadoramente sobre seus inimigos. Você é Grande em vez de Médio (como de costume para ancestralidades Grandes, isso não aumenta seu alcance). Inimigos ao seu alcance sofrem –1 de penalidade de circunstância em salvamentos contra seus efeitos de medo.</p>"
+    },
+    "Unbridled Faun": {
+      "name": "Fauno Indomável",
+      "description": "<p>Você sempre conheceu a liberdade e espera que os outros o sigam nessa alegria. Mesmo em caminhos traiçoeiros, você mantém os pés firmes e seguros. Às vezes, ao seguir por esses caminhos, você deixa para trás aqueles que o acompanham. Você trata o primeiro 1,5 metro (5 pés) de terreno difícil pelo qual se mover a cada turno de combate como terreno normal.</p>"
+    },
+    "Veredram Sprite": {
+      "name": "Sprite Veredram",
+      "description": "<p>Sua aparência é mais perigosa que a da maioria dos sprites, com um corpo que parece um emaranhado de vinhas espinhosas. Você recebe um ataque desarmado de vinha espinhosa que causa 1d6 de dano perfurante. Sua vinha espinhosa pertence ao grupo pugilato e possui os traços acuidade e desarmado. Você pode aplicar venenos de ferimento à sua vinha espinhosa como se ela fosse uma arma, sem risco de se envenenar.</p>"
+    },
+    "Wikkawak Bugbear": {
+      "name": "Bugbear Wikkawak",
+      "description": "<p>Você caça nas regiões mais frias do mundo, e sua pelagem branca e espessa é adaptada a esse ambiente, camuflando-o entre a geada e protegendo-o do frio das nevascas e do gelo. Você recebe resistência a frio igual à metade do seu nível (mínimo 1). Além disso, você recebe +2 de bônus de circunstância para [[/act hide]] ou [[/act sneak]] em ambientes árticos.</p>"
     }
   }
 }

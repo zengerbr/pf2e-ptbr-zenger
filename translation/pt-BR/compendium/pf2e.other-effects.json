@@ -1,0 +1,240 @@
+{
+  "label": "Outros Efeitos",
+  "types": [
+    "effect"
+  ],
+  "mapping": {
+    "description": "system.description.value",
+    "name": {
+      "converter": "translateDualLanguage",
+      "path": "name"
+    },
+    "rules": {
+      "converter": "translateRules",
+      "path": "system.rules"
+    },
+    "source": {
+      "converter": "translateSource",
+      "path": "system.publication.title"
+    }
+  },
+  "entries": {
+    "Effect: +1 circumstance bonus to attack rolls for 3 rounds": {
+      "name": "Efeito: +1 de bônus de circunstância em testes de ataque por 3 turnos de combate",
+      "description": "<p><strong>Efeito aplicado por @UUID[Compendium.pf2e.criticaldeck.JournalEntry.TbXmAqEzgW1nZV2r]{Baralho de Desastres Críticos #49}</strong></p>\n<p>Você recebe +1 de bônus de circunstância em testes de ataque por 3 turnos de combate, mas fica desprevenido.</p>"
+    },
+    "Effect: +2 circumstance bonus to AC": {
+      "name": "Efeito: +2 de bônus de circunstância na CA",
+      "description": "<p><strong>Efeito aplicado por @UUID[Compendium.pf2e.criticaldeck.JournalEntry.Wn47ZhXINo7jz8JZ]{Baralho de Desastres Críticos #2}, @UUID[Compendium.pf2e.criticaldeck.JournalEntry.YcQEfWxkmpMWXUz4]{Baralho de Acertos Críticos #49}</strong></p>\n<p>Você recebe +2 de bônus de circunstância na CA.</p>"
+    },
+    "Effect: +2 circumstance bonus to attack rolls": {
+      "name": "Efeito: +2 de bônus de circunstância em testes de ataque",
+      "description": "<p><strong>Efeito aplicado por @UUID[Compendium.pf2e.criticaldeck.JournalEntry.bzIzGjyNUc52lhCS]{Baralho de Acertos Críticos #4}, @UUID[Compendium.pf2e.criticaldeck.JournalEntry.pjR0QGXE58oWS8uU]{Baralho de Acertos Críticos #7}, @UUID[Compendium.pf2e.criticaldeck.JournalEntry.gdYlgrtfGK8mAoXK]{Baralho de Acertos Críticos #9}</strong></p>\n<p>Você recebe +2 de bônus de circunstância em testes de ataque.</p>"
+    },
+    "Effect: +2 status bonus to AC and all saving throws": {
+      "name": "Efeito: +2 de bônus de estado na CA e em todos os salvamentos",
+      "description": "<p><strong>Efeito aplicado por @UUID[Compendium.pf2e.criticaldeck.JournalEntry.iZYZTEtihsVkbRKR]{Baralho de Acertos Críticos #8}</strong></p>\n<p>Você recebe +2 de bônus de estado na CA e em todos os salvamentos.</p>"
+    },
+    "Effect: +2 status bonus to attack rolls": {
+      "name": "Efeito: +2 de bônus de estado em testes de ataque",
+      "description": "<p><strong>Efeito aplicado por @UUID[Compendium.pf2e.criticaldeck.JournalEntry.wcqXFhggTcAutBk6]{Baralho de Desastres Críticos #29}</strong></p>\n<p>Você recebe +2 de bônus de estado em testes de ataque.</p>"
+    },
+    "Effect: +2 status bonus to saving throws against spells for 1 min": {
+      "name": "Efeito: +2 de bônus de estado em salvamentos contra magias por 1 min",
+      "description": "<p><strong>Efeito aplicado por @UUID[Compendium.pf2e.criticaldeck.JournalEntry.yBE9e9l5KW7SdHZH]{Baralho de Desastres Críticos #31}</strong></p>\n<p>Você recebe +2 de bônus de estado em salvamentos contra magias por 1 min.</p>"
+    },
+    "Effect: +4 circumstance bonus to AC against your ranged attacks": {
+      "name": "Efeito: +4 de bônus de circunstância na CA contra seus ataques à distância",
+      "description": "<p><strong>Efeito aplicado por @UUID[Compendium.pf2e.criticaldeck.JournalEntry.4MkOtc3bBYsBGF97]{Baralho de Desastres Críticos #6}</strong></p>\n<p>A cobertura concede +4 de bônus de circunstância na CA contra seus ataques à distância.</p>",
+      "rules": {
+        "1": {
+          "label": "Tem cobertura contra o alvo do efeito de desastre Compensação Excessiva"
+        }
+      }
+    },
+    "Effect: -1 circumstance penalty to attack rolls until you score a critical hit": {
+      "name": "Efeito: -1 de penalidade de circunstância em testes de ataque até obter um acerto crítico",
+      "description": "<p><strong>Efeito aplicado por @UUID[Compendium.pf2e.criticaldeck.JournalEntry.kjoBsS79JcjUUPnr]{Baralho de Desastres Críticos #38}, @UUID[Compendium.pf2e.criticaldeck.JournalEntry.qD8KoshDJsayGbCB]{Baralho de Desastres Críticos #40}, @UUID[Compendium.pf2e.criticaldeck.JournalEntry.mcniWnifXwXkZocv]{Baralho de Desastres Críticos #41}, @UUID[Compendium.pf2e.criticaldeck.JournalEntry.8D8NPBNMxQftBmyd]{Baralho de Desastres Críticos #46}</strong></p>\n<p>Você sofre -1 de penalidade de circunstância em testes de ataque até obter um acerto crítico.</p>"
+    },
+    "Effect: -2 circumstance penalty to attack rolls": {
+      "name": "Efeito: -2 de penalidade de circunstância em testes de ataque",
+      "description": "<p><strong>Efeito aplicado por @UUID[Compendium.pf2e.criticaldeck.JournalEntry.wga13mR4vo73tbTY]{Baralho de Desastres Críticos #10}, @UUID[Compendium.pf2e.criticaldeck.JournalEntry.xsBlA35rvfHSzJe4]{Baralho de Desastres Críticos #15}, @UUID[Compendium.pf2e.criticaldeck.JournalEntry.1urnmEt4sn4ATDRL]{Baralho de Acertos Críticos #29}</strong></p>\n<p>Você sofre -2 de penalidade de circunstância em testes de ataque.</p>"
+    },
+    "Effect: -2 circumstance penalty to attack rolls made with this attack until healed": {
+      "name": "Efeito: -2 de penalidade de circunstância em testes de ataque feitos com este ataque até ser curado",
+      "description": "<p><strong>Efeito aplicado por @UUID[Compendium.pf2e.criticaldeck.JournalEntry.HERWPcFlzK2FTPLJ]{Baralho de Desastres Críticos #47}</strong></p>\n<p>Você sofre -2 de penalidade de circunstância em testes de ataque feitos com este ataque até ser curado.</p>"
+    },
+    "Effect: -2 circumstance penalty to attack rolls until healed": {
+      "name": "Efeito: -2 de penalidade de circunstância em testes de ataque até ser curado",
+      "description": "<p><strong>Efeito aplicado por @UUID[Compendium.pf2e.criticaldeck.JournalEntry.LY6T2YgrSoI79BDR]{Baralho de Desastres Críticos #8}</strong></p>\n<p>Você sofre -2 de penalidade de circunstância em testes de ataque até ser curado.</p>"
+    },
+    "Effect: -2 circumstance penalty to attack rolls with this weapon": {
+      "name": "Efeito: -2 de penalidade de circunstância em testes de ataque com esta arma",
+      "description": "<p><strong>Efeito aplicado por @UUID[Compendium.pf2e.criticaldeck.JournalEntry.EP333dUdoJ8xdkzq]{Baralho de Desastres Críticos #5}, @UUID[Compendium.pf2e.criticaldeck.JournalEntry.YRY6c3WdBEuKiOCv]{Baralho de Desastres Críticos #42}</strong></p>\n<p>Você sofre -2 de penalidade de circunstância em testes de ataque com esta arma.</p>"
+    },
+    "Effect: -2 circumstance penalty to checks and saving throws until healed": {
+      "name": "Efeito: -2 de penalidade de circunstância em testes e salvamentos até ser curado",
+      "description": "<p><strong>Efeito aplicado por @UUID[Compendium.pf2e.criticaldeck.JournalEntry.IvDJkDpe3JxMHaj1]{Baralho de Desastres Críticos #28}</strong></p>\n<p>Você sofre -2 de penalidade de circunstância em testes e salvamentos até ser curado.</p>"
+    },
+    "Effect: -2 circumstance penalty to ranged attacks": {
+      "name": "Efeito: -2 de penalidade de circunstância em ataques à distância",
+      "description": "<p><strong>Efeito aplicado por @UUID[Compendium.pf2e.criticaldeck.JournalEntry.Wn47ZhXINo7jz8JZ]{Baralho de Desastres Críticos #2}</strong></p>\n<p>Você sofre -2 de penalidade de circunstância em ataques à distância.</p>"
+    },
+    "Effect: -2 circumstance penalty to spell attack rolls and spell DC's": {
+      "name": "Efeito: -2 de penalidade de circunstância em testes de ataque com magia e CDs de magia",
+      "description": "<p><strong>Efeito aplicado por @UUID[Compendium.pf2e.criticaldeck.JournalEntry.NNfsKAHcKvTuyha4]{Baralho de Desastres Críticos #36}</strong></p>\n<p>Você sofre -2 de penalidade de circunstância em testes de ataque com magia e CDs de magia.</p>"
+    },
+    "Effect: Adverse Subsist Situation": {
+      "name": "Efeito: Situação Adversa para Subsistir",
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.actionspf2e.Item.49y9Ec4bDii8pcD3]{Subsistir}</p>\n<p>Você sofre –2 de penalidade de circunstância em testes para Subsistir.</p>"
+    },
+    "Effect: Aid": {
+      "name": "Efeito: Auxiliar",
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.actionspf2e.Item.HCl3pzVefiv9ZKQW]{Auxiliar}</p>\n<p>Você recebe um bônus de circunstância no teste auxiliado com base no resultado do teste de Auxiliar de seu aliado.</p>"
+    },
+    "Effect: Ancestral Might": {
+      "name": "Efeito: Poder Ancestral",
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.journals.JournalEntry.BSp4LUSaOmUyjBko.JournalEntryPage.quxPxuMub8k6abzN]{Poder Ancestral}</p>\n<p>Você recebe +2 de bônus de estado em testes baseados nos atributos que recebem melhorias de sua ancestralidade (ignorando melhorias livres). Se sua ancestralidade conceder apenas melhorias livres, escolha um atributo para receber o bônus em vez disso.</p>"
+    },
+    "Effect: Aquatic Combat": {
+      "name": "Efeito: Combate Aquático",
+      "description": "<p>Veja @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.OiRwxbfLNUniLg15#aquatic-combat]{Combate Aquático}</p>\n<p>Use estas regras para batalhas na água ou debaixo d’água:</p>\n<ul>\n<li>Você fica desprevenido, a menos que tenha Velocidade de natação.</li>\n<li>Você recebe resistência 5 a ácido e fogo.</li>\n<li>Você sofre –2 de penalidade de circunstância em ataques contundentes ou cortantes que passem pela água.</li>\n<li>Ataques à distância feitos por ou contra criaturas que estão debaixo d'água têm seus incrementos de distância reduzidos à metade.</li>\n<li>Debaixo d’água, você não pode conjurar magias de fogo ou usar ações com o traço fogo. Como o normal para traços, qualquer parte do efeito que não esteja relacionada a fogo ainda funciona. Por exemplo, um ataque com um <em>machado de batalha flamejante</em> ainda poderia causar dano físico, mas não dano de fogo.</li>\n</ul>\n<p>@UUID[Compendium.pf2e.other-effects.Item.2u26bmArDPuoCljc]{Efeito: Ar Restante}</p>"
+    },
+    "Effect: Aura of Protection": {
+      "name": "Efeito: Aura de Proteção",
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.journals.JournalEntry.BSp4LUSaOmUyjBko.JournalEntryPage.7uERHpfJplGtYf8w]{Aura de Proteção}</p>\n<p>Você recebe resistência a todo dano igual ao ranque da magia que acabou de conjurar.</p>"
+    },
+    "Effect: Avert Gaze": {
+      "name": "Efeito: Desviar olhar",
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.actionspf2e.Item.UWdRX1VelipCzrCg]{Desviar Olhar}</p>\n<p>Você recebe +2 de bônus de circunstância em salvamentos contra habilidades visuais que requeiram que você olhe para uma criatura ou objeto, como o olhar petrificante de uma medusa.</p>"
+    },
+    "Effect: Called Foe": {
+      "name": "Efeito: Inimigo Designado",
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.journals.JournalEntry.BSp4LUSaOmUyjBko.JournalEntryPage.spzRl5CS4vnvcrm5]{Inimigo Designado}</p>\n<p>Designe um inimigo. Você recebe +2 de bônus de estado em testes de ataque contra esse inimigo, mas sofre –4 de penalidade de estado em testes de ataque contra qualquer outra criatura.</p>"
+    },
+    "Effect: Catch your Breath": {
+      "name": "Efeito: Recuperar o Fôlego",
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.journals.JournalEntry.BSp4LUSaOmUyjBko.JournalEntryPage.LafJ1PXfnR4Ogyzh]{Recuperar o Fôlego}</p>\n<p>Você recebe um número de Pontos de Vida temporários igual ao dobro do nível da origem do efeito.</p>"
+    },
+    "Effect: Class Might": {
+      "name": "Efeito: Poder da Classe",
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.journals.JournalEntry.BSp4LUSaOmUyjBko.JournalEntryPage.a68Phr1qsqVRPMVp]{Poder da Classe}</p>\n<p>Você recebe +2 de bônus de estado em testes baseados no atributo-chave de sua classe.</p>"
+    },
+    "Effect: Cover": {
+      "name": "Efeito: Cobertura",
+      "description": "<p>Quando estiver atrás de um obstáculo que poderia bloquear armas, protegê-lo contra explosões ou dificultar sua detecção, você está atrás de cobertura. Cobertura padrão lhe concede +2 de bônus de circunstância na CA, em salvamentos de Reflexos contra efeitos de área e em testes de Furtividade para Esconder-se, Esgueirar-se ou Evitar Detecção de outras formas. Você pode transformar cobertura padrão em cobertura maior usando a ação básica Obter Cobertura, aumentando o bônus de circunstância para +4. Se a cobertura for especialmente leve, normalmente fornecida por uma criatura, você tem cobertura menor, o que lhe concede +1 de bônus de circunstância na CA. Criaturas com cobertura padrão ou maior podem usar Furtividade para Esconder-se, mas não se só tiverem cobertura menor.</p>"
+    },
+    "Effect: Critical Moment": {
+      "name": "Efeito: Momento Crítico",
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.journals.JournalEntry.BSp4LUSaOmUyjBko.JournalEntryPage.P3mSUWRvCCwEouB0]{Momento Crítico}</p>\n<p>Jogue novamente o teste duas vezes e use o melhor resultado. Se ainda falhar nesse teste, você fica condenado 1.</p>"
+    },
+    "Effect: Daring Attempt": {
+      "name": "Efeito: Tentativa Ousada",
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.journals.JournalEntry.BSp4LUSaOmUyjBko.JournalEntryPage.jHn1m1r95YgMQSvM]{Tentativa Ousada}</p>\n<p>Escolha uma perícia na qual seja destreinado. Você se torna treinado nessa perícia.</p>"
+    },
+    "Effect: Dazzled until end of your next turn": {
+      "name": "Efeito: Ofuscado até o final de seu próximo turno",
+      "description": "<p><strong>Efeito aplicado por @UUID[Compendium.pf2e.criticaldeck.JournalEntry.mwz1Ukw9laGyRocF]{Baralho de Desastres Críticos #51}, @UUID[Compendium.pf2e.criticaldeck.JournalEntry.dvL063pJYJpCMsA6]{Baralho de Desastres Críticos #52}</strong></p>\n<p>Você fica @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{ofuscado} até o final de seu próximo turno.</p>"
+    },
+    "Effect: Deafened until end of your next turn": {
+      "name": "Efeito: Ensurdecido até o final de seu próximo turno",
+      "description": "<p><strong>Efeito aplicado por @UUID[Compendium.pf2e.criticaldeck.JournalEntry.mcniWnifXwXkZocv]{Baralho de Desastres Críticos #41}</strong></p>\n<p data-pm-slice=\"1 1 [&quot;section&quot;,{&quot;_preserve&quot;:{&quot;class&quot;:&quot;fumble-deck&quot;}},&quot;blockquote&quot;,{&quot;_preserve&quot;:{}}]\">Você fica @UUID[Compendium.pf2e.conditionitems.Item.9PR9y0bi4JPKnHPR]{ensurdecido} até o final de seu próximo turno.</p>"
+    },
+    "Effect: Desperate Swing": {
+      "name": "Efeito: Golpe Desesperado",
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.journals.JournalEntry.BSp4LUSaOmUyjBko.JournalEntryPage.d15Zjdqplmj7ZTKK]{Golpe Desesperado}</p>\n<p>Seu Golpe ignora a penalidade por ataques múltiplos. Se obtiver um sucesso crítico, você obtém um sucesso normal em vez disso.</p>"
+    },
+    "Effect: Disarm (Bonus)": {
+      "name": "Efeito: Desarmar (Bônus)",
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.actionspf2e.Item.Dt6B1slsBy8ipJu9]{Desarmar} por meio de um Efeito Efêmero.</p>\n<p>Você recebe +2 de bônus de circunstância para Desarmar.</p>"
+    },
+    "Effect: Disarm (Success)": {
+      "name": "Efeito: Desarmar (Sucesso)",
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.actionspf2e.Item.Dt6B1slsBy8ipJu9]{Desarmar}</p>\n<p>Você sofre –2 de penalidade de circunstância em ataques usando o item visado. Novas tentativas de Desarmar você recebem +2 de bônus de circunstância.</p>"
+    },
+    "Effect: Endure the Onslaught": {
+      "name": "Efeito: Resistir à Investida",
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.journals.JournalEntry.BSp4LUSaOmUyjBko.JournalEntryPage.TU21DvdpQG7U2Q9Y]{Resistir à Investida}</p>\n<p>Você recebe resistência a todo dano.</p>"
+    },
+    "Effect: Fluid Motion": {
+      "name": "Efeito: Movimento Fluido",
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.journals.JournalEntry.BSp4LUSaOmUyjBko.JournalEntryPage.D6hqfmZUksRvqNFR]{Movimento Fluido}</p>\n<p>Você recebe uma Velocidade de escalada e uma Velocidade de natação iguais à metade de sua Velocidade.</p>"
+    },
+    "Effect: Follow The Expert": {
+      "name": "Efeito: Seguir Especialista",
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.actionspf2e.Item.tfa4Sh7wcxCEqL29]{Seguir Especialista}</p>\n<p>Você pode adicionar seu nível como bônus de proficiência ao teste de perícia associado, mesmo que seja destreinado. Além disso, você recebe um bônus de circunstância em seu teste de perícia baseado na proficiência de seu aliado.</p>"
+    },
+    "Effect: Impossible Shot": {
+      "name": "Efeito: Disparo Impossível",
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.journals.JournalEntry.BSp4LUSaOmUyjBko.JournalEntryPage.k0ue81dFKH4OKxed]{Disparo Impossível}</p>\n<p>Você dobra o incremento de distância de sua arma ou ataque desarmado.</p>"
+    },
+    "Effect: Mounted": {
+      "name": "Efeito: Montado",
+      "description": "<p>Veja @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.OiRwxbfLNUniLg15#mounted-combat]{Combate Montado}</p>\n<p>Você sofre –2 de penalidade de circunstância em salvamentos de Reflexos enquanto estiver montado.</p>"
+    },
+    "Effect: Off-Guard until end of your next turn": {
+      "name": "Efeito: Desprevenido até o final de seu próximo turno",
+      "description": "<p><strong>Efeito aplicado por @UUID[Compendium.pf2e.criticaldeck.JournalEntry.IrUeMJoKEYUSJKs1]{Baralho de Desastres Críticos #19}, @UUID[Compendium.pf2e.criticaldeck.JournalEntry.gWa7wGUfUvYoIK8z]{Baralho de Desastres Críticos #20}, @UUID[Compendium.pf2e.criticaldeck.JournalEntry.I5omhoK6rqfCZiUZ]{Baralho de Desastres Críticos #21}, @UUID[Compendium.pf2e.criticaldeck.JournalEntry.Ps9VYxI2zJPG6PEV]{Baralho de Desastres Críticos #22}, @UUID[Compendium.pf2e.criticaldeck.JournalEntry.qD8KoshDJsayGbCB]{Baralho de Desastres Críticos #40}</strong></p>\n<p>Você fica @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenido} até o final de seu próximo turno.</p>"
+    },
+    "Effect: Press On": {
+      "name": "Efeito: Seguir em Frente",
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.journals.JournalEntry.BSp4LUSaOmUyjBko.JournalEntryPage.zcBCxlvPCpmjt5IS]{Seguir em Frente}</p>\n<p>Você ignora penalidades em testes e CDs impostas por condições.</p>"
+    },
+    "Effect: Rage and Fury": {
+      "name": "Efeito: Ira e Fúria",
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.journals.JournalEntry.BSp4LUSaOmUyjBko.JournalEntryPage.cQH9Syl1SQpbAi5A]{Ira e Fúria}</p>\n<p>Você recebe +2 de bônus no dano de Golpes corpo a corpo e sofre –1 de penalidade na CA.</p>"
+    },
+    "Effect: Remaining Air": {
+      "name": "Efeito: Ar Restante",
+      "description": "<p>Veja @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.OiRwxbfLNUniLg15#drowning-and-suffocating]{Afogamento e Sufocamento}</p>\n<p>Você pode prender a respiração por um número de turnos de combate igual a 5 + seu modificador de Constituição. Reduza seu ar restante em 1 turno de combate ao final de cada um de seus turnos, ou em 2 se tiver atacado ou conjurado alguma magia nesse turno.</p>\n<p>Você também perde o equivalente a 1 turno de combate de ar sempre que sofrer um acerto crítico ou uma falha crítica em um salvamento contra um efeito que cause dano. Se falar (incluindo Conjurar uma Magia), você perde todo o ar restante.</p>"
+    },
+    "Effect: Resistance 5 to all damage": {
+      "name": "Efeito: Resistência 5 a todo dano",
+      "description": "<p><strong>Efeito aplicado por @UUID[Compendium.pf2e.criticaldeck.JournalEntry.TYTNFtVvFqFBM8oy]{Baralho de Desastres Críticos #43}</strong></p>\n<p>Resistência 5 a todo dano</p>"
+    },
+    "Effect: Scout": {
+      "name": "Efeito: Patrulhar",
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.actionspf2e.Item.kV3XM0YJeS2KCSOb]{Patrulhar}</p>\n<p>Você recebe +1 de bônus de circunstância em seu teste de iniciativa.</p>"
+    },
+    "Effect: Spark of Courage": {
+      "name": "Efeito: Centelha de Coragem",
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.journals.JournalEntry.BSp4LUSaOmUyjBko.JournalEntryPage.EZZxz9jeEB0N3FPZ]{Centelha de Coragem}</p>\n<p>Você recebe +2 de bônus de estado em testes de ataque e testes de perícia.</p>"
+    },
+    "Effect: Strike True": {
+      "name": "Efeito: Golpe Certeiro",
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.journals.JournalEntry.BSp4LUSaOmUyjBko.JournalEntryPage.pS87Zh4QJnu0p8ES]{Golpe Certeiro}</p>\n<p>Você joga duas vezes e usa o maior resultado em seu Golpe. Se acertar, esse Golpe causa um dado de dano adicional se o atacante tiver menos da metade de seus Pontos de Vida máximos, ou dois dados adicionais se tiver menos de um quarto de seus Pontos de Vida máximos.</p>"
+    },
+    "Effect: Treat Disease": {
+      "name": "Efeito: Tratar Doença",
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.actionspf2e.Item.TC7OcDa7JlWbqMaN]{Tratar Doença}</p>\n<p>Você recebe um bônus de circunstância ou sofre uma penalidade de circunstância em seu próximo salvamento contra a doença.</p>"
+    },
+    "Effect: Treat Poison": {
+      "name": "Efeito: Tratar Veneno",
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.actionspf2e.Item.KjoCEEmPGTeFE4hh]{Tratar Veneno}</p>\n<p>Você recebe um bônus de circunstância ou sofre uma penalidade de circunstância em seu próximo salvamento contra o veneno.</p>"
+    },
+    "Effect: –10-foot circumstance penalty to all Speeds": {
+      "name": "Efeito: –3 metros (–10 pés) de penalidade de circunstância em todas as Velocidades",
+      "description": "<p><strong>Efeito aplicado por @UUID[Compendium.pf2e.criticaldeck.JournalEntry.dP4Zy3ILcjWRx6ZO]{Baralho de Acertos Críticos #45}</strong></p>\n<p>-3 metros (-10 pés) de penalidade de circunstância em todas as Velocidades</p>"
+    },
+    "Effect: –10-foot circumstance penalty to your land Speed": {
+      "name": "Efeito: –3 metros (–10 pés) de penalidade de circunstância em sua Velocidade em terra",
+      "description": "<p><strong>Efeito aplicado por @UUID[Compendium.pf2e.criticaldeck.JournalEntry.qD4ybNUceFacSJGu]{Baralho de Desastres Críticos #3}, @UUID[Compendium.pf2e.criticaldeck.JournalEntry.DpY6k60UrpvKgjx2]{Baralho de Desastres Críticos #4}, @UUID[Compendium.pf2e.criticaldeck.JournalEntry.99BxUbTtFlyPWkq5]{Baralho de Desastres Críticos #7}</strong></p>\n<p>-3 metros (-10 pés) de penalidade de circunstância em sua Velocidade em terra</p>"
+    },
+    "Effect: –10-foot status penalty to your land Speed": {
+      "name": "Efeito: –3 metros (–10 pés) de penalidade de estado em sua Velocidade em terra",
+      "description": "<p><strong>Efeito aplicado por @UUID[Compendium.pf2e.criticaldeck.JournalEntry.maXudTqcDiAj86Ym]{Baralho de Acertos Críticos #6}, @UUID[Compendium.pf2e.criticaldeck.JournalEntry.A0gsgMjgDpkOXtYp]{Baralho de Acertos Críticos #12}, @UUID[Compendium.pf2e.criticaldeck.JournalEntry.wHwwHq9RcOUvwFeB]{Baralho de Acertos Críticos #22}, @UUID[Compendium.pf2e.criticaldeck.JournalEntry.wCsoyffDxSWQ2c8o]{Baralho de Acertos Críticos #46}</strong></p>\n<p>-3 metros (-10 pés) de penalidade de estado em sua Velocidade em terra</p>"
+    },
+    "Effect: –15-foot status penalty to your land Speed": {
+      "name": "Efeito: –4,5 metros (–15 pés) de penalidade de estado em sua Velocidade em terra",
+      "description": "<p><strong>Efeito aplicado por @UUID[Compendium.pf2e.criticaldeck.JournalEntry.nI9pM4SeM39SRVaR]{Baralho de Acertos Críticos #41}</strong></p>\n<p>-4,5 metros (-15 pés) de penalidade de estado em sua Velocidade em terra</p>"
+    },
+    "Effect: –5-foot circumstance penalty to your land Speed": {
+      "name": "Efeito: –1,5 metro (–5 pés) de penalidade de circunstância em sua Velocidade em terra",
+      "description": "<p><strong>Efeito aplicado pelo Baralho de Acertos Críticos/Desastres Críticos</strong></p>\n<p>-1,5 metro (-5 pés) de penalidade de circunstância em sua Velocidade em terra</p>"
+    },
+    "Effect: –5-foot status penalty to your land Speed": {
+      "name": "Efeito: –1,5 metro (–5 pés) de penalidade de estado em sua Velocidade em terra",
+      "description": "<p><strong>Efeito aplicado por @UUID[Compendium.pf2e.criticaldeck.JournalEntry.maXudTqcDiAj86Ym]{Baralho de Acertos Críticos #6}, @UUID[Compendium.pf2e.criticaldeck.JournalEntry.2CCPMTk5DlZslpOp]{Baralho de Acertos Críticos #18}, @UUID[Compendium.pf2e.criticaldeck.JournalEntry.QR3e1uCNURvxDzbV]{Baralho de Acertos Críticos #50}</strong></p>\n<p>-1,5 metro (-5 pés) de penalidade de estado em sua Velocidade em terra</p>"
+    }
+  }
+}

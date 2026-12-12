@@ -249,7 +249,7 @@
     },
     "Effect: Tarnbreaker Champions": {
       "name": "Effect: Tarnbreaker Champions",
-      "description": "<p>Granted by Tarnbreaker Champions</p>\n<p>you gain a +1 circumstance bonus on all Diplomacy checks to @UUID[Compendium.pf2e.actionspf2e.Item.DCb62iCBrJXy0Ik6]{Make a Request} while playing in an adventure that takes place primarily in the Lands of the Linnorm Kings.</p>"
+      "description": "<p>Granted by Tarnbreaker Champions</p>\n<p>You gain a +1 circumstance bonus on all Diplomacy checks to @UUID[Compendium.pf2e.actionspf2e.Item.DCb62iCBrJXy0Ik6]{Make a Request} while playing in an adventure that takes place primarily in the Lands of the Linnorm Kings.</p>"
     },
     "Effect: Technological Defence": {
       "name": "Effect: Technological Defence",
@@ -350,23 +350,23 @@
     }
   },
   "folders": {
-    "Bastion of Blasphemies": "Bastion of Blasphemies",
-    "Blood Lords": "Blood Lords",
     "Curtain Call": "Curtain Call",
-    "Extinction Curse": "Extinction Curse",
-    "Malevolence": "Malevolence",
-    "Myth-Speaker": "Myth-Speaker",
-    "Pathfinder Player Core": "Pathfinder Player Core",
-    "Revenge of the Runelords": "Revenge of the Runelords",
-    "Sky King's Tomb": "Sky King's Tomb",
+    "Outlaws of Alkenstar": "Outlaws of Alkenstar",
     "Spore War": "Spore War",
-    "Season of Ghosts": "Season of Ghosts",
+    "Blood Lords": "Blood Lords",
+    "Bastion of Blasphemies": "Bastion of Blasphemies",
+    "Malevolence": "Malevolence",
+    "Pathfinder Society": "Pathfinder Society",
+    "Fists of the Ruby Phoenix": "Fists of the Ruby Phoenix",
+    "Myth-Speaker": "Myth-Speaker",
+    "Revenge of the Runelords": "Revenge of the Runelords",
+    "Pathfinder Player Core": "Pathfinder Player Core",
+    "Kingmaker": "Kingmaker",
+    "Prey for Death": "Prey for Death",
     "Seven Dooms for Sandpoint": "Seven Dooms for Sandpoint",
     "Pathfinder GM Core": "Pathfinder GM Core",
-    "Fists of the Ruby Phoenix": "Fists of the Ruby Phoenix",
-    "Outlaws of Alkenstar": "Outlaws of Alkenstar",
-    "Prey for Death": "Prey for Death",
-    "Kingmaker": "Kingmaker",
-    "Pathfinder Society": "Pathfinder Society"
+    "Sky King's Tomb": "Sky King's Tomb",
+    "Season of Ghosts": "Season of Ghosts",
+    "Extinction Curse": "Extinction Curse"
   }
 }

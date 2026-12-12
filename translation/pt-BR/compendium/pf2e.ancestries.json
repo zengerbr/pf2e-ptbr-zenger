@@ -1,5 +1,8 @@
 {
   "label": "Ancestralidades",
+  "types": [
+    "ancestry"
+  ],
   "mapping": {
     "description": "system.description.value",
     "name": {
@@ -215,6 +218,22 @@
     "Azarketi": {
       "name": "Azarketi",
       "description": "<p>Azarketis, herdeiros do legado de um império despedaçado, mantêm suas orgulhosas tradições por perto, mas ainda emergem à superfície para interagir com o restante do mundo.</p>\n<p>Os humanoides aquáticos do Mar Interior compartilham uma história sombria e carregada. A maioria se refere a estes povos aquáticos como homens-guelra ou, às vezes, Baixos Azlanti, embora eles normalmente se refiram a si mesmos como azarketi, uma palavra azlanti que se traduz aproximadamente como \"povo dos mares\". Após a Queda da Terra, estes humanos orgulhosos foram transformados em servos aquáticos por seus inimigos alghollthus. Sentindo que não pertencem plenamente nem a seus irmãos humanos nem ao mar que os prende, muitos azarketis lutam por um senso de identidade e propósito. Embora continuem sendo vistos com desconfiança pelos habitantes da superfície, azarketis celebram sua linhagem única e sua descendência da venerada cultura azlanti.</p>\n<p>@UUID[Compendium.pf2e.journals.JournalEntry.45SK8rdbbxvEHfMn.JournalEntryPage.SNhp04cirQnnBTbb]{Azarketi}</p>"
+    },
+    "Bugbear": {
+      "name": "Bugbear",
+      "description": "<p><em>Bugbears são indivíduos obstinados. Eles escolhem uma causa, uma vocação ou, às vezes, uma pessoa ou um item, e não medem esforços para alcançar seu objetivo ou despertar uma emoção específica nessa pessoa.</em></p>"
+    },
+    "Faun": {
+      "name": "Fauno",
+      "description": "<p>Faunos levam consigo a alegria do mundo por onde passam, brincando e cantando a cada salto e cabriola. Eles veem o mundo como uma fonte de fartura para todos, em vez de um conjunto de propriedades individuais.</p>"
+    },
+    "Gremlin": {
+      "name": "Gremlin",
+      "description": "<p>Gremlins são as personificações feéricas da ruína e da decadência. Em termos filosóficos mais grandiosos, podem ser vistos como avatares menores da entropia — o ataque incessante da natureza a todas as obras da civilização. Eles são a podridão, a erosão e a deterioração. São o capricho ou a ironia do destino que desfaz um plano perfeitamente elaborado, ou a sequência de pequenos aborrecimentos por trás de um dia terrivelmente ruim. Tudo o que a civilização construiu veio primeiro do pó e ao pó retornará, e os gremlins estarão lá para apressar esse retorno.</p>\n<p>Acima de tudo, porém, gremlins adoram quebrar coisas, geralmente com entusiasmo e um sorriso malicioso no rosto. Gremlins são, antes de tudo, servos da perversidade. Um ditado comum entre eles é: \"Tudo o que puder dar errado dará errado, se depender de mim.\"</p>"
+    },
+    "Nymph": {
+      "name": "Ninfa",
+      "description": "<p>Ninfas são uma família de fadas cuja afinidade com a natureza supera a de quase qualquer outra criatura. Elas formam um vínculo simbiótico com um único elemento natural, como uma árvore ou um lago, protegendo-o de perigos. Em troca, a natureza as sustenta e fortalece, concedendo-lhes uma existência quase imortal. Há tantos tipos de ninfas quanto ambientes naturais, sendo dríades e náiades as mais comuns. Há rumores de ninfas de locais muito mais hostis e remotos, mas a maioria desses relatos permanece sem confirmação. Ninfas vivem em completa solidão, protegendo aquilo que está sob sua guarda com tamanha dedicação que se isolam dos demais, ou em comunidades muito unidas com outras fadas.</p>"
     }
   }
 }

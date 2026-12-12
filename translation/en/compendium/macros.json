@@ -37,5 +37,6 @@
       "converter": "translateDualLanguage",
       "path": "name"
     }
-  }
+  },
+  "folders": {}
 }

@@ -577,5 +577,6 @@
       "converter": "translateTokenName",
       "path": "prototypeToken.name"
     }
-  }
+  },
+  "folders": {}
 }

@@ -192,5 +192,6 @@
       "converter": "translateSource",
       "path": "system.publication.title"
     }
-  }
+  },
+  "folders": {}
 }

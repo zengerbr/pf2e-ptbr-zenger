@@ -1,5 +1,8 @@
 {
   "label": "Antecedentes",
+  "types": [
+    "background"
+  ],
   "mapping": {
     "description": "system.description.value",
     "name": {
@@ -1976,6 +1979,385 @@
     "Alloysmith": {
       "name": "Ferreiro de Ligas",
       "description": "<p>A ferraria pode ser uma profissão antiga, mas você é sua vanguarda. Você estudou as propriedades de diferentes metais, experimentou com eles ao combiná-los, expô-los a diferentes elementos e processos, e até se aprofundou na natureza metafísica do metal em sua busca por dominá-lo. Você pode ter passado a se aventurar para adquirir mais financiamento e materiais ou para testar seus projetos.</p>\n<p>Escolha duas melhorias de atributo. Uma deve ser em <strong>Força</strong> ou <strong>Inteligência</strong>, e uma é uma melhoria de atributo livre.</p>\n<p>Você é treinado na perícia Manufatura e na perícia Saber do Plano do Metal. Você recebe o talento de perícia @UUID[Compendium.pf2e.feats-srd.Item.QLeMH5mQgh28sa5o]{Especialidade de Manufatura} com a especialidade ferraria.</p>"
+    },
+    "Absalom Street Preacher": {
+      "name": "Pregador de Rua de Absalom",
+      "description": "<p>Ao pensar no papel de um sacerdote na religião, é fácil presumir que todos os que servem a um deus o fazem sob o abrigo de uma catedral ou templo. Esse não é o seu caso. Você cresceu entre pessoas de fé excepcional que serviam a céu aberto e, há algum tempo, segue seus passos, levando a palavra de seu deus ou filosofia aos transeuntes nas ruas. Absalom é um centro de fés concorrentes, e sempre há novos ouvidos aos quais pregar. Ao mesmo tempo, você se interessa cada vez mais pela fé em declínio e pelos antigos ensinamentos de Aroden, o deus que criou Absalom. Que segredos ocultados por seus seguidores há muito tempo ainda aguardam ser descobertos nos recantos escondidos da cidade?</p>\n<p>Escolha duas melhorias de atributo. Uma precisa ser aplicada em <strong>Constituição</strong> ou <strong>Sabedoria</strong>, e a outra é uma melhoria de atributo livre.</p>\n<p>Você é treinado em Religião e em Saber (Aroden). Você tem o talento de perícia @UUID[Compendium.pf2e.feats-srd.Item.BqceQIKE0lwIS98s]{Símbolo do Peregrino}.</p>",
+      "trainedLore": [
+        "Saber (Aroden)"
+      ]
+    },
+    "Ambitious Knave": {
+      "name": "Patife Ambicioso",
+      "description": "<p>Você deseja, acima de tudo, fazer parte da alta sociedade de Absalom, custe o que custar. Talvez sinta culpa por aqueles que precisa deixar para trás (ou pisotear) na disputa por um lugar entre os poderosos da cidade, ou talvez se deleite ao ver outros fracassarem na busca pelos mesmos objetivos que você. De qualquer forma, sua maior ambição é se tornar famoso. Seus companheiros de grupo são uma rara exceção ao desprezo com que você trata os outros, embora, mesmo nesse caso, saiba que, no fim das contas, quem realmente importa é você.</p>\n<p>Escolha duas melhorias de atributo. Uma precisa ser aplicada em <strong>Carisma</strong> ou <strong>Destreza</strong>, e a outra é uma melhoria de atributo livre.</p>\n<p>Você é treinado em Ladroagem e em Saber (Absalom). Você tem o talento de perícia Truque Sujo.</p>",
+      "trainedLore": [
+        "Saber (Absalom)"
+      ]
+    },
+    "Anti-Thrune Saboteur": {
+      "name": "Sabotador contra Thrune",
+      "description": "<p>A Casa Thrune projeta sua sombra tirânica sobre Cheliax há mais de 80 anos, e você anseia por derrubar a dinastia e libertar o sudoeste de Avistan de seu domínio. Você pode ser um espião a serviço de Andoran ou outro combatente ativo na guerra em curso, ou talvez seja uma alma rebelde que cresceu sob o jugo de Thrune e sonha com um futuro melhor. Seja como for, você é um sabotador experiente, pronto para destruir os exércitos de Cheliax por trás das linhas inimigas.</p>\n<p>Escolha duas melhorias de atributo. Uma precisa ser aplicada em <strong>Destreza</strong> ou <strong>Carisma</strong>, e a outra é uma melhoria de atributo livre.</p>\n<p>Você é treinado em Dissimulação ou Ladroagem, e também em Saber (Cheliax) ou Saber (Engenharia). Se escolheu Dissimulação, você tem o talento de perícia @UUID[Compendium.pf2e.feats-srd.Item.HEBXaS656MZTiWFu]{Distração Prolongada}. Se escolheu Ladroagem, você tem o talento de perícia @UUID[Compendium.pf2e.feats-srd.Item.5eNKs6738aykAhK2]{Truque Sujo}.</p>"
+    },
+    "Archival Assistant": {
+      "name": "Assistente de Arquivo",
+      "description": "<p>Você é conhecido por sua experiência com arquivos complexos e pesquisas aprofundadas. Zarta Dralneen mobilizou alguns contatos e cobrou alguns favores para conseguir sua transferência para a Grande Loja, onde você ajudará nas pesquisas.</p>\n<p>Escolha duas melhorias de atributo. Uma precisa ser aplicada em <strong>Constituição</strong> ou <strong>Sabedoria</strong>, e a outra é uma melhoria de atributo livre.</p>\n<p>Você é treinado em Arcanismo e em Saber (Biblioteconomia). Você tem o talento de perícia @UUID[Compendium.pf2e.feats-srd.Item.XmF4q4rzKWg55vG4]{Identificação Garantida}.</p>",
+      "trainedLore": [
+        "Saber (Biblioteconomia)"
+      ]
+    },
+    "Art 'Collector'": {
+      "name": "'Colecionador' de Arte",
+      "description": "<p>A arte sempre encantou você. Despertou seu interesse. Compeliu você. A colecioná-la. Para você, a melhor maneira de apreciar arte é de perto, em uma experiência pessoal. Museus e galerias servem para as massas, mas o que realmente satisfaz? Ter uma obra de arte só para você. Mas arte custa caro. Por isso, você acabou adquirindo o hábito, talvez até a profissão, de \"colecionar\" arte durante suas aventuras. Às vezes, isso significa saquear uma peça interessante em uma masmorra, mas, com a mesma frequência, significa simplesmente invadir um lugar e furtá-la. Se você precisa de critérios para decidir quando é aceitável roubar arte, cabe a você determinar se a pessoa que está roubando é inocente ou vilanesca, mas você nunca se sente à vontade sem carregar alguma obra de arte para elevar seu ânimo. Infelizmente, quanto mais tempo você mantém uma peça especial, menos inspiradora ela se torna. Assim, você precisa substituir constantemente as obras de sua coleção pessoal de \"uma peça por vez\". Como efeito colateral, isso ajudou você a aprimorar suas habilidades de ladroagem e aprofundar seu conhecimento de arquitetura, seja para admirar edifícios como obras de arte ou encontrar pontos fracos em suas estruturas ao planejar uma invasão. Você não se interessa muito pelas técnicas, pelos motivos ou pela história da arte (e, portanto, esta biografia não lhe concede conhecimentos de Saber de Artes) e tem gostado cada vez mais de \"redistribuir\" as obras que coleciona. Para aqueles de quem gosta, elas são presentes. Para os demais, vender arte \"colecionada\" é uma boa fonte de renda extra. Foi essa atividade que chamou a atenção de Florin — ela entrou em contato para que você \"colecionasse\" diversos livros raros e pergaminhos iluminados mantidos nas coleções particulares de políticos corruptos e outras figuras inescrupulosas de Ustalav e de outras regiões. Ela precisava desses livros e pergaminhos para pesquisar Bastardhall, mas você já estava satisfeito em redistribuir várias obras de arte acumuladas a alguém que as apreciava mais. De qualquer forma, Florin parece ter se impressionado com suas habilidades, pois contratou você para acompanhá-la em sua primeira investigação presencial das ruínas de Bastardhall. Só de pensar em todas as obras de arte que sem dúvida estão guardadas naquelas ruínas antigas, acumulando poeira sem ninguém para admirá-las, você já tem um bom motivo para acompanhá-la — nobres como os Arudoras sempre colecionam arte, e Bastardhall está abandonado há tanto tempo que sabe-se lá quais tesouros aguardam ser libertados lá dentro!</p>\n<p>Escolha duas melhorias de atributo. Uma precisa ser aplicada em <strong>Destreza</strong> ou <strong>Inteligência</strong>, e a outra é uma melhoria de atributo livre.</p>\n<p>Você é treinado em Ladroagem e em Saber (Arquitetura). Sempre que realizar suas preparações diárias, escolha um objeto de arte que você carrega e cujo valor em po seja de pelo menos 10 vezes seu nível para ser sua inspiração daquele dia. Isso inclui qualquer item mágico que seja uma joia ou tenha natureza artística, mas não inclui gemas, moedas ou matérias-primas valiosas. Pelas próximas 24 horas, você recebe +2 de bônus de circunstância em salvamentos contra efeitos mentais se esta for a primeira vez que escolhe essa obra de arte como inspiração, ou +1 de bônus de circunstância se já a escolheu mais de uma vez.</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.DXXhDkXQ6AdBty1G]{Efeito: 'Colecionador' de Arte}</p>",
+      "trainedLore": [
+        "Saber (Arquitetura)"
+      ]
+    },
+    "Asmodean Apostate": {
+      "name": "Apóstata Asmodeano",
+      "description": "<p>Cheliax é seu lar, mas Asmodeus não é seu deus. Embora a Casa Thrune tolere outras fés, ela está longe de incentivá-las — por isso, você e outros como você têm bastante prática em manter suas verdadeiras crenças no mais absoluto segredo.</p>\n<p>Escolha duas melhorias de atributo. Uma precisa ser aplicada em <strong>Inteligência</strong> ou <strong>Sabedoria</strong>, e a outra é uma melhoria de atributo livre.</p>\n<p>Você é treinado em Ocultismo e na perícia Saber associada à divindade ou a outro sistema de crenças que segue. Você tem o talento de perícia @UUID[Compendium.pf2e.feats-srd.Item.r7cgrrHh75R8UEqN]{Adoração Enganosa}.</p>"
+    },
+    "Azlanti Researcher": {
+      "name": "Pesquisador dos Azlanti",
+      "description": "<p>Sorrina Westyr fez uma convocação para pessoas interessadas na história dos azlanti, e você esperou a vida inteira por essa oportunidade. Agora você está aqui, pronto para mergulhar de cabeça no estudo de artefatos azlanti!</p>\n<p>Escolha duas melhorias de atributo. Uma precisa ser aplicada em <strong>Sabedoria</strong> ou <strong>Carisma</strong>, e a outra é uma melhoria de atributo livre.</p>\n<p>Você é treinado em Religião e em Saber (Azlant). Adicione azlanti à sua lista de idiomas conhecidos. Você tem o talento de perícia @UUID[Compendium.pf2e.feats-srd.Item.x7EMZNMavris2aHY]{Estudante do Cânone}</p>",
+      "trainedLore": [
+        "Saber (Azlant)"
+      ]
+    },
+    "Battle's Spark": {
+      "name": "Centelha da Batalha",
+      "description": "<p>Você viu a Sociedade Pathfinder prestando auxílio durante a Crise do Fogo Infernal e se encheu de esperança e propósito. Inscreveu-se na mesma hora e agora é um agente pleno.</p>\n<p>Escolha duas melhorias de atributo. Uma precisa ser aplicada em <strong>Força</strong> ou <strong>Constituição</strong>, e a outra é uma melhoria de atributo livre.</p>\n<p>Você é treinado em Sobrevivência e em Saber (Guerra). Você tem o talento de perícia @UUID[Compendium.pf2e.feats-srd.Item.urQZwmzg2kS53vd5]{Rastreador Experiente}.</p>",
+      "trainedLore": [
+        "Saber (Guerra)"
+      ]
+    },
+    "Blooded by the Dead": {
+      "name": "Sangrado pelos Mortos",
+      "description": "<p>Ustalav é uma terra de horrores, mas, para você, aqueles que bebem o sangue dos vivos são particularmente aterrorizantes. Em algum momento do passado, você foi atacado pelo pior de todos os bebedores de sangue do mundo — um vampiro. Felizmente, sobreviveu ao ataque, embora o vampiro tenha bebido um pouco de seu sangue. Cabe a você decidir como sobreviveu, mas certamente não tinha habilidade suficiente para se defender ou escapar por conta própria daquela situação. Ou a sorte teve um papel decisivo em sua fuga, ou alguém o resgatou no último instante. Desde então, você dedicou boa parte de sua carreira de aventureiro a estudar e derrotar vampiros, e conhece bem suas forças e fraquezas. Talvez já tenha enfrentado um vampiro em combate, talvez não, mas, com os companheiros de aventura em quem aprendeu a confiar, você tem certeza de que, da próxima vez que isso acontecer, não precisará depender da sorte para sobreviver. Seu interesse em vampiros também acabou tornando você um estudioso de assuntos religiosos, e isso, somado ao seu conhecimento sobre vampiros, é o que sustenta sua amizade duradoura com Florin Kindler. Talvez tenha conhecido Florin no orfanato, ou talvez mais tarde. Sua admiração pelos livros sobre vampiros (entre outros assuntos) de Ailson Kindler, a famosa parente dela, garantiu seu interesse nessa amizade desde o início. O que quer que Florin tenha visto em você como um possível amigo bastou para criar laços firmes rapidamente. Por isso, quando ela o procurou para acompanhá-la a Bastardhall, investigar o local e ajudá-la a descobrir o que aconteceu com seus pais, você aceitou de imediato. Especialmente porque suspeita de que talvez haja vampiros à espreita em algum lugar do velho castelo. Afinal, costuma ser assim nesses castelos antigos de Ustalav.</p>\n<p>Escolha duas melhorias de atributo. Uma precisa ser aplicada em <strong>Força</strong> ou <strong>Sabedoria</strong>, e a outra é uma melhoria de atributo livre.</p>\n<p>Você é treinado em Religião e em Saber (Vampiros). Todas as manhãs, durante suas preparações diárias, você pode se dedicar a uma das três rotinas matinais de meditação e equilíbrio espiritual a seguir para fortalecer seu corpo e sua mente contra seus inimigos vampíricos — depois de escolhido, o efeito persiste por 24 horas.</p>\n<ul>\n<li>\n<p><strong>Fortalecer o Sangue:</strong> Você recebe resistência 2 a dano persistente de sangramento e, sempre que tentar um teste simples para encerrar dano persistente de sangramento, reduz a CD do teste em 2.</p>\n</li>\n<li>\n<p><strong>Fortalecer a Fúria:</strong> Você causa 2 de dano adicional com Golpes corpo a corpo que causam dano perfurante contra vampiros ou criaturas que bebem sangue.</p>\n</li>\n<li>\n<p><strong>Fortalecer a Mente:</strong> Você considera seu nível como 2 acima do que é para determinar os efeitos de efeitos mentais com o traço incapacitação utilizados contra você e recebe +2 de bônus de circunstância em salvamentos de Vontade contra a habilidade @UUID[Compendium.pf2e.bestiary-family-ability-glossary.Item.AjTkksppymqzCivT]{Dominar} de um vampiro.</p>\n</li>\n</ul>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.52owimBcCQNBuNfM]{Efeito: Sangrado pelos Mortos}</p>",
+      "trainedLore": [
+        "Saber (Vampiros)"
+      ]
+    },
+    "Borderborn": {
+      "name": "Nascido na Fronteira",
+      "description": "<p>Seja por intenção ou mero acaso, você nasceu em um lugar onde o Universo e o Primeiro Mundo se cruzam. Nascido de dois lugares, mas sem pertencer inteiramente a nenhum deles, você passou a vida sentindo que precisava se equilibrar em uma corda bamba entre o mundano e o misterioso. Você sabe por instinto como encontrar locais onde a fronteira entre os planos é tênue e permite a passagem para o Primeiro Mundo. Ainda assim, você os evita e, às vezes, até os vigia, temendo que, depois de atravessar, nunca mais queira voltar.</p>\n<p>Escolha duas melhorias de atributo. Uma precisa ser aplicada em <strong>Inteligência</strong> ou <strong>Carisma</strong>, e a outra é uma melhoria de atributo livre.</p>\n<p>Você é treinado em Ocultismo e em Saber (Primeiro Mundo). Você recebe a habilidade @UUID[Compendium.pf2e.actionspf2e.Item.9pLCYNlHGvVdxN8w]{Três Voltas no Sentido Anti-horário}.</p>",
+      "trainedLore": [
+        "Saber (Primeiro Mundo)"
+      ]
+    },
+    "Boundless Wonder": {
+      "name": "Deslumbramento sem Limites",
+      "description": "<p>O fascínio da Sociedade e de suas aventuras chamou por você, e você atendeu, ansioso para descobrir que maravilhas e tesouros um Pathfinder pode encontrar!</p>\n<p>Escolha duas melhorias de atributo. Uma precisa ser aplicada em <strong>Sabedoria</strong> ou <strong>Carisma</strong>, e a outra é uma melhoria de atributo livre.</p>\n<p>Você é treinado em Ocultismo e em Saber (Estrigas). Você tem o talento de perícia @UUID[Compendium.pf2e.feats-srd.Item.uR62fVC9FyQAMCO1]{Enganar Item Mágico}.</p>",
+      "trainedLore": [
+        "Saber (Estrigas)"
+      ]
+    },
+    "Brastlewark Student": {
+      "name": "Estudante de Brastlewark",
+      "description": "<p>Você estuda ou estudou em uma das academias de Brastlewark: Academe Alcheme, Sorcere Laude ou Tinkerer Tech. Seja você um aluno brilhante, alguém que mal conseguiu passar ou alguém que não correspondeu ao próprio potencial, suas experiências na academia moldaram sua maneira de encarar o mundo.</p>\n<p>Escolha duas melhorias de atributo. Uma precisa ser aplicada em <strong>Inteligência</strong> ou <strong>Carisma</strong>, e a outra é uma melhoria de atributo livre.</p>\n<p>Você é treinado em Arcanismo ou Manufatura, à sua escolha, e em Saber (Acadêmico). Você tem o talento de perícia @UUID[Compendium.pf2e.feats-srd.Item.MjQyTcV8Jiv1Jtln]{Reconhecer Magia} se escolheu Arcanismo ou o talento de perícia @UUID[Compendium.pf2e.feats-srd.Item.voYr7ygVcWmlg1f4]{Avaliação do Artesão} se escolheu Manufatura.</p>",
+      "trainedLore": [
+        "Saber (Acadêmico)"
+      ]
+    },
+    "Chelaxian Trouper": {
+      "name": "Artista Chelaxiano",
+      "description": "<p>Você é um ator, dançarino, cantor de ópera ou outro artista renomado. Por isso, já compartilhou seus talentos com a elite chelaxiana em diversas ocasiões e conquistou muitos admiradores.</p>\n<p>Escolha duas melhorias de atributo. Uma precisa ser aplicada em <strong>Destreza</strong> ou <strong>Carisma</strong>, e a outra é uma melhoria de atributo livre.</p>\n<p>Você é treinado em Performance e em Saber (Teatro). Você tem o talento de perícia @UUID[Compendium.pf2e.feats-srd.Item.xqAdXRd2gSQcqp5E]{Performance Impressionante}.</p>",
+      "trainedLore": [
+        "Saber (Teatro)"
+      ]
+    },
+    "Chitterwood Refugee": {
+      "name": "Refugiado de Chitterwood",
+      "description": "<p>Enquanto as Guerras do Sangue Goblin assolavam Isger, você morava na região de Chitterwood e se recusou obstinadamente a partir durante todo o conflito, tentando defender seu lar. Quando os exércitos vitoriosos — e os vingativos sobreviventes de Isger — incendiaram toda a região, você e os demais que permaneceram não tiveram escolha senão fugir. Havia fogo por toda parte, e você se adaptou, usando as chamas como um crisol no qual se forjou novamente.</p>\n<p>Escolha duas melhorias de atributo. Uma precisa ser aplicada em <strong>Constituição</strong> ou <strong>Sabedoria</strong>, e a outra é uma melhoria de atributo livre.</p>\n<p>Você é treinado em Saber (Chitterwood). Você recebe a reação @UUID[Compendium.pf2e.actionspf2e.Item.jjGrujDzGLPYcuY0]{Forjado no Fogo}.</p>",
+      "trainedLore": [
+        "Saber (Chitterwood)"
+      ]
+    },
+    "Clockwork Wonder": {
+      "name": "Prodígio das Engrenagens",
+      "description": "<p>Você tem um dom para a magia de mecanismos de relojoaria e compreende como todas as peças se encaixam. Devido à sua especialidade, um amigo em comum recomendou você à Sociedade.</p>\n<p>Escolha duas melhorias de atributo. Uma precisa ser aplicada em <strong>Inteligência</strong> ou <strong>Sabedoria</strong>, e a outra é uma melhoria de atributo livre.</p>\n<p>Você é treinado em Manufatura e em Saber (Mecanismos de Relojoaria). Você tem o talento de perícia @UUID[Compendium.pf2e.feats-srd.Item.3HChkcD1IRqv4DbA]{Improvisar Ferramenta}.</p>",
+      "trainedLore": [
+        "Saber (Mecanismos de Relojoaria)"
+      ]
+    },
+    "Council of Thieves Agent": {
+      "name": "Agente do Conselho de Ladrões",
+      "description": "<p>O Conselho de Ladrões já não é o que era, mas ainda controla boa parte do submundo criminoso de Westcrown. Você pode ser um membro satisfeito, leal e bem-visto, um agitador que exige mudanças de rumo ou de liderança, ou até um antigo membro que caiu em desgraça (ou talvez esteja em busca de vingança).</p>\n<p>Escolha duas melhorias de atributo. Uma precisa ser aplicada em <strong>Destreza</strong> ou <strong>Carisma</strong>, e a outra é uma melhoria de atributo livre.</p>\n<p>Você é treinado em Ladroagem e em Saber (Submundo). Você tem o talento de perícia @UUID[Compendium.pf2e.feats-srd.Item.hVZbnsDuXihggylt]{Furto Súbito}.</p>",
+      "trainedLore": [
+        "Saber (Submundo)"
+      ]
+    },
+    "Curse-Marked": {
+      "name": "Marcado por Maldição",
+      "description": "<p>Você não está amaldiçoado agora (a menos que carregue uma maldição de outra fonte, como a classe oráculo), mas já esteve em algum momento do passado. Isso pode ter sido causado por um item mágico amaldiçoado, por uma aventura malsucedida ou por alguma força sobrenatural. Seja como for, embora você tenha se livrado dessa maldição, ela deixou uma marca invisível em sua alma — uma marca que funciona quase como uma cicatriz. Essa experiência também despertou uma fascinação duradoura por maldições, e você passou incontáveis horas recluso em bibliotecas por toda a região, pesquisando maldições, lendo histórias de quem as suportou e examinando os diversos meios complexos pelos quais alguém amaldiçoado pode escapar desse destino. Foi durante uma dessas maratonas de estudo que você conheceu Florin Kindler, que havia ido à mesma biblioteca para pesquisar uma maldição que há muito desperta seu interesse — a maldição de Bastardhall. Esse interesse em comum deu origem a uma sólida relação profissional, que pode até ter se tornado uma verdadeira amizade. Você foi uma das primeiras pessoas que ela procurou em busca de ajuda quando finalmente decidiu organizar uma expedição às notórias ruínas.</p>\n<p>Escolha duas melhorias de atributo. Uma precisa ser aplicada em <strong>Inteligência</strong> ou <strong>Sabedoria</strong>, e a outra é uma melhoria de atributo livre.</p>\n<p>Você é treinado em Ocultismo e em Saber (Biblioteconomia). Enquanto não estiver amaldiçoado (desconsiderando maldições decorrentes de classe, como a concedida pelo oráculo), você recebe +2 de bônus de circunstância em testes para neutralizar maldições, em salvamentos para resistir a maldições e em qualquer teste de perícia para desativar um perigo capaz de infligir uma maldição. Se estiver amaldiçoado, em vez disso, você sofre –2 de penalidade de circunstância nessas jogadas.</p>",
+      "trainedLore": [
+        "Saber (Biblioteconomia)"
+      ]
+    },
+    "Defiant Noble": {
+      "name": "Nobre Desafiador",
+      "description": "<p>Todo aristocrata chelaxiano aprende a reconhecer o poder da Casa Thrune e a louvá-la, sob pena de ver toda a sua dinastia arruinada e absorvida por uma casa mais forte. Você cresceu entre a elite de Cheliax e aprendeu a jogar seu jogo, enquanto alimentava sonhos secretos de reforma — ou mesmo de rebelião aberta. A guerra em curso seria uma oportunidade de conquistar glória e honrarias no campo de batalha em nome de Thrune. Mas, enquanto os outros estão distraídos, você prefere enfraquecer seus rivais, apoiar as ambições separatistas dos vassalos de Cheliax ou até derrubar a própria Casa Thrune! Ao menos publicamente, sua família condenará suas ações, mesmo que talvez reze em silêncio pelo seu sucesso.</p>\n<p>Escolha duas melhorias de atributo. Uma precisa ser aplicada em <strong>Força</strong> ou <strong>Carisma</strong>, e a outra é uma melhoria de atributo livre.</p>\n<p>Você é treinado em Sociedade e em Saber (Cheliax) ou Saber (Leis). Você tem o talento de perícia @UUID[Compendium.pf2e.feats-srd.Item.JtjnFsOToBLnSRO9]{Gracejos da Corte}.</p>"
+    },
+    "Destined for Greatness": {
+      "name": "Destinado à Grandeza",
+      "description": "<p>Uma vez, um adivinho lhe confidenciou que seu destino era muito mais grandioso que o de seus semelhantes, e tudo que você vivenciou desde então parece confirmar isso. Você nunca chegaria a dizer que é melhor que todo mundo, mas certamente é verdade que os outros costumam buscar sua orientação e confiar em sua iniciativa e capacidade de liderança. As coisas tendem a dar certo para você, e você está começando a acreditar que isso pode ser mais que sorte. Você tem um propósito. Só falta descobrir qual é...</p>\n<p>Escolha duas melhorias de atributo. Uma precisa ser aplicada em <strong>Carisma</strong> ou <strong>Força</strong>, e a outra é uma melhoria de atributo livre.</p>\n<p>Você é treinado em Sociedade e em Saber (Aroden), pois ele tem sido um exemplo para você. Você tem o talento de perícia @UUID[Compendium.pf2e.feats-srd.Item.P9HCz0uR6xPHuw72]{Poliglota} e pode selecionar Azlanti como um de seus novos idiomas.</p>",
+      "trainedLore": [
+        "Saber (Aroden)"
+      ]
+    },
+    "Embargo Survivor": {
+      "name": "Sobrevivente do Embargo",
+      "description": "<p>Pouco depois do início da guerra, Cheliax bloqueou uma de suas passagens estratégicas mais importantes: o Arco de Aroden, que se estende sobre a única entrada ocidental do Mar Interior. Uma armada cheliaxiana vigia o estreito e proibiu quase todo o tráfego de entrada e saída do porto próximo de Corentyn. Você pode ser um antigo morador de Corentyn familiarizado com o transporte marítimo ou um viajante cujo navio ficou retido pelo embargo repentino, deixando você preso na cidade. Seja como for, você precisou aprender rapidamente a sobreviver sob lei marcial em uma cidade cada vez mais claustrofóbica, com suprimentos escassos e civis desesperados contando com sua liderança.</p>\n<p>Escolha duas melhorias de atributo. Uma precisa ser aplicada em <strong>Constituição</strong> ou <strong>Sabedoria</strong>, e a outra é uma melhoria de atributo livre.</p>\n<p>Você é treinado em Sobrevivência e em Saber (Navegação) ou Saber (Guerra). Você recebe a ação @UUID[Compendium.pf2e.actionspf2e.Item.85f4wG1ALCXBMwaC]{Resistência Obstinada}.</p>"
+    },
+    "Envoy's Alliance": {
+      "name": "Aliança dos Emissários",
+      "description": "<p>Você tem uma ligação antiga com a Sociedade Pathfinder, seja por suas experiências ou por sua família, e admira a dedicação da Aliança dos Emissários em manter os pathfinders em segurança.</p>\n<p>Escolha duas melhorias de atributo. Uma precisa ser aplicada em <strong>Sabedoria</strong> ou <strong>Carisma</strong>, e a outra é uma melhoria de atributo livre.</p>\n<p>Você é treinado em Medicina e em Saber (Escotismo). Você tem o talento de perícia @UUID[Compendium.pf2e.feats-srd.Item.wYerMk6F1RZb0Fwt]{Medicina de Batalha}.</p>",
+      "trainedLore": [
+        "Saber (Escotismo)"
+      ]
+    },
+    "Esoteric Bookworm": {
+      "name": "Devorador de Livros Esotéricos",
+      "description": "<p>Os livros sempre fascinaram você, especialmente relatos de antigos segredos ocultistas e obras de engenharia. Você devorou todos os textos que conseguiu encontrar e cita passagens inteiras de memória com orgulho. Ouviu histórias de lugares escondidos e câmaras secretas espalhadas por Absalom — e sob a cidade — e há muito deseja explorar pessoalmente um desses locais misteriosos. Que maravilhas estranhas podem estar lá embaixo, à espera de serem descobertas?</p>\n<p>Escolha duas melhorias de atributo. Uma precisa ser aplicada em <strong>Inteligência</strong> ou <strong>Sabedoria</strong>, e a outra é uma melhoria de atributo livre.</p>\n<p>Você é treinado em Ocultismo e em Saber (Engenharia). Você tem o talento de perícia @UUID[Compendium.pf2e.feats-srd.Item.hDGosy2ZTwnyctEP]{Identificar Estranhezas}.</p>",
+      "trainedLore": [
+        "Saber (Engenharia)"
+      ]
+    },
+    "Fleshwarp Researcher": {
+      "name": "Pesquisador de Mutação Carnal",
+      "description": "<p>Embora a mutação carnal seja mais comum nas Terras Sombrias que na superfície, a prática ainda é desprezada por muitas culturas das Terras Sombrias. Infelizmente, as vítimas involuntárias da mutação carnal costumam ser vistas com tanta desconfiança quanto seus praticantes. Com ou sem razão, você foi preso por sua obsessão pela mutação carnal ou por ser um mutacarne.</p>\n<p>Escolha duas melhorias de atributo. Uma precisa ser aplicada em <strong>Constituição</strong> ou <strong>Sabedoria</strong>, e a outra é uma melhoria de atributo livre.</p>\n<p>Você é treinado em Medicina e em Saber (Mutação Carnal). Você recebe +1 de bônus de circunstância em testes de Medicina para @UUID[Compendium.pf2e.actionspf2e.Item.MHLuKy4nQO2Z4Am1]{Prestar Primeiros Socorros}, @UUID[Compendium.pf2e.actionspf2e.Item.TC7OcDa7JlWbqMaN]{Tratar Doença}, @UUID[Compendium.pf2e.actionspf2e.Item.KjoCEEmPGTeFE4hh]{Tratar Veneno} ou @UUID[Compendium.pf2e.actionspf2e.Item.1kGNdIIhuglAjIp9]{Tratar Ferimentos} em qualquer criatura com o traço mutacarne. Esse bônus aumenta para +2 se você se tornar mestre em Medicina e para +3 se você se tornar lendário.</p>",
+      "trainedLore": [
+        "Saber (Mutação Carnal)"
+      ]
+    },
+    "Friend of a Friend": {
+      "name": "Amigo de um Amigo",
+      "description": "<p>Você sempre teve orgulho de sua saúde e de seu físico, e boa parte do esforço para mantê-los consiste em garantir que aquilo que consome não prejudique sua rotina de cuidados. Você tem talento para cozinhar ou preparar bebidas e sente prazer em ajudar os outros a cuidar da saúde ou saborear uma boa refeição. Naturalmente, isso facilitou fazer amizades, mas também ajudou a proteger você de venenos e doenças — um talento que lhe serviu bem em sua carreira de aventureiro. Ironicamente, você nunca havia conhecido Florin Kindler, mas é amigo de um ou mais dos outros PdJs que ela convidou para integrar sua expedição. Depois de conhecê-la, você conseguiu impressioná-la logo na primeira noite da viagem para o leste, incluindo uma de suas comidas ou bebidas favoritas na refeição daquela noite. É um dom que você sempre teve. Comida é uma ótima maneira de fazer amigos. Ou, no caso de certas iguarias desagradáveis e até perigosas, como o Queijo do Arrepio nidaliano, apodrecido antes do consumo, uma ótima maneira de pôr amizades à prova — ou até acabar com elas.</p>\n<p>Escolha duas melhorias de atributo. Uma precisa ser aplicada em <strong>Constituição</strong> ou <strong>Força</strong>, e a outra é uma melhoria de atributo livre.</p>\n<p>Você é treinado em Atletismo e em uma perícia Saber associada a qualquer tipo de comida ou bebida. Você recebe +2 de bônus de circunstância em salvamentos contra veneno e doença e em quaisquer testes para neutralizar veneno ou doença.</p>"
+    },
+    "Grand Archive": {
+      "name": "Grande Arquivo",
+      "description": "<p>As enormes bibliotecas da Sociedade Pathfinder são seu lar, e você não consegue imaginar estudar em outro lugar.</p>\n<p>Escolha duas melhorias de atributo. Uma precisa ser aplicada em <strong>Inteligência</strong> ou <strong>Sabedoria</strong>, e a outra é uma melhoria de atributo livre.</p>\n<p>Você é treinado em Sociedade e em Saber (Acadêmico). Você tem o talento de perícia @UUID[Compendium.pf2e.feats-srd.Item.P9HCz0uR6xPHuw72]{Poliglota}.</p>",
+      "trainedLore": [
+        "Saber (Acadêmico)"
+      ]
+    },
+    "Green-Touched": {
+      "name": "Tocado pelo Verde",
+      "description": "<p>Por sua ancestralidade, uma incursão planar, uma bênção dos Tane ou puro acaso, as energias primais do Primeiro Mundo se manifestam intensamente em você. Quando você era criança, as árvores pareciam baixar os galhos para que pudesse subir, e as flores desabrochavam sob seu olhar. Seu dom vai além do jeito com plantas: qualquer planta sob seus cuidados prospera como nenhuma outra, muitas vezes atingindo tamanhos absurdos. Você pode tocar as plantas e saber instintivamente do que elas precisam.</p>\n<p>Escolha duas melhorias de atributo. Uma precisa ser aplicada em <strong>Força</strong> ou <strong>Sabedoria</strong>, e a outra é uma melhoria de atributo livre.</p>\n<p>Você é treinado em Natureza e em Saber (Herbologia). Você recebe a ação @UUID[Compendium.pf2e.actionspf2e.Item.G4qqPIH5pdLpBN6M]{Mão Verde}.</p>",
+      "trainedLore": [
+        "Saber (Herbologia)"
+      ]
+    },
+    "Hardened Criminal": {
+      "name": "Criminoso Endurecido",
+      "description": "<p>Seus motivos para cometer os crimes podem ter sido justos, mas não há dúvida de sua culpa. Mesmo que tenha sido preso recentemente, o tempo atrás das grades já lhe ensinou uma verdade brutal: se quiser sobreviver até cumprir sua pena, terá de conquistar o respeito tanto de seus carcereiros quanto dos outros prisioneiros.</p>\n<p>Escolha duas melhorias de atributo. Uma precisa ser aplicada em <strong>Constituição</strong> ou <strong>Carisma</strong>, e a outra é uma melhoria de atributo livre.</p>\n<p>Você é treinado em Intimidação e em Saber (Prisões). Sua postura imponente faz as pessoas preferirem ficar de bem com você, ou pelo menos sair do seu caminho, a desafiá-lo. Criaturas que você @UUID[Compendium.pf2e.actionspf2e.Item.tHCqgwjtQtzNqVvd]{Coagir} com sucesso não ficam @UUID[Compendium.pf2e.conditionitems.Item.I1ffBVISxLr2gC4u]{inamistosas} depois de fazerem o que você quer, desde que essas criaturas já não fossem inamistosas ou @UUID[Compendium.pf2e.conditionitems.Item.ud7gTLwPeklzYSXG]{hostis} a você e que suas ordens não lhes deixem outra escolha senão se tornarem inamistosas ou piores, conforme determinado pelo Mestre.</p>",
+      "trainedLore": [
+        "Saber (Prisões)"
+      ]
+    },
+    "Hell-Hunted": {
+      "name": "Caçado pelo Inferno",
+      "description": "<p>A vingança de Cheliax e o alcance dos Cavaleiros Infernais não se limitam ao sul de Avistan. Seja por ter cometido um crime grave ou por ser alvo de uma punição desproporcional por uma transgressão menor, você está na mira de um tirano e vem fugindo da lei. Talvez não tenha passado de Corentyn antes de perceber que jamais conseguiria atravessar o bloqueio naval sozinho. Talvez tenha cruzado continentes sob a perseguição dos Cavaleiros Infernais e concluído que a única maneira de acabar com esse jogo perverso é enfrentar Cheliax e os Cavaleiros Infernais em seu próprio território. Seja como for, essa provação o tornou mais resistente e familiarizado com as táticas infernais.</p>\n<p>Escolha duas melhorias de atributo. Uma precisa ser aplicada em <strong>Destreza</strong> ou <strong>Constituição</strong>, e a outra é uma melhoria de atributo livre.</p>\n<p>Você é treinado em Furtividade e em Saber (Diabos) ou Saber (Cavaleiros Infernais). Você tem o talento de perícia @UUID[Compendium.pf2e.feats-srd.Item.beyw5bdA5hkQbmaG]{Esgueirador de Terreno}.</p>"
+    },
+    "Hellknight Deserter": {
+      "name": "Desertor dos Cavaleiros Infernais",
+      "description": "<p>Você se tornou escudeiro de um Cavaleiro Infernal ainda jovem. Conforme amadureceu e formou suas próprias opiniões, passou a considerar inaceitáveis os princípios da ordem e deixou de carregar escudos para os Cavaleiros Infernais para empunhar armas contra eles.</p>\n<p>Escolha duas melhorias de atributo. Uma precisa ser aplicada em <strong>Força</strong> ou <strong>Constituição</strong>, e a outra é uma melhoria de atributo livre.</p>\n<p>Você é treinado em Intimidação e em Saber (Cavaleiros Infernais). Você tem o talento de perícia @UUID[Compendium.pf2e.feats-srd.Item.xQMz6eDgX75WX2ce]{Olhar Intimidante}.</p>",
+      "trainedLore": [
+        "Saber (Cavaleiros Infernais)"
+      ]
+    },
+    "Hinji Beachcomber": {
+      "name": "Catador das Praias de Hinji",
+      "description": "<p>Você viveu em Hinji por algum tempo, mas acabou sem um lar devido à dependência da droga chamada lágrimas de gelo ou a outra circunstância infeliz. Passou boa parte da vida nas docas e aprendeu a sobreviver com o que conseguia encontrar.</p>\n<p>Escolha duas melhorias de atributo. Uma precisa ser aplicada em <strong>Constituição</strong> ou <strong>Sabedoria</strong>, e a outra é uma melhoria de atributo livre.</p>\n<p>Você é treinado em Sobrevivência e em Saber (Pesca). Você tem o talento de perícia @UUID[Compendium.pf2e.feats-srd.Item.8qebBeOJsyRIchcu]{Forrageador}.</p>",
+      "trainedLore": [
+        "Saber (Pesca)"
+      ]
+    },
+    "Horizon Hunters": {
+      "name": "Caçadores de Horizontes",
+      "description": "<p>O próximo horizonte, a próxima aventura, a próxima batalha: você quer participar de cada etapa e ver tudo! Você está pronto para partir!</p>\n<p>Escolha duas melhorias de atributo. Uma precisa ser aplicada em <strong>Força</strong> ou <strong>Destreza</strong>, e a outra é uma melhoria de atributo livre.</p>\n<p>Você é treinado em Sobrevivência e em Saber (Caça). Você tem o talento de perícia @UUID[Compendium.pf2e.feats-srd.Item.tGIXuk0XeWmG04CX]{Procurar Vida Selvagem}.</p>",
+      "trainedLore": [
+        "Saber (Caça)"
+      ]
+    },
+    "Immortal Influence": {
+      "name": "Influência Imortal",
+      "description": "<p>Mesmo em meio à incerteza da Chuva dos Deuses, a Sociedade Pathfinder permaneceu firme, com seus membros ajudando uns aos outros e a todos que se viram em meio ao fogo cruzado. Eles também estenderam a mão a você.</p>\n<p>Escolha duas melhorias de atributo. Uma precisa ser aplicada em <strong>Sabedoria</strong> ou <strong>Carisma</strong>, e a outra é uma melhoria de atributo livre.</p>\n<p>Você é treinado em Religião e em Saber (Deskari). Você tem o talento de perícia @UUID[Compendium.pf2e.feats-srd.Item.MjQyTcV8Jiv1Jtln]{Reconhecer Magia}.</p>",
+      "trainedLore": [
+        "Saber (Deskari)"
+      ]
+    },
+    "Ley Seeker": {
+      "name": "Buscador de Linhas Ley",
+      "description": "<p>Em algum momento de seu passado, você teve um encontro estranho com uma linha ley. A experiência o transformou: agora seus nervos vibram com uma energia que você não consegue controlar nem compreender. Embora sua fixação por linhas ley não tenha nada de criminoso por si só, ela acabou levando à sua prisão. As consequências daquele primeiro encontro podem ter causado algum mal que você não conseguiu reparar, por exemplo, ou talvez você tenha recorrido ao crime em sua obsessão por encontrar novas fontes de magia ley.</p>\n<p>Escolha duas melhorias de atributo. Uma precisa ser aplicada em <strong>Destreza</strong> ou <strong>Inteligência</strong>, e a outra é uma melhoria de atributo livre.</p>\n<p>Você é treinado na perícia associada à tradição da linha ley que encontrou (Arcanismo para arcana, Natureza para primal, Ocultismo para ocultista e Religião para divina). Você também é treinado em Saber (Linhas Ley). Você sempre pode usar Saber (Linhas Ley) para @UUID[Compendium.pf2e.actionspf2e.Item.gxtq81VAhpmNvEgA]{Acessar uma Linha Ley}, independentemente da tradição da linha ley. Além disso, uma falha ou falha crítica ao Acessar uma Linha Ley não impede você de tentar Acessar essa Linha Ley novamente.</p>",
+      "trainedLore": [
+        "Saber (Linhas Ley)"
+      ]
+    },
+    "Lived Through Hell": {
+      "name": "Sobrevivente do Inferno",
+      "description": "<p>Você viu inúmeras pessoas morrerem na guerra brutal que antecedeu a transformação da rainha Abrogail em uma arquidiaba, quando ela concluiu o ritual que transformou Cheliax na 10ª camada do Inferno. Quer tenha se aliado aos diabos, lutado contra eles ou se escondido da guerra por completo, você passou pelo Inferno e viveu para contar a história, conservando parte do conhecimento secreto que lhe permitiu sobreviver.</p>\n<p>Escolha duas melhorias de atributo. Uma precisa ser aplicada em <strong>Sabedoria</strong> ou <strong>Constituição</strong>, e a outra é uma melhoria de atributo livre.</p>\n<p>Você é treinado em Ocultismo e em Saber (Diabos). Você tem o talento de perícia @UUID[Compendium.pf2e.feats-srd.Item.lEgYzFHransLkSvI]{Versado em Segredos}.</p>",
+      "trainedLore": [
+        "Saber (Diabos)"
+      ]
+    },
+    "Lost Performer": {
+      "name": "Artista Perdido",
+      "description": "<p>Você cresceu em uma das lendárias trupes de artistas do Primeiro Mundo. Podiam ser músicos, atores ou um alegre bando de trapaceiros, mas, acima de tudo, eram sua família. Você os viu se apresentar para todo tipo de público, de fadas poderosas a fantasmas e enxames de libélulas. Agora, porém, você já não faz parte do grupo. Para você, a festa acabou. Talvez tenha descoberto um segredo sombrio da trupe e fugido. Talvez outro integrante tenha sentido inveja e conseguido expulsar você. Pode até ser que você tenha traído a confiança deles. Essa parte de sua vida acabou. Quer guarde rancor, quer deseje voltar, você tem um novo objetivo: tornar-se o melhor artista que puder para mostrar à trupe o que ela perdeu.</p>\n<p>Escolha duas melhorias de atributo. Uma precisa ser aplicada em <strong>Inteligência</strong> ou <strong>Carisma</strong>, e a outra é uma melhoria de atributo livre.</p>\n<p>Você é treinado em Performance e em Saber (Fadas). Você tem o talento de perícia @UUID[Compendium.pf2e.feats-srd.Item.7LB00jkh6JaJr3vS]{Performance Fascinante}.</p>",
+      "trainedLore": [
+        "Saber (Fadas)"
+      ]
+    },
+    "Mount Spire Guide": {
+      "name": "Guia do Monte Spire",
+      "description": "<p>Você passou muitos anos trabalhando como guia de expedições ao Monte Spire. Por isso, está acostumado a grandes altitudes e conhece a montanha como a palma da mão.</p>\n<p>Escolha duas melhorias de atributo. Uma precisa ser aplicada em <strong>Força</strong> ou <strong>Constituição</strong>, e a outra é uma melhoria de atributo livre.</p>\n<p>Você é treinado em Sobrevivência e em Saber (Montanhas). Você tem o talento de perícia @UUID[Compendium.pf2e.feats-srd.Item.4tTkRyOQ0VuRBac3]{Especialidade em Terreno} com terreno de montanha.</p>",
+      "trainedLore": [
+        "Saber (Montanhas)"
+      ]
+    },
+    "Mystery Adept": {
+      "name": "Adepto dos Mistérios",
+      "description": "<p>Sua maior ambição é ingressar no prestigioso Colégio dos Mistérios de Absalom, uma das instituições de ensino mágico mais respeitadas do mundo. Os critérios de admissão são rigorosos, mas você está pronto para fazer o que for necessário para acrescentar seu nome ao registro de estudantes, mesmo que isso signifique passar horas exaustivas estudando e treinando.</p>\n<p>Escolha duas melhorias de atributo. Uma deve ser em <strong>Inteligência</strong> ou <strong>Constituição</strong>, e a outra é uma melhoria de atributo livre.</p>\n<p>Você é treinado na perícia Arcanismo e na perícia Saber Acadêmico. Você recebe o talento de perícia @UUID[Compendium.pf2e.feats-srd.Item.blMeVamjGz4ODWxq]{Sentido Arcano}.</p>",
+      "trainedLore": [
+        "Saber Acadêmico"
+      ]
+    },
+    "Once Possessed": {
+      "name": "Outrora Possuído",
+      "description": "<p>Alguns de seus amigos podem ter sobrevivido a ataques de vampiros ou se livrado de maldições, mas você sente que seu próprio passado aterrador talvez seja o mais horrível de todos, pois, em algum momento de sua vida, você foi possuído por um ínfero. Você decide a natureza do ínfero que o possuiu e como escapou dessa possessão, mas nunca conseguiu se livrar por completo das lembranças do tempo que passou sob o controle de uma influência maligna de outro mundo. Às vezes, você ainda tem pesadelos com essa experiência e, de vez em quando, está convencido de que a entidade maligna que o manipulou e controlou continua à espreita, observando e esperando uma chance de recuperar o que perdeu: seu corpo. Apesar disso, você fez o possível para transformar essa experiência aterradora em uma fonte de força e estudou extensivamente a natureza dos ínferos. Agora, você tem certeza de que, na próxima vez que encontrar um ínfero, o conflito terá um desfecho muito diferente! Seu caminho se cruzou com o de Florin Kindler apenas recentemente, quando ela entrou em contato com você por ser um especialista local em ínferos. Ela tinha muitas perguntas sobre possíveis manipulações e envolvimento de ínferos na ruína que se abateu sobre o Castelo Arudora tantos séculos atrás. Você nunca havia considerado a possibilidade de que ínferos tivessem algo a ver com a criação da maldição e do legado de Bastardhall, mas, quanto mais investigava, mais se convencia disso. Você fez Florin prometer que, quando finalmente decidisse organizar uma expedição a Bastardhall, o incluiria na viagem. E agora, aqui está você, seguindo para o leste para ajudá-la a explorar o que suspeita ser um dos lugares mais assolados por ínferos em Ustalav!</p>\n<p>Escolha duas melhorias de atributo. Uma deve ser em <strong>Carisma</strong> ou <strong>Constituição</strong>, e a outra é uma melhoria de atributo livre.</p>\n<p>Você é treinado na perícia Intimidação e em uma perícia Saber especial voltada a todos os ínferos, em vez de apenas a uma família específica, como demônios, rakshasas ou sahkils. Essa perícia Saber de Ínferos pode ser usada sempre que você precisar tentar um teste de Saber referente a qualquer ínfero. Além disso, as \"cicatrizes\" espirituais que você carrega lhe conferem maior proteção contra esses ataques. Você recebe +2 de bônus de circunstância em salvamentos contra efeitos mentais de ínferos. Você também recebe a reação a seguir.</p>\n<p>@UUID[Compendium.pf2e.actionspf2e.Item.f8vqWQktvmtSRpUb]{Cicatriz Espiritual} <span class=\"action-glyph\">R</span> (concentração)</p>\n<p>@Embed[Compendium.pf2e.actionspf2e.Item.f8vqWQktvmtSRpUb inline]</p>",
+      "trainedLore": [
+        "Saber de Ínferos"
+      ]
+    },
+    "Overburn Emissary": {
+      "name": "Emissário da Superfície Ardente",
+      "description": "<p>Você é um visitante da Superfície Ardente, o nome fantasioso que alguns habitantes das Terras Sombrias usam para descrever o mundo da superfície. Você pode ser um diplomata de fato, enviado para negociar com os povos das Terras Sombrias, ou um estudioso independente em uma jornada para aprender mais sobre as culturas que, segundo antigos rumores, vivem sob a superfície de Golarion. Seja como for, um passo em falso de sua parte ofendeu seus anfitriões subterrâneos, levando-os a encarcerá-lo como punição.</p>\n<p>Escolha duas melhorias de atributo. Uma deve ser em <strong>Inteligência</strong> ou <strong>Carisma</strong>, e a outra é uma melhoria de atributo livre.</p>\n<p>Você é treinado na perícia Sociedade e em uma perícia Saber relacionada a um assentamento específico das Terras Sombrias, como Lattiskar (uma cidade cosmopolita de Nar-Voth governada por elfos ayindilar) ou Sverenagati (a capital do povo-serpente em Sekamina). Você recebe o talento de perícia @UUID[Compendium.pf2e.feats-srd.Item.P9HCz0uR6xPHuw72]{Poliglota}, mas deve selecionar Sakvroth como um dos idiomas que aprende. Além disso, você trata os seguintes idiomas raros como incomuns: Munavri, Orviano e Surki.</p>",
+      "trainedLore": [
+        ""
+      ]
+    },
+    "Prisoner of War": {
+      "name": "Prisioneiro de Guerra",
+      "description": "<p>Seu único crime foi lutar pelo lado derrotado. Após a batalha em que foi capturado, você tinha certeza de que seria executado, mas seus inimigos decidiram prendê-lo, talvez com a intenção de trocá-lo por um resgate que nunca chegou. O tempo que passou encarcerado pôs à prova tanto sua paciência quanto sua resistência, mas você desenvolveu hábitos para seguir em frente até conseguir reconquistar sua liberdade.</p>\n<p>Escolha duas melhorias de atributo. Uma deve ser em <strong>Força</strong> ou <strong>Sabedoria</strong>, e a outra é uma melhoria de atributo livre.</p>\n<p>Você é treinado na perícia Manufatura e na perícia Saber de Guerra. Ao realizar suas preparações diárias, você pode @UUID[Compendium.pf2e.actionspf2e.Item.rmwa3OyhTZ2i2AHl]{Manufaturar} um único item de nível 0, de Volume leve ou inferior, que valha no máximo 1 po, desde que tenha à mão matérias-primas, mesmo que sejam as mais básicas. Os itens que você faz dessa maneira são de qualidade inferior, mas você descobriu que manter as mãos ocupadas ajuda a organizar seus pensamentos. Em qualquer dia em que usar esta habilidade para Manufaturar um item, você recebe +1 de bônus de circunstância em salvamentos contra efeitos de emoção por 24 horas.</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.TNn8lrS7JWRiH6Dw]{Efeito: Prisioneiro de Guerra}</p>",
+      "trainedLore": [
+        "Saber de Guerra"
+      ]
+    },
+    "Puddles Carny": {
+      "name": "Artista de Parque dos Charcos",
+      "description": "<p>Os Charcos são um lugar terrível para viver, e é isso que torna seu trabalho tão importante. Você sempre adorou a vida nos parques de diversões, seja como ajudante, artista ou algo entre os dois, mas descobriu que são as proezas de força ou equilíbrio que costumam trazer os maiores sorrisos aos rostos abatidos. Você não quer passar a vida inteira trabalhando nos parques dos Charcos e há muito admira as grandes obras de arte expostas por toda a cidade. Talvez um dia suas próprias obras sejam tão respeitadas, mas, até lá, bem... o espetáculo deve continuar.</p>\n<p>Escolha duas melhorias de atributo. Uma deve ser em <strong>Força</strong> ou <strong>Destreza</strong>, e a outra é uma melhoria de atributo livre.</p>\n<p>Você é treinado na perícia Atletismo e na perícia Saber de Artes. Você recebe o talento de perícia @UUID[Compendium.pf2e.feats-srd.Item.C0Tcelg3BAPhML6J]{Carregador Robusto}.</p>",
+      "trainedLore": [
+        "Saber de Artes"
+      ]
+    },
+    "Radiant Oath": {
+      "name": "Juramento Radiante",
+      "description": "<p>Você jurou combater o mal e proteger a bondade que ainda resta em Golarion. O Juramento Radiante o apoia e permanece ao seu lado.</p>\n<p>Escolha duas melhorias de atributo. Uma deve ser em <strong>Constituição</strong> ou <strong>Sabedoria</strong>, e a outra é uma melhoria de atributo livre.</p>\n<p>Você é treinado na perícia Diplomacia e na perícia Saber de Espíritos. Você recebe o talento de perícia @UUID[Compendium.pf2e.feats-srd.Item.6ON8DjFXSMITZleX]{Sem Motivo para Alarme}.</p>",
+      "trainedLore": [
+        "Saber de Espíritos"
+      ]
+    },
+    "Ravounelian Civil Servant": {
+      "name": "Servidor Público de Ravounel",
+      "description": "<p>Enquanto Ravounel cresce após a guerra, você ajuda a definir seu futuro por meio do serviço público. Você sabe como conversar com os cidadãos da nação e, acima de tudo, como ouvir suas necessidades em uma época em que o mundo parece tão incerto.</p>\n<p>Escolha duas melhorias de atributo. Uma deve ser em <strong>Sabedoria</strong> ou <strong>Carisma</strong>, e a outra é uma melhoria de atributo livre.</p>\n<p>Você é treinado na perícia Diplomacia e na perícia Saber de Ravounel. Você recebe o talento de perícia @UUID[Compendium.pf2e.feats-srd.Item.KpFetnUqTiweypZk]{Impressionar Grupo}.</p>",
+      "trainedLore": [
+        "Saber de Ravounel"
+      ]
+    },
+    "Refugee": {
+      "name": "Refugiado",
+      "description": "<p>Você veio de uma terra muito distante daquela em que se encontra agora, levado pela guerra, por uma praga ou simplesmente pela busca de oportunidades. Independentemente de sua origem ou do motivo pelo qual deixou seu lar, você é um forasteiro nesta nova terra. Aventurar-se é uma forma de se sustentar enquanto oferece esperança àqueles que mais precisam.</p>\n<p>Escolha duas melhorias de atributo. Uma deve ser em <strong>Constituição</strong> ou <strong>Sabedoria</strong>, e a outra é uma melhoria de atributo livre.</p>\n<p>Você é treinado na perícia Sociedade e em uma perícia Saber relacionada ao assentamento de onde veio. Você recebe o talento de perícia @UUID[Compendium.pf2e.feats-srd.Item.X2jGFfLU5qI5XVot]{Conhecimento das Ruas}.</p>"
+    },
+    "Reincarnated Sekmin": {
+      "name": "Sekmin Reencarnado",
+      "description": "<p>Por algum motivo, as almas dos sekmins falecidos (ou povo-serpente, como são mais conhecidos) tendem a entrar no ciclo de reencarnação com mais frequência do que as de outras ancestralidades. Você passou a acreditar que sua alma pode ser uma delas e que, em uma vida passada, você não pertencia à sua ancestralidade atual, mas era um sekmin. Independentemente de como se sente diante dessa revelação, a suspeita de que você possa ser um integrante do povo-serpente renascido em outra pele convenceu seus captores a prendê-lo e jogar a chave fora.</p>\n<p>Escolha duas melhorias de atributo. Uma deve ser em <strong>Força</strong> ou <strong>Inteligência</strong>, e a outra é uma melhoria de atributo livre.</p>\n<p>Você é treinado na perícia Arcanismo ou Atletismo, à sua escolha, e na perícia Saber de Sekmins. Para você, integrantes do povo-serpente são criaturas comuns; por isso, a CD de qualquer teste de perícia que fizer para @UUID[Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo]{Recordar Conhecimento} sobre o povo-serpente não aumenta pelo fato de serem incomuns. Além disso, você recebe a ação @UUID[Compendium.pf2e.actionspf2e.Item.YA2JfCG4zoEVnVnQ]{Sussurros Sibilantes}.</p>",
+      "trainedLore": [
+        "Saber de Sekmins"
+      ]
+    },
+    "Scholar of Battlefields": {
+      "name": "Estudioso dos Campos de Batalha",
+      "description": "<p>Embora provavelmente não se deleite com a violência da guerra, você é fascinado por táticas de batalha e pelos efeitos dos conflitos regionais sobre a história. Talvez tenha viajado a Cheliax para estudar suas estratégias, documentar suas inovações logísticas e registrar os acontecimentos. Ou talvez seja um mercenário empreendedor em busca de vender seus serviços no conflito. Quaisquer que fossem suas intenções originais, você acabou enredado na lei marcial de Corentyn e, quanto mais Cheliax prejudica seus próprios cidadãos para manter a obediência durante a guerra, maior é sua vontade de ajudar os inimigos da nação.</p>\n<p>Escolha duas melhorias de atributo. Uma deve ser em <strong>Força</strong> ou <strong>Inteligência</strong>, e a outra é uma melhoria de atributo livre.</p>\n<p>Você é treinado na perícia Atletismo e na perícia Saber de Guerra. Você recebe a ação @UUID[Compendium.pf2e.actionspf2e.Item.9d9pexfcsyS9yFVT]{Investida Implacável}.</p>",
+      "trainedLore": [
+        "Saber de Guerra"
+      ]
+    },
+    "Secret Scion": {
+      "name": "Descendente Secreto",
+      "description": "<p>Quer saiba disso ou não, você é um filho de Asmodeus. Sua natureza pode se manifestar em sonhos estranhos e perturbadores, traços diabólicos ou talentos que alguns considerariam antinaturais. Mas, como acontece com todo filho, chega um momento em sua vida em que você deve decidir se seguirá os passos de seu pai ou tomará outro caminho: abraçar a opressão e a tirania ou se juntar à luta contra elas. Seria perfeitamente natural aceitar sua natureza e glorificar os éditos da Igreja de Asmodeus, mas sua herança definirá quem você é ou você escolherá seu próprio destino?</p>\n<p>Escolha duas melhorias de atributo. Uma deve ser em <strong>Constituição</strong> ou <strong>Carisma</strong>, e a outra é uma melhoria de atributo livre.</p>\n<p>Você é treinado na perícia Saber de Diabos. Você recebe a reação @UUID[Compendium.pf2e.actionspf2e.Item.zRyF20WuVthAUvoC]{Impressão Infernal}.</p>",
+      "trainedLore": [
+        "Saber de Diabos"
+      ]
+    },
+    "Shadowcaller Outcast": {
+      "name": "Invocador de Sombras Exilado",
+      "description": "<p>Outrora um invocador de sombras do Salão do Crepúsculo de Nidal, você perdeu a fé na Corte Umbral, ou ela perdeu a fé em você, e acabou exilado. Abandonar o poder da magia de sombras foi uma jornada longa e difícil, mas, agora que finalmente se libertou de sua influência, você compreende muito bem a melhor maneira de combatê-la.</p>\n<p>Escolha duas melhorias de atributo. Uma deve ser em <strong>Inteligência</strong> ou <strong>Carisma</strong>, e a outra é uma melhoria de atributo livre.</p>\n<p>Você é treinado na perícia Arcanismo e na perícia Saber do Mundo Sombrio ou Saber de Nidal. Você recebe o talento de perícia @UUID[Compendium.pf2e.feats-srd.Item.blMeVamjGz4ODWxq]{Sentido Arcano}.</p>"
+    },
+    "Sisterhood Orphan": {
+      "name": "Órfão da Irmandade",
+      "description": "<p>Você foi acolhido como órfão pela ordem monástica da Irmandade das Erínias Douradas. Ensinaram-lhe o estilo de luta cruel praticado pela Irmandade, a doutrina da Igreja de Asmodeus e o princípio de que infligir agonia a seus inimigos é uma forma de arte, em vez de uma transgressão.</p>\n<p>Escolha duas melhorias de atributo. Uma deve ser em <strong>Destreza</strong> ou <strong>Constituição</strong>, e a outra é uma melhoria de atributo livre.</p>\n<p>Você é treinado na perícia Saber de Diabos. Você recebe a reação Infligir Punição.</p>",
+      "trainedLore": [
+        "Saber de Diabos"
+      ]
+    },
+    "Star-Browed": {
+      "name": "Fronte Estrelada",
+      "description": "<p>Talvez seus pais ou um ancestral distante tenham prestado um grande serviço a um dos Senhores dos Tane. Talvez você se pareça com um amor há muito perdido de um poderoso nobre feérico. Seja qual for o motivo, você recebeu desde cedo a bênção da Coroa Estrelada do Primeiro Mundo. Ela lhe concedeu uma marca que serve como passaporte e proteção quando você adentra o Primeiro Mundo. No Universo, quando você se empolga, seus olhos brilham como estrelas, sua pele parece resplandecer como o luar ao anoitecer ou seus cabelos ou escamas reluzem em dourado como o sol. Ao caminhar pelo Primeiro Mundo, sua luz interior o protege e avisa a possíveis predadores que você tem um patrono poderoso. Mas, um dia, quem lhe concedeu essa bênção pode lhe pedir um favor.</p>\n<p>Escolha duas melhorias de atributo. Uma deve ser em <strong>Sabedoria</strong> ou <strong>Carisma</strong>, e a outra é uma melhoria de atributo livre.</p>\n<p>Você é treinado na perícia Ocultismo e na perícia Saber de Fadas. Uma vez por dia, você pode conjurar @UUID[Compendium.pf2e.spells-srd.Item.0qaqksrGGDj74HXE]{Luz Reveladora} como uma magia inata ocultista.</p>",
+      "trainedLore": [
+        "Saber de Fadas"
+      ]
+    },
+    "The Godchild": {
+      "name": "O Afilhado",
+      "description": "<p>Talvez você seja o sétimo filho de um sétimo filho, tenha nascido sob uma lua auspiciosa ou esteja ligado ao Primeiro Mundo pelo legado de um ancestral. Seu nascimento chamou a atenção de uma marraine, e os poderes e a presença dela influenciam sua vida desde então. Essa influência pode ser benevolente, manifestando-se na forma de magia protetora e de uma sorte extraordinária. Ou pode ser uma proteção maligna, que fere aqueles ao seu redor e traz a expectativa de servidão ou sacrifício em seu futuro.</p>\n<p>Escolha duas melhorias de atributo. Uma deve ser em <strong>Sabedoria</strong> ou <strong>Carisma</strong>, e a outra é uma melhoria de atributo livre.</p>\n<p>Você é treinado na perícia Ocultismo e na perícia Saber de Astrologia. Você também recebe a reação @UUID[Compendium.pf2e.actionspf2e.Item.zVC1bWL8AekGUTWG]{Invocar Bênção}.</p>",
+      "trainedLore": [
+        "Saber de Astrologia"
+      ]
+    },
+    "The Hunted": {
+      "name": "O Caçado",
+      "description": "<p>Embora tenha perdido quase todos que conhecia, por sorte, habilidade ou uma reviravolta do destino, você é o único sobrevivente de uma das incursões da Caçada Selvagem ao Universo. Essa experiência mudou você. Animais selvagens e bestas relutam em enfrentá-lo, pois sabem que você sobreviveu a um predador muito mais perigoso. Você se tornou muito hábil em perceber o perigo e consegue encobrir seus rastros e se esconder com uma rapidez quase sobrenatural. Embora possa ter encontrado alguma paz, agora nunca sai de casa sem uma arma. O som aterrador das trompas de caça assombra seus sonhos e, nos dias ruins, o menor ruído o faz sobressaltar. Você está sempre olhando por cima do ombro, seja para jogar sal ou avistar inimigos. Talvez espere escapar da Caçada Selvagem para sempre, mudando de nome e de lugar para permanecer anônimo. Ou talvez ambicione conquistar poder suficiente para enfrentá-la em pé de igualdade, quem sabe até desafiando aqueles que o caçaram.</p>\n<p>Escolha duas melhorias de atributo. Cada melhoria deve ser em <strong>Destreza</strong>, <strong>Constituição</strong> ou <strong>Sabedoria</strong>.</p>\n<p>Você é treinado nas perícias Furtividade e Sobrevivência. Você recebe o talento de perícia @UUID[Compendium.pf2e.feats-srd.Item.4tTkRyOQ0VuRBac3]{Especialista em Terreno} ou @UUID[Compendium.pf2e.feats-srd.Item.beyw5bdA5hkQbmaG]{Espreitador de Terreno}, à sua escolha.</p>"
+    },
+    "The Returned": {
+      "name": "O Retornado",
+      "description": "<p>Você pode ter entrado por acaso no Primeiro Mundo centenas de anos atrás e saído, também por acaso, em uma época em que já não tem amigos nem família. Talvez tenha sido levado por um senhor feérico caprichoso, servido em um parque de diversões feérico itinerante ou integrado o séquito de um alto senhor. Agora, você retornou, e o mundo em que nasceu já não lhe parece familiar. Alguns o chamam incorretamente de cambiante, e outros podem chamá-lo de amaldiçoado. Tudo o que você sabe é que seu mundo já não é como se lembrava, e daria qualquer coisa para que tudo voltasse a ser como antes. Talvez esteja procurando familiares há muito perdidos ou seus descendentes distantes. Ou talvez deseje retornar à terra do Crepúsculo do Verão, por vingança ou para recuperar o encanto perdido; você ainda não tem certeza. Você conhece os perigos do Primeiro Mundo tão bem quanto sua beleza. Consegue perceber os lugares onde a fronteira entre os mundos é tênue e sabe por que é prudente jogar sal por cima do ombro antes de iniciar uma jornada incerta.</p>\n<p>Escolha duas melhorias de atributo. Uma deve ser em <strong>Destreza</strong> ou <strong>Carisma</strong>, e a outra é uma melhoria de atributo livre.</p>\n<p>Você é treinado na perícia Saber do Primeiro Mundo e em uma perícia à sua escolha. Seu tempo no Primeiro Mundo lhe proporcionou uma compreensão da magia e resistência a seus encantos. Você recebe +1 de bônus de circunstância em testes de Percepção para enxergar através de ilusões; esse bônus aumenta para +2 se a ilusão tiver sido criada por uma criatura com o traço fada.</p>",
+      "trainedLore": [
+        "Saber do Primeiro Mundo"
+      ]
+    },
+    "Trusted Rival": {
+      "name": "Rival de Confiança",
+      "description": "<p>Para algumas pessoas, viver à margem da sociedade não é uma escolha. Forçadas pelas circunstâncias a se tornarem criminosas, bandidas ou meras arruaceiras, elas podem recorrer a uma criação infeliz como desculpa para justificar suas escolhas de vida. Você nunca precisou considerar isso, pois, para você, a vida de encrenqueiro sempre foi uma preferência. Talvez não seja um criminoso declarado: você pode ser apenas um agitador na corte ou um anarquista que dedicou a vida a se opor a um poder corrupto. Ou talvez seja mesmo um criminoso. Independentemente de como escolheu, por vontade própria, viver desafiando a ordem, há um grupo de aliados que você jamais trairia voluntariamente: seus companheiros de aventura. Não importa se eles acreditam ou não quando você diz que jamais roubaria deles, revelaria seus segredos ou lhes daria qualquer outro motivo para desconfiar de você. Você pode ter escolhido a vida que leva, mas ela lhe ensinou o valor de ter algumas pessoas com quem contar. Florin Kindler ocupa uma posição um tanto indefinida entre \"amiga de confiança\" e \"alvo\". Há anos vocês mantêm algum tipo de rivalidade, seja acadêmica, profissional ou até amorosa. Defina com o Mestre a natureza exata dessa rivalidade, mas, ao longo dos anos, por algum motivo, vocês dois passaram a aceitar que, apesar de toda a competição, ambos precisam admitir que o trabalho do outro é significativo e digno de respeito. Nos últimos meses, essa rivalidade deu origem a uma espécie de disputa, e você se convenceu de que pode desvendar o mistério de Bastardhall antes dela. Que maneira melhor de superar sua rival de confiança do que lhe entregar as respostas que procura antes que ela tenha a satisfação de descobri-las sozinha? Você pode ter se convidado para esta expedição a Bastardhall, mas, em sua defesa, Florin não disse não quando soube que você iria junto.</p>\n<p>Escolha duas melhorias de atributo. Uma deve ser em <strong>Carisma</strong> ou <strong>Destreza</strong>, e a outra é uma melhoria de atributo livre.</p>\n<p>Você é treinado na perícia Dissimulação e na perícia Saber de Jogos. O tempo que passou estudando Bastardhall o deixou mais do que preparado para desvendar os segredos do lendário castelo. Sempre que tentar qualquer teste para @UUID[Compendium.pf2e.actionspf2e.Item.t5nBkpjroaq7QBGK]{Pesquisar} um assunto relacionado a Bastardhall usando o subsistema de Pesquisa, você recebe +2 de bônus de circunstância no teste. Ao realizar suas preparações diárias, você pode escolher uma perícia para aprimorar seus conhecimentos sobre Bastardhall. Pelas próximas 24 horas, você trata essa perícia como se fosse especialista ao tentar testes para Pesquisar qualquer assunto relacionado a Bastardhall. Se estiver no 7º nível, você trata essa perícia como se fosse mestre.</p>",
+      "trainedLore": [
+        "Saber de Jogos"
+      ]
+    },
+    "Unfettered Exploration": {
+      "name": "Exploração Irrestrita",
+      "description": "<p>Você entrou em contato com um representante da Sociedade Pathfinder durante os esforços da organização para restabelecer laços com o mundo além de Avistânia. Ele o recrutou com entusiasmo, e aqui está você!</p>\n<p>Escolha duas melhorias de atributo. Uma precisa ser aplicada em <strong>Constituição</strong> ou <strong>Força</strong>, e a outra é uma melhoria de atributo livre.</p>\n<p>Você é treinado em Diplomacia e em Saber (Navegação). Você tem o talento de perícia @UUID[Compendium.pf2e.feats-srd.Item.4RjDxgvNXNl5GG9d]{Camarada}.</p>",
+      "trainedLore": [
+        "Saber (Navegação)"
+      ]
+    },
+    "Verdant Wheel": {
+      "name": "Roda Verdejante",
+      "description": "<p>O mundo natural cerca a todos nós, e você quer saber tudo sobre ele e protegê-lo daqueles que saqueariam seus recursos naturais em benefício próprio.</p>\n<p>Escolha duas melhorias de atributo. Uma precisa ser aplicada em <strong>Destreza</strong> ou <strong>Sabedoria</strong>, e a outra é uma melhoria de atributo livre.</p>\n<p>Você é treinado em Natureza e em Saber (Herbalismo). Você tem o talento de perícia @UUID[Compendium.pf2e.feats-srd.Item.WC4xLBGmBsdOdHWu]{Medicina Natural}</p>",
+      "trainedLore": [
+        "Saber (Herbalismo)"
+      ]
+    },
+    "Vigilant Seal": {
+      "name": "Selo Vigilante",
+      "description": "<p>Enquanto outros agentes seguem o lema explorar, relatar, cooperar, você segue proteger, conter, destruir. Você sabe que tipos de coisas são guardadas nos cofres da Sociedade e que horrores poderiam acontecer se elas escapassem.</p>\n<p>Escolha duas melhorias de atributo. Uma precisa ser aplicada em <strong>Constituição</strong> ou <strong>Inteligência</strong>, e a outra é uma melhoria de atributo livre.</p>\n<p>Você é treinado em Ocultismo e em Saber (Maldições). Você tem o talento de perícia @UUID[Compendium.pf2e.feats-srd.Item.22P7IFyhrF7Fbw8B]{Magia de Raiz}.</p>",
+      "trainedLore": [
+        "Saber (Maldições)"
+      ]
+    },
+    "Whisperwood Warden": {
+      "name": "Guardião de Whisperwood",
+      "description": "<p>Poucas florestas são tão sinistras e perigosas quanto Whisperwood. Diabos habitam seu interior e, segundo dizem, em seu centro há um portal para o próprio Inferno. Você passou boa parte da vida aprendendo a enfrentar os perigos da mata e a proteger tanto os viajantes da floresta quanto a floresta dos viajantes.</p>\n<p>Escolha duas melhorias de atributo. Uma precisa ser aplicada em <strong>Destreza</strong> ou <strong>Sabedoria</strong>, e a outra é uma melhoria de atributo livre.</p>\n<p>Você é treinado em Furtividade e em Saber (Florestas). Você tem o talento de perícia Esgueirador de Terreno para vegetação rasteira.</p>",
+      "trainedLore": [
+        "Saber (Florestas)"
+      ]
     }
   }
 }

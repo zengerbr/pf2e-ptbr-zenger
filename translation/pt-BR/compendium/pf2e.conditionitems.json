@@ -1,0 +1,194 @@
+{
+  "label": "Condições",
+  "types": [
+    "condition"
+  ],
+  "mapping": {
+    "description": "system.description.value",
+    "name": {
+      "converter": "translateDualLanguage",
+      "path": "name"
+    },
+    "rules": {
+      "converter": "translateRules",
+      "path": "system.rules"
+    },
+    "source": {
+      "converter": "translateSource",
+      "path": "system.publication.title"
+    }
+  },
+  "entries": {
+    "Blinded": {
+      "name": "Cegado",
+      "description": "<p>Você não consegue enxergar. Todo terreno normal é considerado terreno difícil para você. Você é incapaz de detectar qualquer coisa usando a visão. Você obtém uma falha crítica automaticamente em testes de Percepção que exijam visão e, se a visão for seu único sentido preciso, você sofre –4 de penalidade de estado em testes de Percepção. Você fica imune a efeitos visuais. Cegado se sobrepõe a @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{ofuscado}.</p>"
+    },
+    "Broken": {
+      "name": "Quebrado",
+      "description": "<p>Quebrado é uma condição que afeta somente objetos. Um objeto fica quebrado quando sofrer dano que reduza seus Pontos de Vida a um valor igual ou menor que seu Limiar de Quebra. Objetos quebrados não podem ser usados para suas funções normais e não concedem bônus — com exceção de armaduras. Armaduras quebradas ainda concedem bônus de item na CA, mas também impõem uma penalidade de estado na CA de acordo com sua categoria: –1 para armaduras leves quebradas, –2 para armaduras médias quebradas e –3 para armaduras pesadas quebradas.</p>\n<p>Um item quebrado ainda impõe as penalidades e limitações normalmente decorrentes de carregá-lo, segurá-lo ou vesti-lo. Por exemplo, uma armadura quebrada ainda imporia seu limite de modificador de Destreza, penalidade em testes e assim por diante. Se um efeito deixar um item quebrado automaticamente e o item tiver mais PV que seu Limiar de Quebra, esse efeito também reduz os PV atuais do item ao Limiar de Quebra.</p>"
+    },
+    "Clumsy": {
+      "name": "Desajeitado",
+      "description": "<p>Seus movimentos se tornam desengonçados e imprecisos. Desajeitado sempre inclui um valor. Você sofre uma penalidade de estado igual ao valor desta condição em testes e CDs baseadas em Destreza, incluindo CA, salvamentos de Reflexos, testes de ataque à distância e testes de perícia usando Acrobatismo, Furtividade e Ladroagem.</p>"
+    },
+    "Concealed": {
+      "name": "Ocultado",
+      "description": "<p>Uma ou mais criaturas têm dificuldade para enxergá-lo devido a névoa densa ou algum outro fator que atrapalhe a visão. Você pode estar ocultado para algumas criaturas enquanto não está para outras. Você ainda pode estar @UUID[Compendium.pf2e.conditionitems.Item.1wQY3JYyhMYeeV2G]{observado} enquanto estiver ocultado, embora seja mais difícil atingi-lo. Uma criatura para a qual você esteja ocultado precisa ser bem-sucedida em um @Check[flat|showDC:all|dc:5] ao visá-lo com um ataque, magia ou outro efeito. Se falharem, você não é afetado. Efeitos de área não exigem esse teste simples.</p>"
+    },
+    "Confused": {
+      "name": "Confuso",
+      "description": "<p>Seu raciocínio está prejudicado, e você ataca descontroladamente. Você fica @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenido}, não trata ninguém como aliado (embora eles ainda possam tratá-lo como aliado deles) e não pode Adiar, Preparar ou usar reações.</p>\n<p>Você usa todas as suas ações para Golpear ou conjurar truques ofensivos, embora o Mestre possa fazê-lo usar outras ações para facilitar o ataque, como sacar uma arma, mover-se para que um alvo fique ao alcance e assim por diante. Seus alvos são determinados aleatoriamente pelo Mestre. Se não houver outros alvos viáveis, você visa a si mesmo, acertando automaticamente, mas sem obter um acerto crítico. Se for impossível atacar ou conjurar magias, você balbucia incoerentemente, desperdiçando suas ações.</p>\n<p>Cada vez que sofrer dano de um ataque ou magia, você pode tentar um @Check[flat|showDC:all|dc:11] para se recuperar da confusão e encerrar a condição.</p>"
+    },
+    "Controlled": {
+      "name": "Controlado",
+      "description": "<p>Você foi comandado, dominado magicamente ou teve sua vontade subvertida. Seu controlador dita as suas ações e pode fazê-lo usar quaisquer das suas ações, incluindo ataques, reações ou até @UUID[Compendium.pf2e.actionspf2e.Item.A72nHGUtNXgY5Ey9]{Adiar}. O controlador geralmente não precisa gastar as ações dele para controlá-lo.</p>"
+    },
+    "Cursebound": {
+      "name": "Vinculado à maldição",
+      "description": "<p>Sua maldição oracular se intensifica enquanto você recebe punição divina por recorrer demais aos poderes de seu mistério. Vinculado à maldição é uma condição que afeta somente criaturas com uma maldição oracular e sempre inclui um valor. Sua maldição oracular específica impõe efeitos negativos únicos dependendo de seu valor de vinculado à maldição. Você só pode remover a condição vinculado à maldição ao Refocar.</p>"
+    },
+    "Dazzled": {
+      "name": "Ofuscado",
+      "description": "<p>Seus olhos estão superestimulados ou sua visão está turva. Se a visão for seu único sentido preciso, todas as criaturas e objetos ficam @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{ocultados} para você.</p>"
+    },
+    "Deafened": {
+      "name": "Ensurdecido",
+      "description": "<p>Você não consegue ouvir. Você obtém falha crítica automaticamente em testes de Percepção que exijam audição. Você sofre –2 de penalidade de estado em testes de Percepção para iniciativa e testes que envolvam som, mas que também dependam de outros sentidos. Se realizar uma ação com o traço auditivo, você precisa ser bem-sucedido em um @Check[flat|showDC:all|dc:5] ou a ação é perdida; tente o teste após gastar a ação, mas antes de quaisquer efeitos serem aplicados. Você fica imune a efeitos auditivos.</p>"
+    },
+    "Doomed": {
+      "name": "Condenado",
+      "description": "<p>Sua alma foi tocada por uma força poderosa que o atrai para mais perto da morte. Condenado sempre inclui um valor. O valor de @UUID[Compendium.pf2e.conditionitems.Item.yZRUzMqrMmfLu0V1]{morrendo} necessário para que você morra é reduzido pelo seu valor de condenado. Se o seu valor de morrendo máximo for reduzido a 0, você morre instantaneamente. Quando morrer, você deixa de estar condenado.</p>\n<p>Seu valor de condenado diminui em 1 cada vez que você tem uma noite completa de descanso.</p>"
+    },
+    "Drained": {
+      "name": "Drenado",
+      "description": "<p>Sua saúde e vitalidade foram esgotadas devido a perda de sangue, força vital ou alguma outra essência. Drenado sempre inclui um valor. Você sofre uma penalidade de estado igual ao seu valor de drenado em testes baseados em Constituição, como salvamentos de Fortitude. Você também perde uma quantidade de Pontos de Vida igual ao seu nível ao seu nível (mínimo 1) multiplicado pelo valor de drenado, e os seus Pontos de Vida máximos são reduzidos na mesma medida. Por exemplo, se você for um personagem de 3º nível e ficar drenado 3, perde 9 Pontos de Vida e reduz seus Pontos de Vida máximos em 9. Perder esses Pontos de Vida não conta como sofrer dano.</p>\n<p>Cada vez que você tem uma noite completa de descanso, seu valor de drenado diminui em 1. Isso aumenta seus PV máximos, mas você não recupera imediatamente os PV perdidos.</p>"
+    },
+    "Dying": {
+      "name": "Morrendo",
+      "description": "<p>Você está sangrando ou de alguma outra forma à beira da morte. Enquanto tiver esta condição, você fica @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{inconsciente}. Morrendo sempre inclui um valor, e você morre se ele chegar a 4. Enquanto estiver morrendo, você precisa fazer um teste de recuperação no início de cada um dos seus turnos para determinar se melhora ou piora. Sua condição morrendo aumenta em 1 se você sofrer dano enquanto estiver morrendo, ou em 2 se sofrer dano de um acerto crítico de um inimigo ou por obter uma falha crítica no seu salvamento.</p>\n<p>Se perder a condição morrendo por ser bem-sucedido em um teste de recuperação e ainda estiver com 0 PV, você permanece inconsciente, mas pode acordar conforme descrito nessa condição. Você perde a condição morrendo automaticamente e acorda se tiver 1 PV ou mais. Sempre que perder a condição morrendo, você recebe a condição @UUID[Compendium.pf2e.conditionitems.Item.Yl48xTdMh3aeQYL2]{ferido 1}, ou aumenta o valor de sua condição ferido em 1 se já tiver essa condição.</p>"
+    },
+    "Encumbered": {
+      "name": "Sobrecarregado",
+      "description": "<p>Você está carregando mais peso do que consegue. Enquanto estiver sobrecarregado, você fica @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{desajeitado 1} e sofre uma penalidade de –3 metros (10 pés) em todas as suas Velocidades. Assim como em todas as penalidades de Velocidade, isso não pode reduzir sua Velocidade para abaixo de 1,5 metro (5 pés).</p>"
+    },
+    "Enfeebled": {
+      "name": "Enfraquecido",
+      "description": "<p>Você está fisicamente enfraquecido. Enfraquecido sempre inclui um valor. Quando estiver enfraquecido, você sofre uma penalidade de estado igual ao valor desta condição em jogadas e CDs baseadas em Força, incluindo testes de ataque e jogadas de dano baseadas em Força e testes de Atletismo.</p>"
+    },
+    "Fascinated": {
+      "name": "Fascinado",
+      "description": "<p>Você é obrigado a focar sua atenção em alguma coisa, ficando distraído de tudo ao seu redor. Você sofre –2 de penalidade de estado em testes de Percepção e de perícia e não pode usar ações de concentração, a menos que elas (ou suas consequências pretendidas) estejam relacionadas ao alvo do seu fascínio, ao critério do Mestre. Por exemplo, você poderia @UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{Buscar} e @UUID[Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo]{Recordar Conhecimento} sobre o alvo do fascínio, mas provavelmente não poderia conjurar uma magia contra uma criatura diferente. Esta condição encerra se uma criatura usar ações hostis contra você ou contra um de seus aliados.</p>"
+    },
+    "Fatigued": {
+      "name": "Fatigado",
+      "description": "<p>Você está cansado e incapaz de reunir muita energia. Você sofre –1 de penalidade de estado na CA e em testes de salvamento. Você não pode usar atividades de exploração realizadas durante viagens.</p>\n<p>Você se recupera da fadiga após uma noite completa de descanso.</p>"
+    },
+    "Fleeing": {
+      "name": "Fugindo",
+      "description": "<p>Você é forçado a fugir por medo ou alguma outra compulsão. No seu turno, você precisa gastar todas as suas ações para tentar escapar da fonte desta condição pelo caminho mais rápido (como usar ações de movimento para fugir ou abrir portas no caminho). A fonte costuma ser o efeito ou a criatura que lhe impôs esta condição, embora alguns efeitos possam definir outra fonte. Você não pode @UUID[Compendium.pf2e.actionspf2e.Item.A72nHGUtNXgY5Ey9]{Adiar} ou @UUID[Compendium.pf2e.actionspf2e.Item.dLgAMt3TbkmLkUqE]{Preparar} enquanto está fugindo.</p>"
+    },
+    "Friendly": {
+      "name": "Amistoso",
+      "description": "<p>Esta condição reflete a disposição de uma criatura em relação a um personagem específico, e somente efeitos sobrenaturais (como magias) podem impor esta condição a um PdJ. Se uma criatura estiver amistosa a um personagem, ela gosta dele. É provável que ela concorde com os @UUID[Compendium.pf2e.actionspf2e.Item.DCb62iCBrJXy0Ik6]{Pedidos} desse personagem, desde que sejam simples, seguros e não custem muito para ser atendidos. Se o personagem (ou um de seus aliados) usar ações hostis contra a criatura, ela recebe uma condição de atitude pior dependendo da gravidade da ação hostil, conforme determinado pelo Mestre.</p>"
+    },
+    "Frightened": {
+      "name": "Assustado",
+      "description": "<p>Você está dominado pelo medo e tem dificuldade para controlar seu nervosismo. A condição assustado sempre inclui um valor. Você sofre uma penalidade de estado igual a esse valor em todos os seus testes e CDs. A menos que seja especificado o contrário, no fim de cada um dos seus turnos, o valor da condição assustado diminui em 1.</p>"
+    },
+    "Grabbed": {
+      "name": "Agarrado",
+      "description": "<p>Você está preso por outra criatura, o que lhe impõe as condições @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenido} e @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{imobilizado}. Se tentar uma ação de manuseio enquanto estiver agarrado, você precisa ser bem-sucedido em um @Check[flat|showDC:all|dc:5] ou ela é perdida; faça o teste após gastar a ação, mas antes de quaisquer efeitos serem aplicados.</p>"
+    },
+    "Helpful": {
+      "name": "Prestativo",
+      "description": "<p>Esta condição reflete a disposição de uma criatura em relação a um personagem específico, e somente efeitos sobrenaturais (como magias) podem impor esta condição a um PdJ. Se uma criatura estiver prestativa a um personagem, ela deseja ajudá-lo ativamente. Ela aceitará @UUID[Compendium.pf2e.actionspf2e.Item.DCb62iCBrJXy0Ik6]{Pedidos} razoáveis desse personagem, desde que não prejudiquem os objetivos ou a qualidade de vida dela. Se o personagem (ou um de seus aliados) usar ações hostis contra a criatura, ela recebe uma condição de atitude pior dependendo da gravidade da ação hostil, ao critério do Mestre.</p>"
+    },
+    "Hidden": {
+      "name": "Escondido",
+      "description": "<p>Se você estiver escondido de uma criatura, ela sabe o espaço em que você está, mas não consegue determinar sua posição com exatidão. Esta condição normalmente é obtida ao usar Furtividade para @UUID[Compendium.pf2e.actionspf2e.Item.XMcnh4cSI32tljXa]{Esconder-se}. Se você @UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{Buscar} uma criatura usando somente sentidos imprecisos, ela fica escondida, em vez de @UUID[Compendium.pf2e.conditionitems.Item.1wQY3JYyhMYeeV2G]{observada}. Uma criatura da qual você esteja escondido está @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenida} contra você, e precisa ser bem-sucedida em um @Check[flat|showDC:all|dc:11] ao visá-lo com um ataque, magia ou outro efeito, ou não consegue afetá-lo. Efeitos de área não exigem esse teste simples.</p>\n<p>Uma criatura pode ser capaz de usar a ação Buscar para tentar observá-lo.</p>"
+    },
+    "Hostile": {
+      "name": "Hostil",
+      "description": "<p>Esta condição reflete a disposição de uma criatura em relação a um personagem específico, e somente efeitos sobrenaturais (como magias) podem impor esta condição a um PdJ. Se uma criatura estiver hostil a um personagem, ela busca ativamente prejudicá-lo. A criatura não necessariamente o atacará, mas não aceitará @UUID[Compendium.pf2e.actionspf2e.Item.DCb62iCBrJXy0Ik6]{Pedidos} do personagem.</p>"
+    },
+    "Immobilized": {
+      "name": "Imobilizado",
+      "description": "<p>Você está incapaz de se mover. Você não pode usar ações com o traço movimento. Se você estiver imobilizado por algo e uma força externa fosse movê-lo do seu espaço, a força deve ser bem-sucedida em um teste contra a CD do efeito que está imobilizando-o ou a defesa relevante (geralmente CD de Fortitude) do monstro que está prendendo-o.</p>"
+    },
+    "Indifferent": {
+      "name": "Indiferente",
+      "description": "<p>Esta condição reflete a disposição de uma criatura em relação a um personagem específico, e somente efeitos sobrenaturais (como magias) podem impor esta condição a um PdJ. Se uma criatura estiver indiferente a um personagem, ela não tem uma opinião boa ou ruim sobre ele. Assuma que a atitude de uma criatura em relação a um determinado personagem seja indiferente, a menos que especificado o contrário.</p>"
+    },
+    "Invisible": {
+      "name": "Invisível",
+      "description": "<p>Você não pode ser visto e está @UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{indetectado} para todos. Criaturas podem @UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{Buscar} para detectá-lo, mas, se forem bem-sucedidas no teste de Percepção contra a sua CD de Furtividade, você fica @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{escondido} para elas até que use @UUID[Compendium.pf2e.actionspf2e.Item.VMozDqMMuK5kpoX4]{Esgueirar-se} para ficar indetectado novamente. Se ficar invisível enquanto uma criatura puder vê-lo, você começa escondido para ela (em vez de indetectado) até Esgueirar-se com sucesso. Você não pode ficar @UUID[Compendium.pf2e.conditionitems.Item.1wQY3JYyhMYeeV2G]{observado} enquanto estiver invisível, exceto com habilidades especiais ou magia.</p>"
+    },
+    "Observed": {
+      "name": "Observado",
+      "description": "<p>Qualquer coisa à vista está observada para você. Se uma criatura tomar medidas para evitar detecção, como usar Furtividade para @UUID[Compendium.pf2e.actionspf2e.Item.XMcnh4cSI32tljXa]{Esconder-se}, ela pode ficar @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{escondida} ou @UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{indetectada}, em vez de observada. Se você tiver outro sentido preciso além da visão, pode ser capaz de observar uma criatura ou objeto usando esse sentido. Só é possível observar criaturas através de sentidos precisos. Se você @UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{Buscar} uma criatura usando somente sentidos imprecisos, ela fica escondida, em vez de observada.</p>"
+    },
+    "Off-Guard": {
+      "name": "Desprevenido",
+      "description": "<p>Você está distraído ou incapaz de focar-se totalmente na defesa. Você sofre –2 de penalidade de circunstância na CA. Alguns efeitos impõem a condição desprevenido contra algumas criaturas ou ataques. Outros — especialmente condições — podem deixá-lo desprevenido contra tudo. Se uma regra não especificar que a condição só se aplica a determinadas circunstâncias (por exemplo, se só disser “O alvo fica desprevenido”), ela se aplica a todas.</p>"
+    },
+    "Paralyzed": {
+      "name": "Paralisado",
+      "description": "<p>Seu corpo está imóvel. Você recebe a condição @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenido} e não pode agir, exceto para @UUID[Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo]{Recordar Conhecimento} e usar ações que só exijam a mente (conforme determinado pelo Mestre). Seus sentidos ainda funcionam, mas somente nas áreas que você consegue perceber sem se mover, portanto você não pode @UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{buscar}.</p>"
+    },
+    "Persistent Damage": {
+      "name": "Dano persistente",
+      "description": "<p>Você está sofrendo dano de um efeito contínuo, como ser incendiado. Isso é indicado como “X de dano persistente [tipo]”, onde “X” é a quantidade de dano causado e “[tipo]” é o tipo de dano. Assim como dano normal, dano persistente pode ser dobrado ou reduzido à metade de acordo com os resultados de um teste de ataque ou salvamento. Em vez de sofrer dano persistente imediatamente, você o sofre no fim de cada um dos seus turnos enquanto tiver a condição, jogando os dados de dano novamente a cada vez (se houver). Após sofrer dano persistente, faça um @Check[flat|showDC:all|dc:15] para determinar se você se recupera do dano persistente. Se for bem-sucedido, a condição termina.</p>"
+    },
+    "Petrified": {
+      "name": "Petrificado",
+      "description": "<p>Você foi transformado em pedra. Você não pode agir ou sentir nada. Você se torna um objeto com Volume igual ao dobro do seu Volume normal (normalmente 12 para uma criatura petrificada Média ou 6 para uma Pequena), CA 9, Dureza 8 e os mesmos Pontos de Vida que tinha enquanto estava vivo. Você não tem um Limiar de Quebra. Quando a condição petrificado se encerrar, você terá a mesma quantidade de Pontos de Vida que tinha como estátua. Se a estátua for destruída, você morre imediatamente. Enquanto estiver petrificado, sua mente e corpo ficam inertes, portanto, você não envelhece nem percebe a passagem do tempo.</p>"
+    },
+    "Prone": {
+      "name": "Prostrado",
+      "description": "<p>Você está caído no chão. Você está @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenido} e sofre –2 de penalidade de circunstância em testes de ataque. As únicas ações de movimento que você pode usar enquanto estiver prostrado são @UUID[Compendium.pf2e.actionspf2e.Item.OdIUybJ3ddfL7wzj]{Levantar}-se e @UUID[Compendium.pf2e.actionspf2e.Item.Tj055UcNm6UEgtCg]{Rastejar}. Levantar-se encerra a condição prostrado. Você pode @UUID[Compendium.pf2e.actionspf2e.Item.ust1jJSCZQUhBZIz]{proteger-se} enquanto estiver prostrado para se encolher e receber cobertura maior contra ataques à distância, mesmo sem ter um objeto atrás do qual se abrigar, o que lhe concede +4 de bônus de circunstância na CA contra ataques à distância (mas você permanece desprevenido).</p>\n<p>Se fosse ficar prostrado enquanto estiver @UUID[Compendium.pf2e.actionspf2e.Item.pprgrYQ1QnIDGZiy]{escalando} ou @UUID[Compendium.pf2e.actionspf2e.Item.cS9nfDRGD83bNU1p]{voando}, você cai. Você não pode ser derrubado prostrado enquanto estiver @UUID[Compendium.pf2e.actionspf2e.Item.c8TGiZ48ygoSPofx]{nadando}.</p>"
+    },
+    "Quickened": {
+      "name": "Acelerado",
+      "description": "<p>Você consegue agir mais rapidamente. No início de cada um dos seus turnos, você recebe 1 ação adicional. Muitos efeitos que o deixam acelerado exigem que essa ação extra seja usada de maneiras específicas. Se ficar acelerado por múltiplas fontes, você pode usar sua ação extra para realizar qualquer ação única permitida por qualquer dos efeitos que o tornaram acelerado. Como esta condição tem efeito no início do seu turno, você não recebe ações imediatamente se ficar acelerado durante o seu turno.</p>"
+    },
+    "Restrained": {
+      "name": "Restringido",
+      "description": "<p>Você está amarrado e mal consegue se mover, ou uma criatura lhe imobilizou. Você recebe as condições @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenido} e @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{imobilizado} e não pode atacar ou usar ações de manuseio, exceto para tentar @UUID[Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9]{Escapar} ou @UUID[Compendium.pf2e.actionspf2e.Item.SjmKHgI7a5Z9JzBx]{Forçar} suas amarras. Restringido sobrepõe @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{agarrado}.</p>"
+    },
+    "Sickened": {
+      "name": "Enjoado"
+    },
+    "Slowed": {
+      "name": "Desacelerado",
+      "description": "<p>Você tem menos ações. Desacelerado sempre inclui um valor. Quando recuperar suas ações, reduza a quantidade de ações recuperadas pelo seu valor de desacelerado. Como suas ações são recuperadas no início do seu turno, você não as perde imediatamente se ficar desacelerado durante o seu turno.</p>"
+    },
+    "Stunned": {
+      "name": "Atordoado",
+      "description": "<p>Você está aturdido e não pode agir. Você não pode agir. Atordoado geralmente inclui um valor indicando quantas ações você perde, possivelmente ao longo de vários turnos. Sempre que recuperar ações, reduza sua quantidade de ações recuperadas pelo seu valor de atordoado e, em seguida, reduza seu valor de atordoado pela quantidade de ações que perdeu. Por exemplo, se ficar atordoado 4, você perde todas as 3 ações do seu turno, reduzindo a condição para atordoado 1. No seu próximo turno, você perderia mais 1 ação e poderia usar as 2 ações restantes normalmente. Em alguns casos, atordoado pode ter uma duração, como “atordoado por 1 minuto”, fazendo-o perder todas as suas ações por essa duração.</p>\n<p>Atordoado se sobrepõe a @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{desacelerado}. Se a duração de sua condição atordoado terminar enquanto você estiver desacelerado, conte as ações perdidas devido à condição atordoado entre aquelas perdidas por estar desacelerado. Portanto, se você estivesse atordoado 1 e desacelerado 2 no início do seu turno, perderia 1 ação por estar atordoado e, então, perderia somente mais 1 ação por estar desacelerado, de modo que ainda teria 1 ação restante para usar nesse turno.</p>"
+    },
+    "Stupefied": {
+      "name": "Estupefato",
+      "description": "<p>Seus pensamentos e instintos estão nublados. Estupefato sempre inclui um valor. Você sofre uma penalidade de estado igual a esse valor em testes e CDs baseados em Inteligência, Sabedoria e Carisma, incluindo salvamentos de Vontade, modificadores de ataque mágico, CDs de magia e testes de perícia que usam esses modificadores de atributo. Sempre que tentar @UUID[Compendium.pf2e.actionspf2e.Item.aBQ8ajvEBByv45yz]{conjurar uma magia} enquanto estiver estupefato, a magia é interrompida, a menos que você seja bem-sucedido em um @Check[flat|showDC:all|dc:resolve(5+@item.badge.value)] com CD igual a 5 + seu valor de estupefato.</p>"
+    },
+    "Unconscious": {
+      "name": "Inconsciente",
+      "description": "<p>Você está dormindo ou foi nocauteado. Você não pode agir. Além disso, sofre –4 de penalidade de estado na CA, Percepção e salvamentos de Reflexos, além de sofrer as condições @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{cegado} e @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenido}. Quando sofrer esta condição, você cai @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{prostrado} e solta os itens que estiver segurando, a menos que o efeito diga o contrário ou que o Mestre determine que você está em uma posição em que isso não aconteceria.</p>\n<p>Se estiver inconsciente por estar @UUID[Compendium.pf2e.conditionitems.Item.yZRUzMqrMmfLu0V1]{morrendo}, você não pode acordar enquanto tiver 0 PV. Se recuperar 1 PV ou mais, você perde as condições morrendo e inconsciente e pode agir normalmente no seu próximo turno.</p>\n<p>Se estiver inconsciente e com 0 PV, mas não estiver morrendo, você retorna a 1 PV e acorda após tempo suficiente. O Mestre determina por quanto tempo você permanece inconsciente, de um mínimo de 10 minutos a várias horas. Se receber cura, você perde a condição inconsciente e pode agir normalmente no seu próximo turno.</p>\n<p>Se estiver inconsciente e tiver mais de 1 PV (normalmente por estar dormindo ou inconsciente devido a um efeito), você acorda de uma das seguintes maneiras.</p>\n<ul>\n<li>Você sofre dano, embora, se o dano o reduzir a 0 PV, permaneça inconsciente e receba a condição morrendo normalmente.</li>\n<li>Você recebe cura, exceto a cura natural recebida ao descansar.</li>\n<li>Alguém o sacode para acordá-lo com uma ação @UUID[Compendium.pf2e.actionspf2e.Item.pvQ5rY2zrtPI614F]{interagir}.</li>\n<li>Um barulho alto ao seu redor pode acordá-lo. No início do seu turno, você tenta automaticamente um teste de Percepção contra a CD do barulho (ou a menor CD, se houver mais de um barulho), acordando se for bem-sucedido. Se criaturas estiverem tentando permanecer em silêncio ao seu redor, esse teste de Percepção usa as CDs de Furtividade delas. Alguns efeitos o fazem dormir tão profundamente que não permitem esse teste de Percepção.</li>\n<li>Se estiver simplesmente dormindo, o Mestre decide que você acorda por ter tido uma noite de sono reparador ou porque algo interrompeu esse descanso.</li>\n</ul>"
+    },
+    "Undetected": {
+      "name": "Indetectado",
+      "description": "<p>Se você estiver indetectado por uma criatura, essa criatura não pode vê-lo, não tem noção do espaço que você está ocupando e não pode visá-lo, embora você ainda possa ser afetado por habilidades de área. Criaturas contra a qual você estiver indetectado ficam @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenidas} contra você.</p>\n<p>Uma criatura para a qual você esteja indetectado pode tentar adivinhar em que quadrado você está para visá-lo. Ela precisa escolher um quadrado e tentar um ataque. Isso funciona como visar uma criatura @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{escondida} (exigindo um @Check[flat|showDC:all|dc:11|traits:secret]), mas o teste simples e o teste de ataque são feitos em segredo pelo Mestre, que não revela se o ataque errou por uma falha no teste simples, uma falha no teste de ataque ou pela escolha do quadrado errado. A criatura pode @UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{buscar} para tentar encontrá-lo.</p>"
+    },
+    "Unfriendly": {
+      "name": "Inamistoso",
+      "description": "<p>Esta condição reflete a disposição de uma criatura em relação a um personagem específico, e somente efeitos sobrenaturais (como magias) podem impor esta condição a um PdJ. Se uma criatura estiver inamistosa a um personagem, ela não gosta e não confia nele. A criatura inamistosa não aceitará @UUID[Compendium.pf2e.actionspf2e.Item.DCb62iCBrJXy0Ik6]{Pedidos} do personagem.</p>"
+    },
+    "Unnoticed": {
+      "name": "Despercebido",
+      "description": "<p>Se você estiver despercebido por uma criatura, essa criatura não faz ideia de que você está presente. Quando estiver despercebido, você também está @UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{indetectado}. Esta condição costuma ser relevante para habilidades que só podem ser usadas contra alvos que não estão cientes da sua presença.</p>"
+    },
+    "Wounded": {
+      "name": "Ferido",
+      "description": "<p>Você foi gravemente ferido. Se perder a condição @UUID[Compendium.pf2e.conditionitems.Item.yZRUzMqrMmfLu0V1]{morrendo} e ainda não tiver a condição ferido, você fica ferido 1. Se você já tiver a condição ferido quando perder a condição morrendo, seu valor de morrendo aumenta em 1. Quando sofrer a condição morrendo enquanto estiver ferido, seu valor de ferido é adicionado ao valor de morrendo.</p>\n<p>A condição ferido termina se alguém restaurar seus PV com sucesso usando @UUID[Compendium.pf2e.actionspf2e.Item.1kGNdIIhuglAjIp9]{tratar ferimentos}, ou se você recuperar todos os seus PV por qualquer meio e descansar por 10 minutos.</p>"
+    }
+  }
+}

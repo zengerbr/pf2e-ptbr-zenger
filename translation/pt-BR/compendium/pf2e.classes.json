@@ -1,5 +1,8 @@
 {
   "label": "Classes",
+  "types": [
+    "class"
+  ],
   "mapping": {
     "description": "system.description.value",
     "name": {
@@ -123,6 +126,14 @@
     "Champion": {
       "name": "Campeão",
       "description": "<p><em>Você é um emissário de uma divindade, um servo devotado que assumiu um manto pesado, e adere a um código que o separa daqueles ao seu redor. Embora campeões existam para todos os alinhamentos, como um campeão do bem, você oferece certeza e esperança aos inocentes. Você possui defesas poderosas que compartilha livremente com seus aliados e espectadores inocentes, bem como poder sagrado que usa para encerrar a ameaça do mal. Sua devoção até atrai a atenção de espíritos sagrados que o auxiliam em sua jornada.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.kzxu2dI7tFxv6Ix6.JournalEntryPage.rebppVgBVi8J6TT2]{Campeão}</em></p>"
+    },
+    "Necromancer": {
+      "name": "Necromante",
+      "description": "<p><em>A morte é tão comum quanto a vida, se não mais. Apesar disso, a morte e a decomposição são consideradas temas macabros, e aqueles dispostos a mergulhar de cabeça no fascínio que elas despertam são os necromantes. Esses conjuradores ocultistas exploram as fronteiras em constante mudança entre a vida e a morte, manipulando a magia de vitalidade e eversão conforme sua vontade. Os mortos-vivos os servem e tremem diante deles.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.kzxu2dI7tFxv6Ix6.JournalEntryPage.bzVZ4XoO8FcxKXEj]{Necromante}</em></p>"
+    },
+    "Runesmith": {
+      "name": "Forjador de Runas",
+      "description": "<p><em>A palavra está na essência de toda comunicação, assim como a runa está na essência de toda magia. Estudioso e artista em igual medida, você se dedica ao estudo desses símbolos místicos, aprendendo a entalhar, gravar, marcar a fogo e pintar os elementos fundamentais da magia para canalizar poderes maiores que você.</em></p>\n<p><em>@UUID[Compendium.pf2e.journals.JournalEntry.kzxu2dI7tFxv6Ix6.JournalEntryPage.4dcrafOOsm3ZxakY]{Forjador de Runas}</em></p>"
     }
   }
 }

@@ -1,0 +1,2061 @@
+{
+  "label": "Bestiário da Beginner Box",
+  "mapping": {
+    "acDetails": "system.attributes.ac.details",
+    "blurb": "system.details.blurb",
+    "description": {
+      "converter": "translateActorDescription",
+      "path": "system.details.description"
+    },
+    "disable": "system.details.disable",
+    "hpDetails": "system.attributes.hp.details",
+    "items": {
+      "converter": "translateActorItems",
+      "path": "items"
+    },
+    "languages": "system.details.languages.details",
+    "name": {
+      "converter": "translateDualLanguage",
+      "path": "name"
+    },
+    "portrait": {
+      "converter": "updateActorImage",
+      "path": "img"
+    },
+    "publicNotes": {
+      "converter": "translateActorDescription",
+      "path": "system.details.publicNotes"
+    },
+    "reset": "system.details.reset",
+    "routine": "system.details.routine",
+    "saveDetails": "system.attributes.allSaves.value",
+    "senses": "system.perception.details",
+    "skillSpecialAthletics": {
+      "converter": "translateSkillSpecial",
+      "path": "system.skills.athletics.special"
+    },
+    "skillSpecialCrafting": {
+      "converter": "translateSkillSpecial",
+      "path": "system.skills.crafting.special"
+    },
+    "skillSpecialStealth": {
+      "converter": "translateSkillSpecial",
+      "path": "system.skills.stealth.special"
+    },
+    "skillSpecialSurvival": {
+      "converter": "translateSkillSpecial",
+      "path": "system.skills.survival.special"
+    },
+    "source": {
+      "converter": "translateSource",
+      "path": "system.details.publication.title"
+    },
+    "stealth": "system.attributes.stealth.details",
+    "tokenImage": {
+      "converter": "updateTokenImage",
+      "path": "prototypeToken.texture.src"
+    },
+    "tokenName": {
+      "converter": "translateTokenName",
+      "path": "prototypeToken.name"
+    }
+  },
+  "entries": {
+    "Animated Armor (BB)": {
+      "name": "Armadura Animada (BB)",
+      "acDetails": "(13 após a armadura de constructo quebrar), armadura de constructo",
+      "publicNotes": "<p>Objetos podem receber uma aparência de vida por meio de rituais ou outras magias estranhas, tornando-se objetos animados. Esses objetos se movem, trabalham e lutam conforme os comandos de seus criadores, que normalmente os encarregam de tarefas de guarda ou trabalhos braçais.</p>\n<p>Armaduras animadas podem servir como guardiãs, mas algumas academias marciais de prestígio as utilizam como parceiras de treinamento. Elas são encontradas com mais frequência em laboratórios de magos e masmorras antigas.</p>",
+      "tokenName": "Armadura Animada",
+      "items": {
+        "strike-melee->Longsword": {
+          "name": "Espada Longa"
+        },
+        "strike-melee->Armored Fist": {
+          "name": "Punho Blindado"
+        },
+        "action->Construct Armor": {
+          "name": "Armadura de Constructo",
+          "description": "<p>A armadura animada reduz todo o dano que sofre em 9. Entretanto, após sofrer um acerto crítico que cause dano ou após seus PV ficarem abaixo de 10, sua armadura de constructo quebra. Sua CA diminui para 13 e ela deixa de reduzir o dano em 9.</p>"
+        }
+      }
+    },
+    "Basilisk (BB)": {
+      "name": "Basilisco (BB)",
+      "publicNotes": "<p>Um basilisco é um réptil capaz de transformar criaturas em pedra apenas olhando para elas.</p>",
+      "tokenName": "Basilisco",
+      "items": {
+        "strike-melee->Jaws": {
+          "name": "Mandíbulas"
+        },
+        "action->Petrifying Glance": {
+          "name": "Relance Petrificante",
+          "description": "<p>Quando uma criatura que o basilisco possa ver a até 9 metros (30 pés) iniciar o turno dela, o basilisco pode usar sua reação para lançar um relance à criatura.</p>\n<p>A criatura deve tentar um salvamento de @Check[fortitude|dc:20|options:inflicts:slowed]. Se falhar, fica @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{desacelerada 1} por 1 minuto enquanto seu corpo enrijece lentamente.</p>"
+        },
+        "action->Petrifying Gaze": {
+          "name": "Olhar Petrificante",
+          "description": "<p>O basilisco encara uma criatura que possa ver a até 9 metros (30 pés). Se a criatura puder ver o basilisco, ela deve tentar um salvamento de @Check[fortitude|dc:22|options:inflicts:slowed,inflicts:petrified]. Se falhar e ainda não estiver desacelerada devido a Relance Petrificante ou a esta habilidade, fica @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{desacelerada 1}. Se a criatura falhar neste salvamento quando já estiver desacelerada devido a esta habilidade ou a Relance Petrificante, ela é permanentemente transformada em pedra.</p>\n<p>Uma criatura petrificada dessa maneira que seja coberta com sangue fresco de basilisco é imediatamente restaurada à carne. Um único basilisco contém sangue suficiente para cobrir até 2 criaturas dessa maneira.</p>"
+        }
+      }
+    },
+    "Boar (BB)": {
+      "name": "Javali (BB)",
+      "publicNotes": "<p>Mal-humorados e resistentes, javalis são muito mais perigosos que porcos domesticados. Esses mamíferos onívoros são intensamente caçados porque sua carne é considerada uma iguaria. Javalis costumam atacar humanoides em defesa própria ou durante a época de acasalamento, nos meses de inverno, quando os machos desenvolvem uma camada adicional de tecido com 2,5 centímetros (1 polegada) de espessura para proteger seus órgãos nas lutas contra rivais. Em algumas culturas, javalis são treinados para se tornarem muito mais agressivos e servirem como bestas de guerra e guardiões. Quando esses javalis escapam para a natureza, podem se tornar verdadeiros terrores na região.</p>",
+      "tokenName": "Javali",
+      "items": {
+        "strike-melee->Tusk": {
+          "name": "Presa Longa"
+        },
+        "action->Ferocity": {
+          "description": "<Compendium>\n<p>Quando o javali é reduzido a 0 Pontos de Vida, ele pode usar sua reação para permanecer consciente com 1 Ponto de Vida, mas fica @UUID[Compendium.pf2e.conditionitems.Item.Yl48xTdMh3aeQYL2]{ferido 1} (ou aumenta seu valor de ferido em 1 se já tiver essa condição). Ele não pode usar esta habilidade enquanto estiver ferido 3.</p>"
+        },
+        "action->Boar Charge": {
+          "name": "Investida do Javali",
+          "description": "<p>O javali Anda duas vezes e então faz um Golpe de presa longa. Se tiver se movido pelo menos 6 metros (20 pés), ele recebe +2 de bônus de circunstância no teste de ataque.</p>"
+        }
+      }
+    },
+    "Brine Shark (BB)": {
+      "name": "Tubarão de Salmoura (BB)",
+      "publicNotes": "<p>Elementais da água vagam pelos oceanos intermináveis do Plano da Água. Eles podem ser trazidos ao mundo por magia de convocação ou por desastres naturais, como inundações ou furacões. Embora elementais da água possam ser muito destrutivos, nem sempre são mal-intencionados. Assim como a água pode levar vida a quem precisa, suas ondas podem açoitar o litoral e suas chuvas podem inundar cidades. Elementais da água são igualmente imprevisíveis.</p>\n<p>Tubarões de salmoura assumem formas semelhantes às de tubarões feitos inteiramente de água. São ferozes, mas estão entre os elementais da água mais fracos. Eles frequentemente se infiltram nos oceanos do mundo mortal, competindo com predadores naturais ou até mesmo se juntando a cardumes de tubarões de carne e osso.</p>",
+      "tokenName": "Tubarão de Salmoura",
+      "items": {
+        "strike-melee->Jaws": {
+          "name": "Mandíbulas"
+        },
+        "action->Deep Plunge": {
+          "name": "Imersão Profunda",
+          "description": "<p>O tubarão de salmoura mergulha diretamente para baixo na água, nadando até 30 metros (100 pés) em uma linha reta vertical. Ele pode usar esta habilidade enquanto estiver mantendo uma criatura @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{agarrada}.</p>"
+        },
+        "action->Grab": {
+          "description": "<Compendium>\n<p>Quando o tubarão de salmoura obtém sucesso em seu Golpe de mandíbulas, ele pode usar esta ação imediatamente depois para tentar @UUID[Compendium.pf2e.actionspf2e.Item.PMbdMWc2QroouFGD]{Agarrar} o alvo. Este teste de Agarrar não sofre nem conta para a penalidade por ataques múltiplos do tubarão.</p>"
+        }
+      }
+    },
+    "Bugbear Prowler (BB)": {
+      "name": "Bugbear Espreitador (BB)",
+      "publicNotes": "<p>Essas criaturas furtivas e cruéis se deleitam em espalhar medo e atormentar suas vítimas. Bugbears são os monstros que espreitam nos armários e se escondem debaixo das camas. Eles atacam fazendas isoladas e revelam sua presença com pancadas na noite ou o ranger de tábuas.</p>",
+      "tokenName": "Bugbear Espreitador",
+      "items": {
+        "strike-melee->Fist": {
+          "name": "Punho"
+        },
+        "strike-ranged->Javelin": {
+          "name": "Azagaia"
+        },
+        "strike-melee->Longsword": {
+          "name": "Espada Longa"
+        },
+        "action->Bushwhack": {
+          "name": "Embuste",
+          "description": "<p>O bugbear espreitador Anda até 3 metros (10 pés) e tenta [[/act grapple]] uma criatura que não possa vê-lo e não saiba onde ele está. Se o bugbear obtiver sucesso, também causa o dano de seu Golpe de punho à criatura.</p>"
+        },
+        "action->Mauler": {
+          "name": "Malhador",
+          "description": "<p>O bugbear espreitador recebe +3 de bônus de circunstância em jogadas de dano contra criaturas que ele mantenha @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{agarradas}.</p>"
+        }
+      }
+    },
+    "Bugbear Tormentor (BB)": {
+      "name": "Bugbear Atormentador (BB)",
+      "publicNotes": "<p>O bugbear atormentador procura subjugar suas presas tanto pela intimidação psicológica quanto pela violência física.</p>",
+      "tokenName": "Bugbear Atormentador",
+      "items": {
+        "strike-ranged->Dagger": {
+          "name": "Adaga"
+        },
+        "strike-melee->Dagger": {
+          "name": "Adaga"
+        },
+        "strike-melee->Sickle": {
+          "name": "Foice"
+        },
+        "action->Sneak Attack": {
+          "name": "Ataque Furtivo",
+          "description": "<p>Os Golpes do bugbear atormentador causam 1d6 de dano de precisão adicional a criaturas @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenidas}.</p>"
+        },
+        "action->Twin Feint": {
+          "name": "Finta Dupla",
+          "description": "<p>O bugbear atormentador faz uma série estonteante de ataques com duas armas, usando o primeiro ataque para deixar seu adversário @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenido} contra um segundo ataque vindo de um ângulo diferente. Ele faz um Golpe com cada uma de suas duas armas corpo a corpo, ambos contra o mesmo alvo. O alvo fica automaticamente desprevenido contra o segundo ataque. O bugbear atormentador aplica sua penalidade por ataques múltiplos a esses Golpes normalmente.</p>"
+        }
+      }
+    },
+    "Caligni Dancer (BB)": {
+      "name": "Caligni Dançarino (BB)",
+      "publicNotes": "<p>Calignis espreitam em cidades subterrâneas e adoram a oportunidade de se esgueirar até a superfície à noite para roubar recursos, espionar seus habitantes ou simplesmente causar problemas.</p>",
+      "tokenName": "Caligni Dançarino",
+      "items": {
+        "strike-melee->Mace": {
+          "name": "Maça"
+        },
+        "strike-ranged->Dagger": {
+          "name": "Adaga"
+        },
+        "action->Light Blindness": {
+          "name": "Cegueira à Luz",
+          "description": "<p>Ao ser exposto à luz forte pela primeira vez, o caligni não pode enxergar até o final do próximo turno dele. Todos os quadrados são terreno difícil para ele, e ele sofre –4 de penalidade de estado em Percepção. Se tentar atacar uma criatura, o ataque falha a menos que ele obtenha sucesso em um teste @Check[flat|dc:11]. A luz não o cega novamente por 1 hora.</p>"
+        },
+        "action->Final Dance": {
+          "name": "Dança Final",
+          "description": "<p>Quando um caligni dançarino morre, seu corpo se dissolve em um turbilhão de escuridão e luz. Todas as criaturas em uma @Template[emanation|distance:10]{emanação de 3 metros (10 pés)} devem obter sucesso em um salvamento de @Check[will|dc:17] ou sofrem –2 de penalidade de circunstância em todos os testes de ataque por 1 turno de combate.</p>"
+        },
+        "action->Sneak Attack": {
+          "description": "<Compendium>\n<p>O caligni dançarino causa 1d6 de dano adicional a criaturas @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenidas}.</p>"
+        }
+      }
+    },
+    "Caligni Hunter (BB)": {
+      "name": "Caligni Caçador (BB)",
+      "publicNotes": "<p>Calignis espreitam em cidades subterrâneas e adoram a oportunidade de se esgueirar até a superfície à noite para roubar recursos, espionar seus habitantes ou simplesmente causar problemas.</p>",
+      "tokenName": "Caligni Caçador",
+      "items": {
+        "spellcastingEntry->Occult Innate Spells": {
+          "name": "Magias Inatas Ocultistas"
+        },
+        "spell->See the Unseen (At Will)": {
+          "name": "Ver o Invisível (À Vontade)"
+        },
+        "strike-melee->Shortsword": {
+          "name": "Espada Curta"
+        },
+        "action->Light Blindness": {
+          "name": "Cegueira à Luz",
+          "description": "<p>Ao ser exposto à luz forte pela primeira vez, o caligni não pode enxergar até o final do próximo turno dele. Todos os quadrados são terreno difícil para ele, e ele sofre –4 de penalidade de estado em Percepção. Se tentar atacar uma criatura, o ataque falha a menos que ele obtenha sucesso em um teste @Check[flat|dc:11]. A luz não o cega novamente por 1 hora.</p>"
+        },
+        "action->Sneak Attack": {
+          "name": "Ataque Furtivo",
+          "description": "<Compendium>\n<p>O caligni caçador causa 1d6 de dano adicional a criaturas que estejam @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenidas}.</p>"
+        },
+        "action->Final Fate": {
+          "name": "Destino Final",
+          "description": "<p>Quando um caligni caçador morre, seu corpo explode. Todas as criaturas em uma @Template[emanation|distance:20]{emanação de 6 metros (20 pés)} sofrem @Damage[5d6[fire]|options:area-damage] de dano. Cada criatura na área deve tentar um salvamento básico de @Check[reflex|dc:19|basic|options:area-effect].</p>"
+        },
+        "action->Darkening Poison": {
+          "name": "Veneno Obscurecedor",
+          "description": "<p>Na próxima vez que o caçador causar dano com um Golpe de espada curta, o alvo deve obter sucesso em um salvamento de @Check[fortitude|dc:16|traits:damaging-effect] ou sofre @Damage[1d8[poison]] de dano e trata todas as criaturas como @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{ocultadas} por 1 turno de combate.</p>"
+        }
+      }
+    },
+    "Caligni Skulker (BB)": {
+      "name": "Caligni Espiador (BB)",
+      "publicNotes": "<p>Calignis espreitam em cidades subterrâneas e adoram a oportunidade de se esgueirar até a superfície à noite para roubar recursos, espionar seus habitantes ou simplesmente causar problemas.</p>",
+      "tokenName": "Caligni Espiador",
+      "items": {
+        "strike-melee->Dagger": {
+          "name": "Adaga"
+        },
+        "strike-ranged->Dagger": {
+          "name": "Adaga"
+        },
+        "action->Light Blindness": {
+          "name": "Cegueira à Luz",
+          "description": "<p>Ao ser exposto à luz forte pela primeira vez, o caligni não pode enxergar até o final do próximo turno dele. Todos os quadrados são terreno difícil para ele, e ele sofre –4 de penalidade de estado em Percepção. Se tentar atacar uma criatura, o ataque falha a menos que ele obtenha sucesso em um teste @Check[flat|dc:11]. A luz não o cega novamente por 1 hora.</p>"
+        },
+        "action->Final Night": {
+          "name": "Noite Final",
+          "description": "<p>Quando um caligni espiador morre, seu corpo se dissolve em uma névoa de escuridão densa. Todas as fontes de luz em uma @Template[emanation|distance:20]{emanação de 6 metros (20 pés)} se apagam. Quaisquer magias de luz na área se apagam por 1 turno de combate.</p>"
+        },
+        "action->Darkening Poison": {
+          "name": "Veneno Obscurecedor",
+          "description": "<p>Na próxima vez que o espiador causar dano com um Golpe de adaga, o alvo deve obter sucesso em um salvamento de @Check[fortitude|dc:16|traits:damaging-effect] ou sofre @Damage[1d8[poison]] de dano e trata todas as criaturas como @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{ocultadas} por 1 turno de combate.</p>"
+        },
+        "action->Sneak Attack": {
+          "name": "Ataque Furtivo",
+          "description": "<Compendium>\n<p>O caligni espiador causa 1d6 de dano adicional a criaturas que estejam @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenidas}.</p>"
+        }
+      }
+    },
+    "Central Spears (BB)": {
+      "name": "Lanças Centrais (BB)",
+      "disable": "<p>Um herói deve obter sucesso em um teste de @Check[thievery|dc:18|traits:hazard|name:Disable Mechanism] nas placas do piso que acionam a armadilha ou nos orifícios da parede oeste.</p>",
+      "reset": "<p>As lanças centrais se reajustam após 1 minuto.</p>",
+      "tokenName": "Lanças Centrais",
+      "items": {
+        "action->Spear Barrage": {
+          "name": "Saraivada de Lanças",
+          "description": "<p>Quando uma criatura se move para qualquer um dos quadrados na área demarcada, a armadilha dispara três lanças da parede oeste. Ela faz um Golpe à distância contra a criatura mais a oeste em cada fileira.</p>"
+        },
+        "strike-melee->Spear": {
+          "name": "Lança"
+        }
+      }
+    },
+    "Cinder Rat (BB)": {
+      "name": "Rato de Brasas (BB)",
+      "publicNotes": "<p>Elementais do fogo são manifestações destrutivas do Plano do Fogo. Às vezes, eles chegam ao mundo em locais de calor e chamas intensos onde se formam vórtices elementais, como vulcões.</p>\n<p>Ratos de brasas são roedores enormes feitos de carvão em brasa e fogo elemental. Emanações nocivas saem continuamente de sua carne flamejante. Assim como ratos comuns, ratos de brasas procuram tocas isoladas e podem se multiplicar rapidamente se não forem contidos.</p>",
+      "senses": "visão na fumaça",
+      "tokenName": "Rato de Brasas",
+      "items": {
+        "strike-melee->Jaws": {
+          "name": "Mandíbulas"
+        },
+        "action->Smoke Vision": {
+          "name": "Visão na Fumaça",
+          "description": "<p>O rato de brasas ignora a condição @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{ocultado} causada por fumaça.</p>"
+        },
+        "action->Fetid Fumes": {
+          "name": "Fumaça Fétida",
+          "description": "<p>Uma nuvem de fumaça envolve o rato de brasas. Todas as criaturas em uma @Template[emanation|distance:5]{emanação de 1,5 metro (5 pés)}, incluindo o rato de brasas, ficam @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{ocultadas} por essa fumaça. Uma criatura que se aproximar a até 1,5 metro (5 pés) do rato de brasas ou iniciar seu turno a até 1,5 metro (5 pés) dele deve obter sucesso em um salvamento de @Check[fortitude|dc:22] ou sofre –1 de penalidade de estado em todos os testes e CDs por 1 turno de combate <em>(Use @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Enjoado 1})</em>.</p>"
+        }
+      }
+    },
+    "Crawling Hand (BB)": {
+      "name": "Mão Rastejante (BB)",
+      "publicNotes": "<p>Mãos rastejantes se formam quando energias necromânticas concedem uma consciência rudimentar a mãos decepadas, transformando-as em assassinas incansáveis.</p>",
+      "tokenName": "Mão Rastejante",
+      "items": {
+        "strike-melee->Claw": {
+          "name": "Garra"
+        },
+        "action->Lifesense": {
+          "name": "Sentido Vital",
+          "description": "<p>Uma mão rastejante pode sentir a essência vital de criaturas vivas e mortas-vivas a até 9 metros (30 pés). Esse sentido pode distinguir a energia vital que anima criaturas vivas da energia eversiva que anima criaturas mortas-vivas, assim como a visão distingue cores. Entretanto, uma mão rastejante não pode enxergar, portanto, efeitos que dependam da visão ou da capacidade de enxergar não funcionam contra ela.</p>"
+        },
+        "action->Throat Grab": {
+          "name": "Atracar Garganta",
+          "description": "<p>Quando a mão rastejante obtém sucesso em seu Golpe de garra contra uma criatura Média ou menor, ela pode usar esta ação imediatamente depois para tentar [[/act grapple]] o alvo. Este teste de Agarrar não sofre nem conta para a penalidade por ataques múltiplos da mão rastejante. Uma criatura @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{agarrada} dessa maneira tem dificuldade para falar e deve gastar uma ação adicional para realizar qualquer ação que exija fala, incluindo conjurar magias.</p>"
+        }
+      }
+    },
+    "Doppelganger (BB)": {
+      "name": "Doppelganger (BB)",
+      "publicNotes": "<p>Doppelgangers podem se transformar em cópias perfeitas de outras criaturas, mas suas formas naturais são indefinidas.</p>",
+      "tokenName": "Doppelganger",
+      "items": {
+        "strike-melee->Claw": {
+          "name": "Garra"
+        },
+        "action->End the Charade": {
+          "name": "Encerrar a Charada",
+          "description": "<p>Quando o doppelganger está transformado com Trocar Forma e outra criatura se move para um espaço adjacente a ele ou usa um Golpe ou outra ação hostil contra ele, o doppelganger pode usar sua reação para retornar à sua forma natural e fazer um Golpe contra essa criatura.</p>\n<p>Se a criatura não sabia que o doppelganger estava disfarçado, ela fica @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenida} contra esse Golpe.</p>"
+        },
+        "action->Change Shape": {
+          "description": "<Compendium>\n<p>O doppelganger assume a aparência específica de qualquer humanoide Pequeno ou Médio que tenha visto. Isso não altera a Velocidade de Andar do doppelganger nem seus bônus de ataque e dano com seus Golpes, mas pode alterar o tipo de dano causado por seus Golpes (normalmente para contundente).</p>"
+        },
+        "action->Mind Reading": {
+          "name": "Ler Mente",
+          "description": "<p>O doppelganger tenta ler os pensamentos superficiais de uma criatura a até 9 metros (30 pés). O alvo resiste se obtiver sucesso em um salvamento de @Check[will|dc:21].</p>"
+        }
+      }
+    },
+    "Drow Priestess (BB)": {
+      "name": "Drow Sacerdotisa (BB)",
+      "acDetails": "22 com escudo erguido",
+      "tokenName": "Drow Sacerdotisa",
+      "items": {
+        "spellcastingEntry->Cleric Spells": {
+          "name": "Magias de Clérigo"
+        },
+        "spell->Magic Weapon": {
+          "name": "Arma Mágica",
+          "target": "1 arma que não esteja sendo portada ou esteja sendo empunhada por você ou por um aliado voluntário"
+        },
+        "shield->Shield": {
+          "name": "Escudo",
+          "description": "<Compendium>\n<p>Um escudo tem 20 Pontos de Vida. Se um escudo sofrer 10 de dano ou mais, ele fica @UUID[Compendium.pf2e.conditionitems.Item.6dNUvdb1dhToNDj3]{quebrado}. Um escudo quebrado não pode ser usado para @UUID[Compendium.pf2e.actionspf2e.Item.xjGwis0uaC2305pm]{Erguer Escudo} ou @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{Bloqueio com Escudo}, mas você ainda pode @UUID[Compendium.pf2e.actionspf2e.Item.bT3skovyLUtP22ME]{Repará-lo}. Se o escudo perder todos os 20 Pontos de Vida, ele é completamente destruído.</p>"
+        },
+        "armor->Chain Shirt": {
+          "description": "<Compendium>\n<p>Às vezes chamada de hauberk, é uma túnica longa feita com os mesmos anéis metálicos da cota de malha. No entanto, é muito mais leve que a cota de malha e protege apenas o tronco, os braços e a parte superior das pernas do usuário.</p>"
+        },
+        "equipment->Religious Symbol (Wooden)": {
+          "description": "<Compendium>\n<p>Este pedaço de madeira ou prata é ornamentado com uma imagem representando uma divindade. Alguns conjuradores divinos, como clérigos, podem usar um símbolo religioso de sua divindade como foco divino para usar certas habilidades e conjurar algumas magias. Um símbolo religioso deve ser segurado com uma mão para ser usado.</p>"
+        },
+        "strike-melee->Rapier": {
+          "name": "Rapieira"
+        },
+        "strike-ranged->Hand Crossbow": {
+          "name": "Besta de Mão"
+        },
+        "action->Light Blindness": {
+          "description": "<Compendium>\n<p>Ao ser exposta à luz forte pela primeira vez, a drow @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{não consegue enxergar} até o final do próximo turno dela. Todos os quadrados são terreno difícil para ela, e ela sofre –4 de penalidade de estado em Percepção. Se tentar atacar uma criatura, o ataque falha a menos que ela obtenha sucesso em um @Check[flat|dc:11]. A luz não a cega novamente por 1 hora.</p>"
+        },
+        "action->Shield Block": {
+          "description": "<Compendium>\n<p>Se tiver usado @UUID[Compendium.pf2e.actionspf2e.Item.xjGwis0uaC2305pm]{Erguer Escudo} desde seu último turno, a sacerdotisa pode gastar sua reação para bloquear um Golpe. Reduza o dano do Golpe em 5, mas então ela e o escudo sofrem o dano restante, o que pode deixar o escudo @UUID[Compendium.pf2e.conditionitems.Item.6dNUvdb1dhToNDj3]{quebrado} ou destruí-lo.</p>"
+        }
+      }
+    },
+    "Drow Sneak (BB)": {
+      "name": "Drow Furtivo (BB)",
+      "publicNotes": "<p>Solitários por natureza, drows furtivos não confiam em ninguém, muito menos em outros drows. Esses drows dependem de sua atenção e capacidade de adaptação para sobreviver à natureza impiedosa de sua sociedade.</p>",
+      "tokenName": "Drow Furtivo",
+      "items": {
+        "strike-melee->Shortsword": {
+          "name": "Espada Curta"
+        },
+        "strike-ranged->Hand Crossbow": {
+          "name": "Besta de Mão"
+        },
+        "action->Light Blindness": {
+          "description": "<Compendium>\n<p>Ao ser exposto à luz forte pela primeira vez, o drow @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{não consegue enxergar} até o final do próximo turno dele. Todos os quadrados são terreno difícil para ele, e ele sofre –4 de penalidade de estado em Percepção. Se tentar atacar uma criatura, o ataque falha a menos que ele obtenha sucesso em um @Check[flat|dc:11]. A luz não o cega novamente por 1 hora.</p>"
+        },
+        "action->Quick Draw": {
+          "name": "Saque Rápido",
+          "description": "<p>O drow ladino saca uma arma usando a ação Interagir e então faz um Golpe com essa arma.</p>"
+        },
+        "action->Sneak Attack": {
+          "description": "<Compendium>\n<p>O drow furtivo causa 1d6 de dano adicional a criaturas que estejam @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenidas}.</p>"
+        }
+      }
+    },
+    "Drow Warrior (BB)": {
+      "name": "Drow Guerreiro (BB)",
+      "publicNotes": "<p>Drows são descendentes de elfos corrompidos por um grande mal quando fugiram para as profundezas do subterrâneo há muito tempo.</p>",
+      "tokenName": "Drow Guerreiro",
+      "items": {
+        "strike-melee->Rapier": {
+          "name": "Rapieira"
+        },
+        "strike-melee->Dagger": {
+          "name": "Adaga"
+        },
+        "strike-ranged->Hand Crossbow": {
+          "name": "Besta de Mão"
+        },
+        "action->Light Blindness": {
+          "description": "<Compendium>\n<p>Ao ser exposto à luz forte pela primeira vez, o drow @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{não consegue enxergar} até o final do próximo turno dele. Todos os quadrados são terreno difícil para ele, e ele sofre –4 de penalidade de estado em Percepção. Se tentar atacar uma criatura, o ataque falha a menos que ele obtenha sucesso em um @Check[flat|dc:11]. A luz não o cega novamente por 1 hora.</p>"
+        },
+        "action->Quick Draw": {
+          "name": "Saque Rápido",
+          "description": "<p>O drow guerreiro saca uma arma usando a ação Interagir e então faz um Golpe com essa arma.</p>"
+        },
+        "action->Skewer": {
+          "name": "Espetar",
+          "description": "<p>O drow guerreiro faz um Golpe com sua rapieira e recebe +1 de bônus de circunstância no teste de ataque. Se obtiver sucesso, o alvo sofre @Damage[1d6[bleed]].</p>"
+        }
+      }
+    },
+    "Envenomed Lock (BB)": {
+      "name": "Fechadura Envenenada (BB)",
+      "description": "<p>Um espinho envenenado acionado por mola está escondido perto do buraco de uma fechadura. @UUID[Compendium.pf2e.actionspf2e.Item.cYdz2grcOcRt4jk6]{Desativar} ou quebrar a armadilha não desativa nem quebra a fechadura.</p>",
+      "disable": "<p>@Check[thievery|dc:17|traits:hazard|name:Disable the Spring Mechanism] no mecanismo de mola</p>",
+      "items": {
+        "action->Spring": {
+          "name": "Disparar",
+          "description": "<p>Quando uma criatura tenta destrancar ou @UUID[Compendium.pf2e.actionspf2e.Item.2EE4aF4SZpYf0R6H]{Abrir a Fechadura}, um espinho se projeta para atacá-la com um ataque de Espinho.</p>"
+        },
+        "strike-melee->Spine": {
+          "name": "Espinho"
+        }
+      }
+    },
+    "Falling Ceiling (BB)": {
+      "name": "Teto Desabando (BB)",
+      "disable": "<p>Um herói deve obter sucesso em um teste de @Check[thievery|dc:18|traits:hazard|name:Prevent Blocks from Falling] no quadrado que aciona a armadilha ou no teto para impedir que os blocos de pedra caiam.</p>",
+      "tokenName": "Teto Desabando",
+      "items": {
+        "action->Falling Stones": {
+          "name": "Queda de Pedras",
+          "description": "<p>Quando uma criatura pisa no quadrado mais próximo da porta norte, a armadilha derruba blocos de pedra ao longo de todo o corredor. Ela faz um Golpe à distância contra cada criatura entre as duas portas.</p>"
+        },
+        "strike-melee->Falling Block": {
+          "name": "Bloco em Queda"
+        }
+      }
+    },
+    "Falling Shelves": {
+      "name": "Prateleiras Desabando",
+      "disable": "<p>Um herói deve obter sucesso em um teste de @Check[athletics|dc:18] ou @Check[thievery|dc:18] para impedir que as prateleiras desabem.</p>",
+      "items": {
+        "action->Topple Over": {
+          "name": "Desabar",
+          "description": "<p>Quando uma criatura tenta tocar as prateleiras ou pegar algo nelas, elas desabam, espalhando destroços por toda a sala. A armadilha faz um Golpe corpo a corpo contra cada criatura na sala.</p>"
+        },
+        "strike-melee->Falling Debris": {
+          "name": "Destroços em Queda"
+        }
+      }
+    },
+    "Ferrous Butterfly (BB)": {
+      "name": "Borboleta Ferrosa (BB)",
+      "publicNotes": "<p>Bela, mas mortal, a borboleta ferrosa é uma criatura insetoide do tamanho de um peru, coberta por dezenas de lâminas reluzentes e afiadas como navalhas. Embora a maioria dos habitantes do Plano do Metal as considere inofensivas, elas representam uma ameaça significativa às criaturas orgânicas, cujo sangue rico em ferro lhes é irresistível. As lâminas das asas dessas borboletas costumam se desprender enquanto elas se alimentam e voltam a crescer naturalmente. Essas escamas lembram retalhos de metal com bordas serrilhadas e podem servir como armas improvisadas surpreendentemente eficazes.</p>",
+      "tokenName": "Borboleta Ferrosa",
+      "items": {
+        "strike-melee->Wing": {
+          "name": "Asa"
+        },
+        "action->A Thousand Cuts": {
+          "name": "Mil Cortes",
+          "description": "<p>As asas afiadas da borboleta ferrosa causam lacerações terríveis que continuam a sangrar. Qualquer criatura que sofra dano persistente de sangramento causado pelo ataque de asa de uma borboleta ferrosa tem fraqueza 2 a dano cortante até que o sangramento seja estancado.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.Eecbbol29eIP3zvf]{Efeito: Mil Cortes}</p>"
+        },
+        "action->Swoop": {
+          "name": "Arrebatar",
+          "description": "<p>A borboleta ferrosa Voa até sua Velocidade e faz um Golpe de asa em qualquer ponto durante esse movimento.</p>"
+        }
+      }
+    },
+    "Forest Troll (BB)": {
+      "name": "Troll da Floresta (BB)",
+      "hpDetails": "regeneração 20 (desativada por eletricidade ou fogo)",
+      "publicNotes": "<p>Trolls da floresta são gigantes desengonçados e pouco inteligentes que espreitam os limites da civilização. Eles dependem de sua força incrível para subjugar inimigos com suas garras cruéis. A fome insaciável dos trolls os leva a devorar uma grande variedade de criaturas vivas. Trolls medem de 3,6 a 4,8 metros (12 a 16 pés) de altura, embora prefiram andar curvados para dar aos inimigos uma falsa sensação de segurança.</p>",
+      "tokenName": "Troll da Floresta",
+      "items": {
+        "strike-melee->Jaws": {
+          "name": "Mandíbulas"
+        },
+        "strike-melee->Claw": {
+          "name": "Garra"
+        },
+        "action->Regeneration 20 (Deactivated by Electricity or Fire)": {
+          "name": "Regeneração 20 (Desativada por Eletricidade ou Fogo)",
+          "description": "<Compendium>\n<p>O troll recupera 20 Pontos de Vida no início do turno dele, a menos que tenha sofrido dano de eletricidade ou fogo desde seu último turno. O troll não pode morrer a menos que sua regeneração esteja desativada quando ele for reduzido a 0 PV.</p>"
+        },
+        "action->Easily Misled": {
+          "name": "Facilmente Enganado",
+          "description": "<p>O troll da floresta sofre –4 de penalidade de circunstância na CD de Percepção contra testes de Dissimulação.</p>"
+        },
+        "action->Rend": {
+          "description": "<Compendium>\n<p>Se o troll obtiver sucesso em dois Golpes de garra contra a mesma criatura no mesmo turno, ele pode usar esta habilidade para causar automaticamente o dano de um Golpe de garra a essa criatura.</p>"
+        }
+      }
+    },
+    "Gargoyle (BB)": {
+      "name": "Gárgula (BB)",
+      "publicNotes": "<p>Gárgulas são caçadoras monstruosas feitas inteiramente de pedra. Elas se parecem com estátuas decorativas e usam essa aparência como camuflagem para se esconder à vista de todos nas cidades durante o dia e se lançar sobre pedestres azarados à noite. Sua forma mais comum é a de um humanoide com chifres e asas de morcego, mas a aparência de cada gárgula varia bastante: algumas são mais ou menos humanoides, enquanto outras se parecem com algo completamente diferente. Gárgulas costumam caçar sozinhas, embora às vezes se reúnam em grupos chamados de asas.</p>",
+      "tokenName": "Gárgula",
+      "items": {
+        "strike-melee->Jaws": {
+          "name": "Mandíbulas"
+        },
+        "strike-melee->Claw": {
+          "name": "Garra"
+        },
+        "action->Clawed Feet": {
+          "name": "Pés com Garras",
+          "description": "<p>Se a gárgula estiver voando e uma criatura se mover para um quadrado adjacente abaixo dela, a gárgula pode usar sua reação para fazer um Golpe de garra contra essa criatura.</p>"
+        },
+        "action->Statue": {
+          "name": "Estátua",
+          "description": "<p>Até a próxima vez que usar uma ação, a gárgula parece ser uma estátua. Uma criatura deve obter sucesso em um teste de @Check[perception|dc:32] para perceber que a estátua é, na verdade, uma criatura.</p>"
+        }
+      }
+    },
+    "Ghost Commoner (BB)": {
+      "name": "Fantasma Plebeu (BB)",
+      "hpDetails": "rejuvenescimento",
+      "tokenName": "Fantasma Plebeu",
+      "items": {
+        "strike-melee->Ghostly Hand": {
+          "name": "Mão Fantasmagórica"
+        },
+        "action->Site Bound": {
+          "name": "Ligado ao Lugar",
+          "description": "<Compendium>\n<p>Um fantasma não pode se afastar mais de 36 metros (120 pés) do local onde foi morto ou do lugar que assombra. Alguns estão ligados a itens ou criaturas que lhes eram especiais, em vez de a um local.</p>"
+        },
+        "action->Incorporeal": {
+          "name": "Incorpóreo",
+          "description": "<p>Um fantasma não tem corpo e pode atravessar objetos físicos, embora não possa encerrar seu turno dentro de um deles. A maioria dos testes que usam Força e exigem um corpo, como @UUID[Compendium.pf2e.actionspf2e.Item.PMbdMWc2QroouFGD]{Agarrar}, não funciona contra um fantasma, e um fantasma não pode tentar esses testes.</p>"
+        },
+        "action->Rejuvenation": {
+          "name": "Rejuvenescimento",
+          "description": "<Compendium>\n<p>Reparar a injustiça que levou à morte do fantasma permite que ele siga para o além. Caso contrário, quando destruído, o fantasma se refaz após [[/gmr 2d4 #days]]{2d4 dias} no local ao qual está ligado, com todos os seus Pontos de Vida recuperados.</p>"
+        },
+        "action->Frightful Moan": {
+          "name": "Gemido Aterrador",
+          "description": "<Compendium>\n<p>Cada criatura viva em uma @Template[emanation|distance:30]{emanação de 9 metros (30 pés)} que ouvir o fantasma deve tentar um salvamento de @Check[will|dc:21|options:area-effect,inflicts:frightened]. Em uma falha, a criatura fica @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{assustada 2} (ou @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{assustada 3} em uma falha crítica).</p>\n<p>Em um sucesso, a criatura não pode ser afetada pelo Gemido Aterrador desse fantasma por 1 minuto.</p>"
+        }
+      }
+    },
+    "Ghoul Stalker (BB)": {
+      "name": "Carniçal Espreitador (BB)",
+      "publicNotes": "<p>Os mortos-vivos devoradores de carne conhecidos como carniçais assombram locais sinistros, como cemitérios isolados e criptas em ruínas, onde se alimentam de cadáveres. As lendas dizem que aqueles capturados por carniçais ouvem sussurros profanos que os amaldiçoam com um desejo insaciável por carne crua, até que acabam se transformando em carniçais.</p>",
+      "tokenName": "Carniçal Espreitador",
+      "items": {
+        "strike-melee->Jaws": {
+          "name": "Mandíbulas"
+        },
+        "strike-melee->Claw": {
+          "name": "Garra"
+        },
+        "action->Stench": {
+          "name": "Fedor",
+          "description": "<p>Uma criatura que se aproxime a até 3 metros (10 pés) do carniçal e possa sentir seu cheiro deve tentar um salvamento de @Check[fortitude|dc:14|options:area-effect,inflicts:sickened]. Em uma falha, a criatura sofre –1 de penalidade de estado em todos os testes e CDs até usar uma ação para vomitar (@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{enjoado 1}). Uma criatura que obtiver sucesso em seu salvamento não é afetada pelo fedor de nenhum carniçal por 1 minuto.</p>"
+        },
+        "action->Consume Flesh": {
+          "name": "Consumir Carne",
+          "description": "<Compendium>\n<p>O carniçal devora um pedaço de uma criatura que morreu na última hora e recupera @Damage[1d6[healing]] Pontos de Vida.</p>\n<p>O carniçal pode recuperar Pontos de Vida de um mesmo corpo apenas uma vez.</p>"
+        },
+        "action->Sneak Attack": {
+          "name": "Ataque Furtivo",
+          "description": "<p>O carniçal espreitador causa 1d4 de dano adicional a criaturas que estejam @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenidas}.</p>"
+        },
+        "action->Swift Leap": {
+          "name": "Salto Rápido"
+        }
+      }
+    },
+    "Giant Ant (BB)": {
+      "name": "Formiga Gigante (BB)",
+      "publicNotes": "<p>Formigas gigantes formam vastas colônias subterrâneas, escavando tocas profundas ou infestando cavernas existentes. Sua aparência é idêntica à de suas parentes menores, mas seu tamanho as torna uma ameaça mortal tanto para fazendas quanto para viajantes.</p>",
+      "tokenName": "Formiga Gigante",
+      "items": {
+        "strike-melee->Mandible": {
+          "name": "Maxilar"
+        },
+        "strike-melee->Stinger": {
+          "name": "Ferrão"
+        },
+        "action->Giant Ant Venom": {
+          "name": "Veneno de Formiga Gigante",
+          "description": "<p>Um alvo que sofrer dano perfurante do Golpe de ferrão da formiga gigante deve obter sucesso em um salvamento de @Check[fortitude|dc:18|options:damaging-effect] ou sofrer @Damage[1d10[poison]] de dano.</p>"
+        },
+        "action->Haul Away": {
+          "name": "Carregar para Longe",
+          "description": "<p>Se a formiga gigante tiver uma criatura @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{agarrada} ou @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{restringida} com seus maxilares, ela pode gastar esta ação para Andar até sua Velocidade, carregando a criatura consigo. Ao final de Andar, coloque a criatura em qualquer quadrado desocupado adjacente à formiga gigante.</p>"
+        },
+        "action->Grab": {
+          "description": "<Compendium>\n<p>Quando a formiga obtiver sucesso em seu Golpe de maxilares, ela pode usar esta ação imediatamente depois para tentar [[/act grapple]] o alvo. Este Agarrar não sofre nem conta para a penalidade por ataques múltiplos da formiga.</p>"
+        }
+      }
+    },
+    "Giant Centipede (BB)": {
+      "name": "Centopeia Gigante (BB)",
+      "publicNotes": "<p>Centopeias são artrópodes relativamente comuns que vivem, caçam e se alimentam de restos entre esterco e detritos. Elas se movem com velocidade surpreendente sobre as dezenas de pernas de seus corpos longos e segmentados, atacando com maxilares venenosos.</p>\n<p>A maioria das centopeias gigantes (conhecidas como centopeias de esgoto quando encontradas em cidades) se abriga em pequenos grupos, mas caça sozinha. Tentativas de domesticar centopeias gigantes para usá-las como guardiãs ou animais de estimação geralmente acabam mal, mas algumas sociedades goblins e kobolds desenvolveram métodos eficazes para utilizar essas pragas como guardiãs. Algumas sociedades assam e comem centopeias, frequentemente acompanhadas de pimentas fortes, como uma iguaria saborosa. No entanto, é preciso cuidado ao preparar a refeição para evitar contaminar a carne com o veneno da criatura.</p>",
+      "tokenName": "Centopeia Gigante",
+      "items": {
+        "strike-melee->Mandibles": {
+          "name": "Maxilares"
+        },
+        "action->Giant Centipede Venom": {
+          "name": "Veneno de Centopeia Gigante",
+          "description": "<p>Um alvo que sofrer dano perfurante do Golpe de maxilares da centopeia deve obter sucesso em um salvamento de @Check[fortitude|dc:14|options:damaging-effect] ou sofrer @Damage[1d6[poison]] de dano.</p>"
+        }
+      }
+    },
+    "Giant Fly (BB)": {
+      "name": "Mosca Gigante (BB)",
+      "publicNotes": "<p>Os membros desta mosca imensa parecem nunca parar de se agitar, enquanto ela se limpa constantemente e leva qualquer coisa comestível às suas peças bucais. Embora se alimentem principalmente de carniça, moscas gigantes às vezes caçam animais de criação ou outros animais lentos demais para escapar. Se nada as impedir, essas moscas depositam dezenas de ovos nas carcaças quase inteiramente devoradas. Desses ovos logo eclodem larvas descomunais, reiniciando o ciclo de alimentação com carniça.</p>",
+      "tokenName": "Mosca Gigante",
+      "items": {
+        "strike-melee->Mandibles": {
+          "name": "Maxilares"
+        },
+        "action->Avoid the Swat": {
+          "name": "Evitar a Palmada",
+          "description": "<p><strong>Acionamento</strong> A mosca gigante é alvo de um ataque corpo a corpo ou à distância de um atacante que ela pode ver</p>\n<hr />\n<p><strong>Efeito</strong> A mosca gigante recebe +2 de bônus de circunstância na CA contra o ataque acionador. Se o ataque errar, o inseto gigante pode Voar até sua Velocidade de voo.</p>"
+        },
+        "action->Fly Pox": {
+          "name": "Varíola de Mosca",
+          "description": "<p>Uma mosca gigante pode transmitir qualquer doença, mas a maioria transmite uma infecção chamada varíola de mosca com sua mordida. Um personagem que sofrer um acerto crítico dos maxilares de uma mosca gigante deve obter sucesso em um salvamento de @Check[fortitude|dc:16|options:inflicts:enfeebled] ou ficar @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{enfraquecido 1} por 1 dia.</p>"
+        }
+      }
+    },
+    "Giant Rat (BB)": {
+      "name": "Rato Gigante (BB)",
+      "publicNotes": "<p>Ratos gigantes são versões descomunais dessas pragas comuns. Normalmente são encontrados em grande número, mas, como não cabem nos cantos onde ratos comuns costumam se esconder, são muito mais fáceis de localizar e exterminar. De fato, encontrar e matar um rato gigante é um rito de passagem para muitos aventureiros. Essas tarefas logo se tornam cansativas, por isso muitos veteranos contratam aventureiros iniciantes para realizar o extermínio.</p>\n<p>Ratos gigantes vivem principalmente em esgotos, onde podem se alimentar de restos vindos das ruas acima, mas algumas famílias vivem em locais mais remotos, como cavernas úmidas, florestas ou colinas. Ratos são sobreviventes incrivelmente hábeis e podem ser encontrados em quase qualquer lugar do mundo, embora tendam a preferir climas temperados ou quentes a regiões frias.</p>\n<p>Embora sua mordida, por si só, seja letal apenas para os mais fracos, alguns ratos gigantes transmitem uma doença perigosa, comum entre roedores de todo o mundo — uma pestilência capaz de devastar comunidades rurais. Os ratos são apenas transmissores e não correm o risco de sucumbir à doença.</p>",
+      "skillSpecialAthletics": {
+        "0": {
+          "label": "para Escalar ou Nadar"
+        }
+      },
+      "tokenName": "Rato Gigante",
+      "items": {
+        "strike-melee->Jaws": {
+          "name": "Mandíbulas"
+        }
+      }
+    },
+    "Giant Spider (BB)": {
+      "name": "Aranha Gigante (BB)",
+      "publicNotes": "<p>Poucas pragas comuns inspiram tanto pavor quanto a famigerada aranha. Aranhas gigantes variam de tamanho. As versões do tamanho de um humano, às vezes chamadas de aranhas caçadoras, são o tipo mais comum de aranha gigante, embora não sejam as maiores.</p>",
+      "items": {
+        "strike-melee->Fangs": {
+          "name": "Presas"
+        },
+        "strike-ranged->Web": {
+          "name": "Teia"
+        },
+        "action->Descend on a Web": {
+          "name": "Descer na Teia",
+          "description": "<p>A aranha gigante se move verticalmente para baixo até 12 metros (40 pés), suspensa por um fio de teia. Ela pode permanecer pendurada na teia ou se soltar. A distância percorrida ao Descer na Teia não conta para o dano de queda. Uma criatura pode Golpear a teia, que tem CA 20 e 8 PV. Se a teia for reduzida a 0 PV, a aranha cai.</p>"
+        },
+        "action->Giant Spider Venom": {
+          "name": "Veneno de Aranha Gigante",
+          "description": "<p>Um alvo que sofrer dano das presas da aranha deve obter sucesso em um salvamento de @Check[fortitude|dc:16|options:damaging-effect,inflicts:off-guard] ou sofrer @Damage[1d10[poison]] de dano e ficar @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenido} por 1 turno de combate.</p>"
+        },
+        "action->Web Trap": {
+          "name": "Armadilha de Teia",
+          "description": "<p>Uma criatura atingida pelo Golpe de teia da aranha gigante fica presa à superfície mais próxima. Ela não pode se mover até [[/act escape dc=17]]{Escapar} com sucesso.</p>"
+        }
+      }
+    },
+    "Giant Viper (BB)": {
+      "name": "Víbora Gigante (BB)",
+      "publicNotes": "<p>Serpentes apresentam formas variadas, desde constritoras que habitam selvas e se enrolam em suas presas até víboras venenosas com mordidas mortais. Independentemente da espécie, todas as serpentes engolem suas presas inteiras, distendendo a mandíbula inferior e usando músculos poderosos para conduzir o alimento pela garganta até o estômago.</p>\n<p>As presas da víbora gigante, quase tão longas quanto adagas, facilmente inspiram medo. O veneno injetado por uma víbora gigante pode causar coagulação sanguínea grave e causar danos tremendos.</p>",
+      "tokenName": "Víbora Gigante",
+      "items": {
+        "strike-melee->Fangs": {
+          "name": "Presas"
+        },
+        "action->Coiled Opportunity": {
+          "name": "Oportunidade Enrolada",
+          "description": "<Compendium>\n<p>Se a víbora gigante estiver enrolada e uma criatura entrar em um quadrado adjacente a ela ou passar por ele, a víbora gigante pode usar sua reação para fazer um Golpe de presas contra essa criatura.</p>"
+        },
+        "action->Coil": {
+          "name": "Enrolar",
+          "description": "<p>A víbora gigante usa uma ação para se enrolar. Enquanto estiver enrolada, ela pode mirar uma criatura a até 3 metros (10 pés) com seu Golpe de presas. Após Golpear com suas presas, a víbora gigante se desenrola</p>"
+        },
+        "action->Giant Viper Venom": {
+          "name": "Veneno de Víbora Gigante",
+          "description": "<p>Um alvo que sofrer dano das presas da serpente deve obter sucesso em um salvamento de @Check[fortitude|dc:17|options:damaging-effect] ou sofrer @Damage[1d8[poison]] de dano.</p>"
+        }
+      }
+    },
+    "Goblin Commando (BB)": {
+      "name": "Goblin Incursor (BB)",
+      "publicNotes": "<p>A maioria das comunidades goblins vive em um estado de desordem mal controlada — um coletivo de criaturas que age principalmente por instinto raramente segue uma direção clara. Até mesmo os líderes goblins tendem a ser impulsivos, irresponsáveis e, em geral, pouco competentes na arte de liderar.</p>\n<p>Na teoria, goblins incursores lideram incursões goblins. Na prática, eles raramente continuam a liderar seus companheiros depois que uma batalha começa. A maioria abandona suas responsabilidades para se lançar no combate e conquistar glória entre os seus.</p>",
+      "tokenName": "Goblin Incursor",
+      "items": {
+        "strike-melee->Greatsword": {
+          "name": "Montante"
+        },
+        "strike-ranged->Shortbow": {
+          "name": "Arco Curto"
+        },
+        "action->Goblin Scuttle": {
+          "name": "Passadela Goblin",
+          "description": "<p>Se um aliado goblin encerrar uma ação de movimento adjacente ao goblin incursor, o incursor pode usar sua reação para Dar um passo.</p>"
+        }
+      }
+    },
+    "Goblin Igniter (BB)": {
+      "name": "Goblin Incendiário (BB)",
+      "publicNotes": "<p>Goblins acham o fogo absolutamente fascinante. Ele produz luz. É ótimo para cozinhar. É um brinquedo divertido! Alguns goblins levam a admiração de seu povo pelo fogo um pouco longe demais, transformando-a em uma obsessão mortal.</p>\n<p>Goblins que se dedicam à magia para aprender a criar fogo do nada são conhecidos como goblins incendiários. Esses fanáticos pelas chamas podem ser muito úteis a um bando de saqueadores goblins ansiosos para incendiar seus inimigos e espalhar o caos. Com mais frequência, porém, sua presença é uma faca de dois gumes. No calor do momento, goblins incendiários às vezes perdem de vista seus objetivos e simplesmente ateiam fogo a qualquer coisa que possa queimar — incluindo seus próprios aliados!</p>",
+      "tokenName": "Goblin Incendiário",
+      "items": {
+        "spellcastingEntry->Spells": {
+          "name": "Magias"
+        },
+        "strike-melee->Torch": {
+          "name": "Tocha"
+        },
+        "action->Goblin Scuttle": {
+          "name": "Passadela Goblin",
+          "description": "<p>Se um aliado goblin encerrar uma ação de movimento adjacente ao goblin incendiário, o incendiário pode usar sua reação para Dar um passo.</p>"
+        },
+        "lore->Fire Lore": {
+          "name": "Saber de Fogo"
+        }
+      }
+    },
+    "Goblin Warrior (BB)": {
+      "name": "Goblin Guerreiro (BB)",
+      "publicNotes": "<p>Os combatentes da linha de frente das tribos goblins preferem lutar em grandes grupos — especialmente quando podem superar seus inimigos em número na proporção de pelo menos três para um. Não é necessário treinamento intenso nem grande resistência para se tornar um goblin guerreiro. Qualquer um pode aspirar a essa função ou ser convocado para exercê-la em uma emergência.</p>\n<p>Goblins guerreiros adoram espalhar o caos. Eles não hesitam em massacrar animais de criação, roubar bebês ou incendiar construções apenas por diversão momentânea. Deleitam-se em pregar peças maldosas em humanoides mais altos, a quem chamam de \"pernas-longas\". O que lhes falta em constância, planejamento a longo prazo e bom senso, compensam com pura bravura e dedicação.</p>",
+      "tokenName": "Goblin Guerreiro",
+      "items": {
+        "strike-melee->Shortsword": {
+          "name": "Espada Curta"
+        },
+        "strike-ranged->Shortbow": {
+          "name": "Arco Curto"
+        },
+        "action->Goblin Scuttle": {
+          "name": "Passadela Goblin",
+          "description": "<p>Se um aliado goblin encerrar uma ação de movimento adjacente ao goblin guerreiro, o guerreiro pode usar sua reação para Dar um passo.</p>"
+        }
+      }
+    },
+    "Harpy (BB)": {
+      "name": "Harpia (BB)",
+      "publicNotes": "<p>Harpias são uma mistura de humano e pássaro e usam seu controle ancestral sobre o vento para atrair presas ou até mesmo puxar sua próxima refeição diretamente para perto. Harpias podem comer a maioria das criaturas, mas preferem especialmente humanos e elfos. Elas vivem em grupos familiares ou clãs maiores, embora raramente cacem em grandes grupos, preferindo guardar a maior parte das refeições para si.</p>",
+      "tokenName": "Harpia",
+      "items": {
+        "strike-melee->Talon": {
+          "name": "Garra"
+        },
+        "strike-melee->Jaws": {
+          "name": "Mandíbulas"
+        },
+        "action->Stench": {
+          "name": "Fedor",
+          "description": "<p>Uma criatura que se aproximar a até 9 metros (30 pés) da harpia e puder sentir seu cheiro deve tentar um salvamento de @Check[fortitude|dc:21|options:area-effect,inflicts:sickened]. Em uma falha, a criatura sofre –1 de penalidade de estado em todos os testes e CDs até usar uma ação para vomitar (@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{enjoado 1}). Uma criatura que obtiver sucesso em seu salvamento não é afetada pelo fedor de nenhuma harpia por 1 minuto.</p>"
+        },
+        "action->Hungry Winds": {
+          "name": "Ventos Famintos",
+          "description": "<p>A harpia usa o vento para puxar sua presa para perto. Um alvo a até 6 metros (20 pés) deve obter sucesso em um salvamento de @Check[fortitude|dc:21|options:forced-movement] ou ser puxado para um quadrado adjacente à harpia. A harpia então faz um Golpe de mandíbulas contra o alvo. Se o alvo for puxado para o ar e não puder voar, ele cai normalmente.</p>"
+        }
+      }
+    },
+    "Hell Hound (BB)": {
+      "name": "Cão de Caça Infernal (BB)",
+      "languages": "(não pode falar)",
+      "publicNotes": "<p>Temperamentais e propensos à agressividade, cães de caça infernais são caninos ínferos de um plano infernal. São caçadores hábeis e podem expelir rajadas de chamas de suas bocarras. A aparência de um cão de caça infernal não deixa dúvidas sobre suas origens infernais — carne da cor de piche em chamas, dentes tão afiados quanto o forcado de qualquer ínfero e um manto de fogo infernal que nunca se apaga são suas características marcantes. Embora não possam falar, eles compreendem Diabólico, o idioma do Inferno.</p>",
+      "skillSpecialSurvival": {
+        "0": {
+          "label": "para Rastrear"
+        }
+      },
+      "tokenName": "Cão de Caça Infernal",
+      "items": {
+        "strike-melee->Jaws": {
+          "name": "Mandíbulas"
+        },
+        "action->Hellfire Breath": {
+          "name": "Sopro de Fogo Infernal",
+          "description": "<p>O cão de caça infernal expele chamas que causam @Damage[4d6[fire]|options:area-damage] de dano a todas as criaturas em um @Template[type:cone|distance:15]. Cada criatura afetada deve tentar um salvamento básico de @Check[reflex|dc:19|basic|options:area-effect].</p>\n<p>O cão de caça infernal não pode usar Sopro de Fogo Infernal novamente por [[/gmr 1d4 #Recharge Hellfire Breath]]{1d4 turnos de combate}. Se o cão de caça infernal fosse sofrer dano de fogo ou for alvo de um efeito de fogo, seu Sopro de Fogo Infernal é recarregado.</p>"
+        },
+        "action->Pack Attack": {
+          "name": "Ataque de Matilha",
+          "description": "<p>O Golpe de mandíbulas do cão de caça infernal causa 1d4 de dano adicional a criaturas ao alcance de dois aliados do cão de caça infernal.</p>"
+        }
+      }
+    },
+    "Hidden Pit (BB)": {
+      "name": "Fosso Escondido (BB)",
+      "description": "<p>Um alçapão de madeira cobre um fosso quadrado de 3 metros (10 pés) de lado e 6 metros (20 pés) de profundidade.</p>",
+      "disable": "<p>@Check[thievery|dc:12|traits:hazard|name:Remove the Trapdoor] para remover o alçapão.</p>",
+      "stealth": "<p>(ou @Check[perception|dc:0|traits:hazard] se o alçapão estiver desativado ou quebrado)</p>",
+      "tokenName": "Fosso Escondido",
+      "items": {
+        "action->Pitfall": {
+          "name": "Queda no Fosso",
+          "description": "<p>Se uma criatura pisar no alçapão, ela cai no fosso, a menos que obtenha sucesso em um salvamento de [[/act grab-an-edge dc=16]]{Reflexos} para se segurar na beirada. O fosso tem 6 metros (20 pés) de profundidade, causando @Damage[10[bludgeoning]|options:fall-damage] de dano a qualquer um que cair até o fundo.</p>"
+        }
+      }
+    },
+    "Hobgoblin Archer (BB)": {
+      "name": "Hobgoblin Arqueiro (BB)",
+      "publicNotes": "<p>Bandos de hobgoblins soldados costumam ter pelo menos um arqueiro entre suas fileiras. Em grupos menores, o hobgoblin arqueiro também atua como capitão do bando. Esses arqueiros geralmente comandam os grupos à distância ou de posições elevadas e usam seus sentidos aguçados para identificar oportunidades estratégicas.</p>",
+      "tokenName": "Hobgoblin Arqueiro",
+      "items": {
+        "strike-melee->Shortsword": {
+          "name": "Espada Curta"
+        },
+        "strike-ranged->Crossbow": {
+          "name": "Besta"
+        },
+        "action->Formation": {
+          "name": "Formação",
+          "description": "<p>Quando está adjacente a pelo menos dois outros aliados, o hobgoblin arqueiro recebe +1 de bônus de circunstância na CA e em salvamentos.</p>"
+        },
+        "action->Crossbow Precision": {
+          "name": "Precisão com Besta",
+          "description": "<p>Na primeira vez que o arqueiro acerta um ataque com besta em um turno de combate, ele causa 1d8 de dano de precisão adicional.</p>"
+        },
+        "action->Running Reload": {
+          "name": "Recarga em Movimento",
+          "description": "<p>O arqueiro Anda, Dá um passo ou @UUID[Compendium.pf2e.actionspf2e.Item.VMozDqMMuK5kpoX4]{Esgueira-se} e então Interage para recarregar.</p>"
+        }
+      }
+    },
+    "Hobgoblin Soldier (BB)": {
+      "name": "Hobgoblin Soldado (BB)",
+      "acDetails": "(20 com o escudo erguido)",
+      "publicNotes": "<p>Hobgoblins são devotados à guerra, e toda a sua civilização se fundamenta em promover e manter conflitos enquanto demonstram sua superioridade em batalha. Altamente organizados, trabalham com eficiência em grupos, seja um pequeno grupo de saqueadores, um bando de guerra itinerante ou um exército inteiramente disciplinado. Fisicamente, hobgoblins têm aproximadamente a mesma altura dos humanos e pele cinzenta, da cor de cinzas.</p>",
+      "tokenName": "Hobgoblin Soldado",
+      "items": {
+        "shield->Shield": {
+          "name": "Escudo"
+        },
+        "strike-melee->Longsword": {
+          "name": "Espada Longa"
+        },
+        "strike-ranged->Shortbow": {
+          "name": "Arco Curto"
+        },
+        "action->Formation": {
+          "name": "Formação",
+          "description": "<p>Quando está adjacente a pelo menos dois outros aliados, o hobgoblin soldado recebe +1 de bônus de circunstância na CA e em salvamentos.</p>"
+        },
+        "action->Raise a Shield": {
+          "name": "Erguer Escudo",
+          "description": "<p>O hobgoblin soldado ergue seu escudo para receber +2 de bônus de circunstância na CA até o início do próximo turno dele</p>",
+          "selfEffect": "Efeito: Erguer Escudo"
+        },
+        "action->Shield Block": {
+          "description": "<Compendium>\n<p>Se tiver @UUID[Compendium.pf2e.actionspf2e.Item.xjGwis0uaC2305pm]{Erguido o Escudo} desde seu último turno, o hobgoblin pode gastar sua reação para bloquear um Golpe. Reduza o dano em 5, mas tanto o hobgoblin quanto o escudo sofrem o dano restante, o que pode quebrar ou destruir o escudo.</p>"
+        }
+      }
+    },
+    "Horned Dragon (Juvenile, BB)": {
+      "name": "Dragão de Chifres (Juvenil, BB)",
+      "tokenName": "Dragão de Chifres (Juvenil)",
+      "items": {
+        "strike-melee->Jaws": {
+          "name": "Mandíbulas"
+        },
+        "strike-melee->Claw": {
+          "name": "Garra"
+        },
+        "strike-melee->Tail": {
+          "name": "Cauda"
+        },
+        "strike-melee->Horn": {
+          "name": "Chifre"
+        },
+        "action->Twisting Tail": {
+          "name": "Torção de Cauda",
+          "description": "<p>Quando uma criatura a até 3 metros (10 pés) usa uma ação de movimento ou sai de um quadrado durante uma ação de movimento que esteja usando, o dragão pode usar sua reação para fazer um Golpe de cauda contra a criatura, sofrendo –2 de penalidade. Se acertar, a criatura para de se mover no quadrado em que estava quando o dragão usou esta reação.</p>"
+        },
+        "action->Draconic Frenzy": {
+          "name": "Frenesi Dracônico",
+          "description": "<p>O dragão faz dois Golpes de garra e um Golpe de cauda em qualquer ordem.</p>"
+        },
+        "action->Draconic Momentum": {
+          "name": "Impulso Dracônico",
+          "description": "<p>Quando o dragão obtém um sucesso crítico em um Golpe, ele recarrega seu Sopro Venenoso.</p>"
+        },
+        "action->Poison Breath": {
+          "name": "Sopro Venenoso",
+          "description": "<p>O dragão exala uma nuvem tóxica que causa @Damage[5d6[poison]|options:area-damage] de dano em um @Template[type:cone|distance:30]. Cada criatura na área deve tentar um salvamento @Check[reflex|dc:21|basic|options:area-effect]. O dragão não pode usar Sopro Venenoso novamente por [[/gmr 1d4 #Recharge Poison Breath]]{1d4 turnos de combate}.</p>"
+        }
+      }
+    },
+    "Kobold Boss Zolgran (BB)": {
+      "name": "Chefe Kobold Zolgran (BB)",
+      "tokenName": "Chefe Kobold Zolgran",
+      "items": {
+        "spellcastingEntry->Wizard Spells": {
+          "name": "Magias de Mago"
+        },
+        "equipment->Eggshell Necklace": {
+          "name": "Colar de Cascas de Ovo"
+        },
+        "equipment->Iron Key": {
+          "name": "Chave de Ferro"
+        },
+        "strike-melee->Claw": {
+          "name": "Garra"
+        },
+        "strike-melee->Staff": {
+          "name": "Cajado"
+        },
+        "action->Sneak Attack": {
+          "description": "<Compendium>\n<p>Zolgran causa 1d6 de dano adicional a criaturas com a condição @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenido}.</p>"
+        },
+        "lore->Dragon Lore": {
+          "name": "Saber de Dragões"
+        }
+      }
+    },
+    "Kobold Mage (Black, BB)": {
+      "name": "Kobold Mago (Negro, BB)",
+      "publicNotes": "<p>Kobolds são pequenos humanoides reptilianos frequentemente encontrados a serviço de criaturas mais poderosas. Eles espreitam em locais escuros, geralmente túneis e minas. Kobolds magos usam magia para executar seus planos, muitas vezes a serviço de um dragão ou de outras criaturas poderosas.</p>",
+      "tokenName": "Kobold Mago (Negro)",
+      "items": {
+        "spellcastingEntry->Wizard Spells": {
+          "name": "Magias de Mago"
+        },
+        "strike-melee->Claw": {
+          "name": "Garra"
+        },
+        "strike-melee->Staff": {
+          "name": "Cajado"
+        },
+        "action->Scamper": {
+          "name": "Disparada",
+          "description": "<p>Se estiver adjacente a pelo menos um inimigo, o kobold Anda até 9 metros (30 pés) e recebe +2 de bônus de circunstância na CA contra reações acionadas por esse movimento. O kobold deve encerrar esse movimento em um espaço que não esteja adjacente a nenhum inimigo.</p>"
+        },
+        "lore->Dragon Lore": {
+          "name": "Saber de Dragões"
+        }
+      }
+    },
+    "Kobold Mage (Blue, BB)": {
+      "name": "Kobold Mago (Azul, BB)",
+      "publicNotes": "<p>Kobolds são pequenos humanoides reptilianos frequentemente encontrados a serviço de criaturas mais poderosas. Eles espreitam em locais escuros, geralmente túneis e minas. Kobolds magos usam magia para executar seus planos, muitas vezes a serviço de um dragão ou de outras criaturas poderosas.</p>",
+      "tokenName": "Kobold Mago (Azul)",
+      "items": {
+        "spellcastingEntry->Wizard Spells": {
+          "name": "Magias de Mago"
+        },
+        "strike-melee->Claw": {
+          "name": "Garra"
+        },
+        "strike-melee->Staff": {
+          "name": "Cajado"
+        },
+        "action->Scamper": {
+          "name": "Disparada",
+          "description": "<p>Se estiver adjacente a pelo menos um inimigo, o kobold Anda até 9 metros (30 pés) e recebe +2 de bônus de circunstância na CA contra reações acionadas por esse movimento. O kobold deve encerrar esse movimento em um espaço que não esteja adjacente a nenhum inimigo.</p>"
+        },
+        "lore->Dragon Lore": {
+          "name": "Saber de Dragões"
+        }
+      }
+    },
+    "Kobold Mage (Green, BB)": {
+      "name": "Kobold Mago (Verde, BB)",
+      "publicNotes": "<p>Kobolds são pequenos humanoides reptilianos frequentemente encontrados a serviço de criaturas mais poderosas. Eles espreitam em locais escuros, geralmente túneis e minas. Kobolds magos usam magia para executar seus planos, muitas vezes a serviço de um dragão ou de outras criaturas poderosas.</p>",
+      "tokenName": "Kobold Mago (Verde)",
+      "items": {
+        "spellcastingEntry->Wizard Spells": {
+          "name": "Magias de Mago"
+        },
+        "strike-melee->Claw": {
+          "name": "Garra"
+        },
+        "strike-melee->Staff": {
+          "name": "Cajado"
+        },
+        "action->Scamper": {
+          "name": "Disparada",
+          "description": "<p>Se estiver adjacente a pelo menos um inimigo, o kobold Anda até 9 metros (30 pés) e recebe +2 de bônus de circunstância na CA contra reações acionadas por esse movimento. O kobold deve encerrar esse movimento em um espaço que não esteja adjacente a nenhum inimigo.</p>"
+        },
+        "lore->Dragon Lore": {
+          "name": "Saber de Dragões"
+        }
+      }
+    },
+    "Kobold Mage (Red, BB)": {
+      "name": "Kobold Mago (Vermelho, BB)",
+      "publicNotes": "<p>Kobolds são pequenos humanoides reptilianos frequentemente encontrados a serviço de criaturas mais poderosas. Eles espreitam em locais escuros, geralmente túneis e minas. Kobolds magos usam magia para executar seus planos, muitas vezes a serviço de um dragão ou de outras criaturas poderosas.</p>",
+      "tokenName": "Kobold Mago (Vermelho)",
+      "items": {
+        "spellcastingEntry->Wizard Spells": {
+          "name": "Magias de Mago"
+        },
+        "strike-melee->Claw": {
+          "name": "Garra"
+        },
+        "strike-melee->Staff": {
+          "name": "Cajado"
+        },
+        "action->Scamper": {
+          "name": "Disparada",
+          "description": "<p>Se estiver adjacente a pelo menos um inimigo, o kobold Anda até 9 metros (30 pés) e recebe +2 de bônus de circunstância na CA contra reações acionadas por esse movimento. O kobold deve encerrar esse movimento em um espaço que não esteja adjacente a nenhum inimigo.</p>"
+        },
+        "lore->Dragon Lore": {
+          "name": "Saber de Dragões"
+        }
+      }
+    },
+    "Kobold Mage (White, BB)": {
+      "name": "Kobold Mago (Branco, BB)",
+      "publicNotes": "<p>Kobolds são pequenos humanoides reptilianos frequentemente encontrados a serviço de criaturas mais poderosas. Eles espreitam em locais escuros, geralmente túneis e minas. Kobolds magos usam magia para executar seus planos, muitas vezes a serviço de um dragão ou de outras criaturas poderosas.</p>",
+      "tokenName": "Kobold Mago (Branco)",
+      "items": {
+        "spellcastingEntry->Wizard Spells": {
+          "name": "Magias de Mago"
+        },
+        "strike-melee->Claw": {
+          "name": "Garra"
+        },
+        "strike-melee->Staff": {
+          "name": "Cajado"
+        },
+        "action->Scamper": {
+          "name": "Disparada",
+          "description": "<p>Se estiver adjacente a pelo menos um inimigo, o kobold Anda até 9 metros (30 pés) e recebe +2 de bônus de circunstância na CA contra reações acionadas por esse movimento. O kobold deve encerrar esse movimento em um espaço que não esteja adjacente a nenhum inimigo.</p>"
+        },
+        "lore->Dragon Lore": {
+          "name": "Saber de Dragões"
+        }
+      }
+    },
+    "Kobold Scout (BB)": {
+      "name": "Kobold Batedor (BB)",
+      "publicNotes": "<p>A maioria dos kobolds encontrados fora de um complexo de túneis ou covil bem defendido são kobolds batedores, treinados para espreitar e caçar. Eles são encarregados de trazer alimentos e bens valiosos para a comunidade. Por necessidade, kobolds são habilidosos em trabalhar juntos e frequentemente preparam emboscadas ou investidas seguidas de retirada, que lhes permitem causar o máximo de dano possível sem correr grandes riscos.</p>",
+      "tokenName": "Kobold Batedor",
+      "items": {
+        "strike-melee->Shortsword": {
+          "name": "Espada Curta"
+        },
+        "strike-ranged->Crossbow": {
+          "name": "Besta"
+        },
+        "action->Scamper": {
+          "name": "Disparada",
+          "description": "<p>Se estiver adjacente a pelo menos um inimigo, o kobold Anda até 9 metros (30 pés) e recebe +2 de bônus de circunstância na CA contra reações acionadas por esse movimento. O kobold deve encerrar esse movimento em um espaço que não esteja adjacente a nenhum inimigo.</p>"
+        },
+        "action->Sneak Attack": {
+          "description": "<Compendium>\n<p>O kobold batedor causa 1d6 de dano adicional a criaturas com a condição @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenido}.</p>"
+        }
+      }
+    },
+    "Kobold Trapmaster (BB)": {
+      "name": "Kobold Mestre de Armadilhas (BB)",
+      "publicNotes": "<p>Kobolds mestres de armadilhas são os mentores por trás da criação e instalação de armadilhas engenhosas nos covis kobolds e são muito respeitados entre os seus.</p>",
+      "tokenName": "Kobold Mestre de Armadilhas",
+      "items": {
+        "consumable->Spike Trap": {
+          "name": "Armadilha de Espinhos",
+          "description": "<Compendium>\n<p>Esta arapuca básica consiste em espinhos escondidos que usam o impulso de uma criatura para lacerá-la ou até mesmo empalá-la quando ela entra no quadrado da arapuca, causando 2d8 de dano perfurante. A criatura deve tentar um salvamento @Check[reflex|dc:17|basic].</p>"
+        },
+        "strike-melee->Shortsword": {
+          "name": "Espada Curta"
+        },
+        "strike-ranged->Spear": {
+          "name": "Lança"
+        },
+        "action->Quick Trap": {
+          "name": "Armadilha Rápida",
+          "description": "<p>O kobold mestre de armadilhas instala uma de suas armadilhas de espinhos em um quadrado adjacente.</p>\n<hr />\n<p>Depois de instalada em um quadrado, esta armadilha causa @Damage[2d8[piercing]|name:Spike Trap] de dano a qualquer um que pise nesse quadrado, que deve tentar um salvamento @Check[reflex|dc:17|basic]. Um herói não sofre dano em um sucesso crítico, sofre metade do dano em um sucesso, o dano inteiro em uma falha e o dobro do dano em uma falha crítica. Estas armadilhas podem ser desativadas com um teste de @Check[thievery|dc:15|traits:action:disable-a-device] bem-sucedido.</p>"
+        },
+        "action->Scamper": {
+          "name": "Disparada",
+          "description": "<p>Se estiver adjacente a pelo menos um inimigo, o kobold Anda até 9 metros (30 pés) e recebe +2 de bônus de circunstância na CA contra reações acionadas por esse movimento. O kobold deve encerrar esse movimento em um espaço que não esteja adjacente a nenhum inimigo.</p>"
+        },
+        "action->Sneak Attack": {
+          "description": "<Compendium>\n<p>O kobold mestre de armadilhas causa 1d6 de dano adicional a criaturas com a condição @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenido}.</p>"
+        }
+      }
+    },
+    "Kobold Warrior (BB)": {
+      "name": "Kobold Combatente (BB)",
+      "publicNotes": "<p>Um kobold típico treina com armas simples. Kobolds podem desferir golpes sorrateiros contra adversários incautos, mas fogem para um local seguro com a mesma rapidez se seu grupo não superar os inimigos em uma proporção de pelo menos dois para um.</p>\n<p>Kobolds acreditam no pragmatismo, e um kobold derrotado prefere se render a enfrentar a morte. Ele pode até abandonar os outros kobolds e concordar em servir ao vencedor se a alternativa for uma morte prematura.</p>",
+      "skillSpecialCrafting": {
+        "0": {
+          "label": "armadilhas"
+        }
+      },
+      "tokenName": "Kobold Combatente",
+      "items": {
+        "strike-melee->Spear": {
+          "name": "Lança"
+        },
+        "strike-ranged->Spear": {
+          "name": "Lança"
+        },
+        "action->Scamper": {
+          "name": "Disparada",
+          "description": "<p>Se estiver adjacente a pelo menos um inimigo, o kobold Anda até 9 metros (30 pés) e recebe +2 de bônus de circunstância na CA contra reações acionadas por esse movimento. O kobold deve encerrar esse movimento em um espaço que não esteja adjacente a nenhum inimigo.</p>"
+        },
+        "action->Sneak Attack": {
+          "description": "<Compendium>\n<p>O kobold combatente causa 1d4 de dano adicional a criaturas com a condição @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenido}.</p>"
+        }
+      }
+    },
+    "Leopard (BB)": {
+      "name": "Leopardo (BB)",
+      "publicNotes": "<p>Os leopardos apresentam grande variedade de pelagens, desde a icônica pelagem amarela com manchas negras até as panteras negras e os leopardos-das-neves de pelagem branca. Poucos predadores se igualam ao seu talento para espreitar e se mover furtivamente.</p>",
+      "skillSpecialStealth": {
+        "0": {
+          "label": "na vegetação rasteira"
+        }
+      },
+      "tokenName": "Leopardo",
+      "items": {
+        "strike-melee->Jaws": {
+          "name": "Mandíbulas"
+        },
+        "strike-melee->Claw": {
+          "name": "Garra"
+        },
+        "action->Maul": {
+          "name": "Malhar",
+          "description": "<p>O leopardo faz dois Golpes de garra contra uma criatura que esteja @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{agarrada} ou @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{restringida} por ele. O segundo ataque usa a mesma penalidade por ataques múltiplos do primeiro, mas os ataques posteriores nesse turno sofrem –10 de penalidade por ataques múltiplos (ou –8 para suas garras).</p>"
+        },
+        "action->Pounce": {
+          "name": "Bote",
+          "description": "<p>O leopardo Anda e faz um Golpe ao final desse movimento. Se o leopardo usou [[/act hide]] com sucesso antes desta ação, o alvo fica @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenido} contra esse Golpe.</p>"
+        },
+        "action->Sneak Attack": {
+          "description": "<Compendium>\n<p>O leopardo causa 1d4 de dano adicional a criaturas que estejam @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenidas}.</p>"
+        },
+        "action->Grab": {
+          "description": "<Compendium>\n<p>Quando obtém sucesso em seu Golpe de mandíbulas, o leopardo pode usar esta ação imediatamente depois para tentar [[/act grapple]] o alvo. Esse Agarrar não sofre nem conta para a penalidade por ataques múltiplos do leopardo.</p>"
+        }
+      }
+    },
+    "Lukahn": {
+      "name": "Lukahn",
+      "blurb": "sacerdote das sombras variante",
+      "items": {
+        "spellcastingEntry->Occult Spontaneous Spells": {
+          "name": "Magias Ocultistas Espontâneas"
+        },
+        "strike-melee->Shadow Hand": {
+          "name": "Mão Sombria"
+        },
+        "strike-ranged->Shadow Blast": {
+          "name": "Explosão Sombria"
+        },
+        "action->Incorporeal": {
+          "name": "Incorpóreo",
+          "description": "<p>Lukahn não tem corpo e pode atravessar objetos físicos, embora não possa encerrar seu turno dentro de um deles. A maioria dos testes que usam Força e exigem um corpo, como @UUID[Compendium.pf2e.actionspf2e.Item.PMbdMWc2QroouFGD]{Agarrar} e @UUID[Compendium.pf2e.actionspf2e.Item.7blmbDrQFNfdT731]{Empurrar}, não funciona contra Lukahn, e ele não pode usá-los.</p>"
+        },
+        "action->Light Vulnerability": {
+          "name": "Vulnerabilidade a Luz",
+          "description": "<p>Ataques contra Lukahn são tratados como mágicos se ele ou a arma usada contra ele estiver na luz.</p>"
+        },
+        "action->Shadow Veil": {
+          "name": "Véu de Sombras",
+          "description": "<p><strong>Acionamento</strong> Lukahn é alvo de um ataque corpo a corpo</p>\n<hr />\n<p><strong>Efeito</strong> Lukahn recebe +2 de bônus de circunstância na CA contra o ataque acionador.</p>"
+        }
+      }
+    },
+    "Magnetic Skink": {
+      "name": "Escinco Magnético",
+      "publicNotes": "<p>As escamas destes grandes lagartos são magnéticas e atraem fragmentos de metal para seus corpos. Além de comer insetos e outras presas pequenas, os escincos magnéticos também se alimentam de pequenas quantidades de metal, por isso costumam viver perto de assentamentos onde esses materiais estão disponíveis.</p>",
+      "skillSpecialAthletics": {
+        "0": {
+          "label": "para Escalar"
+        }
+      },
+      "items": {
+        "strike-melee->Jaws": {
+          "name": "Mandíbulas"
+        },
+        "action->Uncanny Climber": {
+          "name": "Escalador Excepcional",
+          "description": "<p>As patas de um escinco magnético permitem que ele escale praticamente qualquer superfície, por mais escorregadia ou íngreme que seja. Se um escinco obtiver uma falha crítica em um teste de Atletismo para [[/act climb]], ele obtém uma falha em vez disso.</p>"
+        },
+        "action->Launch Metal": {
+          "name": "Lançar Metal",
+          "description": "<p>O escinco repele em todas as direções o metal aderido ao seu corpo, causando @Damage[2d6[bludgeoning]|options:area-damage] de dano (salvamento básico de @Check[reflex|dc:15|basic|options:area-effect]) a todas as criaturas adjacentes a ele. O escinco não pode usar Lançar Metal novamente por [[/gmr 1d4 #Recharge Launch Metal]]{1d4 turnos de combate}.</p>"
+        },
+        "action->Unsteadying Magnetism": {
+          "name": "Magnetismo Desequilibrante",
+          "description": "<p>O escinco amplifica seu campo magnético e tenta arrancar o metal de uma criatura a até 6 metros (20 pés). Se a criatura estiver vestindo uma armadura de metal ou segurando um item de metal, ela deve tentar um salvamento de @Check[fortitude|dc:15]. Em uma falha, a criatura fica @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenida} até o início do próximo turno do escinco.</p>"
+        }
+      }
+    },
+    "Mermaid Fountain (BB)": {
+      "name": "Fonte da Sereia (BB)",
+      "disable": "<p>@Check[thievery|dc:20|traits:complex,hazard|name:Disable Mechanism] em cada mecanismo dos cantos (é necessário desativar os três mecanismos funcionais dos cantos para desativar a armadilha)</p>\n<p>Cada mecanismo dos cantos tem Dureza 8 e 15 PV</p>",
+      "routine": "<p>A cada turno, a fonte usa 1 ação. Jogue [[/gmr 1d10]] e consulte o resultado na lista a seguir para determinar qual ação ela usa nesse turno de combate.</p>\n<ul>\n<li><strong>1-4 Alvo Único</strong> A estátua gira e lança um jato de água contra um único alvo aleatório na sala. Jogue [[/gmr 1d4]] e conte até o número obtido, começando pelo jogador à sua esquerda, para determinar qual herói é atacado. O jato é um Golpe à distância.</li>\n<li><strong>5-7 Jato nos Cantos</strong> A estátua gira, disparando um jato de água contra cada canto da sala que ainda tenha um mecanismo funcional. Isso atinge qualquer criatura adjacente ao mecanismo do canto, causando @Damage[2d6[bludgeoning]|options:area-damage] de dano. Cada herói deve tentar um salvamento básico de @Check[reflex|dc:15|basic|options:area-effect|traits:hazard], sem sofrer dano em um sucesso crítico, sofrendo metade do dano em um sucesso, dano integral em uma falha e o dobro do dano em uma falha crítica.</li>\n<li><strong>8-9 Metade da Sala</strong> A estátua gira, lançando água sobre metade da sala. Jogue qualquer dado. Se o resultado for par, ela atinge a metade oeste; caso contrário, atinge a metade leste. Isso causa @Damage[2d6[bludgeoning]|options:area-damage] de dano a cada criatura nessa metade da sala, e cada herói deve tentar um salvamento básico de @Check[reflex|dc:15|basic|options:area-effect|traits:hazard].</li>\n<li><strong>10 Sala Inteira</strong> Funciona como o ataque que atinge metade da sala, mas tem como alvo todos na sala.</li>\n</ul>",
+      "stealth": "<p><strong>Notar</strong> teste de @Check[perception|dc:20|traits:complex,hazard]</p>",
+      "tokenName": "Fonte da Sereia",
+      "items": {
+        "strike-melee->Spray": {
+          "name": "Jato"
+        }
+      }
+    },
+    "Mimic (BB)": {
+      "name": "Mímico (BB)",
+      "publicNotes": "<p>Considerados o resultado de um experimento fracassado para animar objetos ou uma criação sinistra dos alghollthu, os mímicos são monstros astutos que podem assumir a forma de objetos manufaturados comuns. São predadores que caçam de emboscada e comem vorazmente, surpreendendo suas presas com a capacidade extraordinária de imitar a forma de móveis e objetos corriqueiros. Permanecem disfarçados até que aventureiros desavisados passem por perto, quando então atacam de surpresa.</p>\n<p>Os mímicos têm mentes complexas e alienígenas e, embora muitas vezes sejam cruéis e egoístas, também gostam de conversar com suas presas de vez em quando. Por razões desconhecidas, interessam-se especialmente por humanoides. Os mímicos têm forte aversão a outros de sua espécie e costumam viver sozinhos. Um mímico pode permanecer em sua forma alternativa por um período extremamente longo, às vezes passando décadas disfarçado em uma câmara de masmorra. Independentemente de quanto tempo espere, o mímico permanece vigilante e alerta, pronto para atacar a qualquer momento.</p>",
+      "tokenName": "Mímico",
+      "items": {
+        "strike-melee->Pseudopod": {
+          "name": "Pseudópode"
+        },
+        "action->Adhesive": {
+          "name": "Adesivo",
+          "description": "<p>Qualquer criatura que tocar o mímico (normalmente devido a um Golpe de punho, ao pseudópode do mímico ou a @UUID[Compendium.pf2e.actionspf2e.Item.PMbdMWc2QroouFGD]{Agarrar} ou @UUID[Compendium.pf2e.actionspf2e.Item.7blmbDrQFNfdT731]{Empurrar}) deve obter sucesso em um salvamento de @Check[reflex|dc:23|options:inflicts:grabbed] ou fica @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{agarrada}. A CD para [[/act escape dc=23]] é 23. Uma arma corpo a corpo ou de arremesso que atingir o mímico fica presa a ele. Um personagem pode gastar uma ação para tentar um teste de @Check[athletics|dc:23], removendo a arma em um sucesso. O adesivo se dissolve 1 minuto após a morte do mímico.</p>"
+        },
+        "action->Object Lesson": {
+          "name": "Repreensão de Objeto",
+          "description": "<p>Se uma criatura tocar o mímico enquanto ele estiver transformado em um objeto, o mímico pode gastar sua reação para usar seu adesivo sem permitir um salvamento. Em seguida, o mímico faz um Golpe de pseudópode. Repreensão de Objeto não pode ser usada novamente até que o mímico escape e assuma um novo disfarce.</p>"
+        },
+        "action->Mimic Object": {
+          "name": "Imitar Objeto",
+          "description": "<p>O mímico assume a forma de qualquer objeto Médio. Isso altera sua aparência, mas não seu tamanho. É necessário um teste de @Check[perception|dc:28] para perceber que o objeto é uma criatura.</p>"
+        }
+      }
+    },
+    "Minotaur Hunter (BB)": {
+      "name": "Minotauro Caçador (BB)",
+      "publicNotes": "<p>Um minotauro é um humanoide grande com cabeça bovina e cascos. Embora sejam frequentemente confundidos com brutamontes agressivos, muitos minotauros são artesãos habilidosos. Minotauros solitários costumam estabelecer seus covis em labirintos ou ruínas antigas, caçando qualquer um que ouse invadir seu lar labiríntico.</p>",
+      "tokenName": "Minotauro Caçador",
+      "items": {
+        "strike-melee->Greataxe": {
+          "name": "Machado Longo"
+        },
+        "strike-melee->Horn": {
+          "name": "Chifre"
+        },
+        "action->Perfect Orienteering": {
+          "name": "Orientação Perfeita",
+          "description": "<p>Um minotauro obtém automaticamente um sucesso crítico em testes de Sobrevivência para [[/act sense-direction]] ou [[/act track]]</p>"
+        },
+        "action->Axe Swipe": {
+          "name": "Arrebatar com Machado",
+          "description": "<p>O minotauro faz dois Golpes com seu machado longo contra dois inimigos adjacentes entre si, ambos dentro de seu alcance. O segundo ataque usa a mesma penalidade por ataques múltiplos do primeiro, mas os ataques feitos depois disso sofrem –10 de penalidade por ataques múltiplos.</p>"
+        },
+        "action->Powerful Charge": {
+          "name": "Investida Poderosa",
+          "description": "<p>O minotauro Anda duas vezes e então faz um Golpe de chifre. Se ele tiver se movido pelo menos 6 metros (20 pés) de sua posição inicial, o dano do Golpe aumenta para 2d8+10.</p>"
+        }
+      }
+    },
+    "Ogre Warrior (BB)": {
+      "name": "Ogro Combatente (BB)",
+      "publicNotes": "<p>Ogros personificam a ganância cruel e a violência brutal e amoral. Com 3 metros (10 pés) de altura e musculatura robusta, são tão fortes quanto perversos. Costumam se deleitar com a violência em todas as suas formas, sem qualquer remorso. Embora prefiram descarregar seus impulsos violentos em humanoides menores — quanto menores, melhor —, os ogros reservam um destino horrível a qualquer um que tenha o azar de cair em suas mãos enormes.</p>\n<p>Sempre ávidos por destruição e assassinato, os ogros combatentes logo se voltam contra os próprios parentes quando faltam povos menores para atormentar. Por isso, seus líderes fazem o possível para mantê-los constantemente distraídos com novas oportunidades de saquear e destruir. A falta de paciência e inteligência dos ogros os torna fáceis de enganar, dando aos prisioneiros astutos muitas maneiras de superá-los.</p>",
+      "tokenName": "Ogro Combatente",
+      "items": {
+        "strike-melee->Greataxe": {
+          "name": "Machado Longo"
+        },
+        "strike-ranged->Javelin": {
+          "name": "Azagaia"
+        }
+      }
+    },
+    "Orc Commander (BB)": {
+      "name": "Orc Comandante (BB)",
+      "publicNotes": "<p>Quando os orcs fazem incursões, o mais forte é escolhido como líder. Os laços de sangue são especialmente fortes entre os orcs, e suas fortalezas mais poderosas costumam ser compostas por irmãos que escolheram um comandante forte para proteger seus parentes.</p>",
+      "tokenName": "Orc Comandante",
+      "items": {
+        "strike-melee->Maul": {
+          "name": "Malho"
+        },
+        "strike-melee->Fist": {
+          "name": "Punho"
+        },
+        "strike-ranged->Javelin": {
+          "name": "Azagaia"
+        },
+        "action->Ferocity": {
+          "description": "<Compendium>\n<p>Quando é reduzido a 0 Pontos de Vida, o orc pode usar sua reação para permanecer consciente com 1 Ponto de Vida, mas fica @UUID[Compendium.pf2e.conditionitems.Item.Yl48xTdMh3aeQYL2]{ferido 1} (ou aumenta seu valor de ferido em 1 se já tiver essa condição). O orc não pode usar esta habilidade se estiver ferido 3.</p>"
+        },
+        "action->Battle Cry": {
+          "name": "Brado de Batalha",
+          "description": "<p>Com um poderoso brado, o comandante concede a si e a todos os aliados orcs a até 18 metros (60 pés) que possam ouvi-lo +1 de bônus de estado em testes de ataque e jogadas de dano até o início do próximo turno do orc comandante.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.Yqq4AkZ9lrm4CcID]{Efeito: Brado de Batalha}</p>"
+        }
+      }
+    },
+    "Orc Scrapper (BB)": {
+      "name": "Orc Brigão (BB)",
+      "publicNotes": "<p>Orcs são humanoides orgulhosos e fortes que vivem pela lei do mais forte. Eles se reúnem em bandos de guerra grandes e pequenos, conquistando territórios e roubando aqueles que têm o azar de cruzar seu caminho. Incontáveis assentamentos pequenos, postos avançados e fortes caíram nas mãos de saqueadores orcs, cuja imensa capacidade de destruição deixa uma marca indelével nas terras que conquistam. Os brigões furiosos e indisciplinados que compõem as fileiras comuns formam a maior parte de um bando de guerra orc.</p>",
+      "tokenName": "Orc Brigão",
+      "items": {
+        "strike-melee->Battle Axe": {
+          "name": "Machado de Batalha"
+        },
+        "strike-melee->Fist": {
+          "name": "Punho"
+        },
+        "strike-ranged->Javelin": {
+          "name": "Azagaia"
+        },
+        "action->Ferocity": {
+          "description": "<Compendium>\n<p>Quando é reduzido a 0 Pontos de Vida, o orc pode usar sua reação para permanecer consciente com 1 Ponto de Vida, mas fica @UUID[Compendium.pf2e.conditionitems.Item.Yl48xTdMh3aeQYL2]{ferido 1} (ou aumenta seu valor de ferido em 1 se já tiver essa condição). O orc não pode usar esta habilidade se estiver ferido 3.</p>"
+        }
+      }
+    },
+    "Orc Veteran (BB)": {
+      "name": "Orc Veterano (BB)",
+      "publicNotes": "<p>O soldado orc típico é um combatente violento conhecido por muitos aventureiros. Os combatentes orcs lutam por suas fortalezas, por riquezas e — talvez acima de tudo — por glória. Provar sua força melhora sua posição na fortaleza orc, de modo que a batalha é uma parte crucial da vida de qualquer orc que aspire a um dia liderar ou entrar para a história.</p>",
+      "tokenName": "Orc Veterano",
+      "items": {
+        "strike-melee->Battle Axe": {
+          "name": "Machado de Batalha"
+        },
+        "strike-melee->Shortsword": {
+          "name": "Espada Curta"
+        },
+        "strike-melee->Fist": {
+          "name": "Punho"
+        },
+        "strike-ranged->Javelin": {
+          "name": "Azagaia"
+        },
+        "action->Ferocity": {
+          "description": "<Compendium>\n<p>Quando é reduzido a 0 Pontos de Vida, o orc pode usar sua reação para permanecer consciente com 1 Ponto de Vida, mas fica @UUID[Compendium.pf2e.conditionitems.Item.Yl48xTdMh3aeQYL2]{ferido 1} (ou aumenta seu valor de ferido em 1 se já tiver essa condição). O orc não pode usar esta habilidade se estiver ferido 3.</p>"
+        }
+      }
+    },
+    "Owlbear (BB)": {
+      "name": "Urso-coruja (BB)",
+      "publicNotes": "<p>O urso-coruja é um predador territorial com o corpo de um urso-pardo e a cabeça de uma coruja, da qual também possui os sentidos aguçados.</p>",
+      "tokenName": "Urso-coruja",
+      "items": {
+        "strike-melee->Talon": {
+          "name": "Garra"
+        },
+        "strike-melee->Beak": {
+          "name": "Bico"
+        },
+        "action->Bloodcurdling Screech": {
+          "name": "Guincho Coagulador de Sangue",
+          "description": "<p>Cada criatura a até @Template[emanation|distance:80]{24 metros (80 pés)} que possa ouvir o guincho do urso-coruja deve tentar um salvamento de @Check[will|dc:20]. As criaturas não podem ser afetadas por outro guincho por 1 minuto. Em um sucesso crítico, a criatura não é afetada; em um sucesso, fica @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{assustada 1}; em uma falha, fica @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{assustada 2}; em uma falha crítica, fica @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{assustada 3} e deve passar seu próximo turno fugindo do urso-coruja.</p>"
+        },
+        "action->Screeching Advance": {
+          "name": "Avanço Guinçante",
+          "description": "<p>O urso-coruja usa Guincho Coagulador de Sangue e Anda duas vezes. Todas as criaturas a até @Template[emanation|distance:80]{24 metros (80 pés)} do urso-coruja em qualquer momento desse movimento são submetidas aos efeitos de Guincho Coagulador de Sangue.</p>"
+        },
+        "action->Grab": {
+          "description": "<Compendium>\n<p>Quando obtém sucesso em seu Golpe de garra, o urso-coruja pode usar esta ação imediatamente depois para deixar o alvo automaticamente @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{agarrado} até o final do próximo turno do urso-coruja.</p>"
+        }
+      }
+    },
+    "Pugwampi (BB)": {
+      "name": "Pugwampi (BB)",
+      "publicNotes": "<p>Gremlins são fadas cruéis, trapaceiras e sabotadoras que se divertem causando destruição de maneiras inventivas. Os pugwampis têm rosto de cão, são covardes e sentem grande prazer com os acidentes e tropeços causados pelo azar que projetam magicamente.</p>",
+      "senses": "(-2 para ouvir)",
+      "tokenName": "Pugwampi",
+      "items": {
+        "strike-melee->Shortsword": {
+          "name": "Espada Curta"
+        },
+        "strike-ranged->Shortbow": {
+          "name": "Arco Curto"
+        },
+        "action->-2 Penalty on Perception to Hear things": {
+          "name": "-2 de Penalidade em Percepção para Ouvir"
+        },
+        "action->Animal Talker": {
+          "name": "Conversar com Animais",
+          "description": "<p>Pugwampis podem conversar com animais e compreendê-los.</p>"
+        },
+        "action->Unluck Aura": {
+          "name": "Aura de Azar",
+          "description": "<p>Criaturas a até @Template[emanation|distance:20]{6 metros (20 pés)}, exceto animais, gremlins e kholos, tornam-se extremamente azaradas. Elas devem tentar um salvamento de @Check[will|dc:16], fazendo esse salvamento de Vontade duas vezes e usando o pior resultado.</p>\n<p>Em um sucesso no salvamento, a criatura não pode ser afetada por auras de azar de pugwampis por 24 horas. Em uma falha, a criatura deve fazer todos os testes duas vezes e usar o pior resultado enquanto estiver a até 6 metros (20 pés) do pugwampi.</p>\n<p>Vários pugwampis não aumentam o efeito.</p>"
+        }
+      }
+    },
+    "Reefclaw (BB)": {
+      "name": "Garrecife (BB)",
+      "publicNotes": "<p>Garrecifes são monstros aquáticos que se assemelham a camarões ou lagostas enormes. Embora não possam falar, são inteligentes o suficiente para compreender o idioma dos humanoides que vivem perto de seus territórios de caça.</p>",
+      "skillSpecialAthletics": {
+        "0": {
+          "label": "para Nadar"
+        }
+      },
+      "tokenName": "Garrecife",
+      "items": {
+        "strike-melee->Claw": {
+          "name": "Garra"
+        },
+        "action->Death Frenzy": {
+          "name": "Frenesi de Morte",
+          "description": "<p>Quando o garrecife é reduzido a 0 Pontos de Vida, ele pode gastar esta reação para fazer um Golpe de garra antes de morrer.</p>"
+        },
+        "action->Constrict": {
+          "name": "Constringir",
+          "description": "<p>Se o garrecife mantiver uma criatura @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{agarrada} ou @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{restringida}, ele pode gastar uma ação para esmagá-la com seu corpo enroscado. A criatura sofre @Damage[1d6[bludgeoning]] de dano, conforme o resultado de seu salvamento básico de @Check[fortitude|dc:17|basic].</p>"
+        },
+        "action->Reefclaw Venom": {
+          "name": "Veneno de Garrecife",
+          "description": "<p>Um alvo que sofrer dano cortante do Golpe de garra do garrecife deve obter sucesso em um salvamento de @Check[fortitude|dc:17|traits:damaging-effect] ou sofre @Damage[1d6[poison]] de dano.</p>"
+        },
+        "action->Grab": {
+          "name": "Atracar",
+          "description": "<p>Quando o garrecife obtiver sucesso em seu Golpe de garra, ele pode usar esta ação imediatamente depois para tentar @UUID[Compendium.pf2e.actionspf2e.Item.PMbdMWc2QroouFGD]{Agarrar} o alvo. Esta tentativa de Agarrar não sofre nem conta para a penalidade por ataques múltiplos do garrecife.</p>"
+        }
+      }
+    },
+    "Scythe Blades (BB)": {
+      "name": "Lâminas Ceifadoras (BB)",
+      "description": "<p>Duas lâminas, cada uma escondida em uma ranhura de 4,5 metros (15 pés) de comprimento no teto, estão conectadas a um fio de disparo.</p>",
+      "disable": "<p>@Check[thievery|dc:21|traits:hazard|name:Disable Blade] para desativar cada lâmina.</p>",
+      "tokenName": "Lâminas Ceifadoras",
+      "items": {
+        "action->Falling Scythes": {
+          "name": "Queda das Segadeiras",
+          "description": "<p>Quando o fio de disparo é puxado ou cortado, ambas as lâminas descem em um arco, cada uma atacando todas as criaturas sob as ranhuras do teto. A armadilha faz um ataque corpo a corpo com cada lâmina, com +17 em cada teste de ataque. Estes ataques não sofrem penalidade por ataques múltiplos. Em um acerto, uma lâmina causa 2d12+4 de dano cortante. Em um acerto crítico, o dano é dobrado e causa mais 6 de dano adicional.</p>"
+        },
+        "strike-melee->Scythe": {
+          "name": "Segadeira",
+          "description": "<p>Sem penalidade por ataques múltiplos</p>"
+        }
+      }
+    },
+    "Sea Hag (BB)": {
+      "name": "Estriga do Mar (BB)",
+      "publicNotes": "<p>Estrigas são predadoras malévolas que usam magia e manipulação para atrair crianças e jovens adultos às suas garras. Elas procuram alvos infelizes, inocentes ou vulneráveis de alguma outra forma, explorando suas fraquezas antes de capturá-los. Uma estriga do mar tem a metade superior do corpo de um humanoide e a metade inferior de um polvo, com pele translúcida e luzes que brilham sob sua carne.</p>",
+      "saveDetails": "+1 de estado em todos os salvamentos contra magia",
+      "tokenName": "Estriga do Mar",
+      "items": {
+        "strike-melee->Claw": {
+          "name": "Garra"
+        },
+        "action->+1 Status to All Saves vs. Magic": {
+          "name": "+1 de Estado em Todos os Salvamentos contra Magia"
+        },
+        "action->Dread Gaze": {
+          "name": "Olhar Pavoroso",
+          "description": "<p>A estriga fita uma criatura, afligindo-a com uma sensação angustiante de ruína iminente, cujo efeito depende do resultado de seu salvamento de @Check[will|dc:20|options:inflicts:frightened,inflicts:slowed]. O alvo não precisa ser capaz de ver a estriga do mar.</p>\n<hr />\n<p><strong>Sucesso Crítico</strong> A criatura não é afetada.</p>\n<p><strong>Sucesso</strong> A criatura fica @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{assustada 1}.</p>\n<p><strong>Falha</strong> A criatura fica assustada 1 e @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{desacelerada 1} por 1 turno de combate.</p>\n<p><strong>Falha Crítica</strong> Como falha, mas a criatura fica @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{assustada 2} e desacelerada 1 por 1 minuto.</p>"
+        }
+      }
+    },
+    "Severed Head (BB)": {
+      "name": "Cabeça Decepada (BB)",
+      "publicNotes": "<p>Cabeças decepadas são as cabeças reanimadas de vítimas de decapitação. Estes mortos-vivos acéfalos voam pelo ar ou rolam pelo chão para atacar suas presas. Além de atacarem os vivos como outros mortos-vivos, cabeças decepadas às vezes são atraídas por coisas que lhes eram importantes em vida. Estudiosos argumentam que isso provavelmente se deve a pensamentos particularmente poderosos que conseguem aflorar por um instante no que resta da mente de uma cabeça decepada. Infelizmente, seu estado acéfalo as impede de reconhecer seu objetivo, e elas permanecem violentas mesmo após encontrarem o que procuram.</p>",
+      "tokenName": "Cabeça Decepada",
+      "items": {
+        "strike-melee->Jaws": {
+          "name": "Mandíbulas"
+        },
+        "action->Gnash": {
+          "name": "Abocanhar",
+          "description": "<p>Quando a cabeça decepada obtiver sucesso em seu Golpe de mandíbulas, ela pode usar esta ação imediatamente depois para fazer um segundo Golpe de mandíbulas contra o mesmo alvo, sacudindo-se violentamente para tentar arrancar um pedaço de carne. Em um sucesso, o alvo sofre 1d4 de dano cortante adicional e 1 de dano persistente de sangramento.</p>"
+        }
+      }
+    },
+    "Sewer Ooze (BB)": {
+      "name": "Limo de Esgoto (BB)",
+      "publicNotes": "<p>Estas massas amorfas de esgoto e detritos percorrem os imundos canais subterrâneos das cidades. Algumas atingem tamanhos descomunais e têm apetites insaciáveis.</p>",
+      "skillSpecialStealth": {
+        "0": {
+          "label": "em esgotos"
+        }
+      },
+      "tokenName": "Limo de Esgoto",
+      "items": {
+        "strike-melee->Pseudopod": {
+          "name": "Pseudópode"
+        },
+        "action->Motion Sense 60 feet": {
+          "name": "Sentido de Movimento 18 metros (60 pés)",
+          "description": "<p>Um limo de esgoto pode perceber movimentos próximos por meio de vibrações e deslocamentos de ar, o que lhe permite lutar tão bem quanto se pudesse enxergar. Entretanto, um limo de esgoto não enxerga, portanto, efeitos que dependem da visão ou de enxergar não funcionam contra ele.</p>"
+        },
+        "action->Filth Wave": {
+          "name": "Onda de Imundície",
+          "description": "<p>O limo de esgoto libera uma onda de imundície, cobrindo todas as criaturas a até @Template[emanation|distance:20]{6 metros (20 pés)} dele. Cada criatura na área deve obter sucesso em um salvamento de @Check[reflex|dc:17|options:area-effect,damaging-effect] ou sofre @Damage[1d4[acid]|options:area-damage] de dano e –3 metros (–10 pés) de penalidade nas suas Velocidades por 1 minuto (em uma falha crítica, a criatura também cai e fica @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{prostrada}). Uma criatura pode Interagir para limpar a si mesma ou outra criatura. Após 1 ação, a penalidade de Velocidade diminui para -1,5 metro (-5 pés); após 2 ações, ela é removida. Após usar Onda de Imundície, o limo não pode usá-la novamente por 1 minuto.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.Qomp2EujVCbzJb4X]{Efeito: Onda de Imundície}</p>"
+        }
+      }
+    },
+    "Shadow (BB)": {
+      "name": "Sombra (BB)",
+      "publicNotes": "<p>Sombras mortas-vivas se alimentam daqueles que se afastam da luz.</p>",
+      "tokenName": "Sombra",
+      "items": {
+        "strike-melee->Shadow Hand": {
+          "name": "Mão Sombria"
+        },
+        "action->Incorporeal": {
+          "name": "Incorpóreo",
+          "description": "<p>Uma sombra não tem corpo e pode atravessar objetos físicos, embora não possa encerrar seu turno dentro de um deles. A maioria dos testes que usam Força e exigem um corpo, como @UUID[Compendium.pf2e.actionspf2e.Item.PMbdMWc2QroouFGD]{Agarrar} e @UUID[Compendium.pf2e.actionspf2e.Item.7blmbDrQFNfdT731]{Empurrar}, não funciona contra uma sombra, e ela não pode usá-los.</p>"
+        },
+        "action->Light Vulnerability": {
+          "name": "Vulnerabilidade a Luz",
+          "description": "<p>Ataques contra a sombra são tratados como mágicos se a sombra ou a arma utilizada estiver na luz.</p>"
+        },
+        "action->Slink in Shadows": {
+          "name": "Furtar-se nas Sombras",
+          "description": "<p>A sombra pode [[/act hide]] ou encerrar sua ação de [[/act sneak]] na sombra de uma criatura ou objeto.</p>"
+        },
+        "action->Steal Shadow": {
+          "name": "Roubar Sombra",
+          "description": "<p>Se a sombra acertou uma criatura viva com um Golpe em sua ação anterior, ela pode usar esta ação para puxar a sombra do alvo, fazendo-o sofrer –1 de penalidade de estado em Atletismo e nos testes de ataque e jogadas de dano que usam Força (@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{enfraquecido 1}). A penalidade aumenta cada vez que uma sombra usa esta habilidade, até um máximo de –4. A penalidade diminui em 1 a cada hora.</p>"
+        }
+      }
+    },
+    "Shadow Bat": {
+      "name": "Morcego Sombrio",
+      "publicNotes": "<p>As energias mágicas sombrias associadas a algumas divindades perversas, forças malignas ou ao plano sombrio de existência chamado Mundo Inferior às vezes se manifestam na forma de criaturas vivas corrompidas. O morcego sombrio tem a forma de um morcego gigante feito de sombras e a capacidade mágica de criar fortes rajadas de vento.</p>",
+      "items": {
+        "strike-melee->Fangs": {
+          "name": "Presas"
+        },
+        "strike-melee->Wing": {
+          "name": "Asa"
+        },
+        "action->Echolocation": {
+          "name": "Ecolocalização",
+          "description": "<p>O morcego pode \"enxergar\" com sua audição até a distância indicada, o que lhe permite agir igualmente bem na escuridão.</p>"
+        },
+        "action->Screeching Gust": {
+          "name": "Rajada Estridente",
+          "description": "<p>O morcego sombrio bate as asas e solta um guincho poderoso, criando um cone de ventos dilacerantes e som penetrante. Todas as criaturas em um @Template[type:cone|distance:15] sofrem @Damage[3d6[sonic]|options:area-damage] de dano, com um salvamento básico de @Check[reflex|dc:16|basic|options:area-effect,forced-movement]. Criaturas que falharem são empurradas 3 metros (10 pés) para trás pelo vento.</p>\n<p>Usar as asas dessa forma esgota o morcego sombrio, fazendo-o cair no chão sem sofrer dano imediatamente após usar esta habilidade e impedindo-o de levantar voo ou usar Rajada Estridente novamente por [[/gmr 1d4 #Recharge Screeching Gust]]{1d4 turnos de combate}.</p>"
+        }
+      }
+    },
+    "Shadow Gargoyle": {
+      "name": "Gárgula Sombria",
+      "items": {
+        "strike-melee->Jaws": {
+          "name": "Mandíbulas"
+        },
+        "strike-melee->Claw": {
+          "name": "Garra"
+        },
+        "action->Clawed Feet": {
+          "name": "Pés com Garras",
+          "description": "<p>Se a gárgula estiver voando e uma criatura se mover para um quadrado adjacente abaixo dela, a gárgula pode usar sua reação para fazer um Golpe de garra contra essa criatura.</p>"
+        }
+      }
+    },
+    "Shadow Priest": {
+      "name": "Sacerdote Sombrio",
+      "publicNotes": "<p>Às vezes, seguidores de divindades profanas se transformam em sombras ao morrer, uma dádiva de seus patronos perversos.</p>",
+      "items": {
+        "strike-melee->Shadow Hand": {
+          "name": "Mão Sombria"
+        },
+        "strike-ranged->Shadow Blast": {
+          "name": "Explosão Sombria"
+        },
+        "action->Incorporeal": {
+          "name": "Incorpóreo",
+          "description": "<p>O sacerdote sombrio não tem corpo e pode atravessar objetos físicos, embora não possa encerrar seu turno dentro de um deles. A maioria dos testes que usam Força e exigem um corpo, como @UUID[Compendium.pf2e.actionspf2e.Item.PMbdMWc2QroouFGD]{Agarrar} e @UUID[Compendium.pf2e.actionspf2e.Item.7blmbDrQFNfdT731]{Empurrar}, não funciona contra o sacerdote sombrio, e ele não pode usá-los.</p>"
+        },
+        "action->Light Vulnerability": {
+          "name": "Vulnerabilidade a Luz",
+          "description": "<p>Ataques contra o sacerdote sombrio são tratados como mágicos se ele ou a arma utilizada contra ele estiver na luz.</p>"
+        },
+        "action->Shadow Veil": {
+          "name": "Véu de Sombras",
+          "description": "<p>Se o sacerdote sombrio for alvo de um ataque corpo a corpo, ele pode usar sua reação para receber +2 de bônus de circunstância na CA contra o ataque acionador.</p>"
+        }
+      }
+    },
+    "Shadow Twigjack": {
+      "name": "Gravetino Sombrio",
+      "publicNotes": "<p>Gravetinos \"verdadeiros\", como eles próprios se consideram, são encontrados em florestas selvagens ao lado das fadas que idolatram.</p>\n<hr />\n<p>Habitantes desajustados das florestas, gravetinos surgem de uma combinação cruel e travessa de fadas com a própria mata onde vivem. O corpo de um gravetino é feito de sarças espinhosas entrelaçadas com cipós. Uma vegetação desgrenhada e musgosa, semelhante a cabelos, cobre sua cabeça. Sua boca não passa de uma fenda de gravetos partidos e lascados que divide seu rosto. Folhas e brotos despontam ao acaso pelo corpo da criatura. Muitas florestas densas de Golarion abrigam pelo menos alguns gravetinos em sua vegetação rasteira.</p>\n<p>Embora sejam truculentos e violentos, gravetinos se importam profundamente com o que consideram suas florestas. Estas criaturas atormentam os forasteiros que se embrenham em seus domínios arborizados, forçando até os mais determinados exploradores, trabalhadores florestais e viajantes a recuar, especialmente quando esses intrusos abrem estradas pela floresta. Entretanto, não são tão territoriais com outras criaturas da floresta. Quando criaturas silvestres, especialmente fadas, se unem contra uma ameaça externa, os gravetinos da região se apresentam prontamente para lutar, mesmo sem serem convidados.</p>",
+      "items": {
+        "strike-melee->Claw": {
+          "name": "Garra"
+        },
+        "strike-ranged->Splinter": {
+          "name": "Lasca"
+        },
+        "action->Bramble Jump": {
+          "name": "Salto nas Sarças",
+          "description": "<p>Quando o gravetino estiver em vegetação rasteira, ele pode se teleportar instantaneamente para um quadrado de vegetação rasteira a até 18 metros (60 pés). Este movimento não aciona reações.</p>"
+        },
+        "action->Splinter Spray": {
+          "name": "Rajada de Lascas",
+          "description": "<p>O gravetino dispara uma saraivada de lascas e sarças de seu corpo, causando @Damage[3d6[piercing]|options:area-damage] de dano em um @Template[type:cone|distance:15]. Cada criatura na área deve tentar um salvamento básico de @Check[reflex|dc:18|basic|options:area-effect]. O gravetino não pode usar Rajada de Lascas novamente por [[/gmr 1d4 #Recharge Splinter Spray]]{1d4 turnos de combate}.</p>"
+        }
+      }
+    },
+    "Shadow Walls": {
+      "name": "Paredes Sombrias",
+      "disable": "<p>@Check[arcana|dc:20], @Check[nature|dc:20], @Check[occultism|dc:20] ou @Check[religion|dc:20] em cada uma das paredes sombrias (desativar três das quatro paredes encerra o perigo), ou ativar o planetário com a <em>estrela apagada</em>, conforme indicado em \"O Planetário de Luz\".</p>",
+      "hpDetails": "PV da parede 15",
+      "routine": "<p>A cada turno, as paredes usam 1 ação. Jogue um [[/gmr 1d10 #Routine Result]]{d10} e consulte o resultado na lista a seguir para determinar qual ação as paredes usam nesse turno de combate.</p>\n<p><strong>1–4 Alvo Único</strong> As paredes golpeiam um herói aleatório na sala. Jogue um [[/gmr 1d4 #Random Hero]]{d4} e conte até o número obtido, começando pelo jogador à sua esquerda, para determinar qual herói é atacado. O açoite sombrio é um Golpe à distância com +10 para acertar. Em um acerto, ele causa @Damage[2d6[void]] de dano (dobrado em um acerto crítico, como de costume).</p>\n<p><strong>5–7 Saraivada das Paredes</strong> Os braços sombrios se projetam de suas respectivas paredes, atacando qualquer um perto de uma parede ativa. Isto atinge qualquer criatura a até 3 metros (10 pés) de uma parede ativa (a até 3 metros (10 pés) de uma mão sombria no mapa), causando @Damage[2d6[void]|options:area-damage] de dano. Cada herói deve tentar um salvamento básico de @Check[reflex|dc:15|basic|options:area-effect], não sofrendo dano em um sucesso crítico, metade do dano em um sucesso, o dano integral em uma falha e o dobro do dano em uma falha crítica.</p>\n<p><strong>8–9 Ataque Dividido</strong> As sombras atacam uma das metades da sala. Jogue [[/gmr 1d20 #Even Western Half, Odd Eastern Half]]{qualquer dado}. Se o resultado for par, elas atacam a metade oeste; caso contrário, atacam a metade leste. Isto causa @Damage[2d6[void]|options:area-damage] de dano a cada criatura nessa metade da sala, e cada herói deve tentar um salvamento básico de @Check[reflex|dc:15|basic|options:area-effect].</p>\n<p><strong>10 Ataque Avassalador</strong> Como o ataque dividido, mas afeta todos na sala.</p>",
+      "items": {
+        "strike-ranged->Shadow Lash": {
+          "name": "Açoite Sombrio",
+          "description": "<p><em>Nota: Este Golpe só pode ser usado com o resultado <strong>Alvo Único</strong> da rotina das Paredes Sombrias.</em></p>"
+        }
+      }
+    },
+    "Shulzara": {
+      "name": "Shulzara",
+      "blurb": "estriga do mar variante",
+      "publicNotes": "<p>Estrigas são predadoras malévolas que usam magia e manipulação para atrair crianças e jovens adultos às suas garras. Elas procuram alvos infelizes, inocentes ou vulneráveis de alguma outra forma, explorando suas fraquezas antes de capturá-los. Uma estriga do mar tem a metade superior do corpo de um humanoide e a metade inferior de um polvo, com pele translúcida e luzes que brilham sob sua carne.</p>",
+      "saveDetails": "+1 de estado em todos os salvamentos contra magia",
+      "items": {
+        "spellcastingEntry->Arcane Spontaneous Spells": {
+          "name": "Magias Arcanas Espontâneas"
+        },
+        "strike-melee->Claw": {
+          "name": "Garra"
+        },
+        "action->+1 Status to All Saves vs. Magic": {
+          "name": "+1 de Estado em Todos os Salvamentos contra Magia"
+        },
+        "action->Slithering Steps": {
+          "name": "Passos Serpenteantes",
+          "description": "<p>Shulzara não é afetada por terreno difícil causado por água.</p>"
+        }
+      }
+    },
+    "Skeletal Giant (BB)": {
+      "name": "Gigante Esquelético (BB)",
+      "publicNotes": "<p>Os ossos reanimados de gigantes são excelentes servos necromânticos, e os gigantes esqueléticos feitos de minotauros com cabeça de touro não são exceção. Esqueletos acéfalos usam táticas semelhantes, portanto, usar um esqueleto maior e mais resistente é a única maneira de um necromante obter um servo mais poderoso.</p>",
+      "tokenName": "Gigante Esquelético",
+      "items": {
+        "armor->Half Plate": {
+          "description": "<Compendium>\n<p>A meia armadura consiste das placas da parte superior do corpo utilizadas na armadura completa, com proteção de placa de aço mais leve ou mais esparsa para os braços e pernas. Isso fornece parte da proteção das armaduras de placas, ao mesmo tempo que permite maior flexibilidade e rapidez. Um conjunto desta armadura vem com uma armadura acolchoada por baixo e um par de manoplas.</p>"
+        },
+        "strike-melee->Greataxe": {
+          "name": "Machado Longo"
+        },
+        "strike-melee->Horns": {
+          "name": "Chifres"
+        },
+        "action->Broad Swipe": {
+          "name": "Arrebatar Amplo",
+          "description": "<p>O gigante esquelético faz dois Golpes com seu machado longo contra dois adversários adjacentes entre si, ambos dentro do alcance dele. O segundo ataque usa a mesma penalidade por ataques múltiplos que o primeiro, mas os ataques que ele fizer depois disso sofrem -10 de penalidade por ataques múltiplos (ou -8 de penalidade por ataques múltiplos com seus chifres).</p>"
+        },
+        "action->Terrifying Charge": {
+          "name": "Investida Aterrorizante",
+          "description": "<p>O gigante Anda e faz um Golpe de chifres, recebendo +4 de bônus de circunstância no dano.</p>\n<p>Se o Golpe acertar, o gigante tenta [[/act demoralize]] o alvo.</p>"
+        }
+      }
+    },
+    "Skeleton Guard (BB)": {
+      "name": "Guarda Esquelético (BB)",
+      "publicNotes": "<p>Feitos de ossos mantidos unidos por necromancia profana, esqueletos costumam ser encontrados assombrando masmorras antigas e patrulhando cemitérios esquecidos. Muitos mentores malignos preferem manter mortos-vivos eternamente vigilantes como lacaios para evitar os cuidados necessários para alimentar e satisfazer as necessidades psicológicas de guardiões vivos.</p>\n<p>Os simples guardas esqueléticos continuam sendo os lacaios esqueléticos mais comuns. Esses esqueletos são acéfalos, o que significa que não conseguem raciocinar de verdade, mas podem cumprir seus deveres básicos de guarda, vigiando e atacando intrusos. Um grupo de vários esqueletos defendendo o mesmo local geralmente consiste em combatentes corpo a corpo e arqueiros que disparam flechas à distância.</p>",
+      "tokenName": "Guarda Esquelético",
+      "items": {
+        "strike-melee->Scimitar": {
+          "name": "Cimitarra"
+        },
+        "strike-melee->Claw": {
+          "name": "Garra"
+        },
+        "strike-ranged->Shortbow": {
+          "name": "Arco Curto"
+        }
+      }
+    },
+    "Slamming Door (BB)": {
+      "name": "Porta Bloqueadora (BB)",
+      "description": "<p>Pisos sensíveis à pressão conectam-se a uma laje de pedra escondida no teto de um corredor.</p>",
+      "disable": "<p>@Check[thievery|dc:15|traits:hazard|name:Disable Floor Panels] nos pisos antes que a laje caia.</p>",
+      "tokenName": "Porta Bloqueadora",
+      "items": {
+        "action->Slam Shut": {
+          "name": "Bloquear com Estrondo",
+          "description": "<p>Quando uma pressão é aplicada em um ladrilho de piso, a porta cai, fechando o corredor. A laje de pedra causa @Damage[3d8[bludgeoning]] de dano a qualquer criatura que estiver abaixo ou adjacente a ela quando cair, empurrando-as para fora do espaço em uma direção aleatória. Quem for bem-sucedido em um salvamento de @Check[reflex|dc:17|options:damaging-effect] não sofre dano e consegue rolar para fora do caminho em uma direção aleatória. Em caso de sucesso crítico, a criatura pode escolher a direção. Erguer a laje requer um teste bem-sucedido de @Check[athletics|dc:25]. Golpear os pisos ligados à armadilha a aciona. A laje usa a mesma CA e os mesmos salvamentos da armadilha, mas tem Dureza 12, 48 PVs (LQ 24).</p>"
+        }
+      }
+    },
+    "Sod Hound (BB)": {
+      "name": "Cão Céspede (BB)",
+      "publicNotes": "<p>Elementais da terra, como cães céspedes, são excelentes guarda-costas para exploradores de cavernas e protetores ideais de locais subterrâneos importantes. Vindos do Plano da Terra, eles costumam aparecer em cavernas nas profundezas do subterrâneo.</p>\n<p>Cães céspedes assumem a forma de caninos musgosos feitos de terra batida e seixos. Eles podem se reunir com outros cães céspedes e viajar em matilha.</p>",
+      "senses": "sentido de cristal 18 metros (60 pés)",
+      "skillSpecialSurvival": {
+        "0": {
+          "label": "para Rastrear"
+        }
+      },
+      "tokenName": "Cão Céspede",
+      "items": {
+        "strike-melee->Jaws": {
+          "name": "Mandíbulas"
+        },
+        "action->Crystal Sense 60 feet": {
+          "name": "Sentido de Cristal 18 metros (60 pés)",
+          "description": "<p>Um cão céspede pode perceber cristais ou gemas a até 18 metros (60 pés).</p>"
+        },
+        "action->Earth Glide": {
+          "name": "Deslizar por Terra",
+          "description": "<p>O cão céspede escava através de qualquer matéria terrosa, incluindo rocha. Ele se move até 6 metros (20 pés), sem deixar túneis ou sinais de sua passagem.</p>"
+        },
+        "action->Knockdown": {
+          "description": "<Compendium>\n<p>Quando o cão céspede obtém sucesso em seu Golpe de mandíbulas, ele pode usar esta ação imediatamente depois para tentar @UUID[Compendium.pf2e.actionspf2e.Item.ge56Lu1xXVFYUnLP]{Derrubar} o alvo. Esse Derrubar não sofre a penalidade por ataques múltiplos do cão céspede nem conta para ela.</p>"
+        }
+      }
+    },
+    "Spear Launcher (BB)": {
+      "name": "Disparador de Lança (BB)",
+      "description": "<p>Uma parede carregada com uma lança oculta se conecta a um ladrilho de piso em um quadrado de 1,5 metro (5 pés).</p>",
+      "disable": "<p>@Check[thievery|dc:18|traits:hazard|name:Disable Mechanism] no ladrilho de piso ou no compartimento da parede.</p>",
+      "tokenName": "Disparador de Lança",
+      "items": {
+        "action->Spear": {
+          "name": "Lança",
+          "description": "<p>Quando uma pressão é aplicada no ladrilho de piso, a armadilha dispara uma lança, fazendo um ataque contra a criatura ou objeto sobre o ladrilho de piso. A armadilha faz um ataque à distância de lança.</p>"
+        },
+        "strike-melee->Spear": {
+          "name": "Lança"
+        }
+      }
+    },
+    "String Slime (BB)": {
+      "name": "Limo Filamentoso (BB)",
+      "skillSpecialAthletics": {
+        "0": {
+          "label": "para Empurrar"
+        }
+      },
+      "tokenName": "Limo Filamentoso",
+      "items": {
+        "strike-melee->Pseudopod": {
+          "name": "Pseudópode"
+        },
+        "action->Motion Sense": {
+          "name": "Sentido de Movimento",
+          "description": "<p>Um limo filamentoso pode sentir movimentos próximos por meio de vibrações e do deslocamento do ar.</p>"
+        },
+        "action->Split": {
+          "name": "Dividir",
+          "description": "<p>Sempre que um limo filamentoso sofreria dano cortante (se não fosse imune) e tiver pelo menos 10 Pontos de Vida, ele se divide em dois limos idênticos com metade dos Pontos de Vida do original. Um limo filamentoso fica no mesmo espaço que o original, e o outro aparece em um espaço adjacente desocupado. Se não houver um espaço adjacente desocupado, mova criaturas e objetos menores para abrir espaço, ou a divisão é cancelada, a critério do Mestre.</p>"
+        },
+        "action->Tag Team": {
+          "name": "Ataque em Dupla",
+          "description": "<p>O limo lança protoplasma ácido em linha reta até outro limo filamentoso a até 9 metros (30 pés). Cada criatura nessa linha sofre @Damage[3d6[acid]] de dano, com um salvamento de @Check[reflex|dc:16|basic|options:area-effect,inflicts:prone]. Uma criatura que falhar no salvamento também fica @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{prostrada}.</p>"
+        }
+      }
+    },
+    "Twigjack (BB)": {
+      "name": "Espinheiro Travesso (BB)",
+      "publicNotes": "<p>Espinheiros travessos \"verdadeiros\", como se consideram, são encontrados em florestas selvagens ao lado das fadas que idolatram.</p>\n<hr />\n<p>Habitantes desajustados das florestas, espinheiros travessos surgem da combinação cruel e brincalhona das fadas com os próprios bosques em que vivem. O corpo de um espinheiro travesso é composto de sarças espinhosas entrelaçadas com vinhas. Uma cobertura desgrenhada e musgosa, semelhante a cabelos, recobre sua cabeça. Sua boca é apenas uma fenda de gravetos partidos e lascados que divide seu rosto. Folhas e brotos novos despontam aleatoriamente pelo corpo da criatura. Muitas florestas densas de Golarion abrigam pelo menos alguns espinheiros travessos em sua vegetação rasteira.</p>\n<p>Embora truculentos e violentos, espinheiros travessos se importam profundamente com o que consideram suas florestas. Essas criaturas atormentam forasteiros que se embrenham em seus domínios florestais, fazendo recuar até mesmo os exploradores, trabalhadores florestais e viajantes mais determinados, especialmente quando esses intrusos abrem estradas pela floresta. Entretanto, não são muito territoriais com outras criaturas da floresta. Quando criaturas silvestres, especialmente fadas, se unem contra uma ameaça externa, os espinheiros travessos da região chegam ávidos por lutar, mesmo sem terem sido convidados.</p>",
+      "tokenName": "Espinheiro Travesso",
+      "items": {
+        "strike-melee->Claw": {
+          "name": "Garra"
+        },
+        "strike-ranged->Splinter": {
+          "name": "Lasca"
+        },
+        "action->Bramble Jump": {
+          "name": "Salto entre Sarças",
+          "description": "<p>Quando o espinheiro travesso está em vegetação rasteira, ele pode se teleportar instantaneamente para um quadrado de vegetação rasteira a até 18 metros (60 pés). Esse movimento não aciona reações.</p>"
+        },
+        "action->Splinter Spray": {
+          "name": "Rajada de Lascas",
+          "description": "<p>O espinheiro travesso expele de seu corpo uma saraivada de lascas e sarças que causa @Damage[4d6[piercing]|options:area-damage] de dano em um @Template[type:cone|distance:15]. Cada criatura na área deve tentar um salvamento de @Check[reflex|dc:20|basic|options:area-effect]. O espinheiro travesso não pode usar Rajada de Lascas novamente por [[/gmr 1d4 #Recharge Splinter Spray]]{1d4 turnos de combate}.</p>"
+        }
+      }
+    },
+    "Umbral Gnome Rockwarden (BB)": {
+      "name": "Gnomo Umbral Guardião das Rochas (BB)",
+      "publicNotes": "<p>Um notável subgrupo de gnomos, chamados gnomos umbrais, costuma ter pele cinza ou marrom com textura pétrea e cabelos finos e claros ou cabeças calvas. Gnomos umbrais são mais numerosos nas Terras Sombrias, onde são conhecidos como drathnelar. Embora não sejam tão sinistros ou implacáveis quanto outros habitantes das Terras Sombrias, aqueles que buscam sua ajuda devem se lembrar de que eles não recebem estranhos de braços abertos.</p>\n<p>Gnomos umbrais guardiões das rochas seguem ensinamentos druídicos e comungam com as influências elementais naturais e os habitantes das Terras Sombrias.</p>",
+      "tokenName": "Gnomo Umbral Guardião das Rochas",
+      "items": {
+        "spellcastingEntry->Spells": {
+          "name": "Magias"
+        },
+        "strike-ranged->Sling": {
+          "name": "Funda"
+        },
+        "strike-melee->Scythe": {
+          "name": "Segadeira"
+        }
+      }
+    },
+    "Umbral Gnome Scout (BB)": {
+      "name": "Gnomo Umbral Batedor (BB)",
+      "publicNotes": "<p>Gnomos umbrais batedores patrulham os túneis que levam a seus assentamentos. Eles usam a escuridão desses túneis para se esconder de possíveis invasores. Embora prefiram usar sua furtividade para reconhecimento, não têm medo de atacar das sombras para lidar com ameaças. Eles são hábeis em se mover entre áreas de escuridão para atacar e recuar.</p>",
+      "skillSpecialStealth": {
+        "0": {
+          "label": "no subterrâneo"
+        }
+      },
+      "tokenName": "Gnomo Umbral Batedor",
+      "items": {
+        "spellcastingEntry->Spells": {
+          "name": "Magias"
+        },
+        "strike-ranged->Sling": {
+          "name": "Funda"
+        },
+        "strike-melee->Sickle": {
+          "name": "Foice"
+        },
+        "action->Hidden Movement": {
+          "name": "Movimento Escondido",
+          "description": "<p>Se o gnomo umbral batedor iniciar seu turno @UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{indetectado} ou @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{escondido} para uma criatura, essa criatura fica @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenida} contra os ataques do gnomo umbral batedor até o final do turno.</p>"
+        }
+      }
+    },
+    "Umbral Gnome Warrior (BB)": {
+      "name": "Gnomo Umbral Guerreiro (BB)",
+      "acDetails": "(20 com escudo erguido)",
+      "publicNotes": "<p>Gnomos umbrais guerreiros logo se lançam à batalha, mas, quando podem escolher, priorizam a defesa de seus semelhantes e de seus lares em vez de táticas mais agressivas. Esses guerreiros costumam trabalhar em grupos e usam seus escudos para interceptar ataques.</p>",
+      "tokenName": "Gnomo Umbral Guerreiro",
+      "items": {
+        "spellcastingEntry->Primal Innate Spells": {
+          "name": "Magias Inatas Primais"
+        },
+        "strike-melee->Spear": {
+          "name": "Lança"
+        },
+        "strike-ranged->Heavy Crossbow": {
+          "name": "Besta Pesada"
+        },
+        "action->Raise a Shield": {
+          "name": "Erguer Escudo",
+          "description": "<p>O gnomo umbral guerreiro ergue seu escudo para receber +2 de bônus de circunstância na CA até o início do próximo turno dele.</p>",
+          "selfEffect": "Efeito: Erguer Escudo"
+        },
+        "action->Shield Block": {
+          "name": "Bloqueio com Escudo",
+          "description": "<p>Se estiver com o escudo erguido, o gnomo umbral guerreiro pode gastar sua reação para bloquear um ataque físico. Reduza a quantidade de dano em 5; em seguida, tanto o gnomo umbral guerreiro quanto seu escudo sofrem todo o dano restante. Isso pode quebrar ou destruir o escudo. O escudo tem um máximo de 20 Pontos de Vida.</p>"
+        }
+      }
+    },
+    "Viper (BB)": {
+      "name": "Víbora (BB)",
+      "publicNotes": "<p>Cada membro desta família de serpentes peçonhentas possui presas longas e articuladas que injetam veneno potente em suas presas. Diferentes víboras injetam diferentes tipos de veneno, que podem causar paralisia, dor e inchaço extremos, coagulação do sangue ou até mesmo a parada súbita do coração da vítima.</p>\n<p>Embora represente uma ameaça física muito menos imponente que uma víbora gigante, uma víbora comum oferece muito mais perigo do que seu tamanho sugere. Uma víbora caça principalmente pequenos mamíferos ou lagartos, mas ataca um humanoide que considere uma ameaça.</p>",
+      "skillSpecialAthletics": {
+        "0": {
+          "label": "para Escalar"
+        }
+      },
+      "tokenName": "Víbora",
+      "items": {
+        "strike-melee->Fangs": {
+          "name": "Presas"
+        },
+        "action->Slink": {
+          "name": "Retirar-se",
+          "description": "<p>Se uma criatura encerrar seu movimento adjacente à víbora ou no espaço dela, a víbora pode usar sua reação para Andar, @UUID[Compendium.pf2e.actionspf2e.Item.pprgrYQ1QnIDGZiy]{Escalar} ou @UUID[Compendium.pf2e.actionspf2e.Item.c8TGiZ48ygoSPofx]{Nadar} até 3 metros (10 pés). Ela deve encerrar seu movimento em um local que não esteja a até 1,5 metro (5 pés) de um adversário. Esse movimento não aciona reações.</p>"
+        },
+        "action->Viper Venom": {
+          "name": "Veneno de Víbora",
+          "description": "<p>Um alvo que sofrer dano das presas da víbora deve obter sucesso em um salvamento de @Check[fortitude|dc:16] ou sofrer @Damage[1d10[poison]] de dano.</p>"
+        }
+      }
+    },
+    "Warg (BB)": {
+      "name": "Warg (BB)",
+      "publicNotes": "<p>Wargs costumam ser confundidos com lobos, mas possuem uma inteligência astuta e a capacidade de falar. Wargs frequentemente formam grupos de caça com orcs e hobgoblins. A maioria dos wargs aceita esse acordo de bom grado, mas, se a comida acabar, eles ficam mais do que dispostos a incluir carne de goblinoide em sua dieta.</p>",
+      "tokenName": "Warg",
+      "items": {
+        "strike-melee->Jaws": {
+          "name": "Mandíbulas"
+        },
+        "action->Avenging Bite": {
+          "name": "Mordida Vingativa",
+          "description": "<p>Quando uma criatura dentro do alcance da mordida do warg ataca um dos aliados dele, o warg pode gastar sua reação para fazer um Golpe de mandíbulas contra essa criatura.</p>"
+        },
+        "action->Pack Attack": {
+          "name": "Ataque de Matilha",
+          "description": "<p>O Golpe de mandíbulas do warg causa 1d4 de dano adicional a criaturas dentro do alcance de dois aliados do warg.</p>"
+        },
+        "action->Shred": {
+          "name": "Dilacerar",
+          "description": "<p>Se o warg tiver uma criatura @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{agarrada}, ele pode gastar uma ação para dilacerá-la com os dentes. A criatura sofre @Damage[1d6[slashing]] de dano e pode tentar um salvamento de @Check[fortitude|dc:18|basic].</p>"
+        },
+        "action->Grab": {
+          "description": "<Compendium>\n<p>Quando o warg obtém sucesso em seu Golpe de mandíbulas, ele pode usar esta ação imediatamente depois para tentar [[/act grapple]] o alvo. Esse Agarrar não sofre a penalidade por ataques múltiplos do warg nem conta para ela.</p>"
+        }
+      }
+    },
+    "Water Scamp (BB)": {
+      "name": "Patife da Água (BB)",
+      "hpDetails": "cura acelerada 2 (enquanto estiver submerso)",
+      "publicNotes": "<p>Patifes elementais são pequenas criaturas semelhantes a morcegos dotadas de poderes elementais. Os patifes da água se distinguem dos demais por sua pelagem lisa, que retém uma camada de água junto à pele. Embora possam voar como seus semelhantes e conjurar água suficiente para nunca ressecar, os patifes da água só saem da água quando precisam.</p>",
+      "tokenName": "Patife da Água",
+      "items": {
+        "spellcastingEntry->Spells": {
+          "name": "Magias"
+        },
+        "strike-melee->Claw": {
+          "name": "Garra"
+        },
+        "action->Fast Healing 2 (While Underwater)": {
+          "name": "Cura Acelerada 2 (Enquanto Estiver Submerso)"
+        },
+        "action->Acid Breath": {
+          "name": "Sopro Ácido",
+          "description": "<p>O patife da água expele ácido que causa @Damage[2d6[acid]|options:area-damage] de dano em um @Template[type:cone|distance:15]. Cada criatura na área deve tentar um salvamento básico de @Check[reflex|dc:17|basic|options:area-effect]. O patife da água não pode usar Sopro Ácido novamente por [[/gmr 1d4 #Recharge Acid Breath]]{1d4 turnos de combate}.</p>"
+        },
+        "action->Drench": {
+          "name": "Encharcar",
+          "description": "<p>O patife da água se sacode, liberando uma quantidade aparentemente inesgotável de água de sua pelagem para apagar todas as chamas não mágicas a até 1,5 metro (5 pés).</p>"
+        }
+      }
+    },
+    "Web Lurker (BB)": {
+      "name": "Espreitador de Teia (BB)",
+      "languages": "falar com aranhas",
+      "publicNotes": "<p>Espreitadores de teia, também conhecidos como ettercaps, são monstros horrendos que não apenas habitam covis de aranhas e enxames, mas também criam e pastoreiam ativamente esses animais daninhos. Espreitadores de teia caçam em florestas, pântanos ou colinas cobertas de arbustos. Eles constroem estruturas com suas teias no alto de árvores ou em desfiladeiros altos e escarpados, e cercam seu território com armadilhas feitas dessas mesmas teias e de materiais naturais.</p>",
+      "tokenName": "Espreitador de Teia",
+      "items": {
+        "strike-melee->Fangs": {
+          "name": "Presas"
+        },
+        "strike-melee->Claw": {
+          "name": "Garra"
+        },
+        "strike-melee->Web": {
+          "name": "Teia"
+        },
+        "action->Spider Speak": {
+          "name": "Falar com Aranhas",
+          "description": "<p>O espreitador de teia pode falar com aranhas e compreendê-las.</p>"
+        },
+        "action->Web Lurker Venom": {
+          "name": "Veneno de Espreitador de Teia",
+          "description": "<p>Um alvo que sofrer dano das presas do espreitador de teia deve obter sucesso em um salvamento de @Check[fortitude|dc:19] ou sofre @Damage[1d12[poison]] de dano e fica @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Desprevenido} por 1 turno de combate.</p>"
+        },
+        "action->Web Trap": {
+          "name": "Armadilha de Teia",
+          "description": "<p>Uma criatura atingida pelo ataque de teia do espreitador de teia fica presa à superfície mais próxima. Ela não pode se mover até obter sucesso em [[/act escape dc=20]]{Escapar}.</p>"
+        }
+      }
+    },
+    "Wight (BB)": {
+      "name": "Inumano (BB)",
+      "publicNotes": "<p>Inumanos são humanoides mortos-vivos que espreitam em cemitérios, catacumbas ou outros locais dos mortos.</p>",
+      "tokenName": "Inumano",
+      "items": {
+        "strike-melee->Claw": {
+          "name": "Garra"
+        },
+        "strike-melee->Dagger": {
+          "name": "Adaga"
+        },
+        "action->Final Spite": {
+          "name": "Rancor Final",
+          "description": "<p>Quando o inumano é reduzido a 0 Pontos de Vida, ele pode usar sua reação para desferir um Golpe antes de ser destruído. Ele não recupera Pontos de Vida com rancor corruptor nesse Golpe.</p>"
+        },
+        "action->Corrupting Spite": {
+          "name": "Rancor Corruptor",
+          "description": "<p>Quando o inumano causa dano a uma criatura viva com seu Golpe de garra ou adaga, ele recupera @Damage[2[healing]] Pontos de Vida e o alvo deve obter sucesso em um salvamento de @Check[fortitude|dc:17|options:damaging-effect] ou sofre @Damage[2] de dano que não pode ser curado. O inumano pode usar rancor corruptor várias vezes, mas uma mesma criatura não pode sofrer mais de 8 de dano incurável. Cada noite completa de descanso cura 2 desse dano incurável, e um dia inteiro de repouso na cama aumenta a recuperação desse dano incurável para 4.</p>"
+        }
+      }
+    },
+    "Wolf (BB)": {
+      "name": "Lobo (BB)",
+      "publicNotes": "<p>Lobos percorrem florestas, colinas e outras terras selvagens, onde vivem e caçam em matilhas. Ao contrário da crença popular, essas matilhas não são lideradas pelo indivíduo mais forte do grupo, mas normalmente consistem em um casal, seus filhotes e os jovens de temporadas reprodutivas anteriores. Os filhotes geralmente deixam a matilha dos pais ao atingir a maturidade, quando procuram parceiros para formar suas próprias matilhas em outros lugares. Lobos normalmente não consideram humanoides como presas, mas circunstâncias extraordinárias podem levá-los a atacar pessoas, especialmente nos meses de inverno e em outras situações nas quais suas presas habituais, como veados e alces, são escassas.</p>",
+      "tokenName": "Lobo",
+      "items": {
+        "strike-melee->Jaws": {
+          "name": "Mandíbulas"
+        },
+        "action->Pack Attack": {
+          "name": "Ataque de Matilha",
+          "description": "<p>O Golpe de mandíbulas do lobo causa 1d4 de dano adicional a criaturas ao alcance de dois aliados do lobo.</p>"
+        },
+        "action->Knockdown": {
+          "description": "<Compendium>\n<p>Quando o lobo obtém sucesso em seu Golpe de mandíbulas, ele pode usar esta ação imediatamente depois para tentar [[/act trip]] o alvo. Esta tentativa de Derrubar não sofre nem conta para a penalidade por ataques múltiplos do lobo.</p>"
+        }
+      }
+    },
+    "Xulgath Leader (BB)": {
+      "name": "Xulgath Líder (BB)",
+      "publicNotes": "<p>Xulgaths líderes demonstram mais força e maior propensão à violência do que os outros membros de uma comunidade xulgath.</p>",
+      "tokenName": "Xulgath Líder",
+      "items": {
+        "strike-melee->Greataxe": {
+          "name": "Machado Longo"
+        },
+        "strike-melee->Jaws": {
+          "name": "Mandíbulas"
+        },
+        "strike-melee->Claw": {
+          "name": "Garra"
+        },
+        "strike-ranged->Javelin": {
+          "name": "Azagaia"
+        },
+        "action->Stench": {
+          "name": "Fedor",
+          "description": "<p>Uma criatura que se aproxime @Template[emanation|distance:30]{a até 9 metros (30 pés)} do xulgath e possa sentir seu cheiro deve tentar um salvamento de @Check[fortitude|dc:19|options:inflicts:sickened]. Em uma falha, a criatura sofre –1 de penalidade de estado em todos os testes e CDs até usar uma ação para ter ânsia de vômito (@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Enjoado 1}). Uma criatura que obtiver sucesso em seu salvamento não é afetada pelo fedor de nenhum xulgath por 1 minuto.</p>"
+        },
+        "action->Swipe": {
+          "name": "Arrebatar",
+          "description": "<p>O xulgath líder desfere dois Golpes com seu machado longo contra dois adversários adjacentes entre si e ao alcance dele, recebendo +1 de bônus de circunstância. O segundo ataque usa a mesma penalidade por ataques múltiplos do primeiro, mas os ataques que o xulgath líder fizer depois disso sofrem –10 de penalidade por ataques múltiplos (ou –8 de penalidade por ataques múltiplos para sua garra).</p>"
+        }
+      }
+    },
+    "Xulgath Warrior (BB)": {
+      "name": "Xulgath Combatente (BB)",
+      "publicNotes": "<p>Humanoides reptilianos que vivem no subterrâneo, os xulgaths, conhecidos como trogloditas por muitos habitantes da superfície, atacam intrusos em seu território assim que os avistam. Eles vivem em comunidades familiares, lutando contra grupos rivais e outros habitantes agressivos do subterrâneo para sobreviver. Ocasionalmente, atacam assentamentos na superfície, geralmente por ordem de líderes cruéis e sanguinários. Um xulgath típico possui escamas cinza-opacas, cinza-escuras ou acinzentadas, uma cauda longa e protuberâncias ósseas ao longo da coluna vertebral.</p>",
+      "tokenName": "Xulgath Combatente",
+      "items": {
+        "strike-melee->Club": {
+          "name": "Clava"
+        },
+        "strike-melee->Jaws": {
+          "name": "Mandíbulas"
+        },
+        "strike-melee->Claw": {
+          "name": "Garra"
+        },
+        "strike-ranged->Javelin": {
+          "name": "Azagaia"
+        },
+        "action->Stench": {
+          "name": "Fedor",
+          "description": "<p>Uma criatura que se aproxime a até 9 metros (30 pés) do xulgath e possa sentir seu cheiro deve tentar um salvamento de @Check[fortitude|dc:16|options:inflicts:sickened]. Em uma falha, a criatura sofre –1 de penalidade de estado em todos os testes e CDs até usar uma ação para ter ânsia de vômito (@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Enjoado 1}). Uma criatura que obtiver sucesso em seu salvamento não é afetada pelo fedor de nenhum xulgath por 1 minuto.</p>"
+        }
+      }
+    },
+    "Zephyr Hawk (BB)": {
+      "name": "Falcão Zéfiro (BB)",
+      "publicNotes": "<p>Elementais do ar, como o falcão zéfiro, apresentam uma variedade de tamanhos e formas. Originários do Plano do Ar, falcões zéfiros costumam ser convocados para servir como mensageiros aéreos. Elementais do ar também podem surgir espontaneamente durante tempestades e tornados poderosos, onde se formam vórtices elementais.</p>\n<p>Falcões zéfiros parecem feitos de nuvens, com formas distintas que lhes conferem a aparência de asas e bicos de pássaros. Quem vê nuvens semelhantes a animais frequentemente está observando elementais do ar sem saber. Falcões zéfiros às vezes flutuam pelas correntes de vento em grandes bandos chamados de revoadas.</p>",
+      "tokenName": "Falcão Zéfiro",
+      "items": {
+        "strike-melee->Wing": {
+          "name": "Asa"
+        },
+        "action->Circling Attack": {
+          "name": "Ataque Circular",
+          "description": "<p>O falcão zéfiro voa até metade de sua Velocidade, desfere dois Golpes de asa e então voa novamente até metade de sua Velocidade para retornar à posição original. A segunda metade desse movimento não aciona reações como Golpe Reativo. O segundo ataque usa a mesma penalidade por ataques múltiplos do primeiro, mas os ataques que ele fizer depois disso sofrem -8 de penalidade por ataques múltiplos.</p>"
+        }
+      }
+    },
+    "Zombie Shambler (BB)": {
+      "name": "Zumbi Cambaleante (BB)",
+      "publicNotes": "<p>O único desejo de um zumbi é devorar os vivos. Arautos da morte desprovidos de pensamento e sempre cambaleantes, zumbis só param quando são destruídos. Entre os mortos-vivos, zumbis costumam ser usados como bucha de canhão, desgastando as defesas antes da chegada de mortos-vivos mais poderosos para desferir o golpe fatal. Zumbis não são capazes de pensar por conta própria, mas podem ser comandados por outros mortos-vivos aliados e por necromantes poderosos.</p>",
+      "tokenName": "Zumbi Cambaleante",
+      "items": {
+        "strike-melee->Fist": {
+          "name": "Punho"
+        },
+        "strike-melee->Jaws": {
+          "name": "Mandíbulas",
+          "description": "<p>Se o zumbi mantiver uma criatura @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Agarrada} ou @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Restringida}, ele pode tentar este Golpe especial contra a criatura agarrada ou restringida.</p>"
+        },
+        "action->Slow": {
+          "name": "Lentidão",
+          "description": "<p>Um zumbi possui apenas 2 ações em seu turno e não pode usar reações.</p>"
+        },
+        "action->Grab": {
+          "description": "<Compendium>\n<p>Quando o zumbi obtém sucesso em seu Golpe de punho, ele pode usar esta ação imediatamente depois para tentar [[/act grapple]] o alvo. Esta tentativa de Agarrar não sofre nem conta para a penalidade por ataques múltiplos do zumbi.</p>"
+        }
+      }
+    }
+  }
+}
