@@ -5181,7 +5181,7 @@
       "source": "Pathfinder Lost Omens Divine Mysteries"
     },
     "Halfling Weapon Familiarity": {
-      "name": "Familiaridade com Armas de Halfling Talento 1",
+      "name": "Familiaridade com Armas de Halfling",
       "description": "<p>Você prefere as armas tradicionais dos halflings e aprendeu a manejá-las com mais eficácia. Você adquire acesso a todas as armas incomuns com o traço halfling. Você tem familiaridade com armas com o traço halfling, bem como fundas e espadas curtas. Para propósitos de proficiência, você trata estas armas marciais como se fossem armas simples, e as que são armas avançadas como armas marciais.</p>\n<p>No 5º nível, sempre que você obtiver um acerto crítico com uma dessas armas, aplique o efeito de especialização de crítico dela.</p>",
       "rules": [
         {
@@ -7675,7 +7675,7 @@
       "source": "Pathfinder Wake the Dead #4"
     },
     "Unconventional Weaponry": {
-      "name": "Armamento Não Convencional Talento 1",
+      "name": "Armamento Não Convencional",
       "description": "<p>Você tem familiaridade com uma arma específica, potencialmente de outra ancestralidade ou cultura. Escolha uma arma incomum simples ou marcial com um traço correspondente a uma ancestralidade (como anão, goblin ou orc) ou que seja comum em outra cultura. Você adquire acesso a essa arma e, para propósitos de proficiência, trata-a como uma arma simples.</p>\n<p>Se for treinado em todas as armas marciais, em vez disso, você pode escolher uma arma avançada incomum com um traço de ancestralidade ou que seja comum em outra cultura. Você adquire acesso à arma escolhida e tem familiaridade com ela. Para propósitos de proficiência, você a trata como uma arma marcial.</p>",
       "source": "Pathfinder Player Core"
     },
@@ -99554,7 +99554,7 @@
       "source": "Pathfinder Dark Archive (Remastered)"
     },
     "Inspire Imitation": {
-      "name": "Inspirar Imitação Talento 5",
+      "name": "Inspirar Imitação",
       "description": "<p>Suas ações inspiram seus aliados a grandes conquistas. Sempre que obtiver sucesso critico em um teste de pericia, voce se qualifica automaticamente para usar a reacao @UUID[Compendium.pf2e.actionspf2e.Item.HCl3pzVefiv9ZKQW]{Auxiliar} ao tentar ajudar um aliado usando a mesma pericia, mesmo sem gastar uma acao para se preparar para isso.</p>",
       "source": "Pathfinder Player Core"
     },
