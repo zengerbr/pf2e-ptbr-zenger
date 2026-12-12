@@ -1,5 +1,7 @@
 # PF2e – Português (Brasil) · Tradução Zenger
 
+> ⚠️ **Em andamento, ainda não está pronta.** Esta tradução está sendo feita aos poucos e muita coisa ainda vai mudar. Já dá para instalar e testar, mas espere textos em inglês, termos sendo revisados e ajustes a cada versão. Ainda faltam, por exemplo, outros bestiários (como o Monster Core 2 e o NPC Core), os diários e as aventuras. Achou um erro? Abra uma [issue](https://github.com/zengerbr/pf2e-ptbr-zenger/issues).
+
 Tradução **não oficial** dos compêndios do sistema [Pathfinder 2e](https://github.com/foundryvtt/pf2e) para o Foundry VTT, em português do Brasil.
 
 - Termos de regra padronizados pelo glossário e pelo índice dos livros em português (ex.: Acionamento, desacelerado, jogada).
