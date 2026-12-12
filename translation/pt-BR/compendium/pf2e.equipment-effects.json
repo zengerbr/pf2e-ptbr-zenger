@@ -56,7 +56,7 @@
       "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.U9XNSFQzCOo6KMD1]{Revestimento Ablativo de Armadura (Menor)}</p>\n<p>O revestimento concede ao usuário da armadura os 5 Pontos de Vida por 1 minuto ou até serem perdidos. Remover o revestimento antes disso o destrói.</p>"
     },
     "Effect: Ablative Armor Plating (Major)": {
-      "name": "Efeito: Revestimento de Armadura Ablativo (Maior)",
+      "name": "Efeito: Revestimento de Armadura Ablativo (Superior)",
       "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.xXvuQABxlRH2HXsO]{Revestimento Ablativo de Armadura (Superior)}</p>\n<p>O revestimento concede ao usuário da armadura os 30 Pontos de Vida por 1 hora ou até serem perdidos. Remover o revestimento antes disso o destrói.</p>"
     },
     "Effect: Ablative Armor Plating (Moderate)": {
@@ -154,7 +154,7 @@
     },
     "Effect: Antifungal Salve": {
       "name": "Efeito: Pomada Antifúngica",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.TEd1rxn3CfPeh0jZ]{Pomada Antifúngica (Menor)}, @UUID[Compendium.pf2e.equipment-srd.Item.QPaArkVoNOBv5YRU]{Pomada Antifúngica (Moderada)}, @UUID[Compendium.pf2e.equipment-srd.Item.8v5fKBgw7jsCBu8U]{Pomada Antifúngica (Maior)}, @UUID[Compendium.pf2e.equipment-srd.Item.rS3DCw5B0fEVICVW]{Pomada Antifúngica (Superior)}</p>\n<p>Você recebe um bônus de item em salvamentos contra aflições fúngicas.</p>"
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.TEd1rxn3CfPeh0jZ]{Pomada Antifúngica (Menor)}, @UUID[Compendium.pf2e.equipment-srd.Item.QPaArkVoNOBv5YRU]{Pomada Antifúngica (Moderada)}, @UUID[Compendium.pf2e.equipment-srd.Item.8v5fKBgw7jsCBu8U]{Pomada Antifúngica (Superior)}, @UUID[Compendium.pf2e.equipment-srd.Item.rS3DCw5B0fEVICVW]{Pomada Antifúngica (Superior)}</p>\n<p>Você recebe um bônus de item em salvamentos contra aflições fúngicas.</p>"
     },
     "Effect: Antiplague": {
       "name": "Efeito: Antipeste",
@@ -219,7 +219,7 @@
     },
     "Effect: Assisted Flight": {
       "name": "Efeito: Voo Assistido",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.KeKtKdzvfLfPW5PK]{Asas Douradas}, @UUID[Compendium.pf2e.equipment-srd.Item.JhBdNkBQMF1QTVt2]{Asas Douradas (Maiores)}, @UUID[Compendium.pf2e.equipment-srd.Item.EJ0KX0DV1BnnuNYv]{Asas Douradas (Superiores)}, @UUID[Compendium.pf2e.equipment-srd.Item.QOD35361DkDqAXaR]{Asas Douradas (Verdadeiras)}</p>\n<p>Você emite luz forte em um raio de 6 metros (20 pés) e luz fraca nos próximos 6 metros (20 pés). Você sofre –2 de penalidade de item em testes de Furtividade para Esconder-se e Esgueirar-se.</p>\n<p>Ao Ativar <em>asas douradas superiores</em>, você também recebe uma Velocidade de voo de 6 metros (20 pés).</p>\n<p>Ao Ativar <em>asas douradas verdadeiras</em>, você também recebe uma Velocidade de voo igual à sua Velocidade ou 7,5 metros (25 pés), o que for maior.</p>"
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.KeKtKdzvfLfPW5PK]{Asas Douradas}, @UUID[Compendium.pf2e.equipment-srd.Item.JhBdNkBQMF1QTVt2]{Asas Douradas (Superiores)}, @UUID[Compendium.pf2e.equipment-srd.Item.EJ0KX0DV1BnnuNYv]{Asas Douradas (Superiores)}, @UUID[Compendium.pf2e.equipment-srd.Item.QOD35361DkDqAXaR]{Asas Douradas (Verdadeiras)}</p>\n<p>Você emite luz forte em um raio de 6 metros (20 pés) e luz fraca nos próximos 6 metros (20 pés). Você sofre –2 de penalidade de item em testes de Furtividade para Esconder-se e Esgueirar-se.</p>\n<p>Ao Ativar <em>asas douradas superiores</em>, você também recebe uma Velocidade de voo de 6 metros (20 pés).</p>\n<p>Ao Ativar <em>asas douradas verdadeiras</em>, você também recebe uma Velocidade de voo igual à sua Velocidade ou 7,5 metros (25 pés), o que for maior.</p>"
     },
     "Effect: Auric Noodles": {
       "name": "Efeito: Macarrão Áurico",
@@ -243,7 +243,7 @@
     },
     "Effect: Banner of the Restful": {
       "name": "Efeito: Estandarte do Repouso",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.xldy59c3WDGYlAYs]{Estandarte do Repouso}, @UUID[Compendium.pf2e.equipment-srd.Item.gIzTEarIzmm037vP]{Estandarte do Repouso (Maior)}, @UUID[Compendium.pf2e.equipment-srd.Item.NpyFguDxjWng8MLU]{Estandarte do Repouso (Superior)}</p>\n<p>Você recebe um bônus de item nas CDs de Percepção.</p>"
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.xldy59c3WDGYlAYs]{Estandarte do Repouso}, @UUID[Compendium.pf2e.equipment-srd.Item.gIzTEarIzmm037vP]{Estandarte do Repouso (Superior)}, @UUID[Compendium.pf2e.equipment-srd.Item.NpyFguDxjWng8MLU]{Estandarte do Repouso (Superior)}</p>\n<p>Você recebe um bônus de item nas CDs de Percepção.</p>"
     },
     "Effect: Barding of the Zephyr": {
       "name": "Efeito: Barda do Zéfiro",
@@ -298,7 +298,7 @@
       "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.9F3d43xMDCJNIkDo]{Mutagênico dos Braços Flexíveis (Menor)}</p>\n<p><strong>Benefício</strong> Você recebe +1 de bônus de item em testes de Acrobatismo para Escapar, Espremer-se e Atravessar acrobaticamente, e seu alcance aumenta em 1,5 metro (5 pés).</p>\n<p><strong>Desvantagem</strong> Você sofre –1 de penalidade em testes de Atletismo, Furtividade, Ladroagem e testes de ataque, e –1 de penalidade por dado de dano em todo o dano de armas e ataques desarmados.</p>"
     },
     "Effect: Bendy-Arm Mutagen (Major)": {
-      "name": "Efeito: Mutagênico de Braço Flexível (Maior)",
+      "name": "Efeito: Mutagênico de Braço Flexível (Superior)",
       "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.bvIVxDq1wh6IavHP]{Mutagênico dos Braços Flexíveis (Superior)}</p>\n<p><strong>Benefício</strong> Você recebe +4 de bônus de item em testes de Acrobatismo para Escapar, Espremer-se e Atravessar acrobaticamente, e seu alcance aumenta em 3 metros (10 pés).</p>\n<p><strong>Desvantagem</strong> Você sofre –1 de penalidade em testes de Atletismo, Furtividade, Ladroagem e testes de ataque, e –1 de penalidade por dado de dano em todo o dano de armas e ataques desarmados.</p>"
     },
     "Effect: Bendy-Arm Mutagen (Moderate)": {
@@ -307,14 +307,14 @@
     },
     "Effect: Bestial Mutagen (Greater)": {
       "name": "Efeito: Mutagênico Bestial (Maior)",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.gDheph8YteBtnyKp]{Mutagênico Bestial (Maior)}</p>\n<p>Você recebe +3 de bônus de item em testes de Atletismo e testes de ataque desarmado. Você recebe um ataque desarmado de garra (3d8 de dano cortante) com o traço ágil e um ataque desarmado de mandíbulas (3d10 de dano perfurante).</p>\n<p>Você sofre –2 de penalidade em salvamentos de Reflexos e testes de Acrobatismo e Furtividade.</p>"
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.gDheph8YteBtnyKp]{Mutagênico Bestial (Superior)}</p>\n<p>Você recebe +3 de bônus de item em testes de Atletismo e testes de ataque desarmado. Você recebe um ataque desarmado de garra (3d8 de dano cortante) com o traço ágil e um ataque desarmado de mandíbulas (3d10 de dano perfurante).</p>\n<p>Você sofre –2 de penalidade em salvamentos de Reflexos e testes de Acrobatismo e Furtividade.</p>"
     },
     "Effect: Bestial Mutagen (Lesser)": {
       "name": "Efeito: Mutagênico Bestial (Menor)",
       "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.IQK9N2mEOyAj3iWU]{Mutagênico Bestial (Menor)}</p>\n<p>Você recebe +1 de bônus de item em testes de Atletismo e testes de ataque desarmado. Você recebe um ataque desarmado de garra (1d4 de dano cortante) com o traço ágil e um ataque desarmado de mandíbulas (1d6 de dano perfurante).</p>\n<p>Você sofre –2 de penalidade em salvamentos de Reflexos e testes de Acrobatismo e Furtividade.</p>"
     },
     "Effect: Bestial Mutagen (Major)": {
-      "name": "Efeito: Mutagênico Bestial (Maior)",
+      "name": "Efeito: Mutagênico Bestial (Superior)",
       "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.nS75vsM3x5jxlUqn]{Mutagênico Bestial (Superior)}</p>\n<p>Você recebe +4 de bônus de item em testes de Atletismo e testes de ataque desarmado. Você recebe um ataque desarmado de garra (4d8 de dano cortante) com o traço ágil e um ataque desarmado de mandíbulas (4d10 de dano perfurante). Você recebe Especialização em Armas com a garra e as mandíbulas, ou Especialização em Armas Maior se já possuir Especialização em Armas com esses ataques desarmados.</p>\n<p>Você sofre –2 de penalidade em salvamentos de Reflexos e testes de Acrobatismo e Furtividade.</p>"
     },
     "Effect: Bestial Mutagen (Moderate)": {
@@ -348,7 +348,7 @@
       "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.AUJfvrouapAeC4Mg]{Lâmina das Quatro Energias}, @UUID[Compendium.pf2e.equipment-srd.Item.AWUzApS5PPwt3TCI]{Lâmina das Quatro Energias (Maior)}</p>\n<p>A arma recebe a runa <em>corrosiva</em>, <em>flamejante</em>, <em>congelante</em> ou <em>chocante</em> (runas maiores para a <em>lâmina das quatro energias maior</em>).</p>"
     },
     "Effect: Blast Boots (Major)": {
-      "name": "Efeito: Botas de Explosão (Maiores)",
+      "name": "Efeito: Botas de Explosão (Superiores)",
       "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.sK2zEyhxxP6UnhQk]{Botas de Propulsão (Superiores)}</p>\n<p>Você recebe Velocidade de voo de 9 metros (30 pés).</p>"
     },
     "Effect: Blast Suit": {
@@ -361,7 +361,7 @@
     },
     "Effect: Blazing Banner": {
       "name": "Efeito: Estandarte Flamejante",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.LTepkOAQfuMKj401]{Estandarte Flamejante}, @UUID[Compendium.pf2e.equipment-srd.Item.WZjEGBpI5evPkZTj]{Estandarte Flamejante (Maior)}, @UUID[Compendium.pf2e.equipment-srd.Item.6ULZ5To69HSNrfzE]{Estandarte Flamejante (Superior)}</p>\n<p>Sempre que você obtiver um sucesso crítico em um Golpe, o Golpe causa dano persistente de fogo adicional.</p>"
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.LTepkOAQfuMKj401]{Estandarte Flamejante}, @UUID[Compendium.pf2e.equipment-srd.Item.WZjEGBpI5evPkZTj]{Estandarte Flamejante (Superior)}, @UUID[Compendium.pf2e.equipment-srd.Item.6ULZ5To69HSNrfzE]{Estandarte Flamejante (Superior)}</p>\n<p>Sempre que você obtiver um sucesso crítico em um Golpe, o Golpe causa dano persistente de fogo adicional.</p>"
     },
     "Effect: Blight Breath": {
       "name": "Efeito: Sopro da Praga",
@@ -401,7 +401,7 @@
     },
     "Effect: Bolster Life": {
       "name": "Efeito: Fortalecer a Vida",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.8WxFFZm6OcBCCARR]{Coração de Alma}, @UUID[Compendium.pf2e.equipment-srd.Item.5nNs3OFkRXH8yU1D]{Coração de Alma (Maior)}, @UUID[Compendium.pf2e.equipment-srd.Item.05h3LWflr74iJiVg]{Coração de Alma (Superior)}</p>\n<p>Você recebe Pontos de Vida temporários.</p>"
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.8WxFFZm6OcBCCARR]{Coração de Alma}, @UUID[Compendium.pf2e.equipment-srd.Item.5nNs3OFkRXH8yU1D]{Coração de Alma (Superior)}, @UUID[Compendium.pf2e.equipment-srd.Item.05h3LWflr74iJiVg]{Coração de Alma (Superior)}</p>\n<p>Você recebe Pontos de Vida temporários.</p>"
     },
     "Effect: Bolstering Croak": {
       "name": "Efeito: Coaxo Revigorante",
@@ -649,14 +649,14 @@
     },
     "Effect: Cognitive Mutagen (Greater)": {
       "name": "Efeito: Mutagênico Cognitivo (Maior)",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.ZGojRKG1yYiVWemR]{Mutagênico Cognitivo (Maior)}</p>\n<p><strong>Benefício</strong> Você recebe +3 de bônus de item em testes de Arcanismo, Manufatura, Saber, Ocultismo e Sociedade e em todos os testes para Recordar Conhecimento. Suas falhas críticas em testes para Recordar Conhecimento se tornam falhas.</p>\n<p><strong>Desvantagem</strong> Você sofre –2 de penalidade em testes de ataque com armas e ataques desarmados, testes de Atletismo e testes de Acrobatismo. Você pode carregar 2 Volumes a menos que o normal antes de ficar sobrecarregado, e o Volume máximo que pode carregar é reduzido em 4.</p>"
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.ZGojRKG1yYiVWemR]{Mutagênico Cognitivo (Superior)}</p>\n<p><strong>Benefício</strong> Você recebe +3 de bônus de item em testes de Arcanismo, Manufatura, Saber, Ocultismo e Sociedade e em todos os testes para Recordar Conhecimento. Suas falhas críticas em testes para Recordar Conhecimento se tornam falhas.</p>\n<p><strong>Desvantagem</strong> Você sofre –2 de penalidade em testes de ataque com armas e ataques desarmados, testes de Atletismo e testes de Acrobatismo. Você pode carregar 2 Volumes a menos que o normal antes de ficar sobrecarregado, e o Volume máximo que pode carregar é reduzido em 4.</p>"
     },
     "Effect: Cognitive Mutagen (Lesser)": {
       "name": "Efeito: Mutagênico Cognitivo (Menor)",
       "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.wbr6rkyaVYnDhdgV]{Mutagênico Cognitivo (Menor)}</p>\n<p><strong>Benefício</strong> Você recebe +1 de bônus de item em testes de Arcanismo, Manufatura, Saber, Ocultismo e Sociedade e em todos os testes para Recordar Conhecimento. Suas falhas críticas em testes para Recordar Conhecimento se tornam falhas.</p>\n<p><strong>Desvantagem</strong> Você sofre –2 de penalidade em testes de ataque com armas e ataques desarmados, testes de Atletismo e testes de Acrobatismo. Você pode carregar 2 Volumes a menos que o normal antes de ficar sobrecarregado, e o Volume máximo que pode carregar é reduzido em 4.</p>"
     },
     "Effect: Cognitive Mutagen (Major)": {
-      "name": "Efeito: Mutagênico Cognitivo (Maior)",
+      "name": "Efeito: Mutagênico Cognitivo (Superior)",
       "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.VBK9i74dry8yf8f0]{Mutagênico Cognitivo (Superior)}</p>\n<p><strong>Benefício</strong> Você recebe +4 de bônus de item em testes de Arcanismo, Manufatura, Saber, Ocultismo e Sociedade e em todos os testes para Recordar Conhecimento. Suas falhas críticas em testes para Recordar Conhecimento se tornam falhas.</p>\n<p><strong>Desvantagem</strong> Você sofre –2 de penalidade em testes de ataque com armas e ataques desarmados, testes de Atletismo e testes de Acrobatismo. Você pode carregar 2 Volumes a menos que o normal antes de ficar sobrecarregado, e o Volume máximo que pode carregar é reduzido em 4.</p>"
     },
     "Effect: Cognitive Mutagen (Moderate)": {
@@ -749,7 +749,7 @@
     },
     "Effect: Crystal Shards": {
       "name": "Efeito: Estilhaços de Cristal",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.V4wgOWYmHlbSZsVG]{Estilhaços de Cristal (Moderados)}, @UUID[Compendium.pf2e.equipment-srd.Item.ivaL0xt33k6QNwQK]{Estilhaços de Cristal (Maiores)}, @UUID[Compendium.pf2e.equipment-srd.Item.V2knI4GpdJYLupjg]{Estilhaços de Cristal (Superiores)}</p>\n<p>Enquanto o dano de sangramento persistir, você também sofre –1,5 metro (–5 pés) de penalidade em suas Velocidades.</p>"
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.V4wgOWYmHlbSZsVG]{Estilhaços de Cristal (Moderados)}, @UUID[Compendium.pf2e.equipment-srd.Item.ivaL0xt33k6QNwQK]{Estilhaços de Cristal (Superiores)}, @UUID[Compendium.pf2e.equipment-srd.Item.V2knI4GpdJYLupjg]{Estilhaços de Cristal (Superiores)}</p>\n<p>Enquanto o dano de sangramento persistir, você também sofre –1,5 metro (–5 pés) de penalidade em suas Velocidades.</p>"
     },
     "Effect: Curse of Potent Poison": {
       "name": "Efeito: Maldição do Veneno Potente",
@@ -768,7 +768,7 @@
       "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.Y8115p3cmQJBqk5d]{Elixir de Visão no Escuro (Moderado)}</p>\n<p>Você adquire visão no escuro</p>"
     },
     "Effect: Dawnfire Beacon (Major)": {
-      "name": "Efeito: Farol do Fogo da Alvorada (Maior)",
+      "name": "Efeito: Farol do Fogo da Alvorada (Superior)",
       "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.a0qkmzbhgq6o1eSU]{Farol do Fogo da Aurora (Superior)}</p>\n<p>Você recebe +1 de bônus de estado em salvamentos contra efeitos profanos.</p>"
     },
     "Effect: Daybreak Ammunition": {
@@ -788,7 +788,7 @@
       "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.JPALWW3w4z8STAYV]{Mutagênico de Peso Morto (Menor)}</p>\n<p><strong>Benefício</strong> Você recebe +1 de bônus de item em testes de Atletismo para @UUID[Compendium.pf2e.actionspf2e.Item.7blmbDrQFNfdT731]{Empurrar} e @UUID[Compendium.pf2e.actionspf2e.Item.ge56Lu1xXVFYUnLP]{Derrubar}, em suas CDs de Fortitude e Reflexos contra tentativas de lhe Empurrar ou Derrubar e em salvamentos contra efeitos que tentem forçá-lo a se mover ou deixá-lo @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{prostrado}.</p>\n<p><strong>Desvantagem</strong> Você fica @UUID[Compendium.pf2e.conditionitems.Item.D5mg6Tc7Jzrj6ro7]{sobrecarregado} e não pode remover essa condição enquanto estiver sob os efeitos do mutagênico.</p>"
     },
     "Effect: Deadweight Mutagen (Major)": {
-      "name": "Efeito: Mutagênico Peso Morto (Maior)",
+      "name": "Efeito: Mutagênico Peso Morto (Superior)",
       "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.Wx5WhSNOmeICgHSC]{Mutagênico de Peso Morto (Superior)}</p>\n<p><strong>Benefício</strong> Você recebe +4 de bônus de item em testes de Atletismo para @UUID[Compendium.pf2e.actionspf2e.Item.7blmbDrQFNfdT731]{Empurrar} e @UUID[Compendium.pf2e.actionspf2e.Item.ge56Lu1xXVFYUnLP]{Derrubar}, em suas CDs de Fortitude e Reflexos contra tentativas de lhe Empurrar ou Derrubar e em salvamentos contra efeitos que tentem forçá-lo a se mover ou deixá-lo @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{prostrado}. Você pode tentar Empurrar ou Derrubar criaturas até três categorias de tamanho maiores que você.</p>\n<p><strong>Desvantagem</strong> Você fica @UUID[Compendium.pf2e.conditionitems.Item.D5mg6Tc7Jzrj6ro7]{sobrecarregado} e não pode remover essa condição enquanto estiver sob os efeitos do mutagênico.</p>"
     },
     "Effect: Deadweight Mutagen (Moderate)": {
@@ -913,10 +913,10 @@
     },
     "Effect: Dragon's Blood Pudding": {
       "name": "Efeito: Pudim de Sangue de Dragão",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.fzAkwYDi8sXWfCNu]{Pudim de Sangue de Dragão (Moderado)}, @UUID[Compendium.pf2e.equipment-srd.Item.QrjeT3xBssyjvEHQ]{Pudim de Sangue de Dragão (Maior)}</p>\n<p>Você fica acelerado. Você pode usar a ação adicional para Dar um Passo, Andar, Golpear ou Desmoralizar. Você recebe um bônus de item em testes de Intimidação para Desmoralizar.</p>"
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.fzAkwYDi8sXWfCNu]{Pudim de Sangue de Dragão (Moderado)}, @UUID[Compendium.pf2e.equipment-srd.Item.QrjeT3xBssyjvEHQ]{Pudim de Sangue de Dragão (Superior)}</p>\n<p>Você fica acelerado. Você pode usar a ação adicional para Dar um Passo, Andar, Golpear ou Desmoralizar. Você recebe um bônus de item em testes de Intimidação para Desmoralizar.</p>"
     },
     "Effect: Dragon's Blood Pudding (Major)": {
-      "name": "Efeito: Pudim de Sangue de Dragão (Maior)",
+      "name": "Efeito: Pudim de Sangue de Dragão (Superior)",
       "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.kUvjWSGWpwBvTVax]{Pudim de Sangue de Dragão (Superior)}</p>\n<p>Você fica acelerado. Você pode usar a ação adicional para Dar um Passo, Andar, Golpear ou Desmoralizar. Você recebe um bônus de item de +4 em testes de Intimidação para Desmoralizar.</p>"
     },
     "Effect: Dragon's Eye Charm": {
@@ -948,7 +948,7 @@
       "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.GS4YvQieBS11JNYR]{Mutagênico de Coração de Dragonete (Menor)}</p>\n<p><strong>Benefício</strong> Você recebe um bônus de item de +4 na CA, um limite de Destreza de +2 e um bônus de item de +1 em testes de Percepção.</p>\n<p><strong>Desvantagem</strong> Você sofre uma penalidade de -1 em salvamentos de Vontade, salvamentos de Reflexos e todos os testes de perícia para Recordar Conhecimento.</p>"
     },
     "Effect: Drakeheart Mutagen (Major)": {
-      "name": "Efeito: Mutagênico de Coração de Draco (Maior)",
+      "name": "Efeito: Mutagênico de Coração de Draco (Superior)",
       "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.M4ZOHOlne43ArjOC]{Mutagênico de Coração de Dragonete (Superior)}</p>\n<p><strong>Benefício</strong> Você recebe um bônus de item de +7 na CA, um limite de Destreza de +2 e um bônus de item de +4 em testes de Percepção.</p>\n<p><strong>Desvantagem</strong> Você sofre uma penalidade de -1 em salvamentos de Vontade, salvamentos de Reflexos e todos os testes de perícia para Recordar Conhecimento.</p>"
     },
     "Effect: Drakeheart Mutagen (Moderate)": {
@@ -1005,7 +1005,7 @@
     },
     "Effect: Elixir of Life": {
       "name": "Efeito: Elixir da Vida",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.hDLbR56Id2OtU318]{Elixir da Vida (Mínimo)}, @UUID[Compendium.pf2e.equipment-srd.Item.TZUskLT7yvP7N2co]{Elixir da Vida (Menor)}, @UUID[Compendium.pf2e.equipment-srd.Item.c21stU5rhN4F2fZl]{Elixir da Vida (Moderado)}, @UUID[Compendium.pf2e.equipment-srd.Item.mYozcVg9fQY6zO7C]{Elixir da Vida (Maior)}, @UUID[Compendium.pf2e.equipment-srd.Item.AmxSqEoFhRLMYd1W]{Elixir da Vida (Superior)}, @UUID[Compendium.pf2e.equipment-srd.Item.qK964kZz1ALcysOa]{Elixir da Vida (Verdadeiro)}</p>\n<p>Você recebe um bônus de item em salvamentos contra doenças e venenos.</p>"
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.hDLbR56Id2OtU318]{Elixir da Vida (Mínimo)}, @UUID[Compendium.pf2e.equipment-srd.Item.TZUskLT7yvP7N2co]{Elixir da Vida (Mínimo)}, @UUID[Compendium.pf2e.equipment-srd.Item.c21stU5rhN4F2fZl]{Elixir da Vida (Moderado)}, @UUID[Compendium.pf2e.equipment-srd.Item.mYozcVg9fQY6zO7C]{Elixir da Vida (Maior)}, @UUID[Compendium.pf2e.equipment-srd.Item.AmxSqEoFhRLMYd1W]{Elixir da Vida (Superior)}, @UUID[Compendium.pf2e.equipment-srd.Item.qK964kZz1ALcysOa]{Elixir da Vida (Verdadeiro)}</p>\n<p>Você recebe um bônus de item em salvamentos contra doenças e venenos.</p>"
     },
     "Effect: Elysian Dew": {
       "name": "Efeito: Orvalho Elisiano",
@@ -1065,7 +1065,7 @@
     },
     "Effect: Energizing Vial - Weapon": {
       "name": "Efeito: Frasco Energizante - Arma",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.il21KgU7BjYlnaUD]{Frasco Energizante}, @UUID[Compendium.pf2e.equipment-srd.Item.AxW9mJMsANxHM3fQ]{Frasco Energizante (Maior)}, @UUID[Compendium.pf2e.equipment-srd.Item.ZkXHrYuCQvQcXB4X]{Frasco Energizante (Superior)}</p>\n<p>Golpes com a arma causam dano persistente de eletricidade até o final de seu próximo turno.</p>"
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.il21KgU7BjYlnaUD]{Frasco Energizante}, @UUID[Compendium.pf2e.equipment-srd.Item.AxW9mJMsANxHM3fQ]{Frasco Energizante (Superior)}, @UUID[Compendium.pf2e.equipment-srd.Item.ZkXHrYuCQvQcXB4X]{Frasco Energizante (Superior)}</p>\n<p>Golpes com a arma causam dano persistente de eletricidade até o final de seu próximo turno.</p>"
     },
     "Effect: Energy Adaptive": {
       "name": "Efeito: Adaptativa de Energia",
@@ -1174,7 +1174,7 @@
     },
     "Effect: Exsanguinating Ammunition": {
       "name": "Efeito: Munição Exsanguinante",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.QMTW4MjXMIUGp41b]{Munição Exsanguinante}, @UUID[Compendium.pf2e.equipment-srd.Item.5Q6EFM1MSRX6WNTE]{Munição Exsanguinante (Maior)}, @UUID[Compendium.pf2e.equipment-srd.Item.c6HS4K7omXsmZiZT]{Munição Exsanguinante (Maior)}</p>\n<p>Você recebe fraqueza a dano persistente de sangramento. Além disso, pela duração do efeito, a CD de quaisquer testes simples para encerrar dano persistente de sangramento aumenta de 15 para 17 (de 10 para 12 ao receber ajuda particularmente eficaz).</p>"
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.QMTW4MjXMIUGp41b]{Munição Exsanguinante}, @UUID[Compendium.pf2e.equipment-srd.Item.5Q6EFM1MSRX6WNTE]{Munição Exsanguinante (Superior)}, @UUID[Compendium.pf2e.equipment-srd.Item.c6HS4K7omXsmZiZT]{Munição Exsanguinante (Superior)}</p>\n<p>Você recebe fraqueza a dano persistente de sangramento. Além disso, pela duração do efeito, a CD de quaisquer testes simples para encerrar dano persistente de sangramento aumenta de 15 para 17 (de 10 para 12 ao receber ajuda particularmente eficaz).</p>"
     },
     "Effect: Extra Warming": {
       "name": "Efeito: Aquecimento Extra",
@@ -1206,7 +1206,7 @@
     },
     "Effect: Fanged Rune Animal Form": {
       "name": "Efeito: Forma Animal da Runa Dentada",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.cvb47A6K1w7RfNiv]{Dentada (Maior)}, @UUID[Compendium.pf2e.equipment-srd.Item.qL1S3vGfv8Dh5yAE]{Dentada (Maior)}</p>\n<p>Você recebe visão na penumbra e um bônus de item em sua Velocidade. Uma runa <em>maior</em> também concede faro impreciso com alcance de 9 metros (30 pés).</p>"
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.cvb47A6K1w7RfNiv]{Dentada (Superior)}, @UUID[Compendium.pf2e.equipment-srd.Item.qL1S3vGfv8Dh5yAE]{Dentada (Superior)}</p>\n<p>Você recebe visão na penumbra e um bônus de item em sua Velocidade. Uma runa <em>maior</em> também concede faro impreciso com alcance de 9 metros (30 pés).</p>"
     },
     "Effect: Featherlight Fletching": {
       "name": "Efeito: Empenagem Levíssima",
@@ -1214,7 +1214,7 @@
     },
     "Effect: Fetters": {
       "name": "Efeito: Grilhões",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.Am6hzkEQ6UutRi7W]{Grilhões (Simples)}, @UUID[Compendium.pf2e.equipment-srd.Item.SNwD9nB2l940RsPt]{Grilhões (Medianos)}, @UUID[Compendium.pf2e.equipment-srd.Item.k6zhPb3lTdfXM2vi]{Grilhões (Bons)}, @UUID[Compendium.pf2e.equipment-srd.Item.RezZFp7XxCP20HVc]{Grilhões (Superiores)}</p>\n<p>Você sofre –6 metros (–20 pés) de penalidade de circunstância em sua Velocidade e deve obter sucesso em um teste simples CD 11 sempre que usar uma ação de manuseio, ou essa ação falha.</p>"
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.Am6hzkEQ6UutRi7W]{Grilhões (Simples)}, @UUID[Compendium.pf2e.equipment-srd.Item.SNwD9nB2l940RsPt]{Grilhões (Medianos)}, @UUID[Compendium.pf2e.equipment-srd.Item.k6zhPb3lTdfXM2vi]{Algemas (Boas)}, @UUID[Compendium.pf2e.equipment-srd.Item.RezZFp7XxCP20HVc]{Algemas (Superiores)}</p>\n<p>Você sofre –6 metros (–20 pés) de penalidade de circunstância em sua Velocidade e deve obter sucesso em um teste simples CD 11 sempre que usar uma ação de manuseio, ou essa ação falha.</p>"
     },
     "Effect: Fey Feast Penalty": {
       "name": "Efeito: Penalidade do Banquete Feérico",
@@ -1254,15 +1254,15 @@
     },
     "Effect: Five-Feather Wreath - Armor": {
       "name": "Efeito: Grinalda de Cinco Penas - Armadura",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.5p4ORuCLOKePxUUR]{Grinalda de Cinco Penas}, @UUID[Compendium.pf2e.equipment-srd.Item.alV162EF3qZrbxt0]{Grinalda de Cinco Penas (Maior)}, @UUID[Compendium.pf2e.equipment-srd.Item.VmmlkU5qJHcTunXV]{Grinalda de Cinco Penas (Maior)}</p>\n<p>Você recebe um bônus de item em testes de Acrobatismo e resistência a dano de queda.</p>"
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.5p4ORuCLOKePxUUR]{Grinalda de Cinco Penas}, @UUID[Compendium.pf2e.equipment-srd.Item.alV162EF3qZrbxt0]{Grinalda de Cinco Penas (Superior)}, @UUID[Compendium.pf2e.equipment-srd.Item.VmmlkU5qJHcTunXV]{Grinalda de Cinco Penas (Superior)}</p>\n<p>Você recebe um bônus de item em testes de Acrobatismo e resistência a dano de queda.</p>"
     },
     "Effect: Flaming Star - Armor": {
       "name": "Efeito: Estrela Flamejante - Armadura",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.FkII0xws6an5vFSS]{Estrela Flamejante}, @UUID[Compendium.pf2e.equipment-srd.Item.FMtUVzTDiTbxXMN9]{Estrela Flamejante (Maior)}, @UUID[Compendium.pf2e.equipment-srd.Item.XJZTTkI3ERnu6iFf]{Estrela Flamejante (Maior)}</p>\n<p>Você recebe resistência a fogo.</p>"
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.FkII0xws6an5vFSS]{Estrela Flamejante}, @UUID[Compendium.pf2e.equipment-srd.Item.FMtUVzTDiTbxXMN9]{Estrela Flamejante (Superior)}, @UUID[Compendium.pf2e.equipment-srd.Item.XJZTTkI3ERnu6iFf]{Estrela Flamejante (Superior)}</p>\n<p>Você recebe resistência a fogo.</p>"
     },
     "Effect: Flaming Star - Weapon": {
       "name": "Efeito: Estrela Flamejante - Arma",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.FkII0xws6an5vFSS]{Estrela Flamejante}, @UUID[Compendium.pf2e.equipment-srd.Item.FMtUVzTDiTbxXMN9]{Estrela Flamejante (Maior)}, @UUID[Compendium.pf2e.equipment-srd.Item.XJZTTkI3ERnu6iFf]{Estrela Flamejante (Maior)}</p>\n<p>Seus Golpes com a arma causam um dado adicional de dano de fogo.</p>"
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.FkII0xws6an5vFSS]{Estrela Flamejante}, @UUID[Compendium.pf2e.equipment-srd.Item.FMtUVzTDiTbxXMN9]{Estrela Flamejante (Superior)}, @UUID[Compendium.pf2e.equipment-srd.Item.XJZTTkI3ERnu6iFf]{Estrela Flamejante (Superior)}</p>\n<p>Seus Golpes com a arma causam um dado adicional de dano de fogo.</p>"
     },
     "Effect: Flask of Fellowship": {
       "name": "Efeito: Frasco da Camaradagem",
@@ -1393,7 +1393,7 @@
       "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.NtUB9xqRZQ2duOUo]{Arapuca Cintilante}</p>\n<p>Você sofre –1 de penalidade de estado em testes de Furtividade.</p>"
     },
     "Effect: Glow Rod": {
-      "name": "Efeito: Bastão Luminescente",
+      "name": "Efeito: Bastão Solar",
       "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.y4WJY8rCbY6d1MET]{Bastão Luminoso}</p>\n<p>O bastão emite luz forte em um raio de 6 metros (20 pés) (e luz fraca pelos próximos 12 metros (40 pés)).</p>"
     },
     "Effect: Glowing Lantern Fruit (Lantern Light)": {
@@ -1423,11 +1423,11 @@
     },
     "Effect: Goo Grenade": {
       "name": "Efeito: Granada de Gosma",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.t2A5PzInAqmErLzK]{Granada de Gosma (Menor)}, @UUID[Compendium.pf2e.equipment-srd.Item.wi97vRj8IXx3wLmZ]{Granada de Gosma (Moderada)}, @UUID[Compendium.pf2e.equipment-srd.Item.SAtG9jrqey2y8EGb]{Granada de Gosma (Maior)}, @UUID[Compendium.pf2e.equipment-srd.Item.W0RWd2E0jkF2ZXhf]{Granada de Gosma (Maior)}</p>\n<p>Você sofre uma penalidade de circunstância em suas Velocidades.</p>"
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.t2A5PzInAqmErLzK]{Granada de Gosma (Menor)}, @UUID[Compendium.pf2e.equipment-srd.Item.wi97vRj8IXx3wLmZ]{Granada de Gosma (Moderada)}, @UUID[Compendium.pf2e.equipment-srd.Item.SAtG9jrqey2y8EGb]{Granada de Gosma (Superior)}, @UUID[Compendium.pf2e.equipment-srd.Item.W0RWd2E0jkF2ZXhf]{Granada de Gosma (Superior)}</p>\n<p>Você sofre uma penalidade de circunstância em suas Velocidades.</p>"
     },
     "Effect: Goz Mask (Major)": {
-      "name": "Efeito: Máscara de Goz (Maior)",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.qixSKcFT1OA4mIkp]{Máscara de Goz (Maior)}</p>\n<p>Você recebe visão no escuro.</p>"
+      "name": "Efeito: Máscara de Goz (Superior)",
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.qixSKcFT1OA4mIkp]{Máscara de Goz (Superior)}</p>\n<p>Você recebe visão no escuro.</p>"
     },
     "Effect: Grasp of Droskar": {
       "name": "Efeito: Garra de Droskar",
@@ -1684,11 +1684,11 @@
     },
     "Effect: Jolt Coil - Armor": {
       "name": "Efeito: Bobina de Choque - Armadura",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.0gxqSZhYdOeJhPrp]{Bobina de Choque}, @UUID[Compendium.pf2e.equipment-srd.Item.auEm7vmpG9V8xpAJ]{Bobina de Choque (Maior)}, @UUID[Compendium.pf2e.equipment-srd.Item.TucjFO5NQHvUUc7a]{Bobina de Choque (Maior)}</p>\n<p>Você recebe resistência a eletricidade.</p>"
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.0gxqSZhYdOeJhPrp]{Bobina de Choque}, @UUID[Compendium.pf2e.equipment-srd.Item.auEm7vmpG9V8xpAJ]{Bobina de Choque (Superior)}, @UUID[Compendium.pf2e.equipment-srd.Item.TucjFO5NQHvUUc7a]{Bobina de Choque (Superior)}</p>\n<p>Você recebe resistência a eletricidade.</p>"
     },
     "Effect: Jolt Coil - Weapon": {
       "name": "Efeito: Bobina de Choque - Arma",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.0gxqSZhYdOeJhPrp]{Bobina de Choque}, @UUID[Compendium.pf2e.equipment-srd.Item.auEm7vmpG9V8xpAJ]{Bobina de Choque (Maior)}, @UUID[Compendium.pf2e.equipment-srd.Item.TucjFO5NQHvUUc7a]{Bobina de Choque (Maior)}</p>\n<p>Golpes com a arma causam dano de eletricidade adicional até o final de seu próximo turno.</p>"
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.0gxqSZhYdOeJhPrp]{Bobina de Choque}, @UUID[Compendium.pf2e.equipment-srd.Item.auEm7vmpG9V8xpAJ]{Bobina de Choque (Superior)}, @UUID[Compendium.pf2e.equipment-srd.Item.TucjFO5NQHvUUc7a]{Bobina de Choque (Superior)}</p>\n<p>Golpes com a arma causam dano de eletricidade adicional até o final de seu próximo turno.</p>"
     },
     "Effect: Journeybread (Power)": {
       "name": "Efeito: Pão de Viagem (Poder)",
@@ -1712,11 +1712,11 @@
     },
     "Effect: Jyoti's Feather - Armor": {
       "name": "Efeito: Pena de Jyoti - Armadura",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.zAnxjSoJBggguWFP]{Pena de Jyoti}, @UUID[Compendium.pf2e.equipment-srd.Item.GtSPUCDpIMUEq9B0]{Pena de Jyoti (Maior)}, @UUID[Compendium.pf2e.equipment-srd.Item.y4dGIbK5wGUJTufR]{Pena de Jyoti (Maior)}</p>\n<p>Você recebe um bônus de item em salvamentos contra efeitos de morte e efeitos de eversão.</p>"
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.zAnxjSoJBggguWFP]{Pena de Jyoti}, @UUID[Compendium.pf2e.equipment-srd.Item.GtSPUCDpIMUEq9B0]{Pena de Jyoti (Superior)}, @UUID[Compendium.pf2e.equipment-srd.Item.y4dGIbK5wGUJTufR]{Pena de Jyoti (Superior)}</p>\n<p>Você recebe um bônus de item em salvamentos contra efeitos de morte e efeitos de eversão.</p>"
     },
     "Effect: Jyoti's Feather - Weapon": {
       "name": "Efeito: Pena de Jyoti - Arma",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.zAnxjSoJBggguWFP]{Pena de Jyoti}, @UUID[Compendium.pf2e.equipment-srd.Item.GtSPUCDpIMUEq9B0]{Pena de Jyoti (Maior)}, @UUID[Compendium.pf2e.equipment-srd.Item.y4dGIbK5wGUJTufR]{Pena de Jyoti (Maior)}</p>\n<p>A arma possui a <em>runa vitalizante</em> ou a <em>runa vitalizante maior</em> (<em>maior</em>).</p>"
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.zAnxjSoJBggguWFP]{Pena de Jyoti}, @UUID[Compendium.pf2e.equipment-srd.Item.GtSPUCDpIMUEq9B0]{Pena de Jyoti (Superior)}, @UUID[Compendium.pf2e.equipment-srd.Item.y4dGIbK5wGUJTufR]{Pena de Jyoti (Superior)}</p>\n<p>A arma possui a <em>runa vitalizante</em> ou a <em>runa vitalizante maior</em> (<em>maior</em>).</p>"
     },
     "Effect: Kindler Cameo": {
       "name": "Efeito: Camafeu de Kindler",
@@ -1749,7 +1749,7 @@
     },
     "Effect: Life-Boosting Oil": {
       "name": "Efeito: Óleo Revigorante",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.AFFaFaAW3IbbYqkL]{Óleo Revigorante (Menor)}, @UUID[Compendium.pf2e.equipment-srd.Item.9zyrMZF76hMxwizY]{Óleo Revigorante (Moderado)}, @UUID[Compendium.pf2e.equipment-srd.Item.3kELQauVoYunyFcd]{Óleo Revigorante (Maior)}, @UUID[Compendium.pf2e.equipment-srd.Item.UOH0A4xNSMnpV6i4]{Óleo Revigorante (Maior)}</p>\n<p>Você recebe cura acelerada.</p>"
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.AFFaFaAW3IbbYqkL]{Óleo Revigorante (Menor)}, @UUID[Compendium.pf2e.equipment-srd.Item.9zyrMZF76hMxwizY]{Óleo Revigorante (Moderado)}, @UUID[Compendium.pf2e.equipment-srd.Item.3kELQauVoYunyFcd]{Óleo Revigorante (Superior)}, @UUID[Compendium.pf2e.equipment-srd.Item.UOH0A4xNSMnpV6i4]{Óleo Revigorante (Superior)}</p>\n<p>Você recebe cura acelerada.</p>"
     },
     "Effect: Lifting Leather": {
       "name": "Efeito: Couro Erguidor",
@@ -1977,10 +1977,10 @@
     },
     "Effect: Obsidian Goggles (Greater)": {
       "name": "Efeito: Óculos de Obsidiana (Maiores)",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.Tej30MsQo8Ek9aA6]{Óculos de Obsidiana (Maiores)}</p>\n<p>Você recebe visão no escuro até desativar os óculos com uma ação Interagir ou deixar de investir o item, o que ocorrer primeiro.</p>"
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.Tej30MsQo8Ek9aA6]{Óculos de Obsidiana (Superiores)}</p>\n<p>Você recebe visão no escuro até desativar os óculos com uma ação Interagir ou deixar de investir o item, o que ocorrer primeiro.</p>"
     },
     "Effect: Obsidian Goggles (Major)": {
-      "name": "Efeito: Óculos de Obsidiana (Maiores)",
+      "name": "Efeito: Óculos de Obsidiana (Superiores)",
       "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.rXXNw6dwVn96giDi]{Óculos de Obsidiana (Superiores)}</p>\n<p>Você recebe <em>visão no escuro maior</em> até desativar os óculos com uma ação Interagir ou deixar de investir o item, o que ocorrer primeiro.</p>"
     },
     "Effect: Ochre Fulcrum Lens": {
@@ -2013,7 +2013,7 @@
     },
     "Effect: Ooze Ammunition": {
       "name": "Efeito: Munição de Limo",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.fSO6mFltCGuSapsi]{Munição de Limo (Menor)}, @UUID[Compendium.pf2e.equipment-srd.Item.SfqfTak3o0cuSqhL]{Munição de Limo (Moderada)}, @UUID[Compendium.pf2e.equipment-srd.Item.SEToMRNTXAVVRwyd]{Munição de Limo (Maior)}, @UUID[Compendium.pf2e.equipment-srd.Item.qJaIfdtDrysjcy37]{Munição de Limo (Superior)}</p>\n<p>Você sofre uma penalidade na Velocidade e dano persistente de ácido até encerrar os efeitos.</p>"
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.fSO6mFltCGuSapsi]{Munição de Limo (Menor)}, @UUID[Compendium.pf2e.equipment-srd.Item.SfqfTak3o0cuSqhL]{Munição de Limo (Moderada)}, @UUID[Compendium.pf2e.equipment-srd.Item.SEToMRNTXAVVRwyd]{Munição de Limo (Superior)}, @UUID[Compendium.pf2e.equipment-srd.Item.qJaIfdtDrysjcy37]{Munição de Limo (Superior)}</p>\n<p>Você sofre uma penalidade na Velocidade e dano persistente de ácido até encerrar os efeitos.</p>"
     },
     "Effect: Orchestral Brooch": {
       "name": "Efeito: Broche Orquestral",
@@ -2073,11 +2073,11 @@
     },
     "Effect: Pickled Demon Tongue - Armor": {
       "name": "Efeito: Língua de Demônio em Conserva - Armadura",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.lu42Up1309MqFya4]{Língua de Demônio em Conserva}, @UUID[Compendium.pf2e.equipment-srd.Item.HnOWpyuCHwewPZMu]{Língua de Demônio em Conserva (Maior)}, @UUID[Compendium.pf2e.equipment-srd.Item.Ug0lQVTJlGKrHQgQ]{Língua de Demônio em Conserva (Superior)}</p>\n<p>Você adquire resistência a ácido e a ataques de demônios.</p>"
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.lu42Up1309MqFya4]{Língua de Demônio em Conserva}, @UUID[Compendium.pf2e.equipment-srd.Item.HnOWpyuCHwewPZMu]{Língua de Demônio em Conserva (Superior)}, @UUID[Compendium.pf2e.equipment-srd.Item.Ug0lQVTJlGKrHQgQ]{Língua de Demônio em Conserva (Superior)}</p>\n<p>Você adquire resistência a ácido e a ataques de demônios.</p>"
     },
     "Effect: Pickled Demon Tongue - Weapon": {
       "name": "Efeito: Língua de Demônio em Conserva - Arma",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.lu42Up1309MqFya4]{Língua de Demônio em Conserva}, @UUID[Compendium.pf2e.equipment-srd.Item.HnOWpyuCHwewPZMu]{Língua de Demônio em Conserva (Maior)}, @UUID[Compendium.pf2e.equipment-srd.Item.Ug0lQVTJlGKrHQgQ]{Língua de Demônio em Conserva (Superior)}</p>\n<p>Golpes com a arma causam dano de ácido adicional.</p>"
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.lu42Up1309MqFya4]{Língua de Demônio em Conserva}, @UUID[Compendium.pf2e.equipment-srd.Item.HnOWpyuCHwewPZMu]{Língua de Demônio em Conserva (Superior)}, @UUID[Compendium.pf2e.equipment-srd.Item.Ug0lQVTJlGKrHQgQ]{Língua de Demônio em Conserva (Superior)}</p>\n<p>Golpes com a arma causam dano de ácido adicional.</p>"
     },
     "Effect: Platter of Putrid Dreams": {
       "name": "Efeito: Travessa dos Sonhos Pútridos",
@@ -2177,11 +2177,11 @@
     },
     "Effect: Prey Mutagen": {
       "name": "Efeito: Mutagênico da Presa",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.qoyelABKtk9DRSEk]{Mutagênico da Presa (Maior)}, @UUID[Compendium.pf2e.equipment-srd.Item.fiBThkOOXEdcTSMf]{Mutagênico da Presa (Superior)}</p>\n<p>Você recebe um bônus de estado em sua Velocidade e adquire a reação Esquiva Oportuna. Animais e bestas recebem +2 de bônus de circunstância em testes de ataque contra você.</p>"
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.qoyelABKtk9DRSEk]{Mutagênico da Presa (Superior)}, @UUID[Compendium.pf2e.equipment-srd.Item.fiBThkOOXEdcTSMf]{Mutagênico da Presa (Superior)}</p>\n<p>Você recebe um bônus de estado em sua Velocidade e adquire a reação Esquiva Oportuna. Animais e bestas recebem +2 de bônus de circunstância em testes de ataque contra você.</p>"
     },
     "Effect: Prey Mutagen (Bonus)": {
       "name": "Efeito: Mutagênico da Presa (Bônus)",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.60DuFyGQoZhPj4To]{Mutagênico da Presa (Menor)}, @UUID[Compendium.pf2e.equipment-srd.Item.JiMljGYKx60DHs8O]{Mutagênico da Presa (Moderado)}, @UUID[Compendium.pf2e.equipment-srd.Item.qoyelABKtk9DRSEk]{Mutagênico da Presa (Maior)}, @UUID[Compendium.pf2e.equipment-srd.Item.fiBThkOOXEdcTSMf]{Mutagênico da Presa (Superior)} por meio de Efeito Efêmero</p>\n<p>Você recebe +2 de bônus de circunstância em testes de ataque.</p>"
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.60DuFyGQoZhPj4To]{Mutagênico da Presa (Menor)}, @UUID[Compendium.pf2e.equipment-srd.Item.JiMljGYKx60DHs8O]{Mutagênico da Presa (Moderado)}, @UUID[Compendium.pf2e.equipment-srd.Item.qoyelABKtk9DRSEk]{Mutagênico da Presa (Superior)}, @UUID[Compendium.pf2e.equipment-srd.Item.fiBThkOOXEdcTSMf]{Mutagênico da Presa (Superior)} por meio de Efeito Efêmero</p>\n<p>Você recebe +2 de bônus de circunstância em testes de ataque.</p>"
     },
     "Effect: Prey Mutagen (Lesser)": {
       "name": "Efeito: Mutagênico de Presa (Menor)",
@@ -2330,11 +2330,11 @@
     },
     "Effect: Rime Crystal - Armor": {
       "name": "Efeito: Cristal de Geada - Armadura",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.dmsdzOxdykeWXUHr]{Cristal de Geada}, @UUID[Compendium.pf2e.equipment-srd.Item.neanlQgRTZQh2zy7]{Cristal de Geada (Maior)}, @UUID[Compendium.pf2e.equipment-srd.Item.p6tS5mzfGkQJLUDp]{Cristal de Geada (Maior)}</p>\n<p>Você recebe resistência a frio.</p>"
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.dmsdzOxdykeWXUHr]{Cristal de Geada}, @UUID[Compendium.pf2e.equipment-srd.Item.neanlQgRTZQh2zy7]{Cristal de Geada (Superior)}, @UUID[Compendium.pf2e.equipment-srd.Item.p6tS5mzfGkQJLUDp]{Cristal de Geada (Superior)}</p>\n<p>Você recebe resistência a frio.</p>"
     },
     "Effect: Rime Crystal - Weapon": {
       "name": "Efeito: Cristal de Geada - Arma",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.dmsdzOxdykeWXUHr]{Cristal de Geada}, @UUID[Compendium.pf2e.equipment-srd.Item.neanlQgRTZQh2zy7]{Cristal de Geada (Maior)}, @UUID[Compendium.pf2e.equipment-srd.Item.p6tS5mzfGkQJLUDp]{Cristal de Geada (Maior)}</p>\n<p>Seus Golpes com a arma causam dano de frio adicional.</p>"
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.dmsdzOxdykeWXUHr]{Cristal de Geada}, @UUID[Compendium.pf2e.equipment-srd.Item.neanlQgRTZQh2zy7]{Cristal de Geada (Superior)}, @UUID[Compendium.pf2e.equipment-srd.Item.p6tS5mzfGkQJLUDp]{Cristal de Geada (Superior)}</p>\n<p>Seus Golpes com a arma causam dano de frio adicional.</p>"
     },
     "Effect: Rolling Flight": {
       "name": "Efeito: Voo Rodopiante",
@@ -2390,15 +2390,15 @@
     },
     "Effect: Sanguine Mutagen (Greater)": {
       "name": "Efeito: Mutagênico Sanguíneo (Maior)",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.se2g3LNsmQSsRv9w]{Mutagênico Sanguíneo (Maior)}</p>\n<p><strong>Benefício</strong> Você recebe +3 de bônus de item em salvamentos de Fortitude e Reflexos. Esse bônus aumenta para +4 quando você tenta um salvamento contra um efeito que tenha o traço doença ou veneno, ou que lhe causaria a condição fatigado.</p>\n<p>Quando obtém um sucesso em um salvamento contra uma doença, veneno ou efeito que lhe causaria a condição fatigado, você obtém um sucesso crítico em vez disso.</p>\n<p><strong>Desvantagem</strong> Sempre que sofre dano perfurante ou cortante, você sofre 1d6 de dano de sangramento.</p>"
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.se2g3LNsmQSsRv9w]{Mutagênico Sanguíneo (Superior)}</p>\n<p><strong>Benefício</strong> Você recebe +3 de bônus de item em salvamentos de Fortitude e Reflexos. Esse bônus aumenta para +4 quando você tenta um salvamento contra um efeito que tenha o traço doença ou veneno, ou que lhe causaria a condição fatigado.</p>\n<p>Quando obtém um sucesso em um salvamento contra uma doença, veneno ou efeito que lhe causaria a condição fatigado, você obtém um sucesso crítico em vez disso.</p>\n<p><strong>Desvantagem</strong> Sempre que sofre dano perfurante ou cortante, você sofre 1d6 de dano de sangramento.</p>"
     },
     "Effect: Sanguine Mutagen (Lesser)": {
       "name": "Efeito: Mutagênico Sanguíneo (Menor)",
       "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.VIHsu1q3078gdQut]{Mutagênico Sanguíneo (Menor)}</p>\n<p><strong>Benefício</strong> Você recebe +1 de bônus de item em salvamentos de Fortitude e Reflexos. Este bônus aumenta para +2 quando você tenta um salvamento contra um efeito que tenha o traço doença ou veneno, ou que o deixaria fatigado.</p>\n<p><strong>Desvantagem</strong> Sempre que sofrer dano perfurante ou cortante, você sofre 1d6 de dano de sangramento.</p>"
     },
     "Effect: Sanguine Mutagen (Major)": {
-      "name": "Efeito: Mutagênico Sanguíneo (Maior)",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.vmwrU3lz1HFfadAS]{Mutagênico Sanguíneo (Maior)}</p>\n<p><strong>Benefício</strong> Você recebe +4 de bônus de item em salvamentos de Fortitude e Reflexos. Quando obtiver um sucesso em um salvamento contra uma doença, um veneno ou um efeito que o deixaria fatigado, trate como um sucesso crítico, e suas falhas críticas nesses salvamentos se tornam falhas.</p>\n<p><strong>Desvantagem</strong> Sempre que sofrer dano perfurante ou cortante, você sofre 1d6 de dano de sangramento.</p>"
+      "name": "Efeito: Mutagênico Sanguíneo (Superior)",
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.vmwrU3lz1HFfadAS]{Mutagênico Sanguíneo (Superior)}</p>\n<p><strong>Benefício</strong> Você recebe +4 de bônus de item em salvamentos de Fortitude e Reflexos. Quando obtiver um sucesso em um salvamento contra uma doença, um veneno ou um efeito que o deixaria fatigado, trate como um sucesso crítico, e suas falhas críticas nesses salvamentos se tornam falhas.</p>\n<p><strong>Desvantagem</strong> Sempre que sofrer dano perfurante ou cortante, você sofre 1d6 de dano de sangramento.</p>"
     },
     "Effect: Sanguine Mutagen (Moderate)": {
       "name": "Efeito: Mutagênico Sanguíneo (Moderado)",
@@ -2574,7 +2574,7 @@
       "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.HKnsPxrmgSPdHXAQ]{Língua de Prata}, @UUID[Compendium.pf2e.equipment-srd.Item.JeDblE7P3ITCsjcV]{Língua de Prata (Maior)}</p>\n<p>Você recebe um bônus de item em testes de Intimidação para [[/act demoralize]] até o final de seu próximo turno.</p>"
     },
     "Effect: Silvertongue Mutagen (Greater)": {
-      "name": "Efeito: Mutágeno Língua de Prata (Superior)",
+      "name": "Efeito: Mutágeno Língua de Prata (Maior)",
       "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.uggpIk6vguWFXVli]{Mutagênico Língua de Prata (Maior)}</p>\n<p><strong>Benefício</strong> Você recebe +3 de bônus de item em testes de Dissimulação, Diplomacia, Intimidação e Performance. Suas falhas críticas com qualquer uma dessas perícias se tornam falhas.</p>\n<p><strong>Desvantagem</strong> Você sofre -2 de penalidade de item em testes de Arcanismo, Manufatura, Saber, Ocultismo e Sociedade. Escolha uma perícia na qual você seja treinado; pela duração, você se torna destreinado nessa perícia. Todas as suas falhas para Recordar Conhecimento se tornam falhas críticas.</p>"
     },
     "Effect: Silvertongue Mutagen (Lesser)": {
@@ -2582,7 +2582,7 @@
       "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.YwRAHWW8yUI07sy9]{Mutagênico Língua de Prata (Menor)}</p>\n<p><strong>Benefício</strong> Você recebe +1 de bônus de item em testes de Dissimulação, Diplomacia, Intimidação e Performance. Suas falhas críticas com qualquer uma dessas perícias se tornam falhas.</p>\n<p><strong>Desvantagem</strong> Você sofre -2 de penalidade de item em testes de Arcanismo, Manufatura, Saber, Ocultismo e Sociedade. Escolha uma perícia na qual você seja treinado; pela duração, você se torna destreinado nessa perícia. Todas as suas falhas para Recordar Conhecimento se tornam falhas críticas.</p>"
     },
     "Effect: Silvertongue Mutagen (Major)": {
-      "name": "Efeito: Mutágeno Língua de Prata (Maior)",
+      "name": "Efeito: Mutágeno Língua de Prata (Superior)",
       "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.uD5vRYVOXNJ53sEE]{Mutagênico Língua de Prata (Superior)}</p>\n<p><strong>Benefício</strong> Você recebe +4 de bônus de item em testes de Dissimulação, Diplomacia, Intimidação e Performance. Suas falhas críticas com qualquer uma dessas perícias se tornam falhas.</p>\n<p><strong>Desvantagem</strong> Você sofre -2 de penalidade de item em testes de Arcanismo, Manufatura, Saber, Ocultismo e Sociedade. Escolha uma perícia na qual você seja treinado; pela duração, você se torna destreinado nessa perícia. Todas as suas falhas para Recordar Conhecimento se tornam falhas críticas.</p>"
     },
     "Effect: Silvertongue Mutagen (Moderate)": {
@@ -2663,7 +2663,7 @@
     },
     "Effect: Soothing Tonic": {
       "name": "Efeito: Tônico Calmante",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.zA2UPGE9RYwlLPZJ]{Tônico Calmante (Menor)}, @UUID[Compendium.pf2e.equipment-srd.Item.RM7WoJYfd2edlNZ8]{Tônico Calmante (Moderado)}, @UUID[Compendium.pf2e.equipment-srd.Item.HIPkTfJLlLu4bWE3]{Tônico Calmante (Maior)}, @UUID[Compendium.pf2e.equipment-srd.Item.UeUPNFw600HEdDgF]{Tônico Calmante (Superior)}</p>\n<p>Você recebe cura acelerada.</p>"
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.zA2UPGE9RYwlLPZJ]{Tônico Calmante (Menor)}, @UUID[Compendium.pf2e.equipment-srd.Item.RM7WoJYfd2edlNZ8]{Tônico Calmante (Moderado)}, @UUID[Compendium.pf2e.equipment-srd.Item.HIPkTfJLlLu4bWE3]{Tônico Calmante (Superior)}, @UUID[Compendium.pf2e.equipment-srd.Item.UeUPNFw600HEdDgF]{Tônico Calmante (Superior)}</p>\n<p>Você recebe cura acelerada.</p>"
     },
     "Effect: Soulspark Candle": {
       "name": "Efeito: Vela de Centelha da Alma",
@@ -2878,7 +2878,7 @@
     },
     "Effect: Swift Standard": {
       "name": "Efeito: Estandarte Veloz",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.5dM1ysuBsLj0OWIv]{Estandarte Veloz}, @UUID[Compendium.pf2e.equipment-srd.Item.WJkVwjoSsGU2fAgi]{Estandarte Veloz (Maior)}, @UUID[Compendium.pf2e.equipment-srd.Item.i2krvXNn4QQfh3ov]{Estandarte Veloz (Superior)}</p>\n<p>Você recebe um bônus de estado em sua Velocidade.</p>"
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.5dM1ysuBsLj0OWIv]{Estandarte Veloz}, @UUID[Compendium.pf2e.equipment-srd.Item.WJkVwjoSsGU2fAgi]{Estandarte Veloz (Superior)}, @UUID[Compendium.pf2e.equipment-srd.Item.i2krvXNn4QQfh3ov]{Estandarte Veloz (Superior)}</p>\n<p>Você recebe um bônus de estado em sua Velocidade.</p>"
     },
     "Effect: Tactician's Helm (Move It!)": {
       "name": "Efeito: Elmo do Estrategista (Mexa-se!)",
@@ -2938,14 +2938,14 @@
     },
     "Effect: Theatrical Mutagen (Greater)": {
       "name": "Efeito: Mutagênico Teatral (Maior)",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.BB9ErvPViT4TtiYp]{Mutagênico Teatral (Maior)}</p>\n<p><strong>Benefício</strong> Você recebe +3 de bônus de item em testes de Acrobatismo, Manufatura e Performance. Se for destreinado em qualquer uma dessas perícias, seu bônus de proficiência nela é igual a seu nível em vez de +0. Você também recebe +3 metros (10 pés) de bônus de estado em sua Velocidade.</p>\n<p><strong>Desvantagem</strong> Você sofre –1 de penalidade em testes de Percepção e salvamentos de Vontade. Após qualquer turno de combate em que não gastar pelo menos 1 ação para Interagir com um objeto, Performar, Dar um passo ou Andar, você fica @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenido} até o início de seu próximo turno.</p>"
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.BB9ErvPViT4TtiYp]{Mutagênico Teatral (Superior)}</p>\n<p><strong>Benefício</strong> Você recebe +3 de bônus de item em testes de Acrobatismo, Manufatura e Performance. Se for destreinado em qualquer uma dessas perícias, seu bônus de proficiência nela é igual a seu nível em vez de +0. Você também recebe +3 metros (10 pés) de bônus de estado em sua Velocidade.</p>\n<p><strong>Desvantagem</strong> Você sofre –1 de penalidade em testes de Percepção e salvamentos de Vontade. Após qualquer turno de combate em que não gastar pelo menos 1 ação para Interagir com um objeto, Performar, Dar um passo ou Andar, você fica @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenido} até o início de seu próximo turno.</p>"
     },
     "Effect: Theatrical Mutagen (Lesser)": {
       "name": "Efeito: Mutagênico Teatral (Menor)",
       "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.kScHu3XS3XPvN9Db]{Mutagênico Teatral (Menor)}</p>\n<p><strong>Benefício</strong> Você recebe +1 de bônus de item em testes de Acrobatismo, Manufatura e Performance. Se for destreinado em qualquer uma dessas perícias, seu bônus de proficiência nela é igual a seu nível em vez de +0. Você também recebe +1,5 metro (5 pés) de bônus de estado em sua Velocidade.</p>\n<p><strong>Desvantagem</strong> Você sofre –1 de penalidade em testes de Percepção e salvamentos de Vontade. Após qualquer turno de combate em que não gastar pelo menos 1 ação para Interagir com um objeto, Performar, Dar um passo ou Andar, você fica @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenido} até o início de seu próximo turno.</p>"
     },
     "Effect: Theatrical Mutagen (Major)": {
-      "name": "Efeito: Mutagênico Teatral (Maior)",
+      "name": "Efeito: Mutagênico Teatral (Superior)",
       "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.Wv0ck7AMP0s0jIue]{Mutagênico Teatral (Superior)}</p>\n<p><strong>Benefício</strong> Você recebe +4 de bônus de item em testes de Acrobatismo, Manufatura e Performance. Se for destreinado em qualquer uma dessas perícias, seu bônus de proficiência nela é igual a seu nível em vez de +0. Você também recebe +3 metros (10 pés) de bônus de estado em sua Velocidade.</p>\n<p><strong>Desvantagem</strong> Você sofre –1 de penalidade em testes de Percepção e salvamentos de Vontade. Após qualquer turno de combate em que não gastar pelo menos 1 ação para Interagir com um objeto, Performar, Dar um passo ou Andar, você fica @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenido} até o início de seu próximo turno.</p>"
     },
     "Effect: Theatrical Mutagen (Moderate)": {
@@ -2962,11 +2962,11 @@
     },
     "Effect: Thorn Triad - Armor": {
       "name": "Efeito: Tríade de Espinhos - Armadura",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.j1To2GxVU46H1uOG]{Tríade de Espinhos}, @UUID[Compendium.pf2e.equipment-srd.Item.3LJ3l5QKyjxiVBbu]{Tríade de Espinhos (Maior)}, @UUID[Compendium.pf2e.equipment-srd.Item.XIQmnhUfmhojIZT7]{Tríade de Espinhos (Superior)}</p>\n<p>Você recebe resistência a dano contundente e perfurante e fraqueza 3 a fogo, ou o dobro da resistência no caso de uma magia que não seja um truque.</p>"
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.j1To2GxVU46H1uOG]{Tríade de Espinhos}, @UUID[Compendium.pf2e.equipment-srd.Item.3LJ3l5QKyjxiVBbu]{Tríade de Espinhos (Superior)}, @UUID[Compendium.pf2e.equipment-srd.Item.XIQmnhUfmhojIZT7]{Tríade de Espinhos (Superior)}</p>\n<p>Você recebe resistência a dano contundente e perfurante e fraqueza 3 a fogo, ou o dobro da resistência no caso de uma magia que não seja um truque.</p>"
     },
     "Effect: Thorn Triad - Weapon": {
       "name": "Efeito: Tríade de Espinhos - Arma",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.j1To2GxVU46H1uOG]{Tríade de Espinhos}, @UUID[Compendium.pf2e.equipment-srd.Item.3LJ3l5QKyjxiVBbu]{Tríade de Espinhos (Maior)}, @UUID[Compendium.pf2e.equipment-srd.Item.XIQmnhUfmhojIZT7]{Tríade de Espinhos (Superior)}</p>\n<p>Seus Golpes com a arma causam dano persistente de sangramento adicional.</p>"
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.j1To2GxVU46H1uOG]{Tríade de Espinhos}, @UUID[Compendium.pf2e.equipment-srd.Item.3LJ3l5QKyjxiVBbu]{Tríade de Espinhos (Superior)}, @UUID[Compendium.pf2e.equipment-srd.Item.XIQmnhUfmhojIZT7]{Tríade de Espinhos (Superior)}</p>\n<p>Seus Golpes com a arma causam dano persistente de sangramento adicional.</p>"
     },
     "Effect: Thorn of Milani (Spirit Damage)": {
       "name": "Efeito: Espinho de Milani (Dano Espiritual)",
@@ -3001,7 +3001,7 @@
       "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.E8enukNHPfK86DGc]{Estandarte do Relógio}, @UUID[Compendium.pf2e.equipment-srd.Item.LLJy5YpLULtzyXWu]{Estandarte do Relógio (Superior)}</p>\n<p>Você recebe Pontos de Vida temporários.</p>"
     },
     "Effect: Timepiece Standard (Major)": {
-      "name": "Efeito: Estandarte do Cronômetro (Maior)",
+      "name": "Efeito: Estandarte do Cronômetro (Superior)",
       "description": "<p>Você recebe 10 Pontos de Vida temporários que duram 1 minuto e, em seguida, fica imune a este efeito por 10 minutos.</p>"
     },
     "Effect: Titan's Standard": {
@@ -3147,7 +3147,7 @@
       "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.H3KAt7cHJ6ZLTJQE]{Mutagênico de Sangue de Guerra (Menor)}</p>\n<p>Você recebe +1 de bônus de item em seus testes de ataque com esta arma e em salvamentos de Vontade contra efeitos de medo.</p>"
     },
     "Effect: War Blood Mutagen (Major)": {
-      "name": "Efeito: Mutagênico do Sangue de Guerra (Maior)",
+      "name": "Efeito: Mutagênico do Sangue de Guerra (Superior)",
       "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.Qa4qjxk5aPzx7HTR]{Mutagênico de Sangue de Guerra (Maior)}</p>\n<p>Você recebe +4 de bônus de item em seus testes de ataque com esta arma e em salvamentos de Vontade contra efeitos de medo.</p>"
     },
     "Effect: War Blood Mutagen (Moderate)": {
@@ -3228,7 +3228,7 @@
     },
     "Effect: Wyrm Spindle - Armor": {
       "name": "Efeito: Fuso de Dragão - Armadura",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.QoVy8KXGBMn0OZaO]{Fuso de Dragão}, @UUID[Compendium.pf2e.equipment-srd.Item.MclG7HTygDNKH9Mk]{Fuso de Dragão (Maior)}, @UUID[Compendium.pf2e.equipment-srd.Item.j2IDa7wVQdNrPnDl]{Fuso de Dragão (Maior)}</p>\n<p>Você recebe resistência a dano de fogo, de força, mental e espiritual.</p>"
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.QoVy8KXGBMn0OZaO]{Fuso de Dragão}, @UUID[Compendium.pf2e.equipment-srd.Item.MclG7HTygDNKH9Mk]{Fuso de Dragão (Superior)}, @UUID[Compendium.pf2e.equipment-srd.Item.j2IDa7wVQdNrPnDl]{Fuso de Dragão (Superior)}</p>\n<p>Você recebe resistência a dano de fogo, de força, mental e espiritual.</p>"
     },
     "Effect: Your Attacks Are but Raindrops": {
       "name": "Efeito: Seus Ataques São Meras Gotas de Chuva",
