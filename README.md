@@ -32,7 +32,7 @@ Use um módulo de tradução de compêndios por vez: desative outros módulos pt
 | Heranças | 321 |
 | Magias | 1.796 |
 
-Ainda em inglês: a interface do sistema (`translation/pt-BR/pt-BR.json` está vazio), a maior parte do `dictionary.json` (durações, tempos e fontes; os alcances simples já estão em metros) e os demais compêndios (bestiários, diários, efeitos, aventuras).
+Desde a versão 0.2.0 também estão traduzidos: a interface do sistema, as condições, os efeitos (de equipamento, de talento, de magia e outros), os glossários de habilidades de criatura, o bestiário da Beginner Box e o Monster Core. Ainda em inglês: diários, aventuras e os demais bestiários.
 
 ## Estrutura
 
@@ -60,4 +60,11 @@ npm run build
 
 O código (Babele, conversores, extrator e automação) vem do módulo alemão [lang-de-pf2e](https://github.com/Foundry-VTT-PF2-German/lang-de-pf2e), sob licença MIT. Obrigado à equipe alemã.
 
-Este produto usa material licenciado sob a ORC License. Pathfinder Player Core © 2023 Paizo Inc., design de Logan Bonner, Jason Bulmahn, Stephen Radney-MacFarland e Mark Seifter. Paizo, Pathfinder e marcas relacionadas são propriedade da Paizo Inc.
+## Direitos e avisos
+
+- **Tradução de fã, não oficial e sem fins comerciais.** Este módulo é gratuito e não pode ser vendido. Não é um produto oficial da Paizo Inc. nem da New Order Editora, e não tem o endosso de nenhuma das duas.
+- **Pathfinder** e marcas relacionadas são propriedade da Paizo Inc.
+- Os termos e trechos em português seguem as edições brasileiras da **New Order Editora**, a quem pertencem os direitos dessas traduções.
+- Este produto usa material licenciado sob a ORC License. Pathfinder Player Core © 2023 Paizo Inc., design de Logan Bonner, Jason Bulmahn, Stephen Radney-MacFarland e Mark Seifter. Pathfinder GM Core © 2023 Paizo Inc. Pathfinder Monster Core © 2024 Paizo Inc.
+- O código vem do módulo alemão lang-de-pf2e e segue a licença MIT (arquivo `LICENSE`).
+- Se você é detentor de algum direito e quer que algo seja retirado, abra uma [issue](https://github.com/zengerbr/pf2e-ptbr-zenger/issues).
