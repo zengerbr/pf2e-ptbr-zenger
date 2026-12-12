@@ -184,8 +184,8 @@
       "description": "<p>Azarketis recebem um deslocamento base de Natação de 9 metros (30 pés).</p>"
     },
     "Change Shape": {
-      "name": "Mudar Forma",
-      "description": "<p>Como kitsune, você recebe a habilidade @UUID[Compendium.pf2e.actionspf2e.Item.34E7k2YRcsOU5uyl]{Mudar Forma}.</p>"
+      "name": "Trocar Forma",
+      "description": "<p>Como kitsune, você recebe a habilidade @UUID[Compendium.pf2e.actionspf2e.Item.34E7k2YRcsOU5uyl]{Trocar Forma}.</p>"
     },
     "Unusual Anatomy": {
       "name": "Anatomia Incomum",

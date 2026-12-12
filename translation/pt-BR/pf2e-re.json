@@ -1659,7 +1659,7 @@
       },
       "Dragon": {
         "ChangeShape": {
-          "Name": "Mudar Forma"
+          "Name": "Trocar Forma"
         }
       },
       "Dramofir": {
@@ -2491,7 +2491,7 @@
       },
       "NymphQueen": {
         "ChangeShape": {
-          "Name": "Mudar Forma"
+          "Name": "Trocar Forma"
         },
         "FocusBeauty": {
           "Name": "Concentrar Beleza"
@@ -3005,7 +3005,7 @@
       },
       "SpringHeeledJack": {
         "ChangeShape": {
-          "Name": "Mudar Forma"
+          "Name": "Trocar Forma"
         },
         "ResonantTerror": {
           "Name": "Terror Ressonante"
@@ -3176,7 +3176,7 @@
           "Name": "Peste Bubônica"
         },
         "ChangeShape": {
-          "Name": "Mudar Forma"
+          "Name": "Trocar Forma"
         },
         "ChildrenOfTheNight": {
           "Name": "Filhos da Noite"
@@ -3418,7 +3418,7 @@
           "Name": "Empatia Animal"
         },
         "ChangeShape": {
-          "Name": "Mudar Forma"
+          "Name": "Trocar Forma"
         },
         "CurseOfTheWerecreature": {
           "Name": "Maldição do Teriantropo"
@@ -3429,7 +3429,7 @@
       },
       "WhisperDragon": {
         "ChangeShape": {
-          "Name": "Mudar Forma"
+          "Name": "Trocar Forma"
         },
         "DraftContract": {
           "Name": "Redigir Contrato"
@@ -5277,10 +5277,10 @@
       "ChangeShape": {
         "Anadi": "Você muda para sua forma humana ou de aranha. Cada forma tem uma aparência específica e persistente. Em sua forma humana, você não pode usar ataques desarmados concedidos por sua ancestralidade. Você não fica desprevenido ao escalar em sua forma de aranha. Entretanto, em sua forma de aranha, você não pode usar armas, escudos ou outros itens segurados de qualquer tipo, e suas ações com o traço manuseio são limitadas. As únicas ações de manuseio que você pode usar são @UUID[Compendium.pf2e.actionspf2e.Item.aBQ8ajvEBByv45yz]{Conjurar uma Magia} com componentes somáticos, tecer seda ou teias, ou ações simples de @UUID[Compendium.pf2e.actionspf2e.Item.pvQ5rY2zrtPI614F]{Interagir}, como abrir uma porta destrancada. Suas pernas de aranha não podem realizar ações que requeiram dedos ou destreza manual significativa, incluindo qualquer ação que requeira um teste para ser realizada. O Mestre pode determinar que outras ações de manuseio são apropriadas para suas pernas de aranha.",
         "Beastkin": "Você muda para sua forma humanoide ou híbrida. Cada forma tem uma aparência específica e persistente, e a maioria dos bestiais permanece em sua forma híbrida por padrão. Na forma híbrida, você parece uma mistura de sua ancestralidade com seu animal inerente. Enquanto estiver na forma híbrida, você recebe um Golpe desarmado de mandíbulas que se assemelha às características de seu animal inerente (presas para morcegos, bicos para águias, mandíbulas para vespas e assim por diante). Suas mandíbulas causam 1d4 de dano perfurante, têm os traços ágil, acuidade e desarmado e pertencem ao grupo de armas pugilato. Em sua forma humanoide, você mantém a aparência de sua ancestralidade original.",
-        "Kitsune": "Você se transforma em uma forma alternativa específica determinada por sua herança. Se sua herança não listar uma forma, sua forma alternativa é uma forma sem cauda, de uma ancestralidade humanoide comum de tamanho Médio predominante onde você cresceu (normalmente humana). Essa forma tem a mesma idade e tipo físico de sua forma verdadeira e possui características físicas aproximadamente análogas, como a cor do cabelo. Usar Mudar Forma conta como criar um disfarce para o uso @UUID[Compendium.pf2e.actionspf2e.Item.AJstokjdG6iDjVjE]{Personificar} de Dissimulação. Nessa forma, você perde quaisquer Golpes desarmados recebidos de uma herança kitsune ou de um talento de ancestralidade kitsune. Você pode permanecer em sua forma alternativa indefinidamente e pode voltar à sua forma kitsune verdadeira usando esta ação novamente.",
-        "Tanuki": "Você pode se transformar em um cão-guaxinim mundano, usando as estatísticas de @UUID[Compendium.pf2e.spells-srd.Item.gfPjmG6Fe6D3MFjl]{Forma de Praga}. Essa é uma forma específica de cão-guaxinim que tem a mesma idade e tipo físico de sua forma verdadeira e possui características físicas aproximadamente análogas, como a cor do cabelo. Usar Mudar Forma conta como criar um disfarce para o uso @UUID[Compendium.pf2e.actionspf2e.Item.AJstokjdG6iDjVjE]{Personificar} de Dissimulação. Nessa forma, você perde quaisquer Golpes desarmados recebidos de uma herança tanuki ou de um talento de ancestralidade tanuki. Você pode permanecer em sua forma de cão-guaxinim indefinidamente e pode voltar à sua forma tanuki usando esta ação novamente.",
+        "Kitsune": "Você se transforma em uma forma alternativa específica determinada por sua herança. Se sua herança não listar uma forma, sua forma alternativa é uma forma sem cauda, de uma ancestralidade humanoide comum de tamanho Médio predominante onde você cresceu (normalmente humana). Essa forma tem a mesma idade e tipo físico de sua forma verdadeira e possui características físicas aproximadamente análogas, como a cor do cabelo. Usar Trocar Forma conta como criar um disfarce para o uso @UUID[Compendium.pf2e.actionspf2e.Item.AJstokjdG6iDjVjE]{Personificar} de Dissimulação. Nessa forma, você perde quaisquer Golpes desarmados recebidos de uma herança kitsune ou de um talento de ancestralidade kitsune. Você pode permanecer em sua forma alternativa indefinidamente e pode voltar à sua forma kitsune verdadeira usando esta ação novamente.",
+        "Tanuki": "Você pode se transformar em um cão-guaxinim mundano, usando as estatísticas de @UUID[Compendium.pf2e.spells-srd.Item.gfPjmG6Fe6D3MFjl]{Forma de Praga}. Essa é uma forma específica de cão-guaxinim que tem a mesma idade e tipo físico de sua forma verdadeira e possui características físicas aproximadamente análogas, como a cor do cabelo. Usar Trocar Forma conta como criar um disfarce para o uso @UUID[Compendium.pf2e.actionspf2e.Item.AJstokjdG6iDjVjE]{Personificar} de Dissimulação. Nessa forma, você perde quaisquer Golpes desarmados recebidos de uma herança tanuki ou de um talento de ancestralidade tanuki. Você pode permanecer em sua forma de cão-guaxinim indefinidamente e pode voltar à sua forma tanuki usando esta ação novamente.",
         "Werecreature": "Você se transforma em sua forma híbrida ou animal. Seu equipamento se transforma com você e continua a fornecer bônus, mas sua forma animal não pode usar armas, escudos ou outros itens segurados e não pode usar ações de manuseio. Você recebe uma Velocidade de movimento, ataques desarmados e, possivelmente, outras habilidades baseadas em seu tipo de teriantropo. Esses ataques desarmados pertencem ao grupo pugilato. Você pode Dispensar o efeito para retornar à sua forma humanoide e retoma sua forma humanoide automaticamente se for reduzido a 0 PV.",
-        "Yaoguai": "Você se transforma de sua forma yaoguai verdadeira em uma forma humanoide alternativa, ou vice-versa, de uma ancestralidade humanoide comum de tamanho Médio predominante onde você nasceu (normalmente humana). Essa forma tem a mesma idade aparente e tipo físico de sua forma yaoguai e possui características físicas aproximadamente análogas, como a cor do cabelo. Usar Mudar Forma conta como criar um disfarce para o uso @UUID[Compendium.pf2e.actionspf2e.Item.AJstokjdG6iDjVjE]{Personificar} de Dissimulação. Você pode permanecer em sua forma humanoide indefinidamente, mas reverte à sua forma yaoguai após 1 hora de inconsciência ou 1 minuto após a morte."
+        "Yaoguai": "Você se transforma de sua forma yaoguai verdadeira em uma forma humanoide alternativa, ou vice-versa, de uma ancestralidade humanoide comum de tamanho Médio predominante onde você nasceu (normalmente humana). Essa forma tem a mesma idade aparente e tipo físico de sua forma yaoguai e possui características físicas aproximadamente análogas, como a cor do cabelo. Usar Trocar Forma conta como criar um disfarce para o uso @UUID[Compendium.pf2e.actionspf2e.Item.AJstokjdG6iDjVjE]{Personificar} de Dissimulação. Você pode permanecer em sua forma humanoide indefinidamente, mas reverte à sua forma yaoguai após 1 hora de inconsciência ou 1 minuto após a morte."
       },
       "CharmOfResistance": {
         "Greater": "Amuleto de Resistência a {damageType} (Maior)",
@@ -10215,7 +10215,7 @@
           "RollOptionLabel": "Usar Monstro Lendário",
           "Text": {
             "Damage": "Seu poder espiritual irrompe para punir seus inimigos. Você causa 1d4 de dano espiritual adicional com todos os Golpes e magias de ataque, e seus Golpes e magias de ataque recebem o traço espiritual.",
-            "Description": "Uma vez por dia, ao Liberar Poder Yaoguai, você pode receber um dos benefícios adicionais a seguir, que persiste por 1 minuto ou até você Mudar Forma novamente.",
+            "Description": "Uma vez por dia, ao Liberar Poder Yaoguai, você pode receber um dos benefícios adicionais a seguir, que persiste por 1 minuto ou até você Trocar Forma novamente.",
             "Enlarge": "Seu corpo cresce a alturas impossíveis. Seu efeito de Aumentar é Elevado para o 4º ranque.",
             "Fly": "Você pode saltar do próprio ar. Você recebe os efeitos da magia *voar*.",
             "Frequency": "Você pode Liberar Poder Yaoguai qualquer número de vezes por dia.",
@@ -10228,7 +10228,7 @@
           "BornOfElements": "**Elementos** Você fica cercado por vento e poeira, recebendo ocultação a cada rodada em que gastar pelo menos 1 ação com o traço movimento. Você não pode usar essa ocultação para Esconder-se ou Esgueirar-se, como é normal para fontes de ocultação óbvias.",
           "BornOfItem": "**Objeto** Sua pele se transmuta parcialmente em uma substância inorgânica, concedendo resistência 5 a dano contundente, perfurante ou cortante, à sua escolha.",
           "BornOfVegetation": "**Vegetação** Você desencadeia um crescimento acelerado, recebendo cura acelerada 5.",
-          "Description": "Ao entrar em sua forma Yaoguai, você recorre à sua magia interior para assumir uma forma ainda maior. Quando você Muda Forma para entrar em sua forma Yaoguai, pode gastar uma ação adicional para receber os efeitos de Aumentar e um efeito adicional baseado na sua herança. Esse efeito persiste por 1 minuto ou até você Mudar Forma novamente.",
+          "Description": "Ao entrar em sua forma Yaoguai, você recorre à sua magia interior para assumir uma forma ainda maior. Quando você Muda Forma para entrar em sua forma Yaoguai, pode gastar uma ação adicional para receber os efeitos de Aumentar e um efeito adicional baseado na sua herança. Esse efeito persiste por 1 minuto ou até você Trocar Forma novamente.",
           "Effect": "@UUID[Compendium.pf2e.feat-effects.Item.OBsItGQScxHyUcmR]{Efeito: Liberar Poder Yaoguai}",
           "Frequency": "**Frequência** uma vez por dia",
           "UsedMoveAction": "Usou uma ação com o traço movimento."
