@@ -790,7 +790,7 @@
         },
         "action->Hellfire Breath": {
           "name": "Sopro de Fogo Infernal",
-          "description": "<p>O cão de caça infernal expele chamas que causam @Damage[4d6[fire]|options:area-damage] de dano a todas as criaturas em um @Template[type:cone|distance:15]. Cada criatura afetada deve tentar um salvamento básico de @Check[reflex|dc:19|basic|options:area-effect].</p>\n<p>O cão de caça infernal não pode usar Sopro de Fogo Infernal novamente por [[/gmr 1d4 #Recharge Hellfire Breath]]{1d4 turnos de combate}. Se o cão de caça infernal fosse sofrer dano de fogo ou for alvo de um efeito de fogo, seu Sopro de Fogo Infernal é recarregado.</p>"
+          "description": "<p>O cão de caça infernal expele chamas que causam @Damage[4d6[fire]|options:area-damage] de dano a todas as criaturas em um @Template[type:cone|distance:15]{cone de 4,5 metros (15 pés)}. Cada criatura afetada deve tentar um salvamento básico de @Check[reflex|dc:19|basic|options:area-effect].</p>\n<p>O cão de caça infernal não pode usar Sopro de Fogo Infernal novamente por [[/gmr 1d4 #Recharge Hellfire Breath]]{1d4 turnos de combate}. Se o cão de caça infernal fosse sofrer dano de fogo ou for alvo de um efeito de fogo, seu Sopro de Fogo Infernal é recarregado.</p>"
         },
         "action->Pack Attack": {
           "name": "Ataque de Matilha",
@@ -895,7 +895,7 @@
         },
         "action->Poison Breath": {
           "name": "Sopro Venenoso",
-          "description": "<p>O dragão exala uma nuvem tóxica que causa @Damage[5d6[poison]|options:area-damage] de dano em um @Template[type:cone|distance:30]. Cada criatura na área deve tentar um salvamento @Check[reflex|dc:21|basic|options:area-effect]. O dragão não pode usar Sopro Venenoso novamente por [[/gmr 1d4 #Recharge Poison Breath]]{1d4 turnos de combate}.</p>"
+          "description": "<p>O dragão exala uma nuvem tóxica que causa @Damage[5d6[poison]|options:area-damage] de dano em um @Template[type:cone|distance:30]{cone de 9 metros (30 pés)}. Cada criatura na área deve tentar um salvamento @Check[reflex|dc:21|basic|options:area-effect]. O dragão não pode usar Sopro Venenoso novamente por [[/gmr 1d4 #Recharge Poison Breath]]{1d4 turnos de combate}.</p>"
         }
       }
     },
@@ -1528,7 +1528,7 @@
         },
         "action->Screeching Gust": {
           "name": "Rajada Estridente",
-          "description": "<p>O morcego sombrio bate as asas e solta um guincho poderoso, criando um cone de ventos dilacerantes e som penetrante. Todas as criaturas em um @Template[type:cone|distance:15] sofrem @Damage[3d6[sonic]|options:area-damage] de dano, com um salvamento básico de @Check[reflex|dc:16|basic|options:area-effect,forced-movement]. Criaturas que falharem são empurradas 3 metros (10 pés) para trás pelo vento.</p>\n<p>Usar as asas dessa forma esgota o morcego sombrio, fazendo-o cair no chão sem sofrer dano imediatamente após usar esta habilidade e impedindo-o de levantar voo ou usar Rajada Estridente novamente por [[/gmr 1d4 #Recharge Screeching Gust]]{1d4 turnos de combate}.</p>"
+          "description": "<p>O morcego sombrio bate as asas e solta um guincho poderoso, criando um cone de ventos dilacerantes e som penetrante. Todas as criaturas em um @Template[type:cone|distance:15]{cone de 4,5 metros (15 pés)} sofrem @Damage[3d6[sonic]|options:area-damage] de dano, com um salvamento básico de @Check[reflex|dc:16|basic|options:area-effect,forced-movement]. Criaturas que falharem são empurradas 3 metros (10 pés) para trás pelo vento.</p>\n<p>Usar as asas dessa forma esgota o morcego sombrio, fazendo-o cair no chão sem sofrer dano imediatamente após usar esta habilidade e impedindo-o de levantar voo ou usar Rajada Estridente novamente por [[/gmr 1d4 #Recharge Screeching Gust]]{1d4 turnos de combate}.</p>"
         }
       }
     },
@@ -1587,7 +1587,7 @@
         },
         "action->Splinter Spray": {
           "name": "Rajada de Lascas",
-          "description": "<p>O gravetino dispara uma saraivada de lascas e sarças de seu corpo, causando @Damage[3d6[piercing]|options:area-damage] de dano em um @Template[type:cone|distance:15]. Cada criatura na área deve tentar um salvamento básico de @Check[reflex|dc:18|basic|options:area-effect]. O gravetino não pode usar Rajada de Lascas novamente por [[/gmr 1d4 #Recharge Splinter Spray]]{1d4 turnos de combate}.</p>"
+          "description": "<p>O gravetino dispara uma saraivada de lascas e sarças de seu corpo, causando @Damage[3d6[piercing]|options:area-damage] de dano em um @Template[type:cone|distance:15]{cone de 4,5 metros (15 pés)}. Cada criatura na área deve tentar um salvamento básico de @Check[reflex|dc:18|basic|options:area-effect]. O gravetino não pode usar Rajada de Lascas novamente por [[/gmr 1d4 #Recharge Splinter Spray]]{1d4 turnos de combate}.</p>"
         }
       }
     },
@@ -1761,7 +1761,7 @@
         },
         "action->Splinter Spray": {
           "name": "Rajada de Lascas",
-          "description": "<p>O espinheiro travesso expele de seu corpo uma saraivada de lascas e sarças que causa @Damage[4d6[piercing]|options:area-damage] de dano em um @Template[type:cone|distance:15]. Cada criatura na área deve tentar um salvamento de @Check[reflex|dc:20|basic|options:area-effect]. O espinheiro travesso não pode usar Rajada de Lascas novamente por [[/gmr 1d4 #Recharge Splinter Spray]]{1d4 turnos de combate}.</p>"
+          "description": "<p>O espinheiro travesso expele de seu corpo uma saraivada de lascas e sarças que causa @Damage[4d6[piercing]|options:area-damage] de dano em um @Template[type:cone|distance:15]{cone de 4,5 metros (15 pés)}. Cada criatura na área deve tentar um salvamento de @Check[reflex|dc:20|basic|options:area-effect]. O espinheiro travesso não pode usar Rajada de Lascas novamente por [[/gmr 1d4 #Recharge Splinter Spray]]{1d4 turnos de combate}.</p>"
         }
       }
     },
@@ -1897,7 +1897,7 @@
         },
         "action->Acid Breath": {
           "name": "Sopro Ácido",
-          "description": "<p>O patife da água expele ácido que causa @Damage[2d6[acid]|options:area-damage] de dano em um @Template[type:cone|distance:15]. Cada criatura na área deve tentar um salvamento básico de @Check[reflex|dc:17|basic|options:area-effect]. O patife da água não pode usar Sopro Ácido novamente por [[/gmr 1d4 #Recharge Acid Breath]]{1d4 turnos de combate}.</p>"
+          "description": "<p>O patife da água expele ácido que causa @Damage[2d6[acid]|options:area-damage] de dano em um @Template[type:cone|distance:15]{cone de 4,5 metros (15 pés)}. Cada criatura na área deve tentar um salvamento básico de @Check[reflex|dc:17|basic|options:area-effect]. O patife da água não pode usar Sopro Ácido novamente por [[/gmr 1d4 #Recharge Acid Breath]]{1d4 turnos de combate}.</p>"
         },
         "action->Drench": {
           "name": "Encharcar",
