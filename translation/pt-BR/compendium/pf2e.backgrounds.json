@@ -1942,7 +1942,7 @@
     },
     "Witch Wary": {
       "name": "Circunspecto com Bruxas",
-      "description": "<p><strong>Pré-requisito</strong> Região - Terras das Sagas</p>\n<hr />\n<p>Você tem pouco amor ou confiança por feitiçaria e por aqueles que a praticam, e desenvolveu um talento paranoico para reconhecer tais truques. Você está constantemente de guarda contra a magia de bruxas e foi treinado para identificar os sinais de pessoas cujas mentes foram afetadas por magia.</p>\n<p>Escolha duas melhorias de atributo. Uma deve ser em <strong>Destreza</strong> ou <strong>Inteligência</strong>, e uma é uma melhoria de atributo livre.</p>\n<p>Você é treinado na perícia Ocultismo e na perícia Saber de Maldições. Você recebe o talento de perícia @UUID[Compendium.pf2e.feats-srd.Item.hDGosy2ZTwnyctEP]{Identificar Estranhezas}.</p>"
+      "description": "<p><strong>Pré-requisito</strong> Região - Terras das Sagas</p>\n<hr />\n<p>Você tem pouco amor ou confiança por feitiçaria e por aqueles que a praticam, e desenvolveu um talento paranoico para reconhecer tais truques. Você está constantemente de guarda contra a magia de bruxos e foi treinado para identificar os sinais de pessoas cujas mentes foram afetadas por magia.</p>\n<p>Escolha duas melhorias de atributo. Uma deve ser em <strong>Destreza</strong> ou <strong>Inteligência</strong>, e uma é uma melhoria de atributo livre.</p>\n<p>Você é treinado na perícia Ocultismo e na perícia Saber de Maldições. Você recebe o talento de perícia @UUID[Compendium.pf2e.feats-srd.Item.hDGosy2ZTwnyctEP]{Identificar Estranhezas}.</p>"
     },
     "Grand Council Bureaucrat": {
       "name": "Burocrata do Grande Conselho",

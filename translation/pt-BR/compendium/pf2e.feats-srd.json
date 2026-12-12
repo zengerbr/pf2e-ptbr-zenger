@@ -14418,7 +14418,7 @@
       "source": "Pathfinder Lost Omens Tian Xia Character Guide"
     },
     "Trample (Summoner)": {
-      "name": "Atropelar (Invocador)",
+      "name": "Atropelar (Convocador)",
       "description": "<p>Seu eidolon Anda até o dobro da Velocidade dele e pode se mover através dos espaços de criaturas pelo menos um tamanho menores, Atropelando cada criatura cujo espaço ele entrar. Ele pode tentar Atropelar a mesma criatura apenas uma vez em um único Atropelar.</p>\n<p>Ele causa dano contundente igual ao dano do ataque secundário dele contra essas criaturas, que podem tentar um salvamento básico de Reflexos contra sua CD de magia.</p>",
       "source": "Pathfinder Secrets of Magic"
     },
@@ -18200,7 +18200,7 @@
       "source": "Pathfinder Season of Ghosts Hardcover Compilation"
     },
     "Dueling Dance (Swashbuckler)": {
-      "name": "Dança de Duelo (Espadachim)",
+      "name": "Dança de Duelo (Esgrimista)",
       "description": "<p><strong>Requerimentos</strong> Você está empunhando apenas uma única arma corpo a corpo de uma mão e tem sua outra mão ou mãos livres.</p>\n<hr />\n<p>Usando sua mão livre como pivô e equilíbrio, você tanto ataca quanto defende com sua arma.</p>\n<hr />\n<p>Enquanto você está nessa postura, você constantemente tem os benefícios de @UUID[Compendium.pf2e.feats-srd.Item.WcY7H7mRiK2VDquV]{Aparada Extravagante}.</p>",
       "prerequisites": [
         {
@@ -19434,7 +19434,7 @@
     },
     "Cantrip Expansion": {
       "name": "Expansão de Truque Mágico",
-      "description": "<p><strong>Bardo, Oráculo, Feiticeiro</strong> O estudo amplia seu alcance de magias simples.</p>\n<p><strong>Clérigo</strong> Você estuda uma variedade mais ampla de magias simples.</p>\n<p><strong>Magus, Mago</strong> O estudo dedicado permite que você prepare uma variedade mais ampla de magias simples para cada situação.</p>\n<p><strong>Psíquico</strong> Você expande o que sua mente pode realizar.</p>\n<p><strong>Bruxa</strong> Seu patrono reconhece sua necessidade de flexibilidade e versatilidade, e lhe concede o poder de preparar uma variedade mais ampla de magias simples.</p>\n<hr />\n<p><strong>Preparada</strong> Você pode preparar dois truques adicionais a cada dia.</p>\n<p><strong>Espontânea</strong> Adicione dois truques adicionais da sua lista de magias ao seu repertório.</p>",
+      "description": "<p><strong>Bardo, Oráculo, Feiticeiro</strong> O estudo amplia seu alcance de magias simples.</p>\n<p><strong>Clérigo</strong> Você estuda uma variedade mais ampla de magias simples.</p>\n<p><strong>Magus, Mago</strong> O estudo dedicado permite que você prepare uma variedade mais ampla de magias simples para cada situação.</p>\n<p><strong>Psíquico</strong> Você expande o que sua mente pode realizar.</p>\n<p><strong>Bruxo</strong> Seu patrono reconhece sua necessidade de flexibilidade e versatilidade, e lhe concede o poder de preparar uma variedade mais ampla de magias simples.</p>\n<hr />\n<p><strong>Preparada</strong> Você pode preparar dois truques adicionais a cada dia.</p>\n<p><strong>Espontânea</strong> Adicione dois truques adicionais da sua lista de magias ao seu repertório.</p>",
       "source": "Pathfinder Player Core"
     },
     "Triggerbrand Blitz": {
@@ -25901,7 +25901,7 @@
       "source": "Pathfinder Lost Omens Ancestry Guide"
     },
     "Improved Twin Riposte (Ranger)": {
-      "name": "Contra-ataque Gêmeo Aprimorado (Explorador)",
+      "name": "Riposta Dupla Aprimorada (Patrulheiro)",
       "description": "<p>No início de cada um de seus turnos, você obtém uma reação adicional que pode usar apenas para realizar um @UUID[Compendium.pf2e.feats-srd.Item.GJIAecRq1bD2r8O0]{Contra-ataque Gêmeo}. Você pode usar @UUID[Compendium.pf2e.feats-srd.Item.GJIAecRq1bD2r8O0]{Contra-ataque Gêmeo} mesmo que não esteja se beneficiando de @UUID[Compendium.pf2e.feats-srd.Item.Y8LHfkzGyOhPlUou]{Aparar Gêmeo} (embora você deva estar empunhando duas armas corpo a corpo, uma em cada mão).</p>",
       "prerequisites": [
         {
@@ -30230,7 +30230,7 @@
     },
     "Spiritual Secret": {
       "name": "Segredo Espiritual",
-      "description": "<p><strong>Frequência</strong> uma vez por hora</p><hr /><p>Você obtém percepções mais profundas sobre o poder abandonado de seu patrono, permitindo recorrer a esse poder mais diretamente. Se sua próxima ação for conjurar um truque de bruxa ou magia de bruxa que cause dano, ela causa dano espiritual em vez de seu tipo normal. Ela também perde quaisquer traços relacionados ao dano, como o traço fogo ou mental, e recebe os traços santificado e espírito.</p>",
+      "description": "<p><strong>Frequência</strong> uma vez por hora</p><hr /><p>Você obtém percepções mais profundas sobre o poder abandonado de seu patrono, permitindo recorrer a esse poder mais diretamente. Se sua próxima ação for conjurar um truque de bruxo ou magia de bruxo que cause dano, ela causa dano espiritual em vez de seu tipo normal. Ela também perde quaisquer traços relacionados ao dano, como o traço fogo ou mental, e recebe os traços santificado e espírito.</p>",
       "prerequisites": [
         {
           "value": "Dedicação de Bruxa Senescal"
@@ -38887,7 +38887,7 @@
     },
     "Incredible Familiar": {
       "name": "Familiar Incrível",
-      "description": "<p><strong>Taumaturgo</strong> Ao tomar as melhores partes de cada tradição mágica, você encontrou uma forma de conceder ao seu familiar ainda mais habilidades do que outros familiares.</p>\n<p><strong>Bruxa</strong> Seu familiar é imbuído com ainda mais magia do que outros familiares.</p><hr /><p>Você pode selecionar uma base de seis habilidades de familiar ou mestre a cada dia, em vez de quatro.</p>\n<p><strong>Especial</strong> Adicione a esta quantidade as habilidades de familiar bônus que você recebe por ser uma bruxa.</p>",
+      "description": "<p><strong>Taumaturgo</strong> Ao tomar as melhores partes de cada tradição mágica, você encontrou uma forma de conceder ao seu familiar ainda mais habilidades do que outros familiares.</p>\n<p><strong>Bruxo</strong> Seu familiar é imbuído com ainda mais magia do que outros familiares.</p><hr /><p>Você pode selecionar uma base de seis habilidades de familiar ou mestre a cada dia, em vez de quatro.</p>\n<p><strong>Especial</strong> Adicione a esta quantidade as habilidades de familiar bônus que você recebe por ser uma bruxa.</p>",
       "prerequisites": [
         {
           "value": "Familiar Aprimorado"
@@ -54443,7 +54443,7 @@
     },
     "Witch's Hut": {
       "name": "Cabana do Bruxo",
-      "description": "<p>Seu lar é uma estrutura animada que obedece a seus comandos. Ao realizar um rito que leva 1 dia, você cria um objeto animado a partir de uma cabana, casa pequena, carroça coberta, tenda ou construção semelhante de até tamanho Enorme.</p>\n<p>A cabana usa sua CA, seus modificadores de salvamento e seu modificador de Percepção, e possui 150 PV e Dureza 10. Ela possui a habilidade armadura de construto, o que significa que, quando é reduzida a menos da metade de seus Pontos de Vida ou imediatamente ao sofrer dano de um acerto crítico, sua CA é reduzida em 4 até ser reparada.</p>\n<p>A cabana não pode atacar nem tentar testes de perícia. Você pode dar um comando à cabana como uma ação única, que possui os traços auditivo e concentração; depois de 1 rodada se reconfigurando, a cabana então segue esse comando até você lhe dar um comando diferente.</p>\n<ul>\n<li><strong>Guardar</strong> A cabana vigia invasores a até 36 metros (120 pés) usando seu modificador de Percepção e grita se avistar algum.</li>\n<li><strong>Esconder-se</strong> A cabana parece ser um objeto normal e mundano de seu tipo. Este é um efeito de ilusão de 10º ranque.</li>\n<li><strong>Pular</strong> A cabana gira ou salta no ar, então conjura @UUID[Compendium.pf2e.spells-srd.Item.69L70wKfGDY66Mk9]{Teleporte} de 10º ranque, transportando a si mesma e todas as criaturas dentro dela.</li>\n<li><strong>Trancar</strong> Com uma pancada, cada entrada da cabana fica selada com uma magia trancar. Você pode dar este comando novamente para destrancar suas entradas.</li>\n<li><strong>Mover</strong> A cabana recebe Velocidade de 18 metros (60 pés), criando pernas gigantes de ave ou osso, se necessário, e segue um comando de movimento extremamente básico que você lhe der, como \"siga-me\" ou \"mova-se naquela direção\". Embora seja perfeitamente adequada para viagens por terra, os movimentos amplos da cabana e seu atraso de 1 rodada no tempo de resposta são imprecisos demais para dirigi-la de forma previsível em um encontro de combate ou outra situação em que segundos e locais precisos importem.</li>\n</ul>\n<p>Você pode ter apenas uma cabana de bruxa por vez. Se animar uma nova cabana, sua cabana anterior imediatamente reverte para sua forma original e mundana. Se você morrer, a cabana continua seguindo indefinidamente a última ordem que recebeu de você.</p>",
+      "description": "<p>Seu lar é uma estrutura animada que obedece a seus comandos. Ao realizar um rito que leva 1 dia, você cria um objeto animado a partir de uma cabana, casa pequena, carroça coberta, tenda ou construção semelhante de até tamanho Enorme.</p>\n<p>A cabana usa sua CA, seus modificadores de salvamento e seu modificador de Percepção, e possui 150 PV e Dureza 10. Ela possui a habilidade armadura de construto, o que significa que, quando é reduzida a menos da metade de seus Pontos de Vida ou imediatamente ao sofrer dano de um acerto crítico, sua CA é reduzida em 4 até ser reparada.</p>\n<p>A cabana não pode atacar nem tentar testes de perícia. Você pode dar um comando à cabana como uma ação única, que possui os traços auditivo e concentração; depois de 1 rodada se reconfigurando, a cabana então segue esse comando até você lhe dar um comando diferente.</p>\n<ul>\n<li><strong>Guardar</strong> A cabana vigia invasores a até 36 metros (120 pés) usando seu modificador de Percepção e grita se avistar algum.</li>\n<li><strong>Esconder-se</strong> A cabana parece ser um objeto normal e mundano de seu tipo. Este é um efeito de ilusão de 10º ranque.</li>\n<li><strong>Pular</strong> A cabana gira ou salta no ar, então conjura @UUID[Compendium.pf2e.spells-srd.Item.69L70wKfGDY66Mk9]{Teleporte} de 10º ranque, transportando a si mesma e todas as criaturas dentro dela.</li>\n<li><strong>Trancar</strong> Com uma pancada, cada entrada da cabana fica selada com uma magia trancar. Você pode dar este comando novamente para destrancar suas entradas.</li>\n<li><strong>Mover</strong> A cabana recebe Velocidade de 18 metros (60 pés), criando pernas gigantes de ave ou osso, se necessário, e segue um comando de movimento extremamente básico que você lhe der, como \"siga-me\" ou \"mova-se naquela direção\". Embora seja perfeitamente adequada para viagens por terra, os movimentos amplos da cabana e seu atraso de 1 rodada no tempo de resposta são imprecisos demais para dirigi-la de forma previsível em um encontro de combate ou outra situação em que segundos e locais precisos importem.</li>\n</ul>\n<p>Você pode ter apenas uma cabana de bruxo por vez. Se animar uma nova cabana, sua cabana anterior imediatamente reverte para sua forma original e mundana. Se você morrer, a cabana continua seguindo indefinidamente a última ordem que recebeu de você.</p>",
       "source": "Pathfinder Player Core"
     },
     "Armor Break": {
@@ -59802,7 +59802,7 @@
     },
     "Sympathetic Strike": {
       "name": "Golpe Empático",
-      "description": "<p><strong>Frequência</strong> uma vez por rodada</p><hr /><p>Você reúne a magia de seu patrono em um de seus armamentos de bruxa, fazendo-o brilhar com runas, luz ou outro sinal distintivo de seu patrono.</p>\n<p>Faça um Golpe desarmado com um de seus armamentos de bruxa. Se acertar, você estabelece um vínculo simpático com o alvo, tornando mais fácil para seu patrono afetá-lo. Até o início do seu próximo turno, o alvo sofre –1 de penalidade de circunstância nos salvamentos contra seus hexágonos, ou –2 de penalidade se o Golpe acionador foi um acerto crítico.</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.qBTJYpopY3AwFFUJ]{Efeito: Golpe Simpático}</p>",
+      "description": "<p><strong>Frequência</strong> uma vez por rodada</p><hr /><p>Você reúne a magia de seu patrono em um de seus armamentos de bruxo, fazendo-o brilhar com runas, luz ou outro sinal distintivo de seu patrono.</p>\n<p>Faça um Golpe desarmado com um de seus armamentos de bruxo. Se acertar, você estabelece um vínculo simpático com o alvo, tornando mais fácil para seu patrono afetá-lo. Até o início do seu próximo turno, o alvo sofre –1 de penalidade de circunstância nos salvamentos contra seus hexágonos, ou –2 de penalidade se o Golpe acionador foi um acerto crítico.</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.qBTJYpopY3AwFFUJ]{Efeito: Golpe Simpático}</p>",
       "prerequisites": [
         {
           "value": "Armamentos da Bruxa"
@@ -65343,7 +65343,7 @@
       "source": "Pathfinder Guns & Gears"
     },
     "Soulsight (Sorcerer)": {
-      "name": "Visão da Alma (Feiticeiro)",
+      "name": "Visão Anímica (Feiticeiro)",
       "description": "<p>A essência espiritual em seu sangue abriu seus sentidos para o mundo além. Você recebe sentido espiritual como um sentido impreciso com alcance de 18 metros (60 pés).</p>\n<p>Sentido espiritual permite sentir os espíritos de criaturas, incluindo criaturas vivas, a maioria dos mortos-vivos não irracionais e assombrações dentro do alcance listado. Como ocorre com sua audição e outros sentidos imprecisos, você ainda precisa [[/act seek]] para localizar uma criatura @UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{Indetectada}.</p>\n<p>Como sentido espiritual detecta essência espiritual, não corpos físicos, ele pode detectar espíritos projetados por magias como @UUID[Compendium.pf2e.spells-srd.Item.0873MWM0qKDDv81O]{Projetar Imagem} ou possuindo objetos de outro modo sem alma. Ele não detecta corpos sem alma, construtos ou objetos e, como a maioria dos sentidos, não penetra através de objetos sólidos.</p>",
       "prerequisites": [
         {
@@ -65403,7 +65403,7 @@
       "source": "Pathfinder Rage of Elements"
     },
     "Guardian's Deflection (Swashbuckler)": {
-      "name": "Deflexão do Guardião (Bravateiro)",
+      "name": "Deflexão do Protetor (Esgrimista)",
       "description": "<p><strong>Acionamento</strong> Um aliado dentro de seu alcance corpo a corpo é atingido por um ataque, você pode ver o atacante, e +2 de bônus de circunstância na CA transformaria o acerto crítico em acerto ou o acerto em erro.</p>\n<p><strong>Requerimentos</strong> Você está empunhando uma única arma corpo a corpo de uma mão e tem a outra mão ou mãos livres.</p><hr /><p>Você usa sua arma para defletir o ataque contra seu aliado, concedendo +2 de bônus de circunstância à CA dele contra o ataque acionador. Isto transforma o acerto crítico acionador em acerto, ou o acerto acionador em erro. Você recebe panache até o fim do seu próximo turno.</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.w6X7io56B2HHTOvs]{Efeito: Deflexão do Guardião}</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.paKKHPds77fq5VTH]{Efeito: Panache (Temporário)}</p>",
       "source": "Pathfinder Player Core 2"
     },
@@ -77322,7 +77322,7 @@
     },
     "Patron's Glamour": {
       "name": "Glamour do Patrono",
-      "description": "<p>Reunindo os fios de sua antiga conexão, você pode se disfarçar temporariamente como seu patrono desaparecido. Você recebe @UUID[Compendium.pf2e.spells-srd.Item.i35dpZFI7jZcRoBo]{Disfarce Ilusório} como uma magia inata da tradição de seu patrono, automaticamente elevada ao ranque de seus truques de bruxa, mas pode usá-la apenas para se disfarçar como a representação humanoide de seu patrono. Magias de detecção de ranque inferior ao deste <em>disfarce ilusório</em> fornecem as informações de seu patrono em vez das suas.</p>",
+      "description": "<p>Reunindo os fios de sua antiga conexão, você pode se disfarçar temporariamente como seu patrono desaparecido. Você recebe @UUID[Compendium.pf2e.spells-srd.Item.i35dpZFI7jZcRoBo]{Disfarce Ilusório} como uma magia inata da tradição de seu patrono, automaticamente elevada ao ranque de seus truques de bruxo, mas pode usá-la apenas para se disfarçar como a representação humanoide de seu patrono. Magias de detecção de ranque inferior ao deste <em>disfarce ilusório</em> fornecem as informações de seu patrono em vez das suas.</p>",
       "prerequisites": [
         {
           "value": "Dedicação de Bruxa Senescal"
@@ -78709,7 +78709,7 @@
       "source": "Pathfinder Advanced Player's Guide"
     },
     "Tumble Behind (Swashbuckler)": {
-      "name": "Rolar por Trás (Espadachim)",
+      "name": "Rolar por Trás (Esgrimista)",
       "description": "<p>Suas acrobacias deixam seus adversários em desvantagem. Quando você @UUID[Compendium.pf2e.actionspf2e.Item.21WIfSu7Xd7uKqV8]{Atravessar Acrobaticamente} com sucesso, o adversário que você Atravessou Acrobaticamente fica @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Desprevenido} contra o próximo ataque que você fizer antes do final do seu turno.</p>",
       "rules": [
         {
@@ -84844,7 +84844,7 @@
       "source": "Pathfinder Player Core"
     },
     "Elemental Familiar (Kineticist)": {
-      "name": "Familiar Elemental (Cineticista)",
+      "name": "Familiar Elemental (Cinético)",
       "description": "<p>Uma pequena criatura feita de matéria elemental surge de seu portal cinético. Este familiar elemental parece ser feito de um de seus elementos cinéticos, embora possa ter aspectos incomuns ou distintivos. Como outros familiares, seu familiar elemental pode auxiliar você em várias tarefas e aventuras. Você recebe um familiar elemental com o traço de um de seus elementos cinéticos. Se tiver mais de um elemento cinético, pode mudar o elemento selecionado para seu familiar para um de seus outros elementos cinéticos cada vez que fizer suas preparações diárias. O familiar usa seu modificador de Constituição para determinar seus modificadores de Percepção, Acrobatismo e Furtividade.</p>",
       "rules": [
         {
@@ -88707,7 +88707,7 @@
       "source": "Pathfinder Secrets of Magic"
     },
     "Twinned Defense (Swashbuckler)": {
-      "name": "Defesa Gêmea (Espadachim)",
+      "name": "Defesa Dupla (Esgrimista)",
       "description": "<p><strong>Requerimentos</strong> Você está empunhando duas armas corpo a corpo, uma em cada mão</p>\n<hr />\n<p>Você está sempre pronto para usar sua arma secundária para interferir em ataques contra você. Enquanto você está nesta postura, você ganha constantemente os benefícios da ação @UUID[Compendium.pf2e.feats-srd.Item.Y8LHfkzGyOhPlUou]{Aparar Gêmeo}.</p>",
       "prerequisites": [
         {
@@ -103653,7 +103653,7 @@
     },
     "Conceal Spell": {
       "name": "Ocultar Magia",
-      "description": "<p><strong>Animista</strong> Você fala com a voz inaudita dos espíritos.</p>\n<p><strong>Bruxa</strong> Por puro esforço mental, você pode simplificar as incantações e gestos necessários para conjurar, deixando-os quase imperceptíveis.</p>\n<p><strong>Mago</strong> Ao moldar as energias mágicas e parâmetros de suas magias inteiramente em sua mente por pura concentração, você pode simplificar as incantações e gestos necessários para conjurar, deixando-os quase imperceptíveis.</p><hr /><p>Se a próxima ação que você usar for Conjurar uma Magia, a magia recebe o traço sutil, ocultando as runas brilhantes, fagulhas de magia e outras manifestações que normalmente denunciariam sua conjuração. O traço oculta apenas as ações de conjuração e manifestações da magia, não seus efeitos, então um observador ainda poderia ver um raio partir de você ou ver você desaparecer no ar.</p>",
+      "description": "<p><strong>Animista</strong> Você fala com a voz inaudita dos espíritos.</p>\n<p><strong>Bruxo</strong> Por puro esforço mental, você pode simplificar as incantações e gestos necessários para conjurar, deixando-os quase imperceptíveis.</p>\n<p><strong>Mago</strong> Ao moldar as energias mágicas e parâmetros de suas magias inteiramente em sua mente por pura concentração, você pode simplificar as incantações e gestos necessários para conjurar, deixando-os quase imperceptíveis.</p><hr /><p>Se a próxima ação que você usar for Conjurar uma Magia, a magia recebe o traço sutil, ocultando as runas brilhantes, fagulhas de magia e outras manifestações que normalmente denunciariam sua conjuração. O traço oculta apenas as ações de conjuração e manifestações da magia, não seus efeitos, então um observador ainda poderia ver um raio partir de você ou ver você desaparecer no ar.</p>",
       "rules": [
         {
           "key": "RollOption",
@@ -106042,7 +106042,7 @@
       "source": "Pathfinder Dark Archive (Remastered)"
     },
     "Mature Animal Companion (Ranger)": {
-      "name": "Companheiro Animal Maduro (Ranger)",
+      "name": "Companheiro Animal Maduro (Patrulheiro)",
       "description": "<p>Seu companheiro animal torna-se um companheiro animal maduro e ganha capacidades adicionais.</p>\n<p>Seu companheiro animal tem maior independência. Durante um encontro, mesmo que você não use a ação Comandar Animal, seu companheiro animal ainda pode usar 1 ação naquela rodada no seu turno para Atacar ou Avançar (ou Escavar, Escalar, Voar ou Nadar se ele tiver aquela Velocidade). Ele pode fazê-lo em qualquer ponto durante seu turno, desde que você não esteja realizando uma ação no momento. Se ele o fizer, essas são todas as ações que ele recebe naquela rodada — você não pode Comandá-lo depois.</p>",
       "prerequisites": [
         {
@@ -106654,7 +106654,7 @@
       "source": "Pathfinder Howl of the Wild"
     },
     "Incredible Luck (Swashbuckler)": {
-      "name": "Sorte Incrível (Espadachim)",
+      "name": "Sorte Incrível (Esgrimista)",
       "description": "<p>Você sempre parece se recuperar do pior. Quando usa @UUID[Compendium.pf2e.feats-srd.Item.DkoxNw9tsFFXrfJY]{Vida Encantada}, jogue o salvamento duas vezes (incluindo o bônus de circunstância de +2 de Vida Encantada) e use o melhor resultado.</p>",
       "prerequisites": [
         {
@@ -112920,7 +112920,7 @@
     },
     "Witch Dedication": {
       "name": "Dedicação de Bruxo",
-      "description": "<p>Você conjura magias como um bruxo. Escolha um @UUID[Compendium.pf2e.classfeatures.Item.KPtF29AaeX2sJW0K]{Patrono}; você recebe um familiar com dois truques mágicos comuns à sua escolha da tradição do patrono escolhido, mas, além da tradição, não recebe nenhum outro efeito que o patrono normalmente concederia. Seu familiar adquire a quantidade normal de habilidades de familiar, em vez da quantidade que um familiar de bruxo normalmente teria (para mais detalhes sobre familiares, ver p. 212).</p>\n<p>Você adquire a atividade @UUID[Compendium.pf2e.actionspf2e.Item.aBQ8ajvEBByv45yz]{Conjurar Magia}. Você pode preparar um truque mágico do seu familiar por dia. Você é treinado nas jogadas de ataque com magia e CD de magia. Seu atributo-chave de conjuração para magias do arquétipo de bruxo é Inteligência, e elas são magias de bruxo da tradição do seu patrono.</p>\n<p>Você se torna treinado na perícia associada à tradição do seu patrono. Se já for treinado nela, em vez disso, você se torna treinado em uma perícia à sua escolha.</p>\n<p>@UUID[Compendium.pf2e.journals.JournalEntry.vx5FGEG34AxI2dow.JournalEntryPage.eNTStXeuABNPSLjw]{Bruxa}</p>",
+      "description": "<p>Você conjura magias como um bruxo. Escolha um @UUID[Compendium.pf2e.classfeatures.Item.KPtF29AaeX2sJW0K]{Patrono}; você recebe um familiar com dois truques mágicos comuns à sua escolha da tradição do patrono escolhido, mas, além da tradição, não recebe nenhum outro efeito que o patrono normalmente concederia. Seu familiar adquire a quantidade normal de habilidades de familiar, em vez da quantidade que um familiar de bruxo normalmente teria (para mais detalhes sobre familiares, ver p. 212).</p>\n<p>Você adquire a atividade @UUID[Compendium.pf2e.actionspf2e.Item.aBQ8ajvEBByv45yz]{Conjurar Magia}. Você pode preparar um truque mágico do seu familiar por dia. Você é treinado nas jogadas de ataque com magia e CD de magia. Seu atributo-chave de conjuração para magias do arquétipo de bruxo é Inteligência, e elas são magias de bruxo da tradição do seu patrono.</p>\n<p>Você se torna treinado na perícia associada à tradição do seu patrono. Se já for treinado nela, em vez disso, você se torna treinado em uma perícia à sua escolha.</p>\n<p>@UUID[Compendium.pf2e.journals.JournalEntry.vx5FGEG34AxI2dow.JournalEntryPage.eNTStXeuABNPSLjw]{Bruxo}</p>",
       "prerequisites": [
         {
           "value": "Inteligência +2"
@@ -114508,7 +114508,7 @@
     },
     "Quickened Casting": {
       "name": "Conjuração Acelerada",
-      "description": "<p><strong>Frequência</strong> uma vez por dia</p>\n<hr />\n<p>Se a sua próxima ação for conjurar um truque mágico ou magia que seja pelo menos 2 ranques menor que o maior espaço de magia de <strong>bardo</strong> que você tiver, reduza em 1 (mínimo de 1 ação) a quantidade de ações necessárias para a conjuração.</p>\n<p><strong>Bruxa</strong> Você acelera sua conjuração. Se sua próxima ação for conjurar um truque de bruxa ou uma magia de bruxa que seja pelo menos 2 ranques inferior ao espaço de magia de bruxa de maior ranque que você possui, reduza em 1 o número de ações para conjurá-la (mínimo de 1 ação).</p>\n<p><strong>Mago</strong> Forçando sua mente, você condensa tanto quanto possível as fórmulas de sua magia, resultando em uma incantação mais curta, mas muito mais complexa. Se sua próxima ação for conjurar um truque de mago ou uma magia de mago que seja pelo menos 2 ranques inferior ao espaço de magia de mago de maior ranque que você possui, reduza em 1 o número de ações para conjurá-la (mínimo de 1 ação).</p>\n<p><strong>Outros</strong> Se sua próxima ação for conjurar um truque de classe ou uma magia de classe que seja pelo menos 2 níveis inferior ao espaço de magia de classe de maior nível que você possui, reduza em 1 o número de ações para conjurá-la (mínimo de 1 ação).</p>",
+      "description": "<p><strong>Frequência</strong> uma vez por dia</p>\n<hr />\n<p>Se a sua próxima ação for conjurar um truque mágico ou magia que seja pelo menos 2 ranques menor que o maior espaço de magia de <strong>bardo</strong> que você tiver, reduza em 1 (mínimo de 1 ação) a quantidade de ações necessárias para a conjuração.</p>\n<p><strong>Bruxo</strong> Você acelera sua conjuração. Se sua próxima ação for conjurar um truque de bruxo ou uma magia de bruxo que seja pelo menos 2 ranques inferior ao espaço de magia de bruxo de maior ranque que você possui, reduza em 1 o número de ações para conjurá-la (mínimo de 1 ação).</p>\n<p><strong>Mago</strong> Forçando sua mente, você condensa tanto quanto possível as fórmulas de sua magia, resultando em uma incantação mais curta, mas muito mais complexa. Se sua próxima ação for conjurar um truque de mago ou uma magia de mago que seja pelo menos 2 ranques inferior ao espaço de magia de mago de maior ranque que você possui, reduza em 1 o número de ações para conjurá-la (mínimo de 1 ação).</p>\n<p><strong>Outros</strong> Se sua próxima ação for conjurar um truque de classe ou uma magia de classe que seja pelo menos 2 níveis inferior ao espaço de magia de classe de maior nível que você possui, reduza em 1 o número de ações para conjurá-la (mínimo de 1 ação).</p>",
       "rules": [
         {
           "itemType": "spell",

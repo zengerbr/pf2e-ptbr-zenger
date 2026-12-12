@@ -308,7 +308,7 @@
       "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.tFWa3ouvMC5Zz3P0]{Infusão de Sangue}</p>\n<p>Você perde qualquer imunidade a sangramento.</p>"
     },
     "Spell Effect: Blood Vendetta (Failure)": {
-      "name": "Efeito de Magia: Vendeta de Sangue (Falha)",
+      "name": "Efeito de Magia: Vingança de Sangue (Falha)",
       "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.TaaMEYdZXQXF0Sks]{Vingança de Sangue}</p>\n<p>Você recebe fraqueza 1 a dano perfurante e cortante até o sangramento parar.</p>"
     },
     "Spell Effect: Blood Ward": {
@@ -368,15 +368,15 @@
       "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.3JQPqtE7fkscP3f6]{Rastejador do Dossel}</p>\n<p>Você recebe uma Velocidade de escalada igual à sua maior Velocidade.</p>"
     },
     "Spell Effect: Canticle of Everlasting Grief (Critical Failure)": {
-      "name": "Efeito de Magia: Cântico do Pesar Eterno (Falha Crítica)",
+      "name": "Efeito de Magia: Cântico do Pesar Perpétuo (Falha Crítica)",
       "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.qlxM7Ik3uUeUIOcv]{Cântico do Pesar Perpétuo}</p>\n<p>Você não pode se beneficiar de bônus de circunstância ou de estado e fica assustado 4. Seus aliados também são afetados pela maldição enquanto estiverem a até 4,5 metros (15 pés) de você.</p>"
     },
     "Spell Effect: Canticle of Everlasting Grief (Failure)": {
-      "name": "Efeito de Magia: Cântico do Pesar Eterno (Falha)",
+      "name": "Efeito de Magia: Cântico do Pesar Perpétuo (Falha)",
       "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.qlxM7Ik3uUeUIOcv]{Cântico do Pesar Perpétuo}</p>\n<p>Você não pode se beneficiar de bônus de circunstância ou de estado e fica assustado 3.</p>"
     },
     "Spell Effect: Canticle of Everlasting Grief (Success)": {
-      "name": "Efeito de Magia: Cântico do Pesar Eterno (Sucesso)",
+      "name": "Efeito de Magia: Cântico do Pesar Perpétuo (Sucesso)",
       "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.qlxM7Ik3uUeUIOcv]{Cântico do Pesar Perpétuo}</p>\n<p>Você não pode se beneficiar de bônus de circunstância ou de estado e fica assustado 1.</p>"
     },
     "Spell Effect: Capital Dividend": {
@@ -1521,7 +1521,7 @@
       "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.YWrfKetOqDwVFut7]{Resiliência do Carvalho}</p>\n<p>Você adquire resistência a dano contundente e perfurante e fraqueza a fogo.</p>"
     },
     "Spell Effect: Oaken Resilience (Arboreal's Revenge)": {
-      "name": "Efeito de Magia: Resiliência de Carvalho (Vingança do Arbóreo)",
+      "name": "Efeito de Magia: Resiliência do Carvalho (Vingança do Arbóreo)",
       "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.YWrfKetOqDwVFut7]{Resiliência do Carvalho} conjurada com @UUID[Compendium.pf2e.equipment-srd.Item.4kyf3ScoJ4TvhPG3]{Vingança do Arbóreo}</p>\n<p>Você adquire resistência 2 a dano contundente e perfurante e fraqueza 8 a fogo.</p>"
     },
     "Spell Effect: Object Memory (Weapon)": {
@@ -1845,7 +1845,7 @@
       "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.TVKNbcgTee19PXZR]{Escudo Místico}</p>\n<p>Você recebe +1 de bônus de circunstância na CA. Enquanto esta magia estiver em vigor, você pode usar a reação Bloqueio com Escudo usando seu escudo mágico. Após usar Bloqueio com Escudo, esta magia se encerra.</p>"
     },
     "Spell Effect: Shield (Amped)": {
-      "name": "Efeito de Magia: Escudo (Amplificado)",
+      "name": "Efeito de Magia: Escudo Místico (Amplificado)",
       "badges": [
         "1 Camada",
         "2 Camadas",
@@ -2030,11 +2030,11 @@
       "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.WUNZizIe6rnVHGcr]{Criar Raízes}</p>\n<p>Você recebe +1 de bônus de circunstância na sua CD de Fortitude contra tentativas de Empurrar você e +1 de bônus de circunstância na sua CD de Reflexos contra tentativas de Desarmar ou Derrubar você.</p>"
     },
     "Spell Effect: Take its Course (Affliction, Help)": {
-      "name": "Efeito de Magia: Seguir seu Curso (Aflição, Ajudar)",
+      "name": "Efeito de Magia: Seguir o Rumo (Aflição, Ajudar)",
       "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.ZeHeNQ5BNq6m5F1j]{Seguir o Rumo}, quando usada para ajudar um alvo contra uma aflição.</p>\n<p>O alvo recebe +2 de bônus de estado no salvamento dele contra a aflição.</p>"
     },
     "Spell Effect: Take its Course (Affliction, Hinder)": {
-      "name": "Efeito de Magia: Seguir seu Curso (Aflição, Prejudicar)",
+      "name": "Efeito de Magia: Seguir o Rumo (Aflição, Prejudicar)",
       "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.ZeHeNQ5BNq6m5F1j]{Seguir o Rumo}, quando usada para prejudicar um alvo contra uma aflição.</p>\n<p>O alvo recebe -2 de bônus de estado no salvamento dele contra a aflição.</p>"
     },
     "Spell Effect: Tangle Vine": {

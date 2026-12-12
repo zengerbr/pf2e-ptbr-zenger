@@ -1020,7 +1020,7 @@
       "description": "<p>Você recebe +1 de bônus de circunstância na CA.</p>"
     },
     "Effect: Echoes in Stone": {
-      "name": "Efeito: Ecos na Pedra ",
+      "name": "Efeito: Ecos na Pedra",
       "description": "<p>Concedido por @UUID[Compendium.pf2e.feats-srd.Item.nKkbEKbE9vfKWKdd]{Ecos na Pedra}</p>\n<p>Você recebe sentido sísmico impreciso com alcance de 6 metros (20 pés).</p>"
     },
     "Effect: Echolocation": {
