@@ -8741,7 +8741,7 @@
         },
         "action->Muse's Courage": {
           "name": "Coragem da Musa",
-          "description": "<p>Qualquer @UUID[Compendium.pf2e.spells-srd.Item.IAjvwqgiDr3qGYxY]{Hino Corajoso} conjurado pela kanya concede +2 de bônus de estado em vez de +1.</p>\n<hr />\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.cdrLQ9FvILde7pku]{Efeito de Magia: Hino Corajoso (Kanya)}</p>"
+          "description": "<p>Qualquer @UUID[Compendium.pf2e.spells-srd.Item.IAjvwqgiDr3qGYxY]{Antífona da Coragem} conjurada pela kanya concede +2 de bônus de estado em vez de +1.</p>\n<hr />\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.cdrLQ9FvILde7pku]{Efeito de Magia: Antífona da Coragem (Kanya)}</p>"
         }
       }
     },

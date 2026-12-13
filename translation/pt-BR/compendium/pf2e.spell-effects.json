@@ -499,7 +499,7 @@
     },
     "Spell Effect: Courageous Anthem": {
       "name": "Efeito de Magia: Antífona da Coragem",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.IAjvwqgiDr3qGYxY]{Hino Corajoso}</p>\n<p>Você recebe +1 de bônus de estado em testes de ataque, jogadas de dano e salvamentos contra efeitos de medo.</p>"
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.IAjvwqgiDr3qGYxY]{Antífona da Coragem}</p>\n<p>Você recebe +1 de bônus de estado em testes de ataque, jogadas de dano e salvamentos contra efeitos de medo.</p>"
     },
     "Spell Effect: Crown of Prophets": {
       "name": "Efeito de Magia: Coroa dos Profetas",
@@ -1227,7 +1227,7 @@
     },
     "Spell Effect: Inspire Heroics (Courage, +2)": {
       "name": "Efeito de Magia: Inspirar Heroísmo (Coragem, +2)",
-      "description": "<p>Concedido ao obter um sucesso em @UUID[Compendium.pf2e.spells-srd.Item.kF0rs9mCPvJGfAZE]{Composição em Fortíssimo} para aprimorar @UUID[Compendium.pf2e.spells-srd.Item.IAjvwqgiDr3qGYxY]{Hino Corajoso}.</p>\n<p>Você é inspirado por palavras ou melodias de encorajamento. Você recebe +2 de bônus de estado em testes de ataque, jogadas de dano e salvamentos contra efeitos de medo.</p>",
+      "description": "<p>Concedido ao obter um sucesso em @UUID[Compendium.pf2e.spells-srd.Item.kF0rs9mCPvJGfAZE]{Composição em Fortíssimo} para aprimorar @UUID[Compendium.pf2e.spells-srd.Item.IAjvwqgiDr3qGYxY]{Antífona da Coragem}.</p>\n<p>Você é inspirado por palavras ou melodias de encorajamento. Você recebe +2 de bônus de estado em testes de ataque, jogadas de dano e salvamentos contra efeitos de medo.</p>",
       "rules": {
         "0": {
           "label": "Inspirar Coragem"
@@ -1239,7 +1239,7 @@
     },
     "Spell Effect: Inspire Heroics (Courage, +3)": {
       "name": "Efeito de Magia: Inspirar Heroísmo (Coragem, +3)",
-      "description": "<p>Concedido ao obter um sucesso crítico em @UUID[Compendium.pf2e.spells-srd.Item.kF0rs9mCPvJGfAZE]{Composição em Fortíssimo} para aprimorar @UUID[Compendium.pf2e.spells-srd.Item.IAjvwqgiDr3qGYxY]{Hino Corajoso}.</p>\n<p>Você é inspirado por palavras ou melodias de encorajamento. Você recebe +3 de bônus de estado em testes de ataque, jogadas de dano e salvamentos contra efeitos de medo.</p>",
+      "description": "<p>Concedido ao obter um sucesso crítico em @UUID[Compendium.pf2e.spells-srd.Item.kF0rs9mCPvJGfAZE]{Composição em Fortíssimo} para aprimorar @UUID[Compendium.pf2e.spells-srd.Item.IAjvwqgiDr3qGYxY]{Antífona da Coragem}.</p>\n<p>Você é inspirado por palavras ou melodias de encorajamento. Você recebe +3 de bônus de estado em testes de ataque, jogadas de dano e salvamentos contra efeitos de medo.</p>",
       "rules": {
         "0": {
           "label": "Inspirar Coragem"

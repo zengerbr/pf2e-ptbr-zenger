@@ -8519,7 +8519,7 @@
     },
     "Vigorous Anthem": {
       "name": "Antífona do Vigor",
-      "description": "<p>Você imbui seus aliados com um vigor mágico quando os inspira a atacar. Se sua próxima ação for conjurar o truque de composição @UUID[Compendium.pf2e.spells-srd.Item.IAjvwqgiDr3qGYxY]{Hino Corajoso}, você e todos os aliados afetados recebem PV temporários iguais a 3 + seu modificador de Carisma que duram 1 minuto.</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.7AzGhIOx4Df5Cicr]{Efeito: Hino Vigoroso}</p>",
+      "description": "<p>Você imbui seus aliados com um vigor mágico quando os inspira a atacar. Se sua próxima ação for conjurar o truque de composição @UUID[Compendium.pf2e.spells-srd.Item.IAjvwqgiDr3qGYxY]{Antífona da Coragem}, você e todos os aliados afetados recebem PV temporários iguais a 3 + seu modificador de Carisma que duram 1 minuto.</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.7AzGhIOx4Df5Cicr]{Efeito: Hino Vigoroso}</p>",
       "rules": [
         {
           "itemType": "spell",
@@ -16027,7 +16027,7 @@
     },
     "Courageous Onslaught": {
       "name": "Encorajar Devastação",
-      "description": "<p>Você usa sua performance para orquestrar uma investida contra seus inimigos. Se sua próxima ação for conjurar o cantrip de composição @UUID[Compendium.pf2e.spells-srd.Item.IAjvwqgiDr3qGYxY]{Hino Corajoso}, um aliado à sua escolha que receba um bônus de status pela magia pode imediatamente usar sua reação para Avançar e então realizar um Ataque corpo a corpo.</p>",
+      "description": "<p>Você usa sua performance para orquestrar uma investida contra seus inimigos. Se sua próxima ação for conjurar o cantrip de composição @UUID[Compendium.pf2e.spells-srd.Item.IAjvwqgiDr3qGYxY]{Antífona da Coragem}, um aliado à sua escolha que receba um bônus de status pela magia pode imediatamente usar sua reação para Avançar e então realizar um Ataque corpo a corpo.</p>",
       "prerequisites": [
         {
           "value": "Avanço Corajoso"
@@ -16256,10 +16256,10 @@
     },
     "Discordant Voice": {
       "name": "Voz Dissonante",
-      "description": "<p>Seu @UUID[Compendium.pf2e.spells-srd.Item.IAjvwqgiDr3qGYxY]{Hino Corajoso} solta um grito discordante que impregna os ataques de seus aliados com poderosas reverberações sônicas. Enquanto seus aliados estiverem sob efeito do seu <em>hino corajoso</em>, seus Ataques com arma e ataques desarmados causam 1d6 de dano sônico adicional.</p>",
+      "description": "<p>Sua @UUID[Compendium.pf2e.spells-srd.Item.IAjvwqgiDr3qGYxY]{Antífona da Coragem} solta um grito discordante que impregna os ataques de seus aliados com poderosas reverberações sônicas. Enquanto seus aliados estiverem sob efeito do sua <em>antífona da coragem</em>, seus Ataques com arma e ataques desarmados causam 1d6 de dano sônico adicional.</p>",
       "prerequisites": [
         {
-          "value": "hino corajoso"
+          "value": "antífona da coragem"
         }
       ],
       "rules": [
@@ -22293,7 +22293,7 @@
     },
     "Courageous Assault": {
       "name": "Encorajar Ataque",
-      "description": "<p>Com um urro grandioso, você incita um aliado a atacar. Se sua próxima ação for conjurar o truque de composição @UUID[Compendium.pf2e.spells-srd.Item.IAjvwqgiDr3qGYxY]{Hino Corajoso}, um aliado à sua escolha que recebe um bônus de status da magia pode imediatamente usar sua reação para fazer um Ataque corpo a corpo.</p>",
+      "description": "<p>Com um urro grandioso, você incita um aliado a atacar. Se sua próxima ação for conjurar o truque de composição @UUID[Compendium.pf2e.spells-srd.Item.IAjvwqgiDr3qGYxY]{Antífona da Coragem}, um aliado à sua escolha que recebe um bônus de status da magia pode imediatamente usar sua reação para fazer um Ataque corpo a corpo.</p>",
       "prerequisites": [
         {
           "value": "musa guerreira"
@@ -25114,7 +25114,7 @@
     },
     "Anthemic Performance": {
       "name": "Performance Antêmica",
-      "description": "<p>Sua música, voz ou outro tipo de performance inspira seus aliados a entrar no combate. Você ganha o truque de composição @UUID[Compendium.pf2e.spells-srd.Item.IAjvwqgiDr3qGYxY]{Hino Corajoso}.</p>",
+      "description": "<p>Sua música, voz ou outro tipo de performance inspira seus aliados a entrar no combate. Você ganha o truque de composição @UUID[Compendium.pf2e.spells-srd.Item.IAjvwqgiDr3qGYxY]{Antífona da Coragem}.</p>",
       "prerequisites": [
         {
           "value": "Dedicação de Bardo"
@@ -93693,7 +93693,7 @@
     },
     "Reflexive Courage": {
       "name": "Coragem Reflexiva",
-      "description": "<p><strong>Acionamento</strong> Uma criatura ao seu alcance usa um efeito auditivo, ação de manuseio ou ação de movimento; faz um ataque à distância; ou sai de um quadrado durante uma ação de movimento dela.</p>\n<p><strong>Requerimentos</strong> Você está afetado por @UUID[Compendium.pf2e.spells-srd.Item.IAjvwqgiDr3qGYxY]{Hino Corajoso}.</p>\n<hr />\n<p>Você brada um feroz chamado às armas, inspirando a si mesmo para atacar um inimigo. Faça um Golpe corpo a corpo contra a criatura acionadora. Se o ataque for um acerto crítico e o acionamento tiver sido uma ação de manuseio, você interrompe essa ação.</p>",
+      "description": "<p><strong>Acionamento</strong> Uma criatura ao seu alcance usa um efeito auditivo, ação de manuseio ou ação de movimento; faz um ataque à distância; ou sai de um quadrado durante uma ação de movimento dela.</p>\n<p><strong>Requerimentos</strong> Você está afetado por @UUID[Compendium.pf2e.spells-srd.Item.IAjvwqgiDr3qGYxY]{Antífona da Coragem}.</p>\n<hr />\n<p>Você brada um feroz chamado às armas, inspirando a si mesmo para atacar um inimigo. Faça um Golpe corpo a corpo contra a criatura acionadora. Se o ataque for um acerto crítico e o acionamento tiver sido uma ação de manuseio, você interrompe essa ação.</p>",
       "prerequisites": [
         {
           "value": "musa guerreira"
@@ -96020,7 +96020,7 @@
     },
     "Shared Assault": {
       "name": "Ataque Compartilhado",
-      "description": "<p>No triunfo da batalha, você consegue compartilhar a glória com outro aliado. Quando o aliado que você escolheu para @UUID[Compendium.pf2e.feats-srd.Item.Asb0UsQqeATsxqFJ]{Assalto Corajoso} obtém sucesso crítico no Golpe concedido por essa ação, outro aliado afetado por sua magia de composição @UUID[Compendium.pf2e.spells-srd.Item.IAjvwqgiDr3qGYxY]{Hino Corajoso} pode usar imediatamente uma reação para fazer um Golpe corpo a corpo. Esse efeito não continua para um terceiro aliado, mesmo que o segundo também obtenha um sucesso crítico.</p>",
+      "description": "<p>No triunfo da batalha, você consegue compartilhar a glória com outro aliado. Quando o aliado que você escolheu para @UUID[Compendium.pf2e.feats-srd.Item.Asb0UsQqeATsxqFJ]{Assalto Corajoso} obtém sucesso crítico no Golpe concedido por essa ação, outro aliado afetado por sua magia de composição @UUID[Compendium.pf2e.spells-srd.Item.IAjvwqgiDr3qGYxY]{Antífona da Coragem} pode usar imediatamente uma reação para fazer um Golpe corpo a corpo. Esse efeito não continua para um terceiro aliado, mesmo que o segundo também obtenha um sucesso crítico.</p>",
       "prerequisites": [
         {
           "value": "Assalto Corajoso"

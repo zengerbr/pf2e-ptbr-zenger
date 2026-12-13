@@ -2278,7 +2278,7 @@
     },
     "Courageous Anthem": {
       "name": "Antífona da Coragem",
-      "description": "<p>Você inspira a si mesmo e a seus aliados com palavras ou melodias de encorajamento. Você e todos os seus aliados que estiverem na área recebem +1 de bônus de estado em testes de ataque, jogadas de dano e testes de salvamento contra efeitos de medo.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.beReeFroAx24hj83]{Efeito de Magia: Hino Corajoso}</p>"
+      "description": "<p>Você inspira a si mesmo e a seus aliados com palavras ou melodias de encorajamento. Você e todos os seus aliados que estiverem na área recebem +1 de bônus de estado em testes de ataque, jogadas de dano e testes de salvamento contra efeitos de medo.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.beReeFroAx24hj83]{Efeito de Magia: Antífona da Coragem}</p>"
     },
     "Cyclone Rondo": {
       "name": "Rondó do Ciclone",
