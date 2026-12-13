@@ -1,0 +1,966 @@
+{
+  "label": "Baralho de Críticos",
+  "mapping": {
+    "name": "name",
+    "pages": {
+      "converter": "pages",
+      "path": "pages"
+    }
+  },
+  "entries": {
+    "Critical Fumble Deck #1": {
+      "name": "Baralho de Desastres Críticos #1",
+      "pages": {
+        "Critical Fumble Deck #1": {
+          "name": "Baralho de Desastres Críticos #1",
+          "text": "<section class=\"fumble-deck\">\n<h1>Foi de Propósito</h1>\n<blockquote>\n<p>Você é movido 3 metros (10 pés) em uma direção aleatória (determinada pelo Mestre). Este movimento aciona reações.</p>\n</blockquote>\n<p><code>Corpo a corpo</code></p>\n<h1>Erro de Distância</h1>\n<blockquote>\n<p>Até o final do seu próximo turno, todas as suas penalidades por incremento de distância são dobradas.</p>\n</blockquote>\n<p><code>À distância</code></p>\n<h1>Esse Não Era o Ponto Fraco</h1>\n<blockquote>\n<p>Você sofre @Damage[1d6[bleed]] e não pode usar este ataque até o final do seu próximo turno.</p>\n</blockquote>\n<p><code>Desarmado</code></p>\n<h1>Como Isso Aconteceu?</h1>\n<blockquote>\n<p>Você produz uma névoa com os efeitos de @UUID[Compendium.pf2e.spells-srd.Item.GKpEcy9WId6NJvtx]{Nuvem Fétida}, centrada em um dos cantos do seu espaço (determinado pelo Mestre).</p>\n</blockquote>\n<p><code>Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #10": {
+      "name": "Baralho de Desastres Críticos #10",
+      "pages": {
+        "Critical Fumble Deck #10": {
+          "name": "Baralho de Desastres Críticos #10",
+          "text": "<section class=\"fumble-deck\">\n<h1>Sem Equilíbrio</h1>\n<blockquote>\n<p>Você sofre @UUID[Compendium.pf2e.other-effects.Item.5gX3PZztMecmWxX9]{–2 de penalidade de circunstância em testes de ataque} até o final do seu próximo turno.</p>\n</blockquote>\n<p><code>Corpo a corpo</code></p>\n<h1>Fogo Amigo</h1>\n<blockquote>\n<p>Você acerta o aliado mais próximo do alvo.</p>\n</blockquote>\n<p><code>À distância</code></p>\n<h1>Algo Quebrou</h1>\n<blockquote>\n<p>Você sofre @Damage[1d4[bludgeoning]] de dano e não pode usar este ataque até ser curado.</p>\n</blockquote>\n<p><code>Desarmado</code></p>\n<h1>Drenagem de Poder</h1>\n<blockquote>\n<p>Você perde uma magia preparada ou um espaço de magia (determinado aleatoriamente pelo Mestre).</p>\n</blockquote>\n<p><code>Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #11": {
+      "name": "Baralho de Desastres Críticos #11",
+      "pages": {
+        "Critical Fumble Deck #11": {
+          "name": "Baralho de Desastres Críticos #11",
+          "text": "<section class=\"fumble-deck\">\n<h1>Escorregão</h1>\n<blockquote>\n<p>Você cai @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{prostrado}.</p>\n</blockquote>\n<p><code>Corpo a corpo</code></p>\n<h1>Tiro pela Culatra</h1>\n<blockquote>\n<p>Você acerta a si mesmo em vez do alvo.</p>\n</blockquote>\n<p><code>À distância</code></p>\n<h1>Ego Ferido</h1>\n<blockquote>\n<p>Você não pode atacar outra criatura até o alvo ser nocauteado ou até o final do seu próximo turno.</p>\n</blockquote>\n<p><code>Desarmado</code></p>\n<h1>Sangramento Nasal</h1>\n<blockquote>\n<p>Você sofre @Localize[PF2E.PersistentDamage.Bleed1.success].</p>\n</blockquote>\n<p><code>Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #12": {
+      "name": "Baralho de Desastres Críticos #12",
+      "pages": {
+        "Critical Fumble Deck #12": {
+          "name": "Baralho de Desastres Críticos #12",
+          "text": "<section class=\"fumble-deck\">\n<h1>Arrependimento</h1>\n<blockquote>\n<p>Você fica @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{enjoado 3}</p>\n</blockquote>\n<p><code>Corpo a corpo</code></p>\n<h1>Hora de Variar</h1>\n<blockquote>\n<p>Você não pode fazer ataques à distância até o final do seu próximo turno.</p>\n</blockquote>\n<p><code>À distância</code></p>\n<h1>Pelinha Solta</h1>\n<blockquote>\n<p>Se você atacou com uma garra ou um punho, não pode usar esse ataque até o final do seu próximo turno.</p>\n</blockquote>\n<p><code>Desarmado</code></p>\n<h1>Vácuo Mágico</h1>\n<blockquote>\n<p>Os efeitos de todas as magias benéficas que o afetam terminam imediatamente.</p>\n</blockquote>\n<p><code>Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #13": {
+      "name": "Baralho de Desastres Críticos #13",
+      "pages": {
+        "Critical Fumble Deck #13": {
+          "name": "Baralho de Desastres Críticos #13",
+          "text": "<section class=\"fumble-deck\">\n<h1>Mãos de Alface</h1>\n<blockquote>\n<p>Você deixa cair a arma com a qual fez o ataque.</p>\n</blockquote>\n<p><code>Corpo a corpo</code></p>\n<h1>Corda Arrebentada</h1>\n<blockquote>\n<p>Se o ataque foi feito com uma arma do grupo arco, a corda arrebenta, exigindo 3 ações Interagir para consertá-la.</p>\n</blockquote>\n<p><code>À distância</code></p>\n<h1>Ruptura Muscular</h1>\n<blockquote>\n<p>Até ser curado, você fica @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{enfraquecido 1}.</p>\n</blockquote>\n<p><code>Desarmado</code></p>\n<h1>Fadiga Mágica</h1>\n<blockquote>\n<p>Você não pode conjurar magias até o final do seu próximo turno.</p>\n</blockquote>\n<p><code>Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #14": {
+      "name": "Baralho de Desastres Críticos #14",
+      "pages": {
+        "Critical Fumble Deck #14": {
+          "name": "Baralho de Desastres Críticos #14",
+          "text": "<section class=\"fumble-deck\">\n<h1>Arma Lascada</h1>\n<blockquote>\n<p>Sua arma sofre @Damage[1d6] de dano, ignorando a Dureza.</p>\n</blockquote>\n<p><code>Corpo a corpo</code></p>\n<h1>Dedos Cortados</h1>\n<blockquote>\n<p>Você sofre @Damage[1d4[bleed]].</p>\n</blockquote>\n<p><code>À distância</code></p>\n<h1>No Limite</h1>\n<blockquote>\n<p>Você fica @UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{fatigado}.</p>\n</blockquote>\n<p><code>Desarmado</code></p>\n<h1>Retorno Elétrico</h1>\n<blockquote>\n<p>Você sofre @Damage[2d6[electricity]] de dano.</p>\n</blockquote>\n<p><code>Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #15": {
+      "name": "Baralho de Desastres Críticos #15",
+      "pages": {
+        "Critical Fumble Deck #15": {
+          "name": "Baralho de Desastres Críticos #15",
+          "text": "<section class=\"fumble-deck\">\n<h1>Arma Quebrada</h1>\n<blockquote>\n<p>Os Pontos de Vida atuais de sua arma são reduzidos ao Limiar de Quebra dela. Se já estiver @UUID[Compendium.pf2e.conditionitems.Item.6dNUvdb1dhToNDj3]{quebrada}, a arma sofre @Damage[3d6] de dano, ignorando a Dureza.</p>\n</blockquote>\n<p><code>Corpo a corpo</code></p>\n<h1>Ai, Meu Baço!</h1>\n<blockquote>\n<p>Você fica @UUID[Compendium.pf2e.conditionitems.Item.Yl48xTdMh3aeQYL2]{ferido 1} ou seu valor de ferido aumenta em 1.</p>\n</blockquote>\n<p><code>À distância</code></p>\n<h1>Frustração</h1>\n<blockquote>\n<p>Você sofre @UUID[Compendium.pf2e.other-effects.Item.5gX3PZztMecmWxX9]{–2 de penalidade de circunstância em testes de ataque} até o final do seu próximo turno.</p>\n</blockquote>\n<p><code>Desarmado</code></p>\n<h1>Fenda Bestial</h1>\n<blockquote>\n<p>Sua magia se transforma em uma magia @UUID[Compendium.pf2e.spells-srd.Item.4YnON9JHYqtLzccu]{Convocar animal} do mesmo ranque. O animal ataca você.</p>\n</blockquote>\n<p><code>Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #16": {
+      "name": "Baralho de Desastres Críticos #16",
+      "pages": {
+        "Critical Fumble Deck #16": {
+          "name": "Baralho de Desastres Críticos #16",
+          "text": "<section class=\"fumble-deck\">\n<h1>Arma Lançada</h1>\n<blockquote>\n<p>Você deixa cair a arma que usou no ataque. Ela cai a uma distância em metros igual a 0,3 vezes [[/r 1d6*5]] (em pés), em uma direção aleatória [[/r 1d8]].</p>\n</blockquote>\n<p><code>Corpo a corpo</code></p>\n<h1>Tontura Repentina</h1>\n<blockquote>\n<p>Você fica @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{enjoado 2}</p>\n</blockquote>\n<p><code>À distância</code></p>\n<h1>Movimento Exagerado</h1>\n<blockquote>\n<p>Você aciona reações como se tivesse usado uma ação de movimento.</p>\n</blockquote>\n<p><code>Desarmado</code></p>\n<h1>Reflexão</h1>\n<blockquote>\n<p>A magia acerta você em vez do alvo.</p>\n</blockquote>\n<p><code>Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #17": {
+      "name": "Baralho de Desastres Críticos #17",
+      "pages": {
+        "Critical Fumble Deck #17": {
+          "name": "Baralho de Desastres Críticos #17",
+          "text": "<section class=\"fumble-deck\">\n<h1>Distensão Muscular</h1>\n<blockquote>\n<p>Até ser curado, você fica @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{enfraquecido 2}.</p>\n</blockquote>\n<p><code>Corpo a corpo</code></p>\n<h1>Ataque Desajeitado</h1>\n<blockquote>\n<p>Você fica @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenido} até o final do seu próximo turno.</p>\n</blockquote>\n<p><code>À distância</code></p>\n<h1>Mordeu a Língua!</h1>\n<blockquote>\n<p>Você sofre @Localize[PF2E.PersistentDamage.Bleed1.success].</p>\n</blockquote>\n<p><code>Desarmado</code></p>\n<h1>Combustão Espontânea</h1>\n<blockquote>\n<p>Você sofre @Damage[2d6[fire]] de dano.</p>\n</blockquote>\n<p><code>Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #18": {
+      "name": "Baralho de Desastres Críticos #18",
+      "pages": {
+        "Critical Fumble Deck #18": {
+          "name": "Baralho de Desastres Críticos #18",
+          "text": "<section class=\"fumble-deck\">\n<h1>Movimento Exagerado</h1>\n<blockquote>\n<p>Você aciona reações como se tivesse usado uma ação de movimento.</p>\n</blockquote>\n<p><code>Corpo a corpo</code></p>\n<h1>Dor nas Costas</h1>\n<blockquote>\n<p>Você fica @UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{fatigado}.</p>\n</blockquote>\n<p><code>À distância</code></p>\n<h1>Estômago Embrulhado</h1>\n<blockquote>\n<p>Você fica @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{enjoado 2}.</p>\n</blockquote>\n<p><code>Desarmado</code></p>\n<h1>Rebote Crítico</h1>\n<blockquote>\n<p>Você acerta a si mesmo com um acerto crítico em vez do alvo.</p>\n</blockquote>\n<p><code>Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #19": {
+      "name": "Baralho de Desastres Críticos #19",
+      "pages": {
+        "Critical Fumble Deck #19": {
+          "name": "Baralho de Desastres Críticos #19",
+          "text": "<section class=\"fumble-deck\">\n<h1>Ataque Desajeitado</h1>\n<blockquote>\n<p>Você fica @UUID[Compendium.pf2e.other-effects.Item.y1GwyXv7iOf8DhBg]{desprevenido até o final de seu próximo turno}.</p>\n</blockquote>\n<p><code>Corpo a Corpo</code></p>\n<h1>Acertou o Próprio Olho</h1>\n<blockquote>\n<p>Você acerta a si mesmo criticamente em vez do alvo.</p>\n</blockquote>\n<p><code>À Distância</code></p>\n<h1>Ataque Cansativo</h1>\n<blockquote>\n<p>Você fica @UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{fatigado}.</p>\n</blockquote>\n<p><code>Desarmado</code></p>\n<h1>Reação Ácida</h1>\n<blockquote>\n<p>Você sofre @Damage[2d6[acid]] de dano.</p>\n</blockquote>\n<p><code>Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #2": {
+      "name": "Baralho de Desastres Críticos #2",
+      "pages": {
+        "Critical Fumble Deck #2": {
+          "name": "Baralho de Desastres Críticos #2",
+          "text": "<section class=\"fumble-deck\">\n<h1>Ponta Errada</h1>\n<blockquote>\n<p>Se estiver usando uma arma cortante, você sofre @Damage[1d6[slashing]] de dano e 1 de dano persistente de sangramento.</p>\n</blockquote>\n<p><code>Corpo a Corpo</code></p>\n<h1>Vento Fantasma</h1>\n<blockquote>\n<p>Você sofre @UUID[Compendium.pf2e.other-effects.Item.wVGSlZEGxsg1s8AZ]{–2 de penalidade de circunstância em ataques à distância} até o final de seu próximo turno.</p>\n</blockquote>\n<p><code>À Distância</code></p>\n<h1>Pensou Demais</h1>\n<blockquote>\n<p>Seu alvo recebe @UUID[Compendium.pf2e.other-effects.Item.QGTMOcJ1Dq5bk0GG]{+2 de bônus de circunstância na CA} contra seus ataques até o final de seu próximo turno.</p>\n</blockquote>\n<p><code>Desarmado</code></p>\n<h1>Perda de Poder</h1>\n<blockquote>\n<p>Até ser curado, você fica @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{estupefato 2}</p>\n</blockquote>\n<p><code>Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #20": {
+      "name": "Baralho de Desastres Críticos #20",
+      "pages": {
+        "Critical Fumble Deck #20": {
+          "name": "Baralho de Desastres Críticos #20",
+          "text": "<section class=\"fumble-deck\">\n<h1>Esta Espada É Pesada</h1>\n<blockquote>\n<p>Você fica @UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{fatigado}.</p>\n</blockquote>\n<p><code>Corpo a Corpo</code></p>\n<h1>Mira Desviada</h1>\n<blockquote>\n<p>Refaça o teste de ataque, tendo como alvo a criatura mais próxima do alvo original (exceto você).</p>\n</blockquote>\n<p><code>À Distância</code></p>\n<h1>Ataque Desajeitado</h1>\n<blockquote>\n<p>Você fica @UUID[Compendium.pf2e.other-effects.Item.y1GwyXv7iOf8DhBg]{desprevenido até o final de seu próximo turno}.</p>\n</blockquote>\n<p><code>Desarmado</code></p>\n<h1>Olhos Sangrando</h1>\n<blockquote>\n<p>Você sofre @Damage[1d6[bleed]].</p>\n</blockquote>\n<p><code>Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #21": {
+      "name": "Baralho de Desastres Críticos #21",
+      "pages": {
+        "Critical Fumble Deck #21": {
+          "name": "Baralho de Desastres Críticos #21",
+          "text": "<section class=\"fumble-deck\">\n<h1>Oscilante</h1>\n<blockquote>\n<p>Você causa o dano normal do ataque a si mesmo em vez do alvo.</p>\n</blockquote>\n<p><code>Corpo a Corpo</code></p>\n<h1>Guarda Aberta</h1>\n<blockquote>\n<p>Você fica @UUID[Compendium.pf2e.other-effects.Item.y1GwyXv7iOf8DhBg]{desprevenido até o final de seu próximo turno}.</p>\n</blockquote>\n<p><code>À Distância</code></p>\n<h1>Derrubado</h1>\n<blockquote>\n<p>Você cai @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{prostrado}.</p>\n</blockquote>\n<p><code>Desarmado</code></p>\n<h1>Enroscado no Equipamento</h1>\n<blockquote>\n<p>Você fica @UUID[Compendium.pf2e.conditionitems.Item.D5mg6Tc7Jzrj6ro7]{sobrecarregado} até gastar 2 ações de @UUID[Compendium.pf2e.actionspf2e.Item.pvQ5rY2zrtPI614F]{Interagir} para se soltar.</p>\n</blockquote>\n<p><code>Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #22": {
+      "name": "Baralho de Desastres Críticos #22",
+      "pages": {
+        "Critical Fumble Deck #22": {
+          "name": "Baralho de Desastres Críticos #22",
+          "text": "<section class=\"fumble-deck\">\n<h1>Guarda Aberta</h1>\n<blockquote>\n<p>Você fica @UUID[Compendium.pf2e.other-effects.Item.y1GwyXv7iOf8DhBg]{desprevenido até o final de seu próximo turno}.</p>\n</blockquote>\n<p><code>Corpo a Corpo</code></p>\n<h1>Rachadura</h1>\n<blockquote>\n<p>A arma à distância que você está usando (e não a munição) sofre @Damage[ 1d6] de dano, ignorando a Dureza.</p>\n</blockquote>\n<p><code>À Distância</code></p>\n<h1>Punho na Própria Cara</h1>\n<blockquote>\n<p>Você acerta a si mesmo criticamente com o ataque.</p>\n</blockquote>\n<p><code>Desarmado</code></p>\n<h1>Fenda Espacial</h1>\n<blockquote>\n<p>Você é teleportado para o espaço mais próximo adjacente ao alvo de sua magia.</p>\n</blockquote>\n<p><code>Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #23": {
+      "name": "Baralho de Desastres Críticos #23",
+      "pages": {
+        "Critical Fumble Deck #23": {
+          "name": "Baralho de Desastres Críticos #23",
+          "text": "<section class=\"fumble-deck\">\n<h1>Distensão Muscular</h1>\n<blockquote>\n<p>Até ser curado, você fica @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{desajeitado 2}.</p>\n</blockquote>\n<p><code>Corpo a Corpo</code></p>\n<h1>Opa!</h1>\n<blockquote>\n<p>Você cai @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{prostrado}.</p>\n</blockquote>\n<p><code>À Distância</code></p>\n<h1>Fora de Posição</h1>\n<blockquote>\n<p>Você não pode usar este ataque até o final de seu próximo turno.</p>\n</blockquote>\n<p><code>Desarmado</code></p>\n<h1>Drenagem Mental</h1>\n<blockquote>\n<p>Até ser curado, você fica @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{estupefato 1}.</p>\n</blockquote>\n<p><code>Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #24": {
+      "name": "Baralho de Desastres Críticos #24",
+      "pages": {
+        "Critical Fumble Deck #24": {
+          "name": "Baralho de Desastres Críticos #24",
+          "text": "<section class=\"fumble-deck\">\n<h1>Tralha Demais!</h1>\n<blockquote>\n<p>Você se enrosca em seu equipamento e fica @UUID[Compendium.pf2e.conditionitems.Item.D5mg6Tc7Jzrj6ro7]{sobrecarregado} até gastar 2 ações de Interagir para se soltar.</p>\n</blockquote>\n<p><code>Corpo a Corpo</code></p>\n<h1>Torção</h1>\n<blockquote>\n<p>Até ser curado, você fica @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{desajeitado 2}.</p>\n</blockquote>\n<p><code>À Distância</code></p>\n<h1>Punho Sangrando</h1>\n<blockquote>\n<p>Você sofre @Damage[1d6[bleed]].</p>\n</blockquote>\n<p><code>Desarmado</code></p>\n<h1>Vertigem</h1>\n<blockquote>\n<p>Você fica @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{enjoado 2}.</p>\n</blockquote>\n<p><code>Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #25": {
+      "name": "Baralho de Desastres Críticos #25",
+      "pages": {
+        "Critical Fumble Deck #25": {
+          "name": "Baralho de Desastres Críticos #25",
+          "text": "<section class=\"fumble-deck\">\n<h1>Ataque Giratório</h1>\n<blockquote>\n<p>Você fica @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{enjoado 2}.</p>\n</blockquote>\n<p><code>Corpo a Corpo</code></p>\n<h1>Arranhão</h1>\n<blockquote>\n<p>Você sofre @Localize[PF2E.PersistentDamage.Bleed1.success].</p>\n</blockquote>\n<p><code>À Distância</code></p>\n<h1>Todo Enroscado</h1>\n<blockquote>\n<p>Você fica @UUID[Compendium.pf2e.conditionitems.Item.D5mg6Tc7Jzrj6ro7]{sobrecarregado} até gastar 2 ações de @UUID[Compendium.pf2e.actionspf2e.Item.pvQ5rY2zrtPI614F]{Interagir} para se soltar.</p>\n</blockquote>\n<p><code>Desarmado</code></p>\n<h1>Erro de Aprendiz</h1>\n<blockquote>\n<p>Refaça o teste de ataque, tendo como alvo a criatura mais próxima do alvo original (exceto você).</p>\n</blockquote>\n<p><code>Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #26": {
+      "name": "Baralho de Desastres Críticos #26",
+      "pages": {
+        "Critical Fumble Deck #26": {
+          "name": "Baralho de Desastres Críticos #26",
+          "text": "<section class=\"fumble-deck\">\n<h1>Eu Disse que Era Afiado!</h1>\n<blockquote>\n<p>Você sofre @Damage[1d6[bleed]].</p>\n</blockquote>\n<p><code>Corpo a Corpo</code></p>\n<h1>Desastrado</h1>\n<blockquote>\n<p>Você deixa cair a arma que usou.</p>\n</blockquote>\n<p><code>À Distância</code></p>\n<h1>Pare de se Bater</h1>\n<blockquote>\n<p>Você acerta a si mesmo em vez do alvo.</p>\n</blockquote>\n<p><code>Desarmado</code></p>\n<h1>Em Mim Não, Idiota!</h1>\n<blockquote>\n<p>Você acerta o aliado mais próximo do alvo.</p>\n</blockquote>\n<p><code>Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #27": {
+      "name": "Baralho de Desastres Críticos #27",
+      "pages": {
+        "Critical Fumble Deck #27": {
+          "name": "Baralho de Desastres Críticos #27",
+          "text": "<section class=\"fumble-deck\">\n<h1>Picada de Alfinete</h1>\n<blockquote>\n<p>Você sofre @Localize[PF2E.PersistentDamage.Bleed1.success].</p>\n</blockquote>\n<p><code>Corpo a Corpo</code></p>\n<h1>Munição Espalhada</h1>\n<blockquote>\n<p>A munição da arma que você está usando cai de seu recipiente e se espalha pelo chão. Você pode gastar 1 ação de @UUID[Compendium.pf2e.actionspf2e.Item.pvQ5rY2zrtPI614F]{Interagir} para apanhar uma unidade de munição que caiu dessa forma.</p>\n</blockquote>\n<p><code>À Distância</code></p>\n<h1>Só uma Provadinha</h1>\n<blockquote>\n<p>Você acerta um aliado adjacente a você ou ao alvo.</p>\n</blockquote>\n<p><code>Desarmado</code></p>\n<h1>Magia Cansativa</h1>\n<blockquote>\n<p>Você fica @UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{fatigado}.</p>\n</blockquote>\n<p><code>Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #28": {
+      "name": "Baralho de Desastres Críticos #28",
+      "pages": {
+        "Critical Fumble Deck #28": {
+          "name": "Baralho de Desastres Críticos #28",
+          "text": "<section class=\"fumble-deck\">\n<h1>Armadura Esmagada</h1>\n<blockquote>\n<p>Você causa o dano normal do ataque à sua armadura, aplicando a Dureza.</p>\n</blockquote>\n<p><code>Corpo a Corpo</code></p>\n<h1>Empunhadura Perdida</h1>\n<blockquote>\n<p>Você fica @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Desacelerado 2} até o final do seu próximo turno.</p>\n</blockquote>\n<p><code>À Distância</code></p>\n<h1>Machucado</h1>\n<blockquote>\n<p>Até ser curado, você sofre uma @UUID[Compendium.pf2e.other-effects.Item.c6cwOc4Zri6QiqsR]{penalidade de circunstância de -2 em testes e salvamentos}.</p>\n</blockquote>\n<p><code>Desarmado</code></p>\n<h1>Explosão Inesperada</h1>\n<blockquote>\n<p>Sua magia afeta todos os alvos a até 9 metros (30 pés) de você. Você é imune a este efeito.</p>\n</blockquote>\n<p><code>Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #29": {
+      "name": "Baralho de Desastres Críticos #29",
+      "pages": {
+        "Critical Fumble Deck #29": {
+          "name": "Baralho de Desastres Críticos #29",
+          "text": "<section class=\"fumble-deck\">\n<h1>Recupere o Fôlego</h1>\n<blockquote>\n<p>Você fica @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Desacelerado 2} até o final do seu próximo turno.</p>\n</blockquote>\n<p><code>Corpo a Corpo</code></p>\n<h1>Arma Errada</h1>\n<blockquote>\n<p>Se você realizou um ataque de arremesso, em vez disso arremessa um objeto de seu equipamento (determinado aleatoriamente pelo Mestre).</p>\n</blockquote>\n<p><code>À Distância</code></p>\n<h1>Perto Demais</h1>\n<blockquote>\n<p>Este ataque permite que seu inimigo use @UUID[Compendium.pf2e.actionspf2e.Item.PMbdMWc2QroouFGD]{Agarrar} ou @UUID[Compendium.pf2e.bestiary-ability-glossary-srd.Item.Tkd8sH4pwFIPzqTr]{Atracar} como uma reação e aciona essa reação.</p>\n</blockquote>\n<p><code>Desarmado</code></p>\n<h1>Você Fortaleceu o Alvo</h1>\n<blockquote>\n<p>O alvo recebe um @UUID[Compendium.pf2e.other-effects.Item.lTwF7aCtQ6napqYu]{bônus de estado de +2 em testes de ataque} até o final do próximo turno dele.</p>\n</blockquote>\n<p><code>Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #3": {
+      "name": "Baralho de Desastres Críticos #3",
+      "pages": {
+        "Critical Fumble Deck #3": {
+          "name": "Baralho de Desastres Críticos #3",
+          "text": "<section class=\"fumble-deck\">\n<h1>Queda Feia</h1>\n<blockquote>\n<p>Você cai @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Prostrado} e fica @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Desacelerado 1} até o final do seu próximo turno.</p>\n</blockquote>\n<p><code>Corpo a Corpo</code></p>\n<h1>Disparo com Torção</h1>\n<blockquote>\n<p>Até ser curado, você sofre uma @UUID[Compendium.pf2e.other-effects.Item.NU5wAbJLZO6T86eB]{penalidade de circunstância de -3 metros (10 pés) em sua Velocidade em terra} e fica @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Desajeitado 1}.</p>\n</blockquote>\n<p><code>À Distância</code></p>\n<h1>Mau Jeito</h1>\n<blockquote>\n<p>Você fica @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Desajeitado 1} e @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Enfraquecido 2}.</p>\n</blockquote>\n<p><code>Desarmado</code></p>\n<h1>Crânio Explosivo</h1>\n<blockquote>\n<p>Você deve tentar um salvamento de @Check[fortitude]. Se obtiver um sucesso, sofre @Damage[3d6[mental]] de dano. <strong>Se falhar, sua cabeça explode e você morre.</strong></p>\n</blockquote>\n<p><code>Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #30": {
+      "name": "Baralho de Desastres Críticos #30",
+      "pages": {
+        "Critical Fumble Deck #30": {
+          "name": "Baralho de Desastres Críticos #30",
+          "text": "<section class=\"fumble-deck\">\n<h1>Grave Erro de Cálculo</h1>\n<blockquote>\n<p>Você acerta a si mesmo com um acerto crítico do ataque.</p>\n</blockquote>\n<p><code>Corpo a Corpo</code></p>\n<h1>Recuo de Mula</h1>\n<blockquote>\n<p>Você cai @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Prostrado}.</p>\n</blockquote>\n<p><code>À Distância</code></p>\n<h1>Sem Abertura</h1>\n<blockquote>\n<p>Você não pode usar este ataque até o final do seu próximo turno.</p>\n</blockquote>\n<p><code>Desarmado</code></p>\n<h1>Deu um Branco</h1>\n<blockquote>\n<p>Até ser curado, você fica @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Estupefato 1}.</p>\n</blockquote>\n<p><code>Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #31": {
+      "name": "Baralho de Desastres Críticos #31",
+      "pages": {
+        "Critical Fumble Deck #31": {
+          "name": "Baralho de Desastres Críticos #31",
+          "text": "<section class=\"fumble-deck\">\n<h1>Presa</h1>\n<blockquote>\n<p>Sua arma fica encravada em uma superfície ou item próximo. Para soltá-la, você deve obter sucesso em um teste de @Check[athletics|dc:20|name:Unlodge Weapon] realizado como uma ação de @UUID[Compendium.pf2e.actionspf2e.Item.pvQ5rY2zrtPI614F]{Interagir}.</p>\n</blockquote>\n<p><code>Corpo a Corpo</code></p>\n<h1>Cotovelo de Arqueiro</h1>\n<blockquote>\n<p>Até ser curado, você sofre uma penalidade de circunstância de -2 em ataques à distância.</p>\n</blockquote>\n<p><code>À Distância</code></p>\n<h1>Sem Equilíbrio</h1>\n<blockquote>\n<p>Você fica @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Desacelerado 2} até o final do seu próximo turno.</p>\n</blockquote>\n<p><code>Desarmado</code></p>\n<h1>Escudo Contra Magias</h1>\n<blockquote>\n<p>O alvo recebe um @UUID[Compendium.pf2e.other-effects.Item.PaS2kwv4vueI4PC7]{bônus de estado de +2 em salvamentos contra magias por 1 min}.</p>\n</blockquote>\n<p><code>Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #32": {
+      "name": "Baralho de Desastres Críticos #32",
+      "pages": {
+        "Critical Fumble Deck #32": {
+          "name": "Baralho de Desastres Críticos #32",
+          "text": "<section class=\"fumble-deck\">\n<h1>Entortada</h1>\n<blockquote>\n<p>Os Pontos de Vida atuais de sua arma são reduzidos ao Limiar de Quebra dela. Se já estiver quebrada, a arma sofre [[/r 3d6]] de dano, ignorando a Dureza.</p>\n</blockquote>\n<p><code>Corpo a Corpo</code></p>\n<h1>Erro Duplo</h1>\n<blockquote>\n<p>Se este ataque usa munição, você usa o dobro da quantidade de munição neste ataque.</p>\n</blockquote>\n<p><code>À Distância</code></p>\n<h1>Ataque Interceptado</h1>\n<blockquote>\n<p>Este ataque permite que seu inimigo use @UUID[Compendium.pf2e.actionspf2e.Item.ge56Lu1xXVFYUnLP]{Derrubar} ou @UUID[Compendium.pf2e.actionspf2e.Item.7blmbDrQFNfdT731]{Empurrar} como uma reação e aciona essa reação.</p>\n</blockquote>\n<p><code>Desarmado</code></p>\n<h1>Desnorteado</h1>\n<blockquote>\n<p>Você fica @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Atordoado 1}.</p>\n</blockquote>\n<p><code>Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #33": {
+      "name": "Baralho de Desastres Críticos #33",
+      "pages": {
+        "Critical Fumble Deck #33": {
+          "name": "Baralho de Desastres Críticos #33",
+          "text": "<section class=\"fumble-deck\">\n<h1>Osso Engraçado</h1>\n<blockquote>\n<p>Você deixa cair um item que está segurando (determinado aleatoriamente pelo Mestre).</p>\n</blockquote>\n<p><code>Corpo a Corpo</code></p>\n<h1>Meu Pônei Não!</h1>\n<blockquote>\n<p>Você acerta o companheiro animal, a montaria ou o familiar mais próximo.</p>\n</blockquote>\n<p><code>À Distância</code></p>\n<h1>Cabeçada Mal Dada</h1>\n<blockquote>\n<p>Você fica @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Atordoado 1}.</p>\n</blockquote>\n<p><code>Desarmado</code></p>\n<h1>Bloqueio do Conjurador</h1>\n<blockquote>\n<p>Você não pode conjurar esta magia novamente em qualquer ranque até descansar e realizar suas preparações diárias.</p>\n</blockquote>\n<p><code>Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #34": {
+      "name": "Baralho de Desastres Críticos #34",
+      "pages": {
+        "Critical Fumble Deck #34": {
+          "name": "Baralho de Desastres Críticos #34",
+          "text": "<section class=\"fumble-deck\">\n<h1>Arma Enroscada</h1>\n<blockquote>\n<p>Você não pode usar esta arma para atacar até o final do seu próximo turno.</p>\n</blockquote>\n<p><code>Corpo a Corpo</code></p>\n<h1>Erro Espetacular</h1>\n<blockquote>\n<p>Você fica @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Atordoado 1}.</p>\n</blockquote>\n<p><code>À Distância</code></p>\n<h1>Contusão Óssea</h1>\n<blockquote>\n<p>Você fica @UUID[Compendium.pf2e.conditionitems.Item.Yl48xTdMh3aeQYL2]{Ferido 1} ou seu valor de ferido aumenta em 1.</p>\n</blockquote>\n<p><code>Desarmado</code></p>\n<h1>Você Aumentou o Alvo</h1>\n<blockquote>\n<p>O alvo aumenta de tamanho, com os efeitos de uma magia @UUID[Compendium.pf2e.spells-srd.Item.wzctak6BxOW8xvFV]{Crescer} de 2º ranque. @UUID[Compendium.pf2e.spell-effects.Item.sPCWrhUHqlbGhYSD]{Efeito de Magia: Crescer}</p>\n</blockquote>\n<p><code>Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #35": {
+      "name": "Baralho de Desastres Críticos #35",
+      "pages": {
+        "Critical Fumble Deck #35": {
+          "name": "Baralho de Desastres Críticos #35",
+          "text": "<section class=\"fumble-deck\">\n<h1>Poc!</h1>\n<blockquote>\n<p>Você fica @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Atordoado 2}.</p>\n</blockquote>\n<p><code>Corpo a Corpo</code></p>\n<h1>Tiro no Pé</h1>\n<blockquote>\n<p>Até ser curado, você fica @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Desajeitado 2} e sofre uma @UUID[Compendium.pf2e.other-effects.Item.RcMZr0wSjrir1AnS]{penalidade de circunstância de -1,5 metros (5 pés) em sua Velocidade em terra}.</p>\n</blockquote>\n<p><code>À Distância</code></p>\n<h1>Esforço Excessivo</h1>\n<blockquote>\n<p>Você fica @UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{Fatigado}.</p>\n</blockquote>\n<p><code>Desarmado</code></p>\n<h1>Efeito Colateral</h1>\n<blockquote>\n<p>Você fica @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Enjoado 1}. Você também fica @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Estupefato 2} até ser curado.</p>\n</blockquote>\n<p><code>Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #36": {
+      "name": "Baralho de Desastres Críticos #36",
+      "pages": {
+        "Critical Fumble Deck #36": {
+          "name": "Baralho de Desastres Críticos #36",
+          "text": "<section class=\"fumble-deck\">\n<h1>Desculpe!</h1>\n<blockquote>\n<p>Você acerta um aliado adjacente a você ou um aliado adjacente ao alvo.</p>\n</blockquote>\n<p><code>Corpo a Corpo</code></p>\n<h1>Perdeu o Alvo</h1>\n<blockquote>\n<p>Você sofre uma @UUID[Compendium.pf2e.other-effects.Item.5gX3PZztMecmWxX9]{penalidade de circunstância de -2 em testes de ataque} até o final do seu próximo turno.</p>\n</blockquote>\n<p><code>À Distância</code></p>\n<h1>Torção</h1>\n<blockquote>\n<p>Até ser curado, você fica @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Desajeitado 2}.</p>\n</blockquote>\n<p><code>Desarmado</code></p>\n<h1>Enfraquecido</h1>\n<blockquote>\n<p>Você sofre uma @UUID[Compendium.pf2e.other-effects.Item.BjkhK1nFUw3vNKg2]{penalidade de circunstância de -2 em testes de ataque de magia e CDs de magia} até o final do seu próximo turno.</p>\n</blockquote>\n<p><code>Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #37": {
+      "name": "Baralho de Desastres Críticos #37",
+      "pages": {
+        "Critical Fumble Deck #37": {
+          "name": "Baralho de Desastres Críticos #37",
+          "text": "<section class=\"fumble-deck\">\n<h1>Melhor Dar que Receber</h1>\n<blockquote>\n<p>Você acerta a si mesmo em vez do alvo.</p>\n</blockquote>\n<p><code>Corpo a Corpo</code></p>\n<h1>Problema na Arma</h1>\n<blockquote>\n<p>Se o ataque usou uma arma de projéteis, algo na arma apresenta uma falha de funcionamento, exigindo que você gaste 2 ações de @UUID[Compendium.pf2e.actionspf2e.Item.pvQ5rY2zrtPI614F]{Interagir} para consertá-la.</p>\n</blockquote>\n<p><code>À Distância</code></p>\n<h1>Espirro</h1>\n<blockquote>\n<p>Você fica @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{desacelerado 1} até o final do seu próximo turno.</p>\n</blockquote>\n<p><code>Desarmado</code></p>\n<h1>Vertigem Mágica</h1>\n<blockquote>\n<p>Você fica @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{estupefato 1} até ser curado.</p>\n</blockquote>\n<p><code>Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #38": {
+      "name": "Baralho de Desastres Críticos #38",
+      "pages": {
+        "Critical Fumble Deck #38": {
+          "name": "Baralho de Desastres Críticos #38",
+          "text": "<section class=\"fumble-deck\">\n<h1>Ouvidos Zumbindo</h1>\n<blockquote>\n<p>Até ser curado, você fica @UUID[Compendium.pf2e.conditionitems.Item.9PR9y0bi4JPKnHPR]{ensurdecido}.</p>\n</blockquote>\n<p><code>Corpo a Corpo</code></p>\n<h1>Guarda Baixa</h1>\n<blockquote>\n<p>Você provoca reações como se tivesse usado uma ação de movimento.</p>\n</blockquote>\n<p><code>À Distância</code></p>\n<h1>Desastre Feroz</h1>\n<blockquote>\n<p>Você obtém um acerto crítico contra um aliado dentro do seu alcance (determinado aleatoriamente pelo Mestre).</p>\n</blockquote>\n<p><code>Desarmado</code></p>\n<h1>A Magia Acabou</h1>\n<blockquote>\n<p>Você sofre @UUID[Compendium.pf2e.other-effects.Item.fqk0ESqJACXqz21k]{–1 de penalidade de circunstância em testes de ataque até obter um acerto crítico}.</p>\n</blockquote>\n<p><code>Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #39": {
+      "name": "Baralho de Desastres Críticos #39",
+      "pages": {
+        "Critical Fumble Deck #39": {
+          "name": "Baralho de Desastres Críticos #39",
+          "text": "<section class=\"fumble-deck\">\n<h1>Na Pele do Alvo</h1>\n<blockquote>\n<p>Você causa dano a si mesmo em vez do alvo.</p>\n</blockquote>\n<p><code>Corpo a Corpo</code></p>\n<h1>Na Linha de Fogo</h1>\n<blockquote>\n<p>Você obtém um acerto crítico contra seu aliado mais próximo.</p>\n</blockquote>\n<p><code>À Distância</code></p>\n<h1>Cabeça, Esta É a Parede</h1>\n<blockquote>\n<p>Você fica @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{atordoado 1}.</p>\n</blockquote>\n<p><code>Desarmado</code></p>\n<h1>Está Me Ouvindo Agora?</h1>\n<blockquote>\n<p>Até ser curado, você fica @UUID[Compendium.pf2e.conditionitems.Item.9PR9y0bi4JPKnHPR]{ensurdecido}.</p>\n</blockquote>\n<p><code>Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #4": {
+      "name": "Baralho de Desastres Críticos #4",
+      "pages": {
+        "Critical Fumble Deck #4": {
+          "name": "Baralho de Desastres Críticos #4",
+          "text": "<section class=\"fumble-deck\">\n<h1>Espere, O Quê?</h1>\n<blockquote>\n<p>Você fica @UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{confuso}</p>\n</blockquote>\n<p><code>Corpo a Corpo</code></p>\n<h1>Não Me Acerte!</h1>\n<blockquote>\n<p>Até o final do seu próximo turno, sempre que errar um ataque à distância contra um inimigo adjacente a qualquer um dos seus aliados, você acerta um desses aliados adjacentes em vez disso (determinado aleatoriamente pelo Mestre).</p>\n</blockquote>\n<p><code>À Distância</code></p>\n<h1>Nervo Comprimido</h1>\n<blockquote>\n<p>Até ser curado, você sofre @UUID[Compendium.pf2e.other-effects.Item.NU5wAbJLZO6T86eB]{–3 metros (–10 pés) de penalidade de circunstância em sua Velocidade em terra} e fica @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{desajeitado 1}.</p>\n</blockquote>\n<p><code>Desarmado</code></p>\n<h1>Lapso Mental</h1>\n<blockquote>\n<p>Você fica @UUID[Compendium.pf2e.conditionitems.Item.9qGBRpbX9NEwtAAr]{controlado} pelo alvo até o final do seu próximo turno.</p>\n</blockquote>\n<p><code>Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #40": {
+      "name": "Baralho de Desastres Críticos #40",
+      "pages": {
+        "Critical Fumble Deck #40": {
+          "name": "Baralho de Desastres Críticos #40",
+          "text": "<section class=\"fumble-deck\">\n<h1>Hesitação Crescente</h1>\n<blockquote>\n<p>Você fica @UUID[Compendium.pf2e.other-effects.Item.y1GwyXv7iOf8DhBg]{desprevenido até o final do seu próximo turno}.</p>\n</blockquote>\n<p><code>Corpo a Corpo</code></p>\n<h1>Insegurança</h1>\n<blockquote>\n<p>Você sofre @UUID[Compendium.pf2e.other-effects.Item.fqk0ESqJACXqz21k]{–1 de penalidade de circunstância em testes de ataque até obter um acerto crítico}.</p>\n</blockquote>\n<p><code>À Distância</code></p>\n<h1>Grande Rugido</h1>\n<blockquote>\n<p>Até ser curado, você fica @UUID[Compendium.pf2e.conditionitems.Item.9PR9y0bi4JPKnHPR]{ensurdecido}.</p>\n</blockquote>\n<p><code>Desarmado</code></p>\n<h1>Erro!</h1>\n<blockquote>\n<p>Você causa o dano normal da magia a si mesmo em vez do alvo.</p>\n</blockquote>\n<p><code>Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #41": {
+      "name": "Baralho de Desastres Críticos #41",
+      "pages": {
+        "Critical Fumble Deck #41": {
+          "name": "Baralho de Desastres Críticos #41",
+          "text": "<section class=\"fumble-deck\">\n<h1>Tudo ou Nada</h1>\n<blockquote>\n<p>Você sofre @UUID[Compendium.pf2e.other-effects.Item.fqk0ESqJACXqz21k]{–1 de penalidade de circunstância em testes de ataque até obter um acerto crítico}.</p>\n</blockquote>\n<p><code>Corpo a Corpo</code></p>\n<h1>Perto do Ouvido</h1>\n<blockquote>\n<p>Você fica @UUID[Compendium.pf2e.other-effects.Item.W2OF7VeLHqc7p3DO]{ensurdecido até o final do seu próximo turno}.</p>\n</blockquote>\n<p><code>À Distância</code></p>\n<h1>Formigamento</h1>\n<blockquote>\n<p>Você fica @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{enjoado 3}.</p>\n</blockquote>\n<p><code>Desarmado</code></p>\n<h1>Por Que Eu?</h1>\n<blockquote>\n<p>Você provoca reações como se tivesse usado uma ação de movimento.</p>\n</blockquote>\n<p><code>Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #42": {
+      "name": "Baralho de Desastres Críticos #42",
+      "pages": {
+        "Critical Fumble Deck #42": {
+          "name": "Baralho de Desastres Críticos #42",
+          "text": "<section class=\"fumble-deck\">\n<h1>Sem Fôlego</h1>\n<blockquote>\n<p>Você fica @UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{fatigado}.</p>\n</blockquote>\n<p><code>Corpo a Corpo</code></p>\n<h1>Mira Desalinhada</h1>\n<blockquote>\n<p>Você sofre @UUID[Compendium.pf2e.other-effects.Item.UZabiyynJWuUblMk]{–2 de penalidade de circunstância em testes de ataque com esta arma} até o final do seu próximo turno.</p>\n</blockquote>\n<p><code>À Distância</code></p>\n<h1>Mordeu Seu Punho</h1>\n<blockquote>\n<p>O alvo causa o dano de suas mandíbulas a você.</p>\n</blockquote>\n<p><code>Desarmado</code></p>\n<h1>Mau Negócio</h1>\n<blockquote>\n<p>Você acerta, mas perde uma magia preparada ou um espaço de magia do maior ranque disponível (você escolhe a magia).</p>\n</blockquote>\n<p><code>Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #43": {
+      "name": "Baralho de Desastres Críticos #43",
+      "pages": {
+        "Critical Fumble Deck #43": {
+          "name": "Baralho de Desastres Críticos #43",
+          "text": "<section class=\"fumble-deck\">\n<h1>Impacto no Escudo</h1>\n<blockquote>\n<p>Você causa o dano normal do ataque ao seu escudo, aplicando a Dureza.</p>\n</blockquote>\n<p><code>Corpo a Corpo</code></p>\n<h1>Com Todas as Suas Forças</h1>\n<blockquote>\n<p>Você fica @UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{fatigado}.</p>\n</blockquote>\n<p><code>À Distância</code></p>\n<h1>Adversário Afiado</h1>\n<blockquote>\n<p>Você sofre @Damage[2d6[piercing]] de dano ou @Damage[2d6[slashing]] de dano (determinado pelo Mestre).</p>\n</blockquote>\n<p><code>Desarmado</code></p>\n<h1>Você o Deixou Mais Resistente</h1>\n<blockquote>\n<p>O alvo recebe @UUID[Compendium.pf2e.other-effects.Item.WqgtMWgM9nUjwQiI]{resistência 5 a todo dano} até o início do próximo turno dele.</p>\n</blockquote>\n<p><code>Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #44": {
+      "name": "Baralho de Desastres Críticos #44",
+      "pages": {
+        "Critical Fumble Deck #44": {
+          "name": "Baralho de Desastres Críticos #44",
+          "text": "<section class=\"fumble-deck\">\n<h1>Passe para Cá</h1>\n<blockquote>\n<p>A menos que você obtenha sucesso em um salvamento de @Check[reflex], seu alvo toma posse da sua arma.</p>\n</blockquote>\n<p><code>Corpo a Corpo</code></p>\n<h1>Quebrada</h1>\n<blockquote>\n<p>Os Pontos de Vida atuais da sua arma são reduzidos ao Limiar de Quebra dela. Se já estiver @UUID[Compendium.pf2e.conditionitems.Item.6dNUvdb1dhToNDj3]{quebrada}, a arma sofre @Damage[3d6] de dano, ignorando a Dureza.</p>\n</blockquote>\n<p><code>À Distância</code></p>\n<h1>Golpe no Chão</h1>\n<blockquote>\n<p>Você levanta uma nuvem de poeira, ficando @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{cegado} até o final do seu próximo turno.</p>\n</blockquote>\n<p><code>Desarmado</code></p>\n<h1>Você o Deixou Mais Rápido</h1>\n<blockquote>\n<p>O alvo fica @UUID[Compendium.pf2e.conditionitems.Item.nlCjDvLMf2EkV2dl]{acelerado} por 2 turnos de combate.</p>\n</blockquote>\n<p><code>Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #45": {
+      "name": "Baralho de Desastres Críticos #45",
+      "pages": {
+        "Critical Fumble Deck #45": {
+          "name": "Baralho de Desastres Críticos #45",
+          "text": "<section class=\"fumble-deck\">\n<h1>Isso É Ruim</h1>\n<blockquote>\n<p>Você sofre @Damage[1d10[bleed]].</p>\n</blockquote>\n<p><code>Corpo a Corpo</code></p>\n<h1>Quais São as Chances?</h1>\n<blockquote>\n<p>Se este for um ataque com uma arma de arremesso e o alvo puder segurar a arma, ele a apanha no ar e a empunha.</p>\n</blockquote>\n<p><code>À Distância</code></p>\n<h1>Redemoinho de Vergonha</h1>\n<blockquote>\n<p>Você acerta todas as criaturas adjacentes a você, exceto o alvo.</p>\n</blockquote>\n<p><code>Desarmado</code></p>\n<h1>Componentes Embaralhados</h1>\n<blockquote>\n<p>Você fica @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{desacelerado 2} até o final do seu próximo turno.</p>\n</blockquote>\n<p><code>Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #46": {
+      "name": "Baralho de Desastres Críticos #46",
+      "pages": {
+        "Critical Fumble Deck #46": {
+          "name": "Baralho de Desastres Críticos #46",
+          "text": "<section class=\"fumble-deck\">\n<h1>Corte na Mão</h1>\n<blockquote>\n<p>Você sofre @Damage[1d8[bleed]].</p>\n</blockquote>\n<p><code>Corpo a Corpo</code></p>\n<h1>Ops!</h1>\n<blockquote>\n<p>Você acerta a si mesmo em vez do alvo.</p>\n</blockquote>\n<p><code>À Distância</code></p>\n<h1>Unha Encravada</h1>\n<blockquote>\n<p>Você sofre @UUID[Compendium.pf2e.other-effects.Item.fqk0ESqJACXqz21k]{-1 de penalidade de circunstância em testes de ataque até obter um acerto crítico}.</p>\n</blockquote>\n<p><code>Desarmado</code></p>\n<h1>Clatto Verata Gravata</h1>\n<blockquote>\n<p>Você obtém um acerto crítico contra seu aliado mais próximo.</p>\n</blockquote>\n<p><code>Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #47": {
+      "name": "Baralho de Desastres Críticos #47",
+      "pages": {
+        "Critical Fumble Deck #47": {
+          "name": "Baralho de Desastres Críticos #47",
+          "text": "<section class=\"fumble-deck\">\n<h1>Paralisia de Decisão</h1>\n<blockquote>\n<p>Você fica @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{desacelerado 1} até o final do seu próximo turno.</p>\n</blockquote>\n<p><code>Corpo a Corpo</code></p>\n<h1>Tendão Rompido</h1>\n<blockquote>\n<p>Até ser curado, você fica @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{desajeitado 2}.</p>\n</blockquote>\n<p><code>À Distância</code></p>\n<h1>Erro Doloroso</h1>\n<blockquote>\n<p>Até ser curado, você sofre @UUID[Compendium.pf2e.other-effects.Item.i5WccD9u62QPRZI8]{-2 de penalidade de circunstância em testes de ataque feitos com este ataque até ser curado}.</p>\n</blockquote>\n<p><code>Desarmado</code></p>\n<h1>Amaldiçoado</h1>\n<blockquote>\n<p>Você fica @UUID[Compendium.pf2e.conditionitems.Item.3uh1r86TzbQvosxv]{condenado 1}.</p>\n</blockquote>\n<p><code>Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #48": {
+      "name": "Baralho de Desastres Críticos #48",
+      "pages": {
+        "Critical Fumble Deck #48": {
+          "name": "Baralho de Desastres Críticos #48",
+          "text": "<section class=\"fumble-deck\">\n<h1>Falha Catastrófica</h1>\n<blockquote>\n<p>Você fica @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{inconsciente} até acordar ou até o final do seu próximo turno.</p>\n</blockquote>\n<p><code>Corpo a Corpo</code></p>\n<h1>Arremesso Excessivo</h1>\n<blockquote>\n<p>Se o ataque usou uma arma de arremesso, a arma percorre três vezes seu incremento de distância em uma direção aleatória (determinada pelo Mestre).</p>\n</blockquote>\n<p><code>À Distância</code></p>\n<h1>Não Cutuque!</h1>\n<blockquote>\n<p>Você fica @UUID[Compendium.pf2e.conditionitems.Item.Yl48xTdMh3aeQYL2]{ferido 1} ou seu valor de ferido aumenta em 1.</p>\n</blockquote>\n<p><code>Desarmado</code></p>\n<h1>Surra Mágica</h1>\n<blockquote>\n<p>Você obtém uma falha automaticamente (mas não uma falha crítica) em seu próximo salvamento.</p>\n</blockquote>\n<p><code>Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #49": {
+      "name": "Baralho de Desastres Críticos #49",
+      "pages": {
+        "Critical Fumble Deck #49": {
+          "name": "Baralho de Desastres Críticos #49",
+          "text": "<section class=\"fumble-deck\">\n<h1>A Ponta Vai para Lá</h1>\n<blockquote>\n<p>Você fica @UUID[Compendium.pf2e.conditionitems.Item.Yl48xTdMh3aeQYL2]{ferido 1} ou seu valor de ferido aumenta em 1.</p>\n</blockquote>\n<p><code>Corpo a Corpo</code></p>\n<h1>Visão de Túnel</h1>\n<blockquote>\n<p>Por 3 turnos de combate, você recebe @UUID[Compendium.pf2e.other-effects.Item.IUvO6CatanKAgmNr]{+1 de bônus de circunstância em testes de ataque}, mas fica @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenido}.</p>\n</blockquote>\n<p><code>À Distância</code></p>\n<h1>De Cabeça!</h1>\n<blockquote>\n<p>Você fica @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{inconsciente} até acordar ou até o final do seu próximo turno.</p>\n</blockquote>\n<p><code>Desarmado</code></p>\n<h1>Magia Selvagem</h1>\n<blockquote>\n<p>Jogue duas vezes na tabela de @UUID[Compendium.pf2e.rollable-tables.RollTable.uYDzWM5ji52r4mSD]{Bastão das Maravilhas}. Você é o alvo desses efeitos.</p>\n</blockquote>\n<p><code>Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #5": {
+      "name": "Baralho de Desastres Críticos #5",
+      "pages": {
+        "Critical Fumble Deck #5": {
+          "name": "Baralho de Desastres Críticos #5",
+          "text": "<section class=\"fumble-deck\">\n<h1>Empunhadura Ruim</h1>\n<blockquote>\n<p>Você sofre @UUID[Compendium.pf2e.other-effects.Item.UZabiyynJWuUblMk]{-2 de penalidade de circunstância em testes de ataque com esta arma} até o final do seu próximo turno.</p>\n</blockquote>\n<p><code>Corpo a Corpo</code></p>\n<h1>Hã?</h1>\n<blockquote>\n<p>Você fica @UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{confuso}</p>\n</blockquote>\n<p><code>À Distância</code></p>\n<h1>Vista Cansada</h1>\n<blockquote>\n<p>Você fica @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{ofuscado} até o final do seu próximo turno.</p>\n</blockquote>\n<p><code>Desarmado</code></p>\n<h1>Decolar!</h1>\n<blockquote>\n<p>Você deve obter sucesso em um salvamento de @Check[will] ou será lançado no ar a uma altura de [[/r 1d6*5]] × 0,3 metros (resultado da jogada em pés), ou em uma direção aleatória determinada pelo Mestre se estiver voando.</p>\n</blockquote>\n<p><code>Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #50": {
+      "name": "Baralho de Desastres Críticos #50",
+      "pages": {
+        "Critical Fumble Deck #50": {
+          "name": "Baralho de Desastres Críticos #50",
+          "text": "<section class=\"fumble-deck\">\n<h1>Haste Quebrada</h1>\n<blockquote>\n<p>Os Pontos de Vida atuais de sua arma são reduzidos ao Limiar de Quebra dela. Se já estiver quebrada, a arma sofre @Damage[3d6] de dano, ignorando a Dureza. Se sua arma tiver alcance, ela perde o alcance.</p>\n</blockquote>\n<p><code>Corpo a Corpo</code></p>\n<h1>Mãos Desajeitadas</h1>\n<blockquote>\n<p>Até ser curado, você fica @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{desajeitado 1}.</p>\n</blockquote>\n<p><code>À Distância</code></p>\n<h1>Golpe em Falso</h1>\n<blockquote>\n<p>Você acerta a si mesmo em vez do alvo.</p>\n</blockquote>\n<p><code>Desarmado</code></p>\n<h1>Magia Drenante</h1>\n<blockquote>\n<p>Você fica @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{drenado 1}.</p>\n</blockquote>\n<p><code>Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #51": {
+      "name": "Baralho de Desastres Críticos #51",
+      "pages": {
+        "Critical Fumble Deck #51": {
+          "name": "Baralho de Desastres Críticos #51",
+          "text": "<section class=\"fumble-deck\">\n<h1>Névoa da Guerra</h1>\n<blockquote>\n<p>Você fica sob o @UUID[Compendium.pf2e.other-effects.Item.uwYGEeqvt8pwjhXa]{Efeito: Ofuscado até o final do seu próximo turno}.</p>\n</blockquote>\n<p><code>Corpo a Corpo</code></p>\n<h1>Na Mosca</h1>\n<blockquote>\n<p>Seu ataque ricocheteia e o acerta perto do olho. Você fica @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{cegado} até o final do seu próximo turno.</p>\n</blockquote>\n<p><code>À Distância</code></p>\n<h1>Dedo Torcido</h1>\n<blockquote>\n<p>Você acerta o alvo, causando o dano mínimo possível com o ataque. Você sofre o dano normal do ataque.</p>\n</blockquote>\n<p><code>Desarmado</code></p>\n<h1>Medo de Tudo</h1>\n<blockquote>\n<p>Você fica @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{assustado 3}.</p>\n</blockquote>\n<p><code>Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #52": {
+      "name": "Baralho de Desastres Críticos #52",
+      "pages": {
+        "Critical Fumble Deck #52": {
+          "name": "Baralho de Desastres Críticos #52",
+          "text": "<section class=\"fumble-deck\">\n<h1>Mirar nos Olhos</h1>\n<blockquote>\n<p>Você fica sob o @UUID[Compendium.pf2e.other-effects.Item.uwYGEeqvt8pwjhXa]{Efeito: Ofuscado até o final do seu próximo turno}.</p>\n</blockquote>\n<p><code>Corpo a Corpo</code></p>\n<h1>Dedo Prensado</h1>\n<blockquote>\n<p>Você sofre @Damage[1d6[bleed]].</p>\n</blockquote>\n<p><code>À Distância</code></p>\n<h1>Ventos da Mudança</h1>\n<blockquote>\n<p>Você não pode atacar o mesmo alvo novamente até o final do seu próximo turno.</p>\n</blockquote>\n<p><code>Desarmado</code></p>\n<h1>Agora Eu Vejo Você...</h1>\n<blockquote>\n<p>Seu alvo fica @UUID[Compendium.pf2e.conditionitems.Item.zJxUflt9np0q4yML]{invisível} até o final do próximo turno dele ou até usar uma ação hostil.</p>\n</blockquote>\n<p><code>Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #53": {
+      "name": "Baralho de Desastres Críticos #53",
+      "pages": {
+        "Critical Fumble Deck #53": {
+          "name": "Baralho de Desastres Críticos #53",
+          "text": "<section class=\"fumble-deck\">\n<h1>Chute para Longe</h1>\n<blockquote>\n<p>Sua arma voa [[/r 1d4*5]] × 0,3 metros (resultado da jogada em pés) em uma direção aleatória [[/r 1d8#1 equals North, going clockwise]] (determinada pelo Mestre).</p>\n</blockquote>\n<p><code>Corpo a Corpo</code></p>\n<h1>Quanto Sangue!</h1>\n<blockquote>\n<p>Você fica @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{enjoado 3}.</p>\n</blockquote>\n<p><code>À Distância</code></p>\n<h1>Movimento Involuntário</h1>\n<blockquote>\n<p>Você é movido 3 metros (10 pés) em uma direção aleatória [[/r 1d8#1 equals North, going clockwise]] (determinada pelo Mestre). Esse movimento aciona reações.</p>\n</blockquote>\n<p><code>Desarmado</code></p>\n<h1>Como Brilha!</h1>\n<blockquote>\n<p>Você fica @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{cegado} até o final do seu próximo turno.</p>\n</blockquote>\n<p><code>Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #6": {
+      "name": "Baralho de Desastres Críticos #6",
+      "pages": {
+        "Critical Fumble Deck #6": {
+          "name": "Baralho de Desastres Críticos #6",
+          "text": "<section class=\"fumble-deck\">\n<h1>Coma Terra!</h1>\n<blockquote>\n<p>Você cai @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{prostrado} e fica @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{cegado} até o final do seu próximo turno.</p>\n</blockquote>\n<p><code>Corpo a Corpo</code></p>\n<h1>Compensação Excessiva</h1>\n<blockquote>\n<p>Por 1 minuto, a cobertura concede @UUID[Compendium.pf2e.other-effects.Item.pbKvPM4cnmGTkDiZ]{+4 de bônus de circunstância na CA contra seus ataques à distância}.</p>\n</blockquote>\n<p><code>À Distância</code></p>\n<h1>Que Gosto Horrível!</h1>\n<blockquote>\n<p>Se este foi um ataque de mandíbulas (ou similar), você fica @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{enjoado 3}.</p>\n</blockquote>\n<p><code>Desarmado</code></p>\n<h1>Transferência Estranha</h1>\n<blockquote>\n<p>Você perde uma magia preparada ou um espaço de magia, determinado aleatoriamente pelo Mestre. Seu alvo pode Conjurar essa Magia no próximo turno dele, mesmo que não possa conjurar magias, usando seu nível, modificador de ataque com magia e CD de magia.</p>\n</blockquote>\n<p><code>Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #7": {
+      "name": "Baralho de Desastres Críticos #7",
+      "pages": {
+        "Critical Fumble Deck #7": {
+          "name": "Baralho de Desastres Críticos #7",
+          "text": "<section class=\"fumble-deck\">\n<h1>Vibração</h1>\n<blockquote>\n<p>Se estiver usando uma arma contundente, você a larga e fica @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{enfraquecido 2} até ser curado.</p>\n</blockquote>\n<p><code>Corpo a Corpo</code></p>\n<h1>Recuo</h1>\n<blockquote>\n<p>Você é empurrado 1,5 metro (5 pés) para trás e cai @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{prostrado}.</p>\n</blockquote>\n<p><code>À Distância</code></p>\n<h1>Pé Perfurado</h1>\n<blockquote>\n<p>Você sofre @Damage[1d4[bleed]]. Até este efeito terminar, você sofre @UUID[Compendium.pf2e.other-effects.Item.NU5wAbJLZO6T86eB]{–3 metros (–10 pés) de penalidade de circunstância em sua Velocidade terrestre}.</p>\n</blockquote>\n<p><code>Desarmado</code></p>\n<h1>Repercussão Mental</h1>\n<blockquote>\n<p>Até ser curado, você fica @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{estupefato 3}.</p>\n</blockquote>\n<p><code>Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #8": {
+      "name": "Baralho de Desastres Críticos #8",
+      "pages": {
+        "Critical Fumble Deck #8": {
+          "name": "Baralho de Desastres Críticos #8",
+          "text": "<section class=\"fumble-deck\">\n<h1>Quem Foi?</h1>\n<blockquote>\n<p>Você fica @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{desacelerado 1} até o final de seu próximo turno.</p>\n</blockquote>\n<p><code>Corpo a Corpo</code></p>\n<h1>Visão Dupla</h1>\n<blockquote>\n<p>Você fica @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{ofuscado} até o final de seu próximo turno.</p>\n</blockquote>\n<p><code>À Distância</code></p>\n<h1>Dente Quebrado</h1>\n<blockquote>\n<p>Até ser curado, você sofre @UUID[Compendium.pf2e.other-effects.Item.Ck0MQP9og75AWix7]{–2 de penalidade de circunstância em testes de ataque}.</p>\n</blockquote>\n<p><code>Desarmado</code></p>\n<h1>Magia Fragmentada</h1>\n<blockquote>\n<p>Seu alvo recebe o efeito de uma magia @UUID[Compendium.pf2e.spells-srd.Item.j8vIoIEWElvpwkcI]{Imagem espelhada}.</p>\n</blockquote>\n<p><code>Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Fumble Deck #9": {
+      "name": "Baralho de Desastres Críticos #9",
+      "pages": {
+        "Critical Fumble Deck #9": {
+          "name": "Baralho de Desastres Críticos #9",
+          "text": "<section class=\"fumble-deck\">\n<h1>Ataque a Escuridão</h1>\n<blockquote>\n<p>Seus inimigos ficam @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{ocultados} para você até o final de seu próximo turno.</p>\n</blockquote>\n<p><code>Corpo a Corpo</code></p>\n<h1>Mire Melhor da Próxima Vez</h1>\n<blockquote>\n<p>Até o final de seu próximo turno, seus ataques exigem uma ação adicional para serem usados.</p>\n</blockquote>\n<p><code>À Distância</code></p>\n<h1>Colisão Brutal</h1>\n<blockquote>\n<p>Tente um salvamento de @Check[fortitude]. Se obtiver sucesso, você fica @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{atordoado 1}. Se falhar, você fica @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{atordoado 2}.</p>\n</blockquote>\n<p><code>Desarmado</code></p>\n<h1>Transferência de Poder</h1>\n<blockquote>\n<p>O efeito benéfico de magia de maior ranque que estiver afetando você é transferido para seu alvo.</p>\n</blockquote>\n<p><code>Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Hit Deck #1": {
+      "name": "Baralho de Acertos Críticos #1",
+      "pages": {
+        "Critical Hit Deck #1": {
+          "name": "Baralho de Acertos Críticos #1",
+          "text": "<section class=\"critical-deck\">\n<h1>Esmagamento</h1>\n<blockquote>\n<p><strong>Efeito Crítico:</strong> O alvo fica @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{enjoado 3}.</p>\n</blockquote>\n<p><code>Contundente</code></p>\n<h1>Antebraço Perfurado</h1>\n<blockquote>\n<p><strong>Efeito Crítico:</strong> O alvo larga uma arma que estiver segurando (escolhida aleatoriamente pelo Mestre).</p>\n</blockquote>\n<p><code>Perfurante</code></p>\n<h1>Brecha Inesperada</h1>\n<blockquote>\n<p><strong>Efeito Crítico:</strong> Você recebe 1 ação que pode gastar antes do final de seu turno para usar uma ação de ataque contra o alvo.</p>\n</blockquote>\n<p><code>Cortante</code></p>\n<h1>Reação Alérgica</h1>\n<blockquote>\n<p>O alvo sofre @Damage[1d8[poison]] de dano.</p>\n</blockquote>\n<p><code>Bomba ou Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Hit Deck #10": {
+      "name": "Baralho de Acertos Críticos #10",
+      "pages": {
+        "Critical Hit Deck #10": {
+          "name": "Baralho de Acertos Críticos #10",
+          "text": "<section class=\"critical-deck\">\n<h1>Estou Vendo Estrelas</h1>\n<blockquote>\n<p>Dano normal. <strong>Efeito Crítico:</strong> O alvo fica @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{ofuscado} até ser curado.</p>\n</blockquote>\n<p><code>Contundente</code></p>\n<h1>Furo de Agulha</h1>\n<blockquote>\n<p><strong>Efeito Crítico:</strong> O alvo sofre @Localize[PF2E.PersistentDamage.Bleed1.success], que não pode ser removido até o alvo ser curado.</p>\n</blockquote>\n<p><code>Perfurante</code></p>\n<h1>Eviscerar</h1>\n<blockquote>\n<p>Dano triplo.</p>\n</blockquote>\n<p><code>Cortante</code></p>\n<h1>Condutor</h1>\n<blockquote>\n<p>O alvo sofre –2 de penalidade de estado na CA e em salvamentos contra suas bombas ou magias até o final de seu próximo turno.</p>\n</blockquote>\n<p><code>Bomba ou Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Hit Deck #11": {
+      "name": "Baralho de Acertos Críticos #11",
+      "pages": {
+        "Critical Hit Deck #11": {
+          "name": "Baralho de Acertos Críticos #11",
+          "text": "<section class=\"critical-deck\">\n<h1>Nariz Quebrado</h1>\n<blockquote>\n<p>O alvo sofre @Damage[1d4[bleed]].</p>\n</blockquote>\n<p><code>Contundente</code></p>\n<h1>Dois de Uma Vez</h1>\n<blockquote>\n<p><strong>Efeito Crítico:</strong> Cause dano normal a um alvo adicional adjacente ao alvo original.</p>\n</blockquote>\n<p><code>Perfurante</code></p>\n<h1>Golpe na Arma</h1>\n<blockquote>\n<p><strong>Efeito Crítico:</strong> Cause dano normal a uma das armas do alvo (aplicando a Dureza normalmente).</p>\n</blockquote>\n<p><code>Cortante</code></p>\n<h1>Lesão nos Nervos</h1>\n<blockquote>\n<p>Dano normal. O alvo fica @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{desacelerado 1} até ser curado.</p>\n</blockquote>\n<p><code>Bomba ou Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Hit Deck #12": {
+      "name": "Baralho de Acertos Críticos #12",
+      "pages": {
+        "Critical Hit Deck #12": {
+          "name": "Baralho de Acertos Críticos #12",
+          "text": "<section class=\"critical-deck\">\n<h1>Dedo do Pé Esmagado</h1>\n<blockquote>\n<p>Dano normal. O alvo fica @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{desajeitado 2} e sofre @UUID[Compendium.pf2e.other-effects.Item.zDV1wo2ytNTbyTB0]{–3 metros (–10 pés) de penalidade de estado em sua Velocidade terrestre}. Ambos os efeitos duram até ele ser curado.</p>\n</blockquote>\n<p><code>Contundente</code></p>\n<h1>Ferroada</h1>\n<blockquote>\n<p>Dano normal. O alvo fica @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{enjoado 3}.</p>\n</blockquote>\n<p><code>Perfurante</code></p>\n<h1>Dedos Decepados</h1>\n<blockquote>\n<p>Dano normal. <strong>Efeito Crítico:</strong> O alvo perde [[/r 1d4#Lost Fingers]] dedos de uma das mãos e fica @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{desajeitado 1} até ser afetado por uma magia @UUID[Compendium.pf2e.spells-srd.Item.2Vkd1IxylPceUAAF]{Regenerar} ou efeito similar.</p>\n</blockquote>\n<p><code>Cortante</code></p>\n<h1>Gosma Estranha</h1>\n<blockquote>\n<p>Dano normal, e o alvo fica @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{restringido}, usando sua CD de classe como a CD para Escapar.</p>\n</blockquote>\n<p><code>Bomba ou Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Hit Deck #13": {
+      "name": "Baralho de Acertos Críticos #13",
+      "pages": {
+        "Critical Hit Deck #13": {
+          "name": "Baralho de Acertos Críticos #13",
+          "text": "<section class=\"critical-deck\">\n<h1>Golpe Demolidor</h1>\n<blockquote>\n<p>O alvo é derrubado e fica @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{prostrado}.</p>\n</blockquote>\n<p><code>Contundente</code></p>\n<h1>Perfurado</h1>\n<blockquote>\n<p>O alvo fica @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{desacelerado 1} até o final do próximo turno dele.</p>\n</blockquote>\n<p><code>Perfurante</code></p>\n<h1>Garganta Cortada</h1>\n<blockquote>\n<p>Dano normal. <strong>Efeito Crítico:</strong> O alvo sofre @Damage[1d8[bleed]]. O alvo não pode falar, conjurar magias com um componente verbal nem respirar enquanto estiver sujeito a este dano de sangramento.</p>\n</blockquote>\n<p><code>Cortante</code></p>\n<h1>Drenagem de Vida</h1>\n<blockquote>\n<p>Se isto for uma magia, o alvo fica @UUID[Compendium.pf2e.conditionitems.Item.3uh1r86TzbQvosxv]{condenado 1} e você recupera [[/r 1d8]] Pontos de Vida.</p>\n</blockquote>\n<p><code>Bomba ou Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Hit Deck #14": {
+      "name": "Baralho de Acertos Críticos #14",
+      "pages": {
+        "Critical Hit Deck #14": {
+          "name": "Baralho de Acertos Críticos #14",
+          "text": "<section class=\"critical-deck\">\n<h1>Mão Estilhaçada</h1>\n<blockquote>\n<p>Dano normal. Até ser curado, o alvo fica @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{desajeitado 2} e @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{enfraquecido 2} e não pode usar uma de suas mãos (escolhida aleatoriamente pelo Mestre).</p>\n</blockquote>\n<p><code>Contundente</code></p>\n<h1>Bem no Ouvido</h1>\n<blockquote>\n<p>Dano normal. O alvo fica @UUID[Compendium.pf2e.conditionitems.Item.9PR9y0bi4JPKnHPR]{ensurdecido} até ser curado.</p>\n</blockquote>\n<p><code>Perfurante</code></p>\n<h1>Saia da Frente</h1>\n<blockquote>\n<p>Empurre o alvo 1,5 metro (5 pés).</p>\n</blockquote>\n<p><code>Cortante</code></p>\n<h1>Retorno Vampírico</h1>\n<blockquote>\n<p>Dano normal. Você recupera Pontos de Vida iguais à metade do dano que causou.</p>\n</blockquote>\n<p><code>Bomba ou Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Hit Deck #15": {
+      "name": "Baralho de Acertos Críticos #15",
+      "pages": {
+        "Critical Hit Deck #15": {
+          "name": "Baralho de Acertos Críticos #15",
+          "text": "<section class=\"critical-deck\">\n<h1>Golpe Entorpecente</h1>\n<blockquote>\n<p>Dano normal. <strong>Efeito Crítico:</strong> O alvo fica @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{desajeitado 1} por 1 minuto e deve obter sucesso em um salvamento de @Check[reflex] ou largar um item que estiver segurando, escolhido aleatoriamente.</p>\n</blockquote>\n<p><code>Contundente</code></p>\n<h1>Ferida Aberta no Peito</h1>\n<blockquote>\n<p>O alvo fica @UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{fatigado}.</p>\n</blockquote>\n<p><code>Perfurante</code></p>\n<h1>Corte Descendente</h1>\n<blockquote>\n<p><strong>Efeito Crítico:</strong> 1d8 de dano persistente de sangramento.</p>\n</blockquote>\n<p><code>Cortante</code></p>\n<h1>Repulsão</h1>\n<blockquote>\n<p>Empurre o alvo até 3 metros (10 pés).</p>\n</blockquote>\n<p><code>Bomba ou Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Hit Deck #16": {
+      "name": "Baralho de Acertos Críticos #16",
+      "pages": {
+        "Critical Hit Deck #16": {
+          "name": "Baralho de Acertos Críticos #16",
+          "text": "<section class=\"critical-deck\">\n<h1>Dois por Um</h1>\n<blockquote>\n<p><strong>Efeito Crítico:</strong> Cause dano normal a um alvo adjacente ao alvo original.</p>\n</blockquote>\n<p><code>Contundente</code></p>\n<h1>Braço Preso</h1>\n<blockquote>\n<p>Como o efeito de especialização de crítico de arcos, e o alvo não pode usar um de seus braços até ser libertado. Se estiver usando uma arma corpo a corpo, você deve soltá-la para obter este efeito.</p>\n</blockquote>\n<p><code>Perfurante</code></p>\n<h1>Correias Cortadas</h1>\n<blockquote>\n<p><strong>Efeito Crítico:</strong> A penalidade em testes da armadura do alvo dobra até que a armadura seja Reparada (CD 15).</p>\n</blockquote>\n<p><code>Cortante</code></p>\n<h1>Eletrocutado</h1>\n<blockquote>\n<p>Se for uma magia ou bomba de eletricidade, o alvo sofre o dobro do dano e, no início do próximo turno dele, sofre dano normal. Qualquer outra bomba ou magia causa o dobro do dano.</p>\n</blockquote>\n<p><code>Bomba ou Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Hit Deck #17": {
+      "name": "Baralho de Acertos Críticos #17",
+      "pages": {
+        "Critical Hit Deck #17": {
+          "name": "Baralho de Acertos Críticos #17",
+          "text": "<section class=\"critical-deck\">\n<h1>E Fique no Chão!</h1>\n<blockquote>\n<p>Dano normal. <strong>Efeito Crítico:</strong> O alvo é derrubado e fica @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{prostrado} e @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{atordoado 2}.</p>\n</blockquote>\n<p><code>Contundente</code></p>\n<h1>Crivado</h1>\n<blockquote>\n<p>Triplo do dano.</p>\n</blockquote>\n<p><code>Perfurante</code></p>\n<h1>Repulsão</h1>\n<blockquote>\n<p>Empurre o alvo até 3 metros (10 pés).</p>\n</blockquote>\n<p><code>Cortante</code></p>\n<h1>Congelado</h1>\n<blockquote>\n<p>Se for uma bomba ou magia de frio, o alvo sofre o triplo do dano e fica @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{desacelerado 2} por 1 turno de combate. Qualquer outra bomba ou magia causa o dobro do dano.</p>\n</blockquote>\n<p><code>Bomba ou Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Hit Deck #18": {
+      "name": "Baralho de Acertos Críticos #18",
+      "pages": {
+        "Critical Hit Deck #18": {
+          "name": "Baralho de Acertos Críticos #18",
+          "text": "<section class=\"critical-deck\">\n<h1>Desorientado</h1>\n<blockquote>\n<p>Dano normal. <strong>Efeito Crítico:</strong> O alvo fica @UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{confuso} por 1 turno de combate.</p>\n</blockquote>\n<p><code>Contundente</code></p>\n<h1>Golpe Defensivo</h1>\n<blockquote>\n<p><strong>Efeito Crítico:</strong> Você recebe +2 de bônus de circunstância na CA até o final do seu próximo turno.</p>\n</blockquote>\n<p><code>Perfurante</code></p>\n<h1>Tendão Cortado</h1>\n<blockquote>\n<p><strong>Efeito Crítico:</strong> Até ser curado, o alvo fica @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{desajeitado 1} e sofre @UUID[Compendium.pf2e.other-effects.Item.HTwG0F0LDu5ihBUm]{–1,5 metro (–5 pés) de penalidade de estado na Velocidade terrestre}.</p>\n</blockquote>\n<p><code>Cortante</code></p>\n<h1>Surto de Poder</h1>\n<blockquote>\n<p>Triplo do dano.</p>\n</blockquote>\n<p><code>Bomba ou Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Hit Deck #19": {
+      "name": "Baralho de Acertos Críticos #19",
+      "pages": {
+        "Critical Hit Deck #19": {
+          "name": "Baralho de Acertos Críticos #19",
+          "text": "<section class=\"critical-deck\">\n<h1>Bons Sonhos</h1>\n<blockquote>\n<p>Dano normal. <strong>Efeito Crítico:</strong> O alvo fica @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{inconsciente} e não pode acordar até o final do próximo turno dele.</p>\n</blockquote>\n<p><code>Contundente</code></p>\n<h1>Estocada Dolorosa</h1>\n<blockquote>\n<p>O alvo fica @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{atordoado 1}.</p>\n</blockquote>\n<p><code>Perfurante</code></p>\n<h1>Isso Vai Deixar Marca!</h1>\n<blockquote>\n<p>Dano normal. <strong>Efeito Crítico:</strong> O alvo sofre @Damage[2d6[bleed]].</p>\n</blockquote>\n<p><code>Cortante</code></p>\n<h1>Golpe Devastador</h1>\n<blockquote>\n<p>Triplo do dano. O alvo fica @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{atordoado 1}.</p>\n</blockquote>\n<p><code>Bomba ou Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Hit Deck #2": {
+      "name": "Baralho de Acertos Críticos #2",
+      "pages": {
+        "Critical Hit Deck #2": {
+          "name": "Baralho de Acertos Críticos #2",
+          "text": "<section class=\"critical-deck\">\n<h1>Onde Estou?</h1>\n<blockquote>\n<p>Dano normal. <strong>Efeito Crítico:</strong> O alvo fica @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{atordoado 2}.</p>\n</blockquote>\n<p><code>Contundente</code></p>\n<h1>Brecha Inesperada</h1>\n<blockquote>\n<p><strong>Efeito Crítico:</strong> Você recebe 1 ação que pode usar antes do final do seu turno para realizar uma ação de ataque contra o alvo.</p>\n</blockquote>\n<p><code>Perfurante</code></p>\n<h1>Orelha Decepada</h1>\n<blockquote>\n<p>Dano normal. Até ser curado, o alvo sofre –2 de penalidade de circunstância em testes de Percepção e testes baseados em Carisma, exceto Intimidação.</p>\n</blockquote>\n<p><code>Cortante</code></p>\n<h1>Mente Enevoada</h1>\n<blockquote>\n<p>O alvo fica @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{estupefato 2} até ser curado.</p>\n</blockquote>\n<p><code>Bomba ou Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Hit Deck #20": {
+      "name": "Baralho de Acertos Críticos #20",
+      "pages": {
+        "Critical Hit Deck #20": {
+          "name": "Baralho de Acertos Críticos #20",
+          "text": "<section class=\"critical-deck\">\n<h1>Pancada na Cabeça</h1>\n<blockquote>\n<p>O alvo fica @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{atordoado 1}.</p>\n</blockquote>\n<p><code>Contundente</code></p>\n<h1>Rim Perfurado</h1>\n<blockquote>\n<p>O alvo fica @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{enjoado 2}.</p>\n</blockquote>\n<p><code>Perfurante</code></p>\n<h1>Pontas dos Dedos Decepadas</h1>\n<blockquote>\n<p>Dano normal. Até ser curado, o alvo fica @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{desajeitado 1} e não pode usar uma de suas mãos (escolhida aleatoriamente pelo Mestre).</p>\n</blockquote>\n<p><code>Cortante</code></p>\n<h1>Olhos Queimados</h1>\n<blockquote>\n<p>O alvo fica @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{cegado} até o final do próximo turno dele.</p>\n</blockquote>\n<p><code>Bomba ou Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Hit Deck #21": {
+      "name": "Baralho de Acertos Críticos #21",
+      "pages": {
+        "Critical Hit Deck #21": {
+          "name": "Baralho de Acertos Críticos #21",
+          "text": "<section class=\"critical-deck\">\n<h1>Pulmão Colapsado</h1>\n<blockquote>\n<p>Dano normal. <strong>Efeito Crítico:</strong> Até ser curado, o alvo fica @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{enfraquecido 2} e @UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{fatigado}.</p>\n</blockquote>\n<p><code>Contundente</code></p>\n<h1>Feixe de Nervos</h1>\n<blockquote>\n<p>Dano normal. <strong>Efeito Crítico:</strong> O alvo fica @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{atordoado 2}.</p>\n</blockquote>\n<p><code>Perfurante</code></p>\n<h1>Ruptura da Cavidade Abdominal</h1>\n<blockquote>\n<p>Triplo do dano. O alvo fica @UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{fatigado}.</p>\n</blockquote>\n<p><code>Cortante</code></p>\n<h1>Transposição</h1>\n<blockquote>\n<p>Se for um ataque com magia, você e o alvo trocam de lugar. Este é um efeito de teleportação.</p>\n</blockquote>\n<p><code>Bomba ou Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Hit Deck #22": {
+      "name": "Baralho de Acertos Críticos #22",
+      "pages": {
+        "Critical Hit Deck #22": {
+          "name": "Baralho de Acertos Críticos #22",
+          "text": "<section class=\"critical-deck\">\n<h1>Esmaga-Ossos</h1>\n<blockquote>\n<p>Dano normal. <strong>Efeito Crítico:</strong> O alvo fica @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{desajeitado 2} e sofre @UUID[Compendium.pf2e.other-effects.Item.zDV1wo2ytNTbyTB0]{–3 metros (–10 pés) de penalidade de estado na Velocidade terrestre} ou fica @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{desajeitado 2} e não pode usar um de seus braços (à sua escolha). Qualquer um dos efeitos dura até que o alvo seja curado.</p>\n</blockquote>\n<p><code>Contundente</code></p>\n<h1>Pulmão Perfurado</h1>\n<blockquote>\n<p><strong>Efeito Crítico:</strong> O alvo fica sufocando até receber cura mágica.</p>\n</blockquote>\n<p><code>Perfurante</code></p>\n<h1>Pura e Simples Dor</h1>\n<blockquote>\n<p>Triplo do dano.</p>\n</blockquote>\n<p><code>Cortante</code></p>\n<h1>Elo Hipnótico</h1>\n<blockquote>\n<p>Se for uma magia, o alvo sofre dano normal e fica @UUID[Compendium.pf2e.conditionitems.Item.9qGBRpbX9NEwtAAr]{controlado} por você até o final do próximo turno dele.</p>\n</blockquote>\n<p><code>Bomba ou Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Hit Deck #23": {
+      "name": "Baralho de Acertos Críticos #23",
+      "pages": {
+        "Critical Hit Deck #23": {
+          "name": "Baralho de Acertos Críticos #23",
+          "text": "<section class=\"critical-deck\">\n<h1>Pancada Avassaladora</h1>\n<blockquote>\n<p>Triplo do dano.</p>\n</blockquote>\n<p><code>Contundente</code></p>\n<h1>Artéria Cortada</h1>\n<blockquote>\n<p>Dano normal. <strong>Efeito Crítico:</strong> O alvo sofre @Damage[2d6[bleed]].</p>\n</blockquote>\n<p><code>Perfurante</code></p>\n<h1>Entalhe Suas Iniciais</h1>\n<blockquote>\n<p>Dano normal. O alvo fica tão humilhado que não pode fazer nada além de atacar você. No final de cada um dos turnos dele, pode tentar um salvamento de @Check[will] para encerrar este efeito.</p>\n</blockquote>\n<p><code>Cortante</code></p>\n<h1>Distração</h1>\n<blockquote>\n<p>O alvo fica @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenido} até o final do próximo turno dele.</p>\n</blockquote>\n<p><code>Bomba ou Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Hit Deck #24": {
+      "name": "Baralho de Acertos Críticos #24",
+      "pages": {
+        "Critical Hit Deck #24": {
+          "name": "Baralho de Acertos Críticos #24",
+          "text": "<section class=\"critical-deck\">\n<h1>Baço Rompido</h1>\n<blockquote>\n<p>Dano normal. <strong>Efeito Crítico:</strong> O alvo sofre @Localize[PF2E.PersistentDamage.Bleed1.success] que não pode ser removido até que o alvo receba cura mágica.</p>\n</blockquote>\n<p><code>Contundente</code></p>\n<h1>Músculo Cortado</h1>\n<blockquote>\n<p>Dano normal. <strong>Efeito Crítico:</strong> Até ser curado, o alvo fica @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{desajeitado 3} e @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{enfraquecido 3}.</p>\n</blockquote>\n<p><code>Perfurante</code></p>\n<h1>Todo o Peso no Golpe</h1>\n<blockquote>\n<p>Triplo do dano. Você solta sua arma.</p>\n</blockquote>\n<p><code>Cortante</code></p>\n<h1>Osso Engraçado</h1>\n<blockquote>\n<p>O alvo ri descontroladamente até o final do próximo turno dele. Enquanto ri, fica @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{desacelerado 1} e não pode usar reações.</p>\n</blockquote>\n<p><code>Bomba ou Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Hit Deck #25": {
+      "name": "Baralho de Acertos Críticos #25",
+      "pages": {
+        "Critical Hit Deck #25": {
+          "name": "Baralho de Acertos Críticos #25",
+          "text": "<section class=\"critical-deck\">\n<h1>Desequilibrado</h1>\n<blockquote>\n<p>Dano normal. O alvo aciona reações como se tivesse acabado de usar uma ação de movimento. Ele também fica @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenido} até o final do próximo turno dele.</p>\n</blockquote>\n<p><code>Contundente</code></p>\n<h1>Osso Lascado</h1>\n<blockquote>\n<p>O alvo fica @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{desajeitado 1} até ser curado.</p>\n</blockquote>\n<p><code>Perfurante</code></p>\n<h1>Talhar e Cortar</h1>\n<blockquote>\n<p>Dano triplo. O alvo fica @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenido} até o final do próximo turno dele.</p>\n</blockquote>\n<p><code>Cortante</code></p>\n<h1>Encolhimento Residual</h1>\n<blockquote>\n<p>Dano normal. O tamanho do alvo é reduzido como se ele estivesse sob o efeito de uma magia @UUID[Compendium.pf2e.spells-srd.Item.PjhUmyKnq6K5uDby]{Encolher} até o final do próximo turno dele. @UUID[Compendium.pf2e.spell-effects.Item.LXf1Cqi1zyo4DaLv]{Efeito de Magia: Encolher}</p>\n</blockquote>\n<p><code>Bomba ou Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Hit Deck #26": {
+      "name": "Baralho de Acertos Críticos #26",
+      "pages": {
+        "Critical Hit Deck #26": {
+          "name": "Baralho de Acertos Críticos #26",
+          "text": "<section class=\"critical-deck\">\n<h1>Intestinos Esmagados</h1>\n<blockquote>\n<p>Dano normal. <strong>Efeito Crítico:</strong> O alvo fica @UUID[Compendium.pf2e.conditionitems.Item.Yl48xTdMh3aeQYL2]{ferido 2} e @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{enfraquecido 2} até deixar de estar ferido.</p>\n</blockquote>\n<p><code>Contundente</code></p>\n<h1>Cravado no Osso</h1>\n<blockquote>\n<p><strong>Efeito Crítico:</strong> O alvo sofre @Damage[1d6[bleed]].</p>\n</blockquote>\n<p><code>Perfurante</code></p>\n<h1>Coluna Seccionada</h1>\n<blockquote>\n<p><strong>Efeito Crítico:</strong> O alvo deve obter sucesso em um salvamento de @Check[fortitude] ou fica @UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{paralisado} até ser curado.</p>\n</blockquote>\n<p><code>Cortante</code></p>\n<h1>Transbordamento Psíquico</h1>\n<blockquote>\n<p>O alvo sofre @Damage[1d8[mental]] de dano.</p>\n</blockquote>\n<p><code>Bomba ou Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Hit Deck #27": {
+      "name": "Baralho de Acertos Críticos #27",
+      "pages": {
+        "Critical Hit Deck #27": {
+          "name": "Baralho de Acertos Críticos #27",
+          "text": "<section class=\"critical-deck\">\n<h1>Traqueia Esmagada</h1>\n<blockquote>\n<p><strong>Efeito Crítico:</strong> O alvo está sufocando até receber cura mágica. Ele não pode falar enquanto estiver sufocando.</p>\n</blockquote>\n<p><code>Contundente</code></p>\n<h1>Cotovelo Perfurado</h1>\n<blockquote>\n<p>O alvo larga um item que esteja segurando (determinado aleatoriamente pelo Mestre).</p>\n</blockquote>\n<p><code>Perfurante</code></p>\n<h1>Corte Longo</h1>\n<blockquote>\n<p>Dano normal. <strong>Efeito Crítico:</strong> O alvo sofre @Damage[1d4[bleed]]. A CD do teste simples para encerrar esse dano de sangramento é 5 pontos maior que o normal.</p>\n</blockquote>\n<p><code>Cortante</code></p>\n<h1>Vulnerabilidade</h1>\n<blockquote>\n<p>O alvo adquire fraqueza 5 a todos os tipos de dano causados pela bomba ou magia por 1 minuto.</p>\n</blockquote>\n<p><code>Bomba ou Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Hit Deck #28": {
+      "name": "Baralho de Acertos Críticos #28",
+      "pages": {
+        "Critical Hit Deck #28": {
+          "name": "Baralho de Acertos Críticos #28",
+          "text": "<section class=\"critical-deck\">\n<h1>Crânio Esmagado</h1>\n<blockquote>\n<p><strong>Efeito Crítico:</strong> O alvo fica @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{estupefato 3} até ser curado.</p>\n</blockquote>\n<p><code>Contundente</code></p>\n<h1>Ferimento na Mão</h1>\n<blockquote>\n<p><strong>Efeito Crítico:</strong> Até ser curado, o alvo fica @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{desajeitado 2} e não pode usar uma de suas mãos (determinada aleatoriamente pelo Mestre).</p>\n</blockquote>\n<p><code>Perfurante</code></p>\n<h1>Arrebatar Amplo</h1>\n<blockquote>\n<p>O alvo sofre @Damage[1d4[bleed]].</p>\n</blockquote>\n<p><code>Cortante</code></p>\n<h1>Dano Prolongado</h1>\n<blockquote>\n<p>O alvo sofre @Damage[1d6[persistent]] de dano do mesmo tipo que o dano da bomba ou magia.</p>\n</blockquote>\n<p><code>Bomba ou Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Hit Deck #29": {
+      "name": "Baralho de Acertos Críticos #29",
+      "pages": {
+        "Critical Hit Deck #29": {
+          "name": "Baralho de Acertos Críticos #29",
+          "text": "<section class=\"critical-deck\">\n<h1>Crânio Afundado</h1>\n<blockquote>\n<p>Dano triplo. <strong>Efeito Crítico:</strong> O alvo deve obter sucesso em um salvamento de @Check[fortitude] ou morre.</p>\n</blockquote>\n<p><code>Contundente</code></p>\n<h1>Reação Exagerada</h1>\n<blockquote>\n<p>Dano normal. O alvo aciona reações como se tivesse acabado de usar uma ação de movimento. Ele também fica @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenido} até o final do próximo turno dele.</p>\n</blockquote>\n<p><code>Perfurante</code></p>\n<h1>Corte de Papel</h1>\n<blockquote>\n<p>O alvo sofre @UUID[Compendium.pf2e.other-effects.Item.5gX3PZztMecmWxX9]{–2 de penalidade de circunstância em testes de ataque} até o final do próximo turno dele.</p>\n</blockquote>\n<p><code>Cortante</code></p>\n<h1>Seleção Sobrenatural</h1>\n<blockquote>\n<p>Dano triplo contra aberrações, celestiais, ínferos e monitores. Dano dobrado contra todas as outras criaturas.</p>\n</blockquote>\n<p><code>Bomba ou Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Hit Deck #3": {
+      "name": "Baralho de Acertos Críticos #3",
+      "pages": {
+        "Critical Hit Deck #3": {
+          "name": "Baralho de Acertos Críticos #3",
+          "text": "<section class=\"critical-deck\">\n<h1>Abertura Inesperada</h1>\n<blockquote>\n<p><strong>Efeito Crítico:</strong> Você recebe 1 ação que pode usar antes do final do seu turno para realizar uma ação de ataque contra o alvo.</p>\n</blockquote>\n<p><code>Contundente</code></p>\n<h1>Língua Perfurada</h1>\n<blockquote>\n<p>Até ser curado, o alvo deve obter sucesso em um @Check[flat|dc:5] para conjurar magias com o componente verbal.</p>\n</blockquote>\n<p><code>Perfurante</code></p>\n<h1>Da Testa ao Queixo</h1>\n<blockquote>\n<p><strong>Efeito Crítico:</strong> O alvo sofre -2 de penalidade de estado em Percepção e testes de ataque à distância até ser curado.</p>\n</blockquote>\n<p><code>Cortante</code></p>\n<h1>Sobrecarga Olfativa</h1>\n<blockquote>\n<p>O alvo perde o olfato e qualquer habilidade de faro ou outro sentido olfativo até ser curado.</p>\n</blockquote>\n<p><code>Bomba ou Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Hit Deck #30": {
+      "name": "Baralho de Acertos Críticos #30",
+      "pages": {
+        "Critical Hit Deck #30": {
+          "name": "Baralho de Acertos Críticos #30",
+          "text": "<section class=\"critical-deck\">\n<h1>Bem nos Miolos</h1>\n<blockquote>\n<p><strong>Efeito Crítico:</strong> O alvo fica @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{estupefato 2} até ser curado.</p>\n</blockquote>\n<p><code>Contundente</code></p>\n<h1>De Lado a Lado</h1>\n<blockquote>\n<p>Dano triplo.</p>\n</blockquote>\n<p><code>Perfurante</code></p>\n<h1>Guarda Aberta</h1>\n<blockquote>\n<p>O alvo fica @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenido} até o final do próximo turno dele.</p>\n</blockquote>\n<p><code>Cortante</code></p>\n<h1>Ira do Acumulador</h1>\n<blockquote>\n<p>Dano triplo contra dragões. Dano dobrado contra todas as outras criaturas.</p>\n</blockquote>\n<p><code>Bomba ou Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Hit Deck #31": {
+      "name": "Baralho de Acertos Críticos #31",
+      "pages": {
+        "Critical Hit Deck #31": {
+          "name": "Baralho de Acertos Críticos #31",
+          "text": "<section class=\"critical-deck\">\n<h1>Pancada Atordoante</h1>\n<blockquote>\n<p>O alvo fica @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{atordoado 1}.</p>\n</blockquote>\n<p><code>Contundente</code></p>\n<h1>Bochecha Perfurada</h1>\n<blockquote>\n<p>Até ser curado, o alvo deve obter sucesso em um @Check[flat|dc:5] para conjurar magias com um componente verbal.</p>\n</blockquote>\n<p><code>Perfurante</code></p>\n<h1>Corte nos Olhos</h1>\n<blockquote>\n<p>Dano normal. <strong>Efeito Crítico:</strong> O alvo fica @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{cegado} até ser curado.</p>\n</blockquote>\n<p><code>Cortante</code></p>\n<h1>Desacelerado</h1>\n<blockquote>\n<p>O alvo fica @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{desacelerado 2} por 1 turno de combate.</p>\n</blockquote>\n<p><code>Bomba ou Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Hit Deck #32": {
+      "name": "Baralho de Acertos Críticos #32",
+      "pages": {
+        "Critical Hit Deck #32": {
+          "name": "Baralho de Acertos Críticos #32",
+          "text": "<section class=\"critical-deck\">\n<h1>Bela Pancada!</h1>\n<blockquote>\n<p>Dano triplo. O alvo é derrubado e fica @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{prostrado}.</p>\n</blockquote>\n<p><code>Contundente</code></p>\n<h1>Acerto na Cabeça</h1>\n<blockquote>\n<p>Dano triplo. <strong>Efeito Crítico:</strong> O alvo deve obter sucesso em um salvamento de @Check[fortitude] ou morre.</p>\n</blockquote>\n<p><code>Perfurante</code></p>\n<h1>Da Mandíbula à Virilha</h1>\n<blockquote>\n<p>Dano triplo. <strong>Efeito Crítico:</strong> O alvo deve obter sucesso em um salvamento de @Check[fortitude] ou morre.</p>\n</blockquote>\n<p><code>Cortante</code></p>\n<h1>Condenado!</h1>\n<blockquote>\n<p>O alvo fica @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{desacelerado 1} por 1 turno de combate e também fica @UUID[Compendium.pf2e.conditionitems.Item.3uh1r86TzbQvosxv]{condenado 1}.</p>\n</blockquote>\n<p><code>Bomba ou Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Hit Deck #33": {
+      "name": "Baralho de Acertos Críticos #33",
+      "pages": {
+        "Critical Hit Deck #33": {
+          "name": "Baralho de Acertos Críticos #33",
+          "text": "<section class=\"critical-deck\">\n<h1>Costelas Quebradas</h1>\n<blockquote>\n<p>Dano normal. <strong>Efeito Crítico:</strong> O alvo fica @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{desacelerado 1} até ser curado.</p>\n</blockquote>\n<p><code>Contundente</code></p>\n<h1>Punção Espinhal</h1>\n<blockquote>\n<p>Dano normal. <strong>Efeito Crítico:</strong> O alvo fica @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{enjoado 3}.</p>\n</blockquote>\n<p><code>Perfurante</code></p>\n<h1>Nervo Cortado</h1>\n<blockquote>\n<p><strong>Efeito Crítico:</strong> O alvo fica @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{desacelerado 2} por 1 turno de combate.</p>\n</blockquote>\n<p><code>Cortante</code></p>\n<h1>Explosão Enérgica</h1>\n<blockquote>\n<p>A bomba ou magia causa @Damage[1d8[force]] de dano adicional.</p>\n</blockquote>\n<p><code>Bomba ou Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Hit Deck #34": {
+      "name": "Baralho de Acertos Críticos #34",
+      "pages": {
+        "Critical Hit Deck #34": {
+          "name": "Baralho de Acertos Críticos #34",
+          "text": "<section class=\"critical-deck\">\n<h1>Golpe Atordoante</h1>\n<blockquote>\n<p><strong>Efeito Crítico:</strong> O alvo fica @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{atordoado 2}.</p>\n</blockquote>\n<p><code>Contundente</code></p>\n<h1>Acerto no Coração</h1>\n<blockquote>\n<p>Dano triplo. <strong>Efeito Crítico:</strong> O alvo sofre @Damage[1d4[bleed]].</p>\n</blockquote>\n<p><code>Perfurante</code></p>\n<h1>Corte na Perna</h1>\n<blockquote>\n<p>O alvo é derrubado e fica @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{prostrado}.</p>\n</blockquote>\n<p><code>Cortante</code></p>\n<h1>Exibição Aterrorizante</h1>\n<blockquote>\n<p>O alvo fica @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{assustado 3}.</p>\n</blockquote>\n<p><code>Bomba ou Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Hit Deck #35": {
+      "name": "Baralho de Acertos Críticos #35",
+      "pages": {
+        "Critical Hit Deck #35": {
+          "name": "Baralho de Acertos Críticos #35",
+          "text": "<section class=\"critical-deck\">\n<h1>Golpe Trovejante</h1>\n<blockquote>\n<p><strong>Efeito Crítico:</strong> O alvo fica @UUID[Compendium.pf2e.conditionitems.Item.9PR9y0bi4JPKnHPR]{ensurdecido} até ser curado.</p>\n</blockquote>\n<p><code>Contundente</code></p>\n<h1>Pregado no Lugar</h1>\n<blockquote>\n<p>Como o efeito de especialização de crítico de arcos. Se esta for uma arma corpo a corpo, você deve soltá-la para obter este efeito. Se este ataque já tiver esse efeito, a CD do teste de Atletismo para se soltar é 20 em vez de 10.</p>\n</blockquote>\n<p><code>Perfurante</code></p>\n<h1>Decapitação</h1>\n<blockquote>\n<p>Dano triplo. <strong>Efeito Crítico:</strong> O alvo deve obter sucesso em um @Check[fortitude] ou morre.</p>\n</blockquote>\n<p><code>Cortante</code></p>\n<h1>Magia Retornante</h1>\n<blockquote>\n<p>Se for um ataque com magia, a magia ou o espaço de magia não é gasto.</p>\n</blockquote>\n<p><code>Bomba ou Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Hit Deck #36": {
+      "name": "Baralho de Acertos Críticos #36",
+      "pages": {
+        "Critical Hit Deck #36": {
+          "name": "Baralho de Acertos Críticos #36",
+          "text": "<section class=\"critical-deck\">\n<h1>Golpe nas Orelhas</h1>\n<blockquote>\n<p>O alvo fica @UUID[Compendium.pf2e.conditionitems.Item.9PR9y0bi4JPKnHPR]{ensurdecido} até ser curado.</p>\n</blockquote>\n<p><code>Contundente</code></p>\n<h1>Apanhador de Azagaias</h1>\n<blockquote>\n<p>Dano triplo se o ataque foi à distância ou de arremesso. Dano dobrado para todos os outros ataques.</p>\n</blockquote>\n<p><code>Perfurante</code></p>\n<h1>Lábio Cortado</h1>\n<blockquote>\n<p>Até ser curado, o alvo deve obter sucesso em um @Check[flat|dc:5] para conjurar magias com um componente verbal.</p>\n</blockquote>\n<p><code>Cortante</code></p>\n<h1>Chamado dos Ermos</h1>\n<blockquote>\n<p>Dano triplo contra animais, bestas e fadas. Dano dobrado contra todas as outras criaturas.</p>\n</blockquote>\n<p><code>Bomba ou Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Hit Deck #37": {
+      "name": "Baralho de Acertos Críticos #37",
+      "pages": {
+        "Critical Hit Deck #37": {
+          "name": "Baralho de Acertos Críticos #37",
+          "text": "<section class=\"critical-deck\">\n<h1>Concussão</h1>\n<blockquote>\n<p>Dano normal. O alvo fica @UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{confuso} por 1 minuto e @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{estupefato 2} até ser curado.</p>\n</blockquote>\n<p><code>Contundente</code></p>\n<h1>Infecção</h1>\n<blockquote>\n<p>O alvo deve obter sucesso em um @Check[fortitude] ou contrai febre imunda (Pathfinder Bestiário 258).</p>\n</blockquote>\n<p><code>Perfurante</code></p>\n<h1>Esfolar</h1>\n<blockquote>\n<p>Dano normal. O alvo fica @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{enfraquecido 3} até ser curado.</p>\n</blockquote>\n<p><code>Cortante</code></p>\n<h1>Corrosiva</h1>\n<blockquote>\n<p>Se esta for uma bomba ou magia de ácido, o alvo sofre dano triplo e @Damage[1d6[persistent,acid]]. Qualquer outra bomba ou magia causa dano dobrado.</p>\n</blockquote>\n<p><code>Bomba ou Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Hit Deck #38": {
+      "name": "Baralho de Acertos Críticos #38",
+      "pages": {
+        "Critical Hit Deck #38": {
+          "name": "Baralho de Acertos Críticos #38",
+          "text": "<section class=\"critical-deck\">\n<h1>Armadura Amassada</h1>\n<blockquote>\n<p>Dano normal. <strong>Efeito Crítico:</strong> Cause a mesma quantidade de dano à armadura do alvo, ignorando a Dureza dela.</p>\n</blockquote>\n<p><code>Contundente</code></p>\n<h1>Um Tapa-olho para Você</h1>\n<blockquote>\n<p>Dano triplo. <strong>Efeito Crítico:</strong> O alvo fica @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{ofuscado} até ser curado.</p>\n</blockquote>\n<p><code>Perfurante</code></p>\n<h1>Pancada com a Lateral da Lâmina</h1>\n<blockquote>\n<p>Dano triplo. Você pode causar dano contundente em vez de dano cortante.</p>\n</blockquote>\n<p><code>Cortante</code></p>\n<h1>Brilho Mágico</h1>\n<blockquote>\n<p>O alvo brilha por 1 minuto sob o efeito de uma magia @UUID[Compendium.pf2e.spells-srd.Item.HRb2doyaLtaoCfi3]{Fogo Feérico}.</p>\n</blockquote>\n<p><code>Bomba ou Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Hit Deck #39": {
+      "name": "Baralho de Acertos Críticos #39",
+      "pages": {
+        "Critical Hit Deck #39": {
+          "name": "Baralho de Acertos Críticos #39",
+          "text": "<section class=\"critical-deck\">\n<h1>Golpe Esmagador de Almas</h1>\n<blockquote>\n<p><strong>Efeito Crítico:</strong> O alvo fica @UUID[Compendium.pf2e.conditionitems.Item.3uh1r86TzbQvosxv]{condenado 1} e fica @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{estupefato 1} enquanto permanecer condenado.</p>\n</blockquote>\n<p><code>Contundente</code></p>\n<h1>Repulsão</h1>\n<blockquote>\n<p>O alvo é empurrado 3 metros (10 pés).</p>\n</blockquote>\n<p><code>Perfurante</code></p>\n<h1>Dano à Armadura</h1>\n<blockquote>\n<p>A armadura do alvo também sofre o dano (aplicando a Dureza da armadura normalmente).</p>\n</blockquote>\n<p><code>Cortante</code></p>\n<h1>Golpe Drenante</h1>\n<blockquote>\n<p>O alvo perde uma magia preparada ou um espaço de magia aleatório, conforme determinado pelo Mestre.</p>\n</blockquote>\n<p><code>Bomba ou Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Hit Deck #4": {
+      "name": "Baralho de Acertos Críticos #4",
+      "pages": {
+        "Critical Hit Deck #4": {
+          "name": "Baralho de Acertos Críticos #4",
+          "text": "<section class=\"critical-deck\">\n<h1>Costela Trincada</h1>\n<blockquote>\n<p>O alvo fica @UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{fatigado}.</p>\n</blockquote>\n<p><code>Contundente</code></p>\n<h1>Ímpeto</h1>\n<blockquote>\n<p>Você recebe @UUID[Compendium.pf2e.other-effects.Item.HLBhINtyRcHk6d7h]{+2 de bônus de circunstância em testes de ataque} até o final do seu próximo turno.</p>\n</blockquote>\n<p><code>Perfurante</code></p>\n<h1>Sanguinolento</h1>\n<blockquote>\n<p>O alvo fica @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{enjoado 1}.</p>\n</blockquote>\n<p><code>Cortante</code></p>\n<h1>Atordoado</h1>\n<blockquote>\n<p>Dano normal. O alvo fica @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{atordoado 2}.</p>\n</blockquote>\n<p><code>Bomba ou Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Hit Deck #40": {
+      "name": "Baralho de Acertos Críticos #40",
+      "pages": {
+        "Critical Hit Deck #40": {
+          "name": "Baralho de Acertos Críticos #40",
+          "text": "<section class=\"critical-deck\">\n<h1>Sem Fôlego</h1>\n<blockquote>\n<p>O alvo fica @UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{fatigado}.</p>\n</blockquote>\n<p><code>Contundente</code></p>\n<h1>Virado do Avesso</h1>\n<blockquote>\n<p>O alvo fica @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenido} até o final do próximo turno dele.</p>\n</blockquote>\n<p><code>Perfurante</code></p>\n<h1>Mão Cortada</h1>\n<blockquote>\n<p>Dano normal. Até ser curado, o alvo fica @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{enfraquecido 1}, @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{desajeitado 1} e não pode usar uma das mãos (determinada aleatoriamente pelo Mestre).</p>\n</blockquote>\n<p><code>Cortante</code></p>\n<h1>Combustão</h1>\n<blockquote>\n<p>Se esta for uma bomba ou magia de fogo, o alvo sofre dano triplo e @Damage[1d6[persistent,fire]]. Qualquer outra bomba ou magia causa dano dobrado.</p>\n</blockquote>\n<p><code>Bomba ou Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Hit Deck #41": {
+      "name": "Baralho de Acertos Críticos #41",
+      "pages": {
+        "Critical Hit Deck #41": {
+          "name": "Baralho de Acertos Críticos #41",
+          "text": "<section class=\"critical-deck\">\n<h1>Perna Quebrada</h1>\n<blockquote>\n<p><strong>Efeito Crítico:</strong> O alvo sofre @UUID[Compendium.pf2e.other-effects.Item.0r8MznJe5UugViee]{–4,5 metros (–15 pés) de penalidade de circunstância na Velocidade em terra dele} até ser curado.</p>\n</blockquote>\n<p><code>Contundente</code></p>\n<h1>Acerto de Raspão</h1>\n<blockquote>\n<p>Dano normal. <strong>Efeito Crítico:</strong> O alvo fica @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{atordoado 3}.</p>\n</blockquote>\n<p><code>Perfurante</code></p>\n<h1>Golpe de Ponta a Ponta</h1>\n<blockquote>\n<p><strong>Efeito Crítico:</strong> Faça um ataque adicional contra um adversário adjacente ao alvo original, usando o mesmo modificador de ataque do ataque original.</p>\n</blockquote>\n<p><code>Cortante</code></p>\n<h1>Efeito Máximo</h1>\n<blockquote>\n<p>Não faça uma jogada de dano. Você causa o máximo de dano de acerto crítico possível com este ataque.</p>\n</blockquote>\n<p><code>Bomba ou Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Hit Deck #42": {
+      "name": "Baralho de Acertos Críticos #42",
+      "pages": {
+        "Critical Hit Deck #42": {
+          "name": "Baralho de Acertos Críticos #42",
+          "text": "<section class=\"critical-deck\">\n<h1>Pancada no Escudo</h1>\n<blockquote>\n<p><strong>Efeito Crítico:</strong> O alvo deve obter sucesso em um @Check[reflex] ou solta um escudo que esteja segurando.</p>\n</blockquote>\n<p><code>Contundente</code></p>\n<h1>Ferimento Penetrante</h1>\n<blockquote>\n<p>O ataque ignora todas as resistências.</p>\n</blockquote>\n<p><code>Perfurante</code></p>\n<h1>Ferimento Muscular</h1>\n<blockquote>\n<p><strong>Efeito Crítico:</strong> O alvo fica @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{enfraquecido 2} até ser curado.</p>\n</blockquote>\n<p><code>Cortante</code></p>\n<h1>Golpe Intenso</h1>\n<blockquote>\n<p>O ataque ignora todas as resistências.</p>\n</blockquote>\n<p><code>Bomba ou Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Hit Deck #43": {
+      "name": "Baralho de Acertos Críticos #43",
+      "pages": {
+        "Critical Hit Deck #43": {
+          "name": "Baralho de Acertos Críticos #43",
+          "text": "<section class=\"critical-deck\">\n<h1>Meus Dente!</h1>\n<blockquote>\n<p>Até ser curado, o alvo deve obter sucesso em um teste simples @Check[flat|dc:5] para conjurar magias com o componente verbal.</p>\n</blockquote>\n<p><code>Contundente</code></p>\n<h1>Jorro de Sangue</h1>\n<blockquote>\n<p>O alvo sofre @Damage[1d6[bleed]].</p>\n</blockquote>\n<p><code>Perfurante</code></p>\n<h1>Corte Terrível</h1>\n<blockquote>\n<p>Dano triplo.</p>\n</blockquote>\n<p><code>Cortante</code></p>\n<h1>Dor Excruciante</h1>\n<blockquote>\n<p>O alvo fica @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{enjoado 3}.</p>\n</blockquote>\n<p><code>Bomba ou Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Hit Deck #44": {
+      "name": "Baralho de Acertos Críticos #44",
+      "pages": {
+        "Critical Hit Deck #44": {
+          "name": "Baralho de Acertos Críticos #44",
+          "text": "<section class=\"critical-deck\">\n<h1>Rechaçar</h1>\n<blockquote>\n<p><strong>Efeito Crítico:</strong> O alvo é empurrado 1d4 × 1,5 metro ([[/r 1d4*5#feet]] pés) para longe.</p>\n</blockquote>\n<p><code>Contundente</code></p>\n<h1>Dor Profunda</h1>\n<blockquote>\n<p><strong>Efeito Crítico:</strong> O alvo fica @UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{fatigado}.</p>\n</blockquote>\n<p><code>Perfurante</code></p>\n<h1>Corte na Barriga</h1>\n<blockquote>\n<p>O alvo sofre @Damage[1d4[bleed]], e qualquer criatura que ele tenha Engolido Inteiro é libertada imediatamente.</p>\n</blockquote>\n<p><code>Cortante</code></p>\n<h1>Dano Colateral Intenso</h1>\n<blockquote>\n<p>O alvo sofre dano normal, e todas as criaturas adjacentes a ele sofrem metade do dano, do mesmo tipo.</p>\n</blockquote>\n<p><code>Bomba ou Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Hit Deck #45": {
+      "name": "Baralho de Acertos Críticos #45",
+      "pages": {
+        "Critical Hit Deck #45": {
+          "name": "Baralho de Acertos Críticos #45",
+          "text": "<section class=\"critical-deck\">\n<h1>Golpe Baixo</h1>\n<blockquote>\n<p><strong>Efeito Crítico:</strong> O alvo fica @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{enjoado 2} e @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{desacelerado 1} enquanto permanecer enjoado.</p>\n</blockquote>\n<p><code>Contundente</code></p>\n<h1>Manco</h1>\n<blockquote>\n<p><strong>Efeito Crítico:</strong> Até ser curado, o alvo fica @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{desajeitado 2} e sofre @UUID[Compendium.pf2e.other-effects.Item.ScZGg91ri19H4IIc]{–3 metros (–10 pés) de penalidade de circunstância em todas as Velocidades}.</p>\n</blockquote>\n<p><code>Perfurante</code></p>\n<h1>Aparagem Ruim</h1>\n<blockquote>\n<p><strong>Efeito Crítico:</strong> O alvo deve obter sucesso em um salvamento de @Check[reflex] ou deixar cair uma arma que esteja segurando (determinada aleatoriamente pelo Mestre).</p>\n</blockquote>\n<p><code>Cortante</code></p>\n<h1>Fenda Planar</h1>\n<blockquote>\n<p>Se este ataque for uma magia, o alvo sofre dano normal e deve obter sucesso em um salvamento de @Check[will] ou ser enviado para um plano aleatório (determinado pelo Mestre).</p>\n</blockquote>\n<p><code>Bomba ou Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Hit Deck #46": {
+      "name": "Baralho de Acertos Críticos #46",
+      "pages": {
+        "Critical Hit Deck #46": {
+          "name": "Baralho de Acertos Críticos #46",
+          "text": "<section class=\"critical-deck\">\n<h1>Canela Quebrada</h1>\n<blockquote>\n<p><strong>Efeito Crítico:</strong> Até ser curado, o alvo fica @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{desajeitado 1} e sofre @UUID[Compendium.pf2e.other-effects.Item.zDV1wo2ytNTbyTB0]{–3 metros (–10 pés) de penalidade de estado na Velocidade terrestre}.</p>\n</blockquote>\n<p><code>Contundente</code></p>\n<h1>Golpe Perfeito</h1>\n<blockquote>\n<p>Dano triplo.</p>\n</blockquote>\n<p><code>Perfurante</code></p>\n<h1>Corte Debilitante</h1>\n<blockquote>\n<p><strong>Efeito Crítico:</strong> O alvo fica @UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{fatigado}.</p>\n</blockquote>\n<p><code>Cortante</code></p>\n<h1>Explosão de Luz</h1>\n<blockquote>\n<p>O alvo fica @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{cegado} até o final do próximo turno dele.</p>\n</blockquote>\n<p><code>Bomba ou Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Hit Deck #47": {
+      "name": "Baralho de Acertos Críticos #47",
+      "pages": {
+        "Critical Hit Deck #47": {
+          "name": "Baralho de Acertos Críticos #47",
+          "text": "<section class=\"critical-deck\">\n<h1>Quebra-Coluna</h1>\n<blockquote>\n<p><strong>Efeito Crítico:</strong> Até ser curado, o alvo fica @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{desajeitado 2} e @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{enfraquecido 2}.</p>\n</blockquote>\n<p><code>Contundente</code></p>\n<h1>Ferimento Profundo</h1>\n<blockquote>\n<p><strong>Efeito Crítico:</strong> O alvo fica @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{enjoado 3}.</p>\n</blockquote>\n<p><code>Perfurante</code></p>\n<h1>Corte no Supercílio</h1>\n<blockquote>\n<p>Dano normal. <strong>Efeito Crítico:</strong> O alvo sofre @Damage[1d4[bleed]]. Até o sangramento terminar, todas as criaturas ficam @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{ocultadas} para o alvo.</p>\n</blockquote>\n<p><code>Cortante</code></p>\n<h1>Interdição Mística</h1>\n<blockquote>\n<p>O alvo não pode ativar itens mágicos, conjurar magias nem usar Alquimia Rápida até o final do próximo turno dele.</p>\n</blockquote>\n<p><code>Bomba ou Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Hit Deck #48": {
+      "name": "Baralho de Acertos Críticos #48",
+      "pages": {
+        "Critical Hit Deck #48": {
+          "name": "Baralho de Acertos Críticos #48",
+          "text": "<section class=\"critical-deck\">\n<h1>Tremor de Terra</h1>\n<blockquote>\n<p>Dano normal. <strong>Efeito Crítico:</strong> O alvo e cada inimigo adjacente a ele devem obter sucesso em um salvamento de @Check[reflex] ou ficar @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{prostrados}.</p>\n</blockquote>\n<p><code>Contundente</code></p>\n<h1>Ponto Vulnerável</h1>\n<blockquote>\n<p>O alvo fica @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenido} até ser curado.</p>\n</blockquote>\n<p><code>Perfurante</code></p>\n<h1>Fender Escudo</h1>\n<blockquote>\n<p>Cause dano normal ao escudo do alvo (aplique a Dureza normalmente).</p>\n</blockquote>\n<p><code>Cortante</code></p>\n<h1>Surto Selvagem</h1>\n<blockquote>\n<p>Dano normal e, em seguida, dano normal novamente de um tipo de energia aleatório (jogue [[/r 1d4#1-acid; 2-cold; 3-fire; 4-electricity]]{1d4; 1-ácido; 2-frio; 3-fogo; 4-eletricidade}).</p>\n</blockquote>\n<p><code>Bomba ou Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Hit Deck #49": {
+      "name": "Baralho de Acertos Críticos #49",
+      "pages": {
+        "Critical Hit Deck #49": {
+          "name": "Baralho de Acertos Críticos #49",
+          "text": "<section class=\"critical-deck\">\n<h1>Golpe Certeiro</h1>\n<blockquote>\n<p>Dano triplo.</p>\n</blockquote>\n<p><code>Contundente</code></p>\n<h1>Ferimento Persistente</h1>\n<blockquote>\n<p>Dano normal. <strong>Efeito Crítico:</strong> O alvo não pode curar este dano até ter descansado por pelo menos 8 horas.</p>\n</blockquote>\n<p><code>Perfurante</code></p>\n<h1>Golpe de Aparagem</h1>\n<blockquote>\n<p><strong>Efeito Crítico:</strong> Você recebe @UUID[Compendium.pf2e.other-effects.Item.QGTMOcJ1Dq5bk0GG]{+2 de bônus de circunstância na CA} até o final do seu próximo turno.</p>\n</blockquote>\n<p><code>Cortante</code></p>\n<h1>Fora de Fase</h1>\n<blockquote>\n<p>O alvo se torna incorpóreo (Pathfinder Bestiário 346) até o final do seu próximo turno.</p>\n</blockquote>\n<p><code>Bomba ou Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Hit Deck #5": {
+      "name": "Baralho de Acertos Críticos #5",
+      "pages": {
+        "Critical Hit Deck #5": {
+          "name": "Baralho de Acertos Críticos #5",
+          "text": "<section class=\"critical-deck\">\n<h1>Aparagem Fraca</h1>\n<blockquote>\n<p><strong>Efeito Crítico:</strong> O alvo deixa cair uma arma que esteja empunhando, determinada pelo Mestre.</p>\n</blockquote>\n<p><code>Contundente</code></p>\n<h1>Ferimento no Ombro</h1>\n<blockquote>\n<p><strong>Efeito Crítico:</strong> Até ser curado, o alvo fica @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{desajeitado 1} e @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{enfraquecido 2}.</p>\n</blockquote>\n<p><code>Perfurante</code></p>\n<h1>Tendão Cortado</h1>\n<blockquote>\n<p>Dano normal. <strong>Efeito Crítico:</strong> O alvo é derrubado e fica @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{prostrado}. O alvo também fica @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{desajeitado 2} até ser curado.</p>\n</blockquote>\n<p><code>Cortante</code></p>\n<h1>Isolado da Magia</h1>\n<blockquote>\n<p>Dano normal. O alvo não pode conjurar magias nem ativar itens mágicos por [[/r 1d4#rounds]]{1d4 turnos de combate}.</p>\n</blockquote>\n<p><code>Bomba ou Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Hit Deck #50": {
+      "name": "Baralho de Acertos Críticos #50",
+      "pages": {
+        "Critical Hit Deck #50": {
+          "name": "Baralho de Acertos Críticos #50",
+          "text": "<section class=\"critical-deck\">\n<h1>Golpe Fatigante</h1>\n<blockquote>\n<p>O alvo fica @UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{fatigado}.</p>\n</blockquote>\n<p><code>Contundente</code></p>\n<h1>Ferimento na Perna</h1>\n<blockquote>\n<p><strong>Efeito Crítico:</strong> O alvo sofre @UUID[Compendium.pf2e.other-effects.Item.HTwG0F0LDu5ihBUm]{–1,5 metro (–5 pés) de penalidade de estado na Velocidade terrestre} até ser curado.</p>\n</blockquote>\n<p><code>Perfurante</code></p>\n<h1>Giro Forçado</h1>\n<blockquote>\n<p>O alvo fica @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenido} até o final do próximo turno dele.</p>\n</blockquote>\n<p><code>Cortante</code></p>\n<h1>Vórtice Temporal</h1>\n<blockquote>\n<p>Se este ataque for uma magia, ele causa dano normal, e o alvo desaparece e reaparece [[/r 1d4#rounds]]{1d4 turnos de combate} depois. O alvo não pode usar ações, e a duração de quaisquer efeitos sobre ele não transcorre enquanto estiver desaparecido.</p>\n</blockquote>\n<p><code>Bomba ou Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Hit Deck #51": {
+      "name": "Baralho de Acertos Críticos #51",
+      "pages": {
+        "Critical Hit Deck #51": {
+          "name": "Baralho de Acertos Críticos #51",
+          "text": "<section class=\"critical-deck\">\n<h1>Pé Esmagado</h1>\n<blockquote>\n<p>O alvo fica @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenido} até o final do próximo turno dele.</p>\n</blockquote>\n<p><code>Contundente</code></p>\n<h1>Órgãos Dilacerados</h1>\n<blockquote>\n<p>Dano triplo. <strong>Efeito Crítico:</strong> O alvo fica @UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{fatigado}.</p>\n</blockquote>\n<p><code>Perfurante</code></p>\n<h1>Asa Rasgada</h1>\n<blockquote>\n<p>O alvo perde qualquer Velocidade de voo até ser curado.</p>\n</blockquote>\n<p><code>Cortante</code></p>\n<h1>Poder Energético</h1>\n<blockquote>\n<p>Se a bomba ou magia causar dano de ácido, frio, eletricidade, fogo ou sônico, ela causa dano triplo. Qualquer outra bomba ou magia causa dano dobrado.</p>\n</blockquote>\n<p><code>Bomba ou Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Hit Deck #52": {
+      "name": "Baralho de Acertos Críticos #52",
+      "pages": {
+        "Critical Hit Deck #52": {
+          "name": "Baralho de Acertos Críticos #52",
+          "text": "<section class=\"critical-deck\">\n<h1>Luzes Apagadas</h1>\n<blockquote>\n<p><strong>Efeito Crítico:</strong> O alvo fica @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{cegado} até o final do próximo turno dele.</p>\n</blockquote>\n<p><code>Contundente</code></p>\n<h1>Ferimento no Bíceps</h1>\n<blockquote>\n<p>O alvo fica @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{enfraquecido 1} até ser curado.</p>\n</blockquote>\n<p><code>Perfurante</code></p>\n<h1>Exibição Desconcertante</h1>\n<blockquote>\n<p>O alvo fica @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenido} até o final do próximo turno dele.</p>\n</blockquote>\n<p><code>Cortante</code></p>\n<h1>Explosão Estrondosa</h1>\n<blockquote>\n<p>O alvo fica @UUID[Compendium.pf2e.conditionitems.Item.9PR9y0bi4JPKnHPR]{ensurdecido} até ser curado.</p>\n</blockquote>\n<p><code>Bomba ou Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Hit Deck #53": {
+      "name": "Baralho de Acertos Críticos #53",
+      "pages": {
+        "Critical Hit Deck #53": {
+          "name": "Baralho de Acertos Críticos #53",
+          "text": "<section class=\"critical-deck\">\n<h1>Golpe Giratório</h1>\n<blockquote>\n<p><strong>Efeito Crítico:</strong> Faça um ataque adicional contra um adversário adjacente ao alvo original, usando o mesmo modificador de ataque do ataque original.</p>\n</blockquote>\n<p><code>Contundente</code></p>\n<h1>Ferimento Dilacerado</h1>\n<blockquote>\n<p>O alvo sofre @Damage[1d6[bleed]].</p>\n</blockquote>\n<p><code>Perfurante</code></p>\n<h1>Ferimento Tardio</h1>\n<blockquote>\n<p>Dano normal. <strong>Efeito Crítico:</strong> O alvo sofre a mesma quantidade de dano ao final de cada um dos próximos dois turnos dele.</p>\n</blockquote>\n<p><code>Cortante</code></p>\n<h1>Explosão Concussiva</h1>\n<blockquote>\n<p>O alvo é empurrado até 3 metros (10 pés) e fica @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{prostrado}.</p>\n</blockquote>\n<p><code>Bomba ou Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Hit Deck #6": {
+      "name": "Baralho de Acertos Críticos #6",
+      "pages": {
+        "Critical Hit Deck #6": {
+          "name": "Baralho de Acertos Críticos #6",
+          "text": "<section class=\"critical-deck\">\n<h1>Joelho Fraturado</h1>\n<blockquote>\n<p><strong>Efeito Crítico:</strong> Até ser curado, o alvo fica @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{desajeitado 2} e sofre uma @UUID[Compendium.pf2e.other-effects.Item.HTwG0F0LDu5ihBUm]{penalidade de estado de -1,5 metro (-5 pés) na Velocidade em terra}.</p>\n</blockquote>\n<p><code>Contundente</code></p>\n<h1>Estocada na Panturrilha</h1>\n<blockquote>\n<p><strong>Efeito Crítico:</strong> Até ser curado, o alvo fica @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{desajeitado 1} e sofre uma @UUID[Compendium.pf2e.other-effects.Item.zDV1wo2ytNTbyTB0]{penalidade de estado de -3 metros (-10 pés) na Velocidade em terra}.</p>\n</blockquote>\n<p><code>Perfurante</code></p>\n<h1>Ferimento Horrível</h1>\n<blockquote>\n<p>O alvo sofre uma penalidade de circunstância de -2 em testes de todas as perícias baseadas em Carisma, exceto Intimidação.</p>\n</blockquote>\n<p><code>Cortante</code></p>\n<h1>Agora Você Me Vê...</h1>\n<blockquote>\n<p>Você fica @UUID[Compendium.pf2e.conditionitems.Item.zJxUflt9np0q4yML]{invisível} até o final do seu próximo turno ou até usar uma ação hostil.</p>\n</blockquote>\n<p><code>Bomba ou Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Hit Deck #7": {
+      "name": "Baralho de Acertos Críticos #7",
+      "pages": {
+        "Critical Hit Deck #7": {
+          "name": "Baralho de Acertos Críticos #7",
+          "text": "<section class=\"critical-deck\">\n<h1>Ouvidos Zumbindo</h1>\n<blockquote>\n<p><strong>Efeito Crítico:</strong> O alvo fica @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{enjoado 2} e @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{estupefato 2} até deixar de estar enjoado.</p>\n</blockquote>\n<p><code>Contundente</code></p>\n<h1>Empalado</h1>\n<blockquote>\n<p>Dano triplo. <strong>Efeito Crítico:</strong> O alvo fica @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{desacelerado 1} por 1 turno de combate.</p>\n</blockquote>\n<p><code>Perfurante</code></p>\n<h1>Ímpeto</h1>\n<blockquote>\n<p>Você recebe um @UUID[Compendium.pf2e.other-effects.Item.HLBhINtyRcHk6d7h]{bônus de circunstância de +2 em testes de ataque} até o final do seu próximo turno.</p>\n</blockquote>\n<p><code>Cortante</code></p>\n<h1>Petrificado</h1>\n<blockquote>\n<p>O alvo fica @UUID[Compendium.pf2e.conditionitems.Item.dTwPJuKgBQCMxixg]{petrificado} por 10 minutos.</p>\n</blockquote>\n<p><code>Bomba ou Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Hit Deck #8": {
+      "name": "Baralho de Acertos Críticos #8",
+      "pages": {
+        "Critical Hit Deck #8": {
+          "name": "Baralho de Acertos Críticos #8",
+          "text": "<section class=\"critical-deck\">\n<h1>Ferida Aberta</h1>\n<blockquote>\n<p><strong>Efeito Crítico:</strong> O alvo sofre @Damage[1d6[bleed]].</p>\n</blockquote>\n<p><code>Contundente</code></p>\n<h1>Deixe-o Cambaleando</h1>\n<blockquote>\n<p><strong>Efeito Crítico:</strong> O alvo fica @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenido} até o final do próximo turno dele.</p>\n</blockquote>\n<p><code>Perfurante</code></p>\n<h1>Mandíbula Estilhaçada</h1>\n<blockquote>\n<p><strong>Efeito Crítico:</strong> Até ser curado, o alvo fica @UUID[Compendium.pf2e.conditionitems.Item.Yl48xTdMh3aeQYL2]{ferido 1} e não pode falar, comer, beber ou fazer ataques com as mandíbulas.</p>\n</blockquote>\n<p><code>Cortante</code></p>\n<h1>Encanto Protetor</h1>\n<blockquote>\n<p>Você recebe um @UUID[Compendium.pf2e.other-effects.Item.sq8lhVfn0pl5WJ4t]{bônus de estado de +2 na CA e em todos os salvamentos} até o final do seu próximo turno.</p>\n</blockquote>\n<p><code>Bomba ou Magia</code></p>\n</section>"
+        }
+      }
+    },
+    "Critical Hit Deck #9": {
+      "name": "Baralho de Acertos Críticos #9",
+      "pages": {
+        "Critical Hit Deck #9": {
+          "name": "Baralho de Acertos Críticos #9",
+          "text": "<section class=\"critical-deck\">\n<h1>Ímpeto</h1>\n<blockquote>\n<p>Você recebe um @UUID[Compendium.pf2e.other-effects.Item.HLBhINtyRcHk6d7h]{bônus de circunstância de +2 em testes de ataque} até o final do seu próximo turno.</p>\n</blockquote>\n<p><code>Contundente</code></p>\n<h1>Impacto Derrubador</h1>\n<blockquote>\n<p>O alvo é derrubado e fica @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{prostrado}.</p>\n</blockquote>\n<p><code>Perfurante</code></p>\n<h1>Enredado</h1>\n<blockquote>\n<p><strong>Efeito Crítico:</strong> Você pode tentar @UUID[Compendium.pf2e.actionspf2e.Item.PMbdMWc2QroouFGD]{Agarrar} o alvo como uma ação livre. Essa tentativa usa a mesma penalidade por ataques múltiplos do seu ataque e não conta para sua penalidade por ataques múltiplos.</p>\n</blockquote>\n<p><code>Cortante</code></p>\n<h1>Cores Bonitas</h1>\n<blockquote>\n<p>O alvo fica @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{ofuscado} até o final do seu próximo turno.</p>\n</blockquote>\n<p><code>Bomba ou Magia</code></p>\n</section>"
+        }
+      }
+    }
+  }
+}

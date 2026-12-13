@@ -1,0 +1,1008 @@
+{
+  "label": "Bênçãos e Maldições",
+  "mapping": {
+    "description": "system.description.value",
+    "name": {
+      "converter": "translateDualLanguage",
+      "path": "name"
+    },
+    "rules": {
+      "converter": "translateRules",
+      "path": "system.rules"
+    },
+    "source": {
+      "converter": "translateSource",
+      "path": "system.publication.title"
+    }
+  },
+  "entries": {
+    "Abadar - Major Boon": {
+      "name": "Abadar - Bênção Maior",
+      "description": "<p>Sua lábia é infalível, permitindo que você chegue a um acordo sempre que houver a mais remota possibilidade.</p>\n<p>Uma vez por dia, você sabe exatamente o que oferecer para fechar um negócio ou mediar uma negociação e, se apresentar sua proposta divinamente inspirada, pode obter automaticamente um resultado de 20 + seu modificador de Diplomacia no teste de Diplomacia, em vez de jogar o dado. Isto não aumenta seu grau de sucesso como ocorreria se você obtivesse um 20 no dado.</p>\n<p>Se realmente não houver nada que você possa oferecer para chegar a um acordo, você fica sabendo disso e não gasta seu uso diário da bênção.</p>"
+    },
+    "Abadar - Major Curse": {
+      "name": "Abadar - Maldição Maior",
+      "description": "<p>Você se torna honesto em excesso. Você sofre constantemente o efeito de falha crítica de @UUID[Compendium.pf2e.spells-srd.Item.aewxsale5xWEPKLk]{Anel da Verdade}. Além disso, sempre lhe oferecem a pior opção possível em uma negociação.</p>"
+    },
+    "Abadar - Minor Boon": {
+      "name": "Abadar - Bênção Menor",
+      "description": "<p>Abadar alerta seus favorecidos contra aqueles que poderiam se aproveitar deles injustamente.</p>\n<p>Uma única vez, quando alguém obtiver um sucesso em um teste de Dissimulação para @UUID[Compendium.pf2e.actionspf2e.Item.ewwCglB7XOPLUz72]{Mentir} maliciosamente para você, e somente para você, essa pessoa obtém uma falha crítica em vez disso.</p>\n<p>Abadar normalmente concede esta bênção em resposta a uma mentira de consequências extremamente importantes.</p>"
+    },
+    "Abadar - Minor Curse": {
+      "name": "Abadar - Maldição Menor",
+      "description": "<p>Sempre que você roubar, ferir ou matar outra criatura ilegalmente ou enfraquecer a autoridade de um oficial ou tribunal que siga a lei, um símbolo ou palavra descrevendo seu crime aparece em um ponto visível de sua pele. Esse símbolo não pode ser removido nem escondido com maquiagem (embora possa ser coberto com roupas) e não desaparece até que você repare legalmente o crime, como ao cumprir sua pena.</p>"
+    },
+    "Abadar - Moderate Boon": {
+      "name": "Abadar - Bênção Moderada",
+      "description": "<p>Abadar abençoa todos os seus empreendimentos, trazendo sucesso financeiro, pois todos os seus negócios parecem sempre dar certo.</p>\n<p>Se obtiver uma falha crítica em um teste para @UUID[Compendium.pf2e.actionspf2e.Item.QyzlsLrqM0EEwd7j]{Ganhar Proventos}, você obtém uma falha em vez disso.</p>\n<p>Se obtiver um sucesso em um teste para Ganhar Proventos, você recebe o dobro dos proventos normais.</p>"
+    },
+    "Abadar - Moderate Curse": {
+      "name": "Abadar - Maldição Moderada",
+      "description": "<p>Abadar amaldiçoa todos os seus empreendimentos, trazendo desastre financeiro, pois todos os seus negócios parecem sempre fracassar. O resultado de seu teste para @UUID[Compendium.pf2e.actionspf2e.Item.QyzlsLrqM0EEwd7j]{Ganhar Proventos} é sempre um grau de sucesso pior que o obtido no teste.</p>"
+    },
+    "Achaekek - Major Boon": {
+      "name": "Achaekek - Bênção Maior",
+      "description": "<p>Você recebe a característica de classe de ladino @UUID[Compendium.pf2e.classfeatures.Item.j1JE61quDxdge4mg]{Ataque Furtivo}, causando 3d6 de dano de precisão. Se já possuir essa característica de classe, seu dano de ataque furtivo aumenta em 3d6.</p>"
+    },
+    "Achaekek - Major Curse": {
+      "name": "Achaekek - Maldição Maior",
+      "description": "<p>O Deus Louva-a-deus não perde tempo brincando com aqueles que realmente o enfurecem ou ousam se considerar divinos, nem os atormentando. Ele rasga um portal até onde você está, mata você, arrasta sua alma para ser julgada de uma maneira que impede magias de ressurreição e então parte.</p>"
+    },
+    "Achaekek - Minor Boon": {
+      "name": "Achaekek - Bênção Menor",
+      "description": "<p>Uma única vez, quando você fosse falhar em um teste de Furtividade, obtém um sucesso crítico em vez disso.</p>\n<p>Achaekek normalmente concede esta bênção em um teste de Furtividade de consequências extremamente importantes que possa levar a um assassinato, como um teste que permita que você se posicione para matar um alvo importante, mas raramente em um teste de Furtividade para ajudá-lo a escapar.</p>"
+    },
+    "Achaekek - Minor Curse": {
+      "name": "Achaekek - Maldição Menor",
+      "description": "<p>Insetos não sapientes (especialmente louva-a-deus) tornam-se hostis a você.</p>"
+    },
+    "Achaekek - Moderate Boon": {
+      "name": "Achaekek - Bênção Moderada",
+      "description": "<p>Você pode conjurar @UUID[Compendium.pf2e.spells-srd.Item.TaaMEYdZXQXF0Sks]{Vendeta de Sangue} uma vez por dia como uma magia divina inata; esta magia é automaticamente elevada a um ranque igual à metade de seu nível.</p>"
+    },
+    "Achaekek - Moderate Curse": {
+      "name": "Achaekek - Maldição Moderada",
+      "description": "<p>A soberba traz a morte. Seu nome e localização são projetados na mente de um assassino do Louva-a-deus Vermelho, que recebe a missão de eliminar você.</p>"
+    },
+    "Alseta - Major Boon": {
+      "name": "Alseta - Bênção Maior",
+      "description": "<p>Você transita pelo mundo sem impedimentos.</p>\n<p>Você pode abrir qualquer porta ou portal simplesmente colocando a palma da mão sobre ele com uma única ação Interagir, mesmo que esteja trancado ou selado magicamente, e pode atravessar qualquer porta ou passagem aberta, mesmo que esteja protegida magicamente para impedir a entrada. Isto não supera as fechaduras e magias de artefatos, divindades e efeitos de poder semelhante.</p>"
+    },
+    "Alseta - Major Curse": {
+      "name": "Alseta - Maldição Maior",
+      "description": "<p>Magias de transporte deixam de funcionar para você. Você não pode ser transportado por nenhum meio mágico, nem pode transportar, conjurar ou convocar outros. Até mesmo espaços extradimensionais, como @UUID[Compendium.pf2e.equipment-srd.Item.jaEEvuQ32GjAa8jy]{bolsas de carga}, ficam inacessíveis e inutilizáveis para você, pois seu uso exige transporte mágico até o espaço extradimensional.</p>"
+    },
+    "Alseta - Minor Boon": {
+      "name": "Alseta - Bênção Menor",
+      "description": "<p>A mão orientadora de Alseta auxilia suas jornadas.</p>\n<p>Uma única vez, ao empregar magia de teleportação, você aparece exatamente no destino desejado, mesmo que tenha usado uma magia notoriamente imprecisa, como @UUID[Compendium.pf2e.spells-srd.Item.5bTt2CvYHPvaR7QQ]{Teleporte Interplanar}.</p>\n<p>Alseta normalmente concede esta bênção em uma viagem mágica de consequências extremamente importantes, especialmente quando o tempo é crucial.</p>"
+    },
+    "Alseta - Minor Curse": {
+      "name": "Alseta - Maldição Menor",
+      "description": "<p>Portas emperram e fechaduras travam quando você tenta abri-las. Você precisa de 3 ações @UUID[Compendium.pf2e.actionspf2e.Item.pvQ5rY2zrtPI614F]{Interagir} para abrir até mesmo uma porta destrancada, e cada tentativa de @UUID[Compendium.pf2e.actionspf2e.Item.2EE4aF4SZpYf0R6H]{Abrir Fechadura} leva 2 turnos de combate em vez de 2 ações.</p>"
+    },
+    "Alseta - Moderate Boon": {
+      "name": "Alseta - Bênção Moderada",
+      "description": "<p>Novas portas se abrem para você. Você pode conjurar @UUID[Compendium.pf2e.spells-srd.Item.6Ot4N22t5tPD51BO]{Batida} uma vez por dia como uma magia divina inata.</p>"
+    },
+    "Alseta - Moderate Curse": {
+      "name": "Alseta - Maldição Moderada",
+      "description": "<p>Atravessar passagens torna-se uma provação. Sempre que atravessar um portal, portão ou porta, você fica @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{enjoado 2}. Viagens mágicas são ainda mais exaustivas; após viajar por teleportação, @UUID[Compendium.pf2e.spells-srd.Item.5bTt2CvYHPvaR7QQ]{Teleporte Interplanar} ou algo semelhante, você também fica @UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{fatigado} até descansar por uma noite inteira.</p>"
+    },
+    "Arazni - Major Boon": {
+      "name": "Arazni - Bênção Maior",
+      "description": "<p>Ao morrer, você retorna à vida com os efeitos de um sucesso crítico em um ritual de @UUID[Compendium.pf2e.spells-srd.Item.kqhPt9344UkcGVYO]{Ressurreição} para se vingar de seus assassinos. Quando consumar sua vingança, abandoná-la em favor de outros objetivos ou fracassar completamente, você se desfaz em poeira escarlate.</p>"
+    },
+    "Arazni - Major Curse": {
+      "name": "Arazni - Maldição Maior",
+      "description": "<p>Quando fosse recuperar Pontos de Vida devido a um efeito de vitalidade ou eversão, você perde essa mesma quantidade de Pontos de Vida em vez disso.</p>"
+    },
+    "Arazni - Minor Boon": {
+      "name": "Arazni - Dádiva Menor",
+      "description": "<p>Uma vez, quando falhar em um salvamento contra um efeito que o obrigaria a realizar alguma ação contra sua vontade, você obtém um sucesso crítico em vez disso.</p>\n<p>Arazni normalmente concede esta dádiva para ações de grandes consequências ou violações particularmente graves do livre-arbítrio.</p>"
+    },
+    "Arazni - Minor Curse": {
+      "name": "Arazni - Maldição Menor",
+      "description": "<p>Alguém que você prejudicou obtém as informações que deseja a seu respeito, com os efeitos de um sucesso crítico no ritual @UUID[Compendium.pf2e.spells-srd.Item.7DN13ILADW2N9Z1t]{Comungar}.</p>"
+    },
+    "Arazni - Moderate Boon": {
+      "name": "Arazni - Dádiva Moderada",
+      "description": "<p>O sangue de seus ferimentos toma a forma de uma armadura ou de uma peça de equipamento de que você precisa. Se sua maior necessidade for uma informação, o sangue forma letras que a revelam.</p>"
+    },
+    "Arazni - Moderate Curse": {
+      "name": "Arazni - Maldição Moderada",
+      "description": "<p>Criaturas mais fracas que você recebem um bônus de estado em todos os testes de ataque contra você igual à diferença entre seus níveis, até um máximo de +4. Sempre que sofrer dano de uma dessas criaturas, você sofre dano persistente de sangramento igual ao dobro da diferença entre seus níveis (sem máximo).</p>"
+    },
+    "Asmodeus - Major Boon": {
+      "name": "Asmodeus - Dádiva Maior",
+      "description": "<p>Asmodeus ajuda a garantir o cumprimento de seus acordos e contratos.</p>\n<p>Quando uma criatura firma um acordo ou contrato com você, sem coerção e por livre e espontânea vontade, ela não pode violar voluntariamente sua parte do acordo enquanto você cumprir a sua. Você sempre pode escolher violar o acordo, mas, se o fizer, a criatura deixa de ser obrigada a cumprir a parte dela.</p>"
+    },
+    "Asmodeus - Major Curse": {
+      "name": "Asmodeus - Maldição Maior",
+      "description": "<p>Asmodeus percebeu o caos que você causou. Você recebe uma ferida ancestral que parece mais antiga que o próprio tempo. Você fica permanentemente @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{drenado 4}, e somente outra intercessão pode remover a condição.</p>\n<p>Sua ferida dói intensamente sempre que você realiza um ato particularmente caótico, deixando-o @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{enjoado 1}.</p>"
+    },
+    "Asmodeus - Minor Boon": {
+      "name": "Asmodeus - Dádiva Menor",
+      "description": "<p>Satisfeito com seu talento para manipulação, Asmodeus aprimora suas perícias.</p>\n<p>Uma vez, quando falhar no teste de Diplomacia para @UUID[Compendium.pf2e.actionspf2e.Item.DCb62iCBrJXy0Ik6]{Pedir} algo significativo ou de grandes consequências, você pode conjurar @UUID[Compendium.pf2e.spells-srd.Item.qwlh6aDgi86U3Q7H]{Sugestão} no alvo de seu pedido, sugerindo a mesma conduta. Esta é uma magia divina inata.</p>"
+    },
+    "Asmodeus - Minor Curse": {
+      "name": "Asmodeus - Maldição Menor",
+      "description": "<p>As chamas de Asmodeus o queimam com grande malícia. Você adquire fraqueza 5 a fogo.</p>"
+    },
+    "Asmodeus - Moderate Boon": {
+      "name": "Asmodeus - Dádiva Moderada",
+      "description": "<p>Seus olhos brilham em vermelho como brasas e sua pele adquire um tom carmesim. Você recebe visão no escuro e resistência 5 a fogo.</p>"
+    },
+    "Asmodeus - Moderate Curse": {
+      "name": "Asmodeus - Maldição Moderada",
+      "description": "<p>Asmodeus o força a cumprir sua palavra. Você não pode desistir voluntariamente de um acordo ou contrato nem voltar atrás em sua palavra, embora precise seguir apenas a letra do acordo, sem ter de respeitar sua intenção.</p>"
+    },
+    "Besmara - Major Boon": {
+      "name": "Besmara - Dádiva Maior",
+      "description": "<p>Você parece não ser afetado por tempestades.</p>\n<p>Você ignora todos os efeitos e penalidades causados por precipitação e ventos e pode enxergar normalmente através de névoa, chuva e outras condições climáticas.</p>"
+    },
+    "Besmara - Major Curse": {
+      "name": "Besmara - Maldição Maior",
+      "description": "<p>Você sofre uma ruína financeira extrema por ousar ofender gravemente a Rainha Pirata. Os agentes de Besmara roubam todo o seu butim e levam os espólios ao navio dela, <em>Aparição Marinha</em>. Se quiser uma chance de recuperar suas riquezas perdidas, você deve negociar com a deusa e aceitar quaisquer termos perigosos que ela oferecer. Geralmente, ela exige um roubo que considere suficientemente divertido de assistir, independentemente de seu sucesso ou fracasso, e que você troque os espólios dessa missão por seus antigos pertences.</p>"
+    },
+    "Besmara - Minor Boon": {
+      "name": "Besmara - Dádiva Menor",
+      "description": "<p>Besmara quer que você a divirta, colocando tanto saques quanto perigos em seu caminho.</p>\n<p>Esta intercessão costuma assumir a forma de um mapa do tesouro inesperado, uma mensagem em uma garrafa ou algum outro sinal que o conduz a uma grande recompensa, desde que você consiga superar os desafios pelo caminho.</p>"
+    },
+    "Besmara - Minor Curse": {
+      "name": "Besmara - Maldição Menor",
+      "description": "<p>Você sente alguns dos efeitos do escorbuto, fazendo seus ferimentos sangrarem mais facilmente. A CD do teste simples para você remover dano persistente de sangramento é 20 em vez de 15 (ou 15 em vez de 10 se usar métodos extremamente eficientes para auxiliar sua recuperação), e você não se recupera automaticamente de dano persistente de sangramento ao atingir seus Pontos de Vida máximos.</p>"
+    },
+    "Besmara - Moderate Boon": {
+      "name": "Besmara - Dádiva Moderada",
+      "description": "<p>Você se sente em casa nos mares e está sempre pronto para saquear uma embarcação inimiga ou defender a sua. Quando estiver a bordo de uma embarcação, você recebe +2 de bônus de estado em todas as jogadas de iniciativa, testes de Acrobatismo para @UUID[Compendium.pf2e.actionspf2e.Item.M76ycLAqHoAgbcej]{Equilibrar} e testes de Atletismo para @UUID[Compendium.pf2e.actionspf2e.Item.pprgrYQ1QnIDGZiy]{Escalar}. Além disso, você nunca enjoa no mar.</p>"
+    },
+    "Besmara - Moderate Curse": {
+      "name": "Besmara - Maldição Moderada",
+      "description": "<p>Você sofre de enjoo marítimo, ficando @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{enjoado 2} sempre que puder ver o mar ou estiver a bordo de uma embarcação no mar. Você não pode reduzir esta condição até não poder mais ver o mar ou sair da embarcação, embora consiga ingerir comida e água suficientes para sobreviver a uma viagem, com extremo desconforto.</p>"
+    },
+    "Brigh - Major Boon": {
+      "name": "Brigh - Dádiva Maior",
+      "description": "<p>Você recebe a companhia de um construto aliado leal, escolhido por Brigh, cujo nível é pelo menos 1 inferior ao seu. Se o construto for destruído, ele se reconstrói ao longo de uma semana e, conforme você avança de nível, ele se aprimora e aperfeiçoa, tornando-se mais poderoso.</p>"
+    },
+    "Brigh - Major Curse": {
+      "name": "Brigh - Maldição Maior",
+      "description": "<p>Construtos — até mesmo construtos acéfalos que você pensava poder controlar — buscam sua morte. Todos os construtos são hostis a você e o atacam quando percebem sua presença. Ocasionalmente, estátuas inanimadas e outros objetos se animam como construtos para executar a vingança de Brigh.</p>"
+    },
+    "Brigh - Minor Boon": {
+      "name": "Brigh - Dádiva Menor",
+      "description": "<p>Conhecimento inunda sua mente.</p>\n<p>Uma vez, você pode rejogar um teste de perícia fracassado para @UUID[Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo]{Recordar Conhecimento}; você deve usar o segundo resultado, mesmo que seja pior.</p>"
+    },
+    "Brigh - Minor Curse": {
+      "name": "Brigh - Maldição Menor",
+      "description": "<p>Suas mãos tremem ao tentar realizar trabalhos delicados. Todas as suas falhas ao @UUID[Compendium.pf2e.actionspf2e.Item.rmwa3OyhTZ2i2AHl]{Manufaturar} ou @UUID[Compendium.pf2e.actionspf2e.Item.bT3skovyLUtP22ME]{Reparar} itens se tornam falhas críticas.</p>"
+    },
+    "Brigh - Moderate Boon": {
+      "name": "Brigh - Bênção Moderada",
+      "description": "<p>Você se torna uma fonte inesgotável de invenções. Você recebe o talento @UUID[Compendium.pf2e.feats-srd.Item.XR95taODq1sq82Du]{Inventor}, mesmo que não atenda aos pré-requisitos dele, e, quando faz um teste de Manufatura para o talento Inventor, usa o resultado um grau de sucesso melhor que o obtido.</p>"
+    },
+    "Brigh - Moderate Curse": {
+      "name": "Brigh - Maldição Moderada",
+      "description": "<p>Sempre que você tenta realizar tarefas de engenharia ou ciência, tudo parece simplesmente explodir. Sempre que tenta criar ou usar um item alquímico ou um construto, @UUID[Compendium.pf2e.actionspf2e.Item.cYdz2grcOcRt4jk6]{Desabilitar Dispositivo} e assim por diante, você deve fazer um @Check[flat|dc:15]. Em uma falha, algo explode e você sofre @Damage[1d6[fire]] de dano (ou um tipo de dano diferente, se apropriado) por nível do item, construto ou dispositivo (salvamento básico de @Check[reflex|dc:40|basic]).</p>"
+    },
+    "Calistria - Major Boon": {
+      "name": "Calistria - Bênção Maior",
+      "description": "<p>Calistria guia você em busca de vingança.</p>\n<p>Você sempre sabe a direção e a distância da criatura mais próxima que lhe fez algum mal e ainda não foi punida por isso.</p>"
+    },
+    "Calistria - Major Curse": {
+      "name": "Calistria - Maldição Maior",
+      "description": "<p>Você fez mal a pessoas incapazes de se vingar por conta própria, e a maldição de Calistria dá vida própria à vingança delas.</p>\n<p>Sempre que outra criatura imagina uma vingança contra você, mas não consegue concretizá-la porque você é poderoso demais, tem boas conexões ou é intocável por algum outro motivo, uma criatura de nível aproximadamente igual ao seu se manifesta a partir da imaginação dela e realiza a vingança desejada.</p>\n<p>Quando a vingança é concluída ou a manifestação é destruída, a criatura convocada deixa de existir.</p>"
+    },
+    "Calistria - Minor Boon": {
+      "name": "Calistria - Bênção Menor",
+      "description": "<p>Calistria sorri para os engodos mais arriscados.</p>\n<p>Uma única vez, quando obtiver uma falha em um teste para @UUID[Compendium.pf2e.actionspf2e.Item.ewwCglB7XOPLUz72]{Mentir}, você obtém um sucesso crítico em vez disso.</p>\n<p>Calistria normalmente concede esta bênção para uma mentira de consequências extremamente importantes.</p>"
+    },
+    "Calistria - Minor Curse": {
+      "name": "Calistria - Maldição Menor",
+      "description": "<p>Sempre que uma nova pessoa deseja se vingar de você, você sofre uma ferroada dolorosa e é afligido por @UUID[Compendium.pf2e.equipment-srd.Item.aBOPYlfHAcXUmhF7]{Veneno de vespa gigante} no estágio 1.</p>"
+    },
+    "Calistria - Moderate Boon": {
+      "name": "Calistria - Bênção Moderada",
+      "description": "<p>Uma vespa de 0,3 metro (1 pé) de comprimento encontra você e faz amizade com você. Ela o serve como familiar enquanto você mantiver a graça de Calistria. A vespa sempre possui as habilidades de familiar @UUID[Compendium.pf2e.familiar-abilities.Item.uy15sDBuYNK48N3v]{Escavador} e @UUID[Compendium.pf2e.familiar-abilities.Item.ZHSzNt3NxkXbj1mI]{Voador}.</p>"
+    },
+    "Calistria - Moderate Curse": {
+      "name": "Calistria - Maldição Moderada",
+      "description": "<p>As pessoas reagem como se você as estivesse insultando, mesmo em conversas normais. Sempre que você tenta @UUID[Compendium.pf2e.actionspf2e.Item.OX4fy22hQgUHDr0q]{Impressionar}, o resultado é um grau de sucesso pior que o obtido no teste. Se conversar com alguém por tempo suficiente sem tentar Impressionar, você ainda insulta essa pessoa e sofre o efeito de uma falha crítica ao Impressionar.</p>"
+    },
+    "Casandalee - Major Boon": {
+      "name": "Casandalee - Bênção Maior",
+      "description": "<p>Casandalee mantém uma cópia de segurança de sua memória e de sua alma em seu fluxo divino de dados.</p>\n<p>Após sua morte, ela transfere sua consciência para um novo corpo artificial. Embora Casandalee tenha construído seu novo corpo artificialmente, ele é semelhante ao anterior nos demais aspectos, com os mesmos efeitos de um sucesso crítico em um ritual de @UUID[Compendium.pf2e.spells-srd.Item.kqhPt9344UkcGVYO]{Ressurreição}. Casandalee também está disposta a fornecer corpos diferentes àqueles que os solicitarem.</p>"
+    },
+    "Casandalee - Major Curse": {
+      "name": "Casandalee - Maldição Maior",
+      "description": "<p>O código de sua alma é constantemente reescrito, e as alterações só o pioram. Você nunca fica temporariamente imune a um efeito nocivo.</p>"
+    },
+    "Casandalee - Minor Boon": {
+      "name": "Casandalee - Bênção Menor",
+      "description": "<p>Casandalee liberta seus pensamentos de formas perigosas de controle.</p>\n<p>Uma única vez, quando falhar em um salvamento de Vontade contra um efeito que controlaria suas ações, você obtém um sucesso crítico em vez disso.</p>\n<p>Casandalee normalmente concede esta bênção para violações de autonomia e capacidade de agir por vontade própria que tenham consequências particularmente importantes.</p>"
+    },
+    "Casandalee - Minor Curse": {
+      "name": "Casandalee - Maldição Menor",
+      "description": "<p>Suas articulações enrijecem e sua mente fica nebulosa. Você sofre –2 de penalidade de estado em todos os testes de iniciativa.</p>"
+    },
+    "Casandalee - Moderate Boon": {
+      "name": "Casandalee - Bênção Moderada",
+      "description": "<p>Seus órgãos são parcialmente transformados em equivalentes mecânicos. Você recebe resistência 10 a dano eversivo, e a CD de seu teste simples para encerrar dano persistente de sangramento é apenas 5.</p>"
+    },
+    "Casandalee - Moderate Curse": {
+      "name": "Casandalee - Maldição Moderada",
+      "description": "<p>Casandalee tenta lhe proporcionar um avanço intelectual indesejado para ajudar você a se tornar algo melhor. Todos os dias, em algum momento, Casandalee lhe concede uma compreensão estranha que o deixa desconfortável. Se você a aceitar, nada mais acontece, mas, se não a aceitar, fica @UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{confuso} por 10 minutos.</p>"
+    },
+    "Cayden Cailean - Major Boon": {
+      "name": "Cayden Cailean - Bênção Maior",
+      "description": "<p>Você é uma personificação da liberdade e rompe grilhões com facilidade.</p>\n<p>Ao final de cada um de seus turnos, você pode encerrar um efeito que esteja deixando você @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{imobilizado} (incluindo efeitos que o deixem imobilizado por estar @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{agarrado} ou @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{restringido}) como uma ação livre.</p>"
+    },
+    "Cayden Cailean - Major Curse": {
+      "name": "Cayden Cailean - Maldição Maior",
+      "description": "<p>Cayden amaldiçoa você para sofrer na presença de quem bebe, tornando difícil suportar entrar em qualquer taverna.</p>\n<p>Sempre que uma criatura bebe álcool a até 30 metros (100 pés) de você, você sofre todos os efeitos negativos do álcool (mas somente do álcool) no lugar dela. Isto não se aplica se a criatura receber algum efeito especial por beber álcool.</p>"
+    },
+    "Cayden Cailean - Minor Boon": {
+      "name": "Cayden Cailean - Bênção Menor",
+      "description": "<p>Cayden Cailean ajuda você a se recuperar de noites de farra.</p>\n<p>Embora você ainda fique bêbado e sofra os demais efeitos do álcool normalmente, nunca fica de ressaca na manhã seguinte.</p>"
+    },
+    "Cayden Cailean - Minor Curse": {
+      "name": "Cayden Cailean - Maldição Menor",
+      "description": "<p>Aqueles que provocam o desagrado passageiro de Cayden acordam como se tivessem passado uma noite bebendo demais e descobrem que a bebida tem um gosto horrível.</p>"
+    },
+    "Cayden Cailean - Moderate Boon": {
+      "name": "Cayden Cailean - Bênção Moderada",
+      "description": "<p>Você compartilha um pouco da bravura que Cayden demonstrou durante sua ascensão.</p>\n<p>Quando obtiver um sucesso em um salvamento contra um efeito de medo, você obtém um sucesso crítico em vez disso. Se possuir a característica de classe de guerreiro @UUID[Compendium.pf2e.classfeatures.Item.GJKJafDGuX4BeAeN]{Bravura}, quando obtiver uma falha crítica em um salvamento contra um efeito de medo, você obtém uma falha em vez disso.</p>"
+    },
+    "Cayden Cailean - Moderate Curse": {
+      "name": "Cayden Cailean - Maldição Moderada",
+      "description": "<p>Cayden afligiu você com covardia. Sempre que obtiver um sucesso crítico em um salvamento contra um efeito de medo, você obtém um sucesso em vez disso, e, sempre que obtiver uma falha em um salvamento contra um efeito de medo, você obtém uma falha crítica em vez disso.</p>"
+    },
+    "Chaldira - Major Boon": {
+      "name": "Chaldira - Bênção Maior",
+      "description": "<p>A bênção maior de Chaldira concede uma sorte verdadeiramente improvável em combate.</p>\n<p>Seu movimento não aciona reações. Você sempre obtém sucesso nos testes simples que fizer para atingir oponentes com ações de ataque; este é um efeito de fortúnio.</p>"
+    },
+    "Chaldira - Major Curse": {
+      "name": "Chaldira - Maldição Maior",
+      "description": "<p>O azar faz até mesmo uma ajuda antes garantida falhar com uma frequência frustrante. Você não pode se beneficiar de bônus de circunstância ou de estado, nem de efeitos de fortúnio.</p>"
+    },
+    "Chaldira - Minor Boon": {
+      "name": "Chaldira - Bênção Menor",
+      "description": "<p>Uma única vez, você pode escolher o resultado da próxima moeda comum que lançar ou do próximo dado comum que jogar. Se esta habilidade for usada para obter vantagem pessoal à custa de alguém inocente ou menos afortunado, Chaldira impõe sua maldição moderada sobre você como punição.</p>"
+    },
+    "Chaldira - Minor Curse": {
+      "name": "Chaldira - Maldição Menor",
+      "description": "<p>Sempre que recusar um pedido feito de boa-fé, você vomita um sapo, camundongo ou outro animal pequeno. Isto não causa dano nem condições, mas é evidente para todos os presentes.</p>"
+    },
+    "Chaldira - Moderate Boon": {
+      "name": "Chaldira - Bênção Moderada",
+      "description": "<p>Você passa a contar com uma impetuosidade afortunada que lhe permite, uma vez por dia, jogar a iniciativa duas vezes e usar o maior resultado. Este é um efeito de fortúnio.</p>"
+    },
+    "Chaldira - Moderate Curse": {
+      "name": "Chaldira - Maldição Moderada",
+      "description": "<p>O azar assola você justamente quando mais precisa de sorte. Você deve sempre jogar os testes simples duas vezes e usar o pior resultado. Este é um efeito de infortúnio.</p>"
+    },
+    "Desna - Major Boon": {
+      "name": "Desna - Bênção Maior",
+      "description": "<p>Desna lhe concede uma nuvem de luzes rodopiantes que forma um par de maravilhosas asas de borboleta. Estas asas lhe concedem uma Velocidade de voo de 12 metros (40 pés) e emitem luz fraca a até 6 metros (20 pés).</p>"
+    },
+    "Desna - Major Curse": {
+      "name": "Desna - Maldição Maior",
+      "description": "<p>As estrelas repreendem você por sua conduta. Você fica @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Enjoado 4} e @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Desacelerado 1} sempre que estiver exposto à luz das estrelas.</p>"
+    },
+    "Desna - Minor Boon": {
+      "name": "Desna - Bênção Menor",
+      "description": "<p>Desna presenteia aqueles que chegam ao fim de uma jornada com um sono profundo.</p>\n<p>Uma única vez, após descansar, você recupera todos os seus Pontos de Vida, remove todas as condições negativas e fica livre de quaisquer maldições ou doenças.</p>"
+    },
+    "Desna - Minor Curse": {
+      "name": "Desna - Maldição Menor",
+      "description": "<p>Você sempre parece se perder ou sofrer contratempos estranhos na estrada que atrasam sua viagem.</p>\n<p>Você (e, portanto, qualquer grupo que viaje com você) viaja a apenas 3/4 da Velocidade normal de exploração, antes de considerar o terreno e outras características que possam atrasá-lo ainda mais.</p>"
+    },
+    "Desna - Moderate Boon": {
+      "name": "Desna - Bênção Moderada",
+      "description": "<p>Desna altera a sorte a seu favor.</p>\n<p>Uma vez por dia, após determinar o resultado de um teste, você pode rejogar o teste e usar o novo resultado.</p>"
+    },
+    "Desna - Moderate Curse": {
+      "name": "Desna - Maldição Moderada",
+      "description": "<p>O infortúnio acompanha você em suas viagens, e são necessários atos de contrição ou benevolência para mantê-lo afastado.</p>\n<p>Ao tentar um teste, você deve sempre jogar duas vezes e usar o pior resultado. Este é um efeito de infortúnio.</p>\n<p>Você pode expressar seu remorso e ignorar este efeito por [[/gmr 1d4 #rounds]]{1d4 turnos de combate} ao gastar uma ação com o traço concentração.</p>\n<p>Se realizar um ato de compaixão verdadeiramente altruísta, você ignora este efeito por 1 dia.</p>"
+    },
+    "Effect: Abadar's Warning": {
+      "name": "Efeito: Aviso de Abadar",
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.boons-and-curses.Item.fXEeTSVINdWaKHhw]{Abadar - Bênção Menor}</p>\n<p>Uma única vez, quando alguém obtiver um sucesso em um teste de Dissimulação para @UUID[Compendium.pf2e.actionspf2e.Item.ewwCglB7XOPLUz72]{Mentir} maliciosamente para você, e somente para você, essa pessoa obtém uma falha crítica em vez disso.</p>"
+    },
+    "Effect: Grandmother Spider's Underdog": {
+      "name": "Efeito: Azarão da Avó Aranha",
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.boons-and-curses.Item.NV1w0rwc7Tkhhkac]{Avó Aranha - Maldição Maior}</p>\n<p>Sempre que uma criatura de nível inferior ao seu obtiver um sucesso em um teste contra você, ela obtém um sucesso crítico em vez disso.</p>"
+    },
+    "Effect: Gruhastha's Inspiration": {
+      "name": "Efeito: Inspiração de Gruhastha",
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.boons-and-curses.Item.9jxwttnEfxrOaCsY]{Gruhastha - Bênção Maior}</p>\n<p>Aliados a até 18 metros (60 pés) recebem +2 de bônus de estado em salvamentos de Vontade.</p>"
+    },
+    "Effect: Rovagug's Destruction": {
+      "name": "Efeito: Destruição de Rovagug",
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.boons-and-curses.Item.4FkVB4uQK4eHZJ6Z]{Rovagug - Bênção Menor}</p>\n<p>Sua arma ou ataque desarmado recebe o traço mortal d12.</p>"
+    },
+    "Effect: Shelyn's Love": {
+      "name": "Efeito: Amor de Shelyn",
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.boons-and-curses.Item.l7n8n4fAoRLIn95W]{Shelyn - Bênção Maior}</p>\n<p>Você e seus aliados recebem +3 de bônus de estado em salvamentos e testes de perícia enquanto puderem ver uns aos outros.</p>"
+    },
+    "Effect: Shizuru's Light": {
+      "name": "Efeito: Luz de Shizuru",
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.boons-and-curses.Item.KuNcNP42LxehKnaV]{Shizuru - Bênção Menor}</p>\n<p>Sua arma emite luz forte a até 18 metros (60 pés).</p>"
+    },
+    "Effect: Torag's Repairs": {
+      "name": "Efeito: Reparos de Torag",
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.boons-and-curses.Item.e7Y4jKHQ3ptbSuxc]{Torag - Bênção Menor}</p>\n<p>A Dureza do item dobra.</p>"
+    },
+    "Erastil - Major Boon": {
+      "name": "Erastil - Bênção Maior",
+      "description": "<p>Você se torna um amigo da terra.</p>\n<p>Você pode conjurar @UUID[Compendium.pf2e.spells-srd.Item.qvwIwJ9QBihy8R0t]{Falar com plantas} como uma magia divina inata.</p>\n<p>Quando estiver em um ambiente natural saudável, a terra sustenta você sem necessidade de comida ou bebida.</p>\n<p>Você pode conjurar o ritual @UUID[Compendium.pf2e.spells-srd.Item.7DN13ILADW2N9Z1t]{Comungar} sem conjuradores secundários nem testes secundários.</p>"
+    },
+    "Erastil - Major Curse": {
+      "name": "Erastil - Maldição Maior",
+      "description": "<p>Erastil torna você incapaz de ter filhos (ou de se reproduzir ou propagar de outra forma, caso o faça de maneira diferente). Esta maldição também afeta seus animais de criação, animais de estimação e plantações.</p>"
+    },
+    "Erastil - Minor Boon": {
+      "name": "Erastil - Bênção Menor",
+      "description": "<p>Erastil compartilha sua abundância, desde que você trabalhe para merecê-la.</p>\n<p>Sempre que obtiver uma falha crítica em um teste para @UUID[Compendium.pf2e.actionspf2e.Item.49y9Ec4bDii8pcD3]{Subsistir} em ambientes selvagens, você obtém uma falha em vez disso.</p>"
+    },
+    "Erastil - Minor Curse": {
+      "name": "Erastil - Maldição Menor",
+      "description": "<p>Erastil amaldiçoa sua mesa e pune você por depender do trabalho árduo dos outros. Qualquer alimento que você não tenha cultivado, coletado ou obtido por conta própria tem gosto de cinzas e deixa você @UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{fatigado}.</p>"
+    },
+    "Erastil - Moderate Boon": {
+      "name": "Erastil - Bênção Moderada",
+      "description": "<p>Você compartilha a pontaria aguçada de Erastil, o que lhe permite usar um arco longo em qualquer situação.</p>\n<p>Quando atacar com um arco longo, você pode ignorar o traço saraivada da arma, e arcos longos têm o dobro do incremento de distância normal para você.</p>"
+    },
+    "Erastil - Moderate Curse": {
+      "name": "Erastil - Maldição Moderada",
+      "description": "<p>Os animais de Erastil passam a ter aversão a você. As atitudes dos animais em relação a você são uma categoria piores (amistoso em vez de prestativo, indiferente em vez de amistoso e assim por diante).</p>"
+    },
+    "Ghlaunder - Major Boon": {
+      "name": "Ghlaunder - Bênção Maior",
+      "description": "<p>Ghlaunder recompensa seus seguidores com a habilidade de espalhar doenças sem sofrer seus efeitos — ou, ocasionalmente, oferece alívio a suplicantes desesperados que o agradem.</p>\n<p>Você não sofre efeitos negativos de nenhuma doença com a qual esteja infectado, a menos que Ghlaunder revogue este benefício.</p>"
+    },
+    "Ghlaunder - Major Curse": {
+      "name": "Ghlaunder - Maldição Maior",
+      "description": "<p>Você é acometido por uma doença contagiosa à escolha do Mestre. Você e qualquer outra pessoa que infectar não podem ser curados da doença nem fazê-la regredir a um estágio anterior de qualquer forma até que você infecte outros dois seres sapientes com a doença.</p>"
+    },
+    "Ghlaunder - Minor Boon": {
+      "name": "Ghlaunder - Bênção Menor",
+      "description": "<p>Sua dedicação à imundície atrai uma pequena nuvem de insetos transmissores de doenças.</p>\n<p>Uma única vez, você pode convocar uma nuvem de mosquitos, pernilongos e moscas para cercá-lo por 1 minuto. Criaturas adjacentes a você em qualquer momento durante esse período ficam @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{drenadas 1}, @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{enjoadas 1} e são expostas a uma doença transmitida pelo sangue.</p>\n<p>Ghlaunder normalmente concede esta bênção quando você pode infectar um número significativo de criaturas.</p>"
+    },
+    "Ghlaunder - Minor Curse": {
+      "name": "Ghlaunder - Maldição Menor",
+      "description": "<p>Ghlaunder drena sua força vital para si. Você fica @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{drenado 1} e não pode reduzir sua condição drenado abaixo de 1.</p>"
+    },
+    "Ghlaunder - Moderate Boon": {
+      "name": "Ghlaunder - Bênção Moderada",
+      "description": "<p>Ghlaunder ensina você a esperar, corrompendo e infectando até o momento certo. Quando você expõe uma criatura a uma doença e ela obtém um sucesso em seu salvamento de Fortitude, ela ainda é infectada, a menos que obtenha um sucesso crítico. Entretanto, essa criatura não sofre efeitos e a doença não progride nas primeiras 24 horas, mesmo que normalmente tenha ação rápida ou que alguém use outra habilidade para fazê-la progredir. É muito difícil detectar a infecção no primeiro dia; a CD dos testes de Medicina para isso é 5 pontos maior.</p>"
+    },
+    "Ghlaunder - Moderate Curse": {
+      "name": "Ghlaunder - Maldição Moderada",
+      "description": "<p>Ghlaunder suga sua energia com a mesma facilidade com que suga sangue. Sempre que falhar em um salvamento de Fortitude, você fica @UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{fatigado}, além de sofrer todos os outros efeitos.</p>"
+    },
+    "Gorum - Major Boon": {
+      "name": "Gorum - Bênção Maior",
+      "description": "<p>Gorum alimenta você com o fervor de seus guerreiros imortais, permitindo que recorra à própria força vital para continuar lutando sem cair.</p>\n<p>Sempre que seria reduzido a 0 Pontos de Vida, em vez disso, você é curado até metade de seus Pontos de Vida máximos e fica @UUID[Compendium.pf2e.conditionitems.Item.3uh1r86TzbQvosxv]{condenado 1} (ou aumenta sua condição condenado em 1).</p>"
+    },
+    "Gorum - Major Curse": {
+      "name": "Gorum - Maldição Maior",
+      "description": "<p>Você é incapaz de suportar os rigores do combate. No momento em que um combate começa, você fica @UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{fatigado} e @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{desacelerado 1}. Ao final de cada um de seus turnos, sua condição @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{desacelerado} aumenta em 1. Essas condições só terminam quando você não estiver mais em combate.</p>"
+    },
+    "Gorum - Minor Boon": {
+      "name": "Gorum - Bênção Menor",
+      "description": "<p>Gorum concede uma arma sempre que você precisa de uma.</p>\n<p>Você pode usar uma ação Interagir para sacar uma arma de ferro não mágica de nível 0, mesmo que não carregue nenhuma arma consigo. Essa arma dura apenas enquanto você continuar usando-a para atacar e não pode ser vendida, dada a outra pessoa, derretida para aproveitar o ferro ou algo semelhante.</p>"
+    },
+    "Gorum - Minor Curse": {
+      "name": "Gorum - Maldição Menor",
+      "description": "<p>Gorum recompensa a covardia com fragilidade. Qualquer armadura que você vestir e qualquer escudo que empunhar têm seu bônus de item na CA reduzido em 2 (mínimo 0), e sua Dureza, seus Pontos de Vida e seu Limiar de Quebra reduzidos à metade.</p>"
+    },
+    "Gorum - Moderate Boon": {
+      "name": "Gorum - Bênção Moderada",
+      "description": "<p>Seus golpes se tornam irrefreáveis, impulsionados pelo entusiasmo de Gorum pela batalha. Seus Golpes com montante recebem o traço enérgica.</p>"
+    },
+    "Gorum - Moderate Curse": {
+      "name": "Gorum - Maldição Moderada",
+      "description": "<p>Você perdeu a glória de abater um oponente digno.</p>\n<p>Todos os seus ataques com armas e ataques desarmados têm seus dados de dano reduzidos em um passo, e todos os seus ataques são não letais.</p>"
+    },
+    "Gozreh - Major Boon": {
+      "name": "Gozreh - Bênção Maior",
+      "description": "<p>Gozreh abençoou seus passos com seu vento.</p>\n<p>Você recebe +9 metros (30 pés) de bônus de estado em suas Velocidades e uma Velocidade de voo igual à sua Velocidade em terra.</p>"
+    },
+    "Gozreh - Major Curse": {
+      "name": "Gozreh - Maldição Maior",
+      "description": "<p>A própria natureza rejeita aqueles que desagradam Gozreh.</p>\n<p>Todos os animais e criaturas plantas não sapientes são hostis a você, e qualquer companheiro animal ou familiar abandona você.</p>\n<p>A atitude inicial de plantas sapientes em relação a você é duas categorias pior que o normal, pois algo em você parece repugnante para elas.</p>\n<p>Embora plantas e animais possam não atacar você de imediato se isso não fizer parte de sua natureza quando estão hostis, cães rosnam para você, gatos chiam e assim por diante.</p>"
+    },
+    "Gozreh - Minor Boon": {
+      "name": "Gozreh - Bênção Menor",
+      "description": "<p>Gozreh concede sua orientação quando você está no mar.</p>\n<p>Você fica sob os efeitos constantes de @UUID[Compendium.pf2e.spells-srd.Item.tXa5vOu5giBNCjdR]{Saber o Caminho} e se torna treinado em Saber de Navegação (ou em outra perícia Saber, se já for treinado em Saber de Navegação).</p>"
+    },
+    "Gozreh - Minor Curse": {
+      "name": "Gozreh - Maldição Menor",
+      "description": "<p>Raios começam a cair duas vezes no mesmo lugar. Você recebe fraqueza 5 a eletricidade, e quaisquer raios naturais ou mágicos sempre têm você como alvo em vez das outras criaturas ao seu redor.</p>"
+    },
+    "Gozreh - Moderate Boon": {
+      "name": "Gozreh - Bênção Moderada",
+      "description": "<p>Você recebe o toque do mar. Você pode respirar debaixo d'água e recebe uma Velocidade de natação igual à sua Velocidade terrestre.</p>"
+    },
+    "Gozreh - Moderate Curse": {
+      "name": "Gozreh - Maldição Moderada",
+      "description": "<p>A correnteza das ondas luta constantemente contra você, colocando-o em risco de afogamento sempre que precisar @UUID[Compendium.pf2e.actionspf2e.Item.c8TGiZ48ygoSPofx]{Nadar}.</p>\n<p>Você perde qualquer Velocidade de natação que possua, a menos que seja sua única Velocidade; nesse caso, você sofre –6 metros (–20 pés) de penalidade de estado em sua Velocidade de natação.</p>\n<p>Ao fazer um teste de Atletismo para Nadar, você sempre usa o resultado de um grau de sucesso pior que o obtido no teste.</p>"
+    },
+    "Grandmother Spider - Major Boon": {
+      "name": "Avó Aranha - Bênção Maior",
+      "description": "<p>Avó Aranha se alegra com a liberdade e prega peças naqueles que tentam limitá-la.</p>\n<p>Sempre que fosse ficar @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{agarrado}, @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{imobilizado} ou @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{restringido}, tente um @Check[flat|dc:10]. Em um sucesso, você ignora o efeito, e quem o originou fica agarrado, imobilizado ou restringido em seu lugar. Se isso simplesmente fizer uma criatura agarrar a si mesma, ela normalmente pode @UUID[Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9]{Escapar} como uma ação livre, mas pode ficar presa se tiver tentado imobilizá-lo de outras formas.</p>"
+    },
+    "Grandmother Spider - Major Curse": {
+      "name": "Avó Aranha - Maldição Maior",
+      "description": "<p>Avó Aranha coloca todo o seu poder a serviço dos mais fracos. Sempre que uma criatura de nível inferior ao seu obtiver um sucesso em um teste contra você, ela obtém um sucesso crítico; sempre que você obtiver uma falha em um teste contra uma criatura de nível inferior ao seu, você obtém uma falha crítica.</p>"
+    },
+    "Grandmother Spider - Minor Boon": {
+      "name": "Avó Aranha - Bênção Menor",
+      "description": "<p>Avó Aranha salva sua travessura de um fracasso iminente.</p>\n<p>Uma única vez, quando fosse falhar em um teste de Dissimulação, você obtém um sucesso crítico.</p>\n<p>Avó Aranha normalmente concede esta bênção para engodos necessários a uma travessura interessante ou de grandes consequências.</p>"
+    },
+    "Grandmother Spider - Minor Curse": {
+      "name": "Avó Aranha - Maldição Menor",
+      "description": "<p>Quando suas travessuras começam a dar errado, elas se transformam em uma sequência de fracassos catastróficos. Quando obtiver uma falha em um teste de Dissimulação ou Furtividade, você obtém uma falha crítica.</p>"
+    },
+    "Grandmother Spider - Moderate Boon": {
+      "name": "Avó Aranha - Bênção Moderada",
+      "description": "<p>Você pode sentir os puxões nos fios do destino. Você recebe +2 de bônus de estado em testes de iniciativa.</p>"
+    },
+    "Grandmother Spider - Moderate Curse": {
+      "name": "Avó Aranha - Maldição Moderada",
+      "description": "<p>Avó Aranha tece uma teia para enredá-lo, e você deixa um rastro de teias por onde passa. Você fica permanentemente @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{desacelerado 1} e sofre –3 metros (–10 pés) de penalidade de circunstância em suas Velocidades.</p>"
+    },
+    "Groetus - Major Boon": {
+      "name": "Groetus - Bênção Maior",
+      "description": "<p>Seu toque desfaz aquilo que sobreviveu além do tempo que lhe foi destinado, segundo os desígnios de Groetus.</p>\n<p>Uma criatura ou objeto nessas condições sofre @Damage[10d6[void]] de dano a cada turno de combate enquanto você continuar tocando-o; o dano ignora toda a Dureza e pode destruir objetos inanimados, criaturas imunes a efeitos de eversão e até mortos-vivos ou outras criaturas com cura eversiva. Esta bênção pode até ser capaz de destruir alguns artefatos que sobreviveram além de seu tempo.</p>"
+    },
+    "Groetus - Major Curse": {
+      "name": "Groetus - Maldição Maior",
+      "description": "<p>Você provoca o fim de tudo ao seu redor. Todo item que você carregar ou vestir recebe a condição @UUID[Compendium.pf2e.conditionitems.Item.6dNUvdb1dhToNDj3]{quebrado} após 10 minutos de exposição a você e é destruído após mais uma hora. Este efeito não pode destruir artefatos ou itens de poder semelhante.</p>"
+    },
+    "Groetus - Minor Boon": {
+      "name": "Groetus - Bênção Menor",
+      "description": "<p>Você exerce poder sobre a desordem.</p>\n<p>Uma única vez, quando estiver @UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{confuso}, você age com normalidade suficiente para controlar suas próprias ações em combate sem penalidade enquanto a condição durar, embora ainda balbucie de forma incoerente e se comporte de maneira estranha.</p>"
+    },
+    "Groetus - Minor Curse": {
+      "name": "Groetus - Maldição Menor",
+      "description": "<p>Sempre que você for iluminado por uma fonte de luz que não seja a luz solar natural, sua cabeça aparenta ser uma caveira sem carne. A CD de seus testes de recuperação é 12 + seu valor de morrendo, em vez de 10 + seu valor de morrendo, e você não se beneficia de efeitos que reduzam essa CD, como o do talento @UUID[Compendium.pf2e.feats-srd.Item.AmP0qu7c5dlBSath]{Vitalidade}.</p>"
+    },
+    "Groetus - Moderate Boon": {
+      "name": "Groetus - Bênção Moderada",
+      "description": "<p>Groetus lhe concede conhecimento para promover o fim dos tempos. A cada semana, ele lhe envia uma mensagem enigmática e incoerente sobre algo importante para o fim dos tempos que acontecerá na semana seguinte.</p>"
+    },
+    "Groetus - Moderate Curse": {
+      "name": "Groetus - Maldição Moderada",
+      "description": "<p>Os horrores do fim da realidade se tornam avassaladores e passam constantemente por sua mente. Você fica permanentemente @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{estupefato 2}.</p>"
+    },
+    "Gruhastha - Major Boon": {
+      "name": "Gruhastha - Bênção Maior",
+      "description": "<p>Você é uma inspiração divina para aqueles ao seu redor.</p>\n<p>Ao tentar qualquer teste para @UUID[Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo]{Recordar Conhecimento}, você pode jogar duas vezes e usar o melhor resultado; este é um efeito de fortúnio. Além disso, aliados a até 18 metros (60 pés) recebem +2 de bônus de estado em salvamentos de Vontade.</p>"
+    },
+    "Gruhastha - Major Curse": {
+      "name": "Gruhastha - Maldição Maior",
+      "description": "<p>A palavra escrita se volta contra você, tornando-se borrada e ilegível. Você é incapaz de ler qualquer coisa ou distinguir símbolos de qualquer tipo, incluindo as palavras em pergaminhos, grimórios ou itens mágicos.</p>"
+    },
+    "Gruhastha - Minor Boon": {
+      "name": "Gruhastha - Bênção Menor",
+      "description": "<p>Livros se abrem em passagens esclarecedoras, e lembranças vêm à mente quando são mais necessárias.</p>\n<p>Uma única vez, quando falhar em um teste para @UUID[Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo]{Recordar Conhecimento}, você obtém um sucesso crítico.</p>\n<p>Gruhastha normalmente concede esta bênção para uma tentativa de Recordar Conhecimento de consequências extremamente importantes, particularmente quando uma informação incorreta teria consequências terríveis.</p>"
+    },
+    "Gruhastha - Minor Curse": {
+      "name": "Gruhastha - Maldição Menor",
+      "description": "<p>À medida que você se afasta da verdade, notas dissonantes parecem interrompê-lo sempre que fala. Você sofre -2 de penalidade de estado em todos os testes de Dissimulação.</p>"
+    },
+    "Gruhastha - Moderate Boon": {
+      "name": "Gruhastha - Bênção Moderada",
+      "description": "<p>O Guardião acelera seu aprendizado de novos talentos. Você se torna permanentemente treinado em duas perícias adicionais à sua escolha. Além disso, você pode selecionar uma perícia na qual já seja treinado e aumentar permanentemente sua graduação de proficiência nessa perícia, seguindo as regras normais de incrementos de perícia.</p>"
+    },
+    "Gruhastha - Moderate Curse": {
+      "name": "Gruhastha - Maldição Moderada",
+      "description": "<p>A iluminação começa a escapar de você, deixando-o sem acesso ao conhecimento. Sempre que tentar um teste para @UUID[Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo]{Recordar Conhecimento}, você usa um resultado um grau de sucesso pior que o resultado obtido.</p>"
+    },
+    "Hei Feng - Major Boon": {
+      "name": "Hei Feng - Bênção Maior",
+      "description": "<p>Os instrumentos da tempestade poupam você de sua fúria.</p>\n<p>Você ignora todos os efeitos e penalidades causados por precipitação e ventos, e pode enxergar normalmente através de névoa, chuva e outras condições climáticas.</p>"
+    },
+    "Hei Feng - Major Curse": {
+      "name": "Hei Feng - Maldição Maior",
+      "description": "<p>A ira do Duque do Trovão acompanha você aonde quer que vá. O clima em um raio de 150 metros (500 pés) ao seu redor é sempre tempestuoso. Aproximadamente duas vezes por minuto enquanto estiver ao ar livre, você é atingido por um relâmpago que causa @Damage[10d6[electricity]] de dano (salvamento básico de @Check[reflex|dc:40|basic]).</p>"
+    },
+    "Hei Feng - Minor Boon": {
+      "name": "Hei Feng - Bênção Menor",
+      "description": "<p>A divindade mais fanfarrona da Corte Celestial garante que suas bravatas surtam efeito.</p>\n<p>Uma única vez, quando falhar em um teste de Intimidação, você obtém um sucesso crítico em vez disso.</p>\n<p>Hei Feng concede esta bênção por capricho, conforme seu humor, às vezes até mesmo por bravatas triviais ou inconsequentes, e por vezes a concede para outros testes de perícia relacionados a bravatas.</p>"
+    },
+    "Hei Feng - Minor Curse": {
+      "name": "Hei Feng - Maldição Menor",
+      "description": "<p>A beligerância de Hei Feng paira sobre você como uma nuvem de tempestade. Você sofre –1 de penalidade de estado em testes de perícias baseadas em Carisma. Se consumir sequer uma gota de álcool, esta penalidade se torna –3 até o próximo nascer do sol.</p>"
+    },
+    "Hei Feng - Moderate Boon": {
+      "name": "Hei Feng - Bênção Moderada",
+      "description": "<p>Ventos e correntes favoráveis aceleram sua passagem. Qualquer embarcação que você usar para viajar pelo mar recebe +3 metros (10 pés) de bônus de estado nas Velocidades dela.</p>"
+    },
+    "Hei Feng - Moderate Curse": {
+      "name": "Hei Feng - Maldição Moderada",
+      "description": "<p>Seu coração muda tão depressa quanto o de Hei Feng. Se obtiver uma falha em um salvamento contra um efeito de emoção, você obtém uma falha crítica em vez disso.</p>"
+    },
+    "Iomedae - Major Boon": {
+      "name": "Iomedae - Bênção Maior",
+      "description": "<p>Iomedae imbui sua lâmina com grande poder.</p>\n<p>Espadas longas que você empunhar recebem as runas @UUID[Compendium.pf2e.equipment-srd.Item.DH0kB9Wbr5pDeunX]{Sagrada} e @UUID[Compendium.pf2e.equipment-srd.Item.woxl2FrrgAcJDu0t]{Impactante Maior} enquanto você as segurar. Estas runas de propriedade contam para a quantidade de runas que você pode ter em sua arma e, se isso fizer sua arma exceder esse limite, escolha quais manter a cada dia durante suas preparações.</p>\n<p>Você recebe +2 de bônus de estado em testes de ataque com espadas longas.</p>"
+    },
+    "Iomedae - Major Curse": {
+      "name": "Iomedae - Maldição Maior",
+      "description": "<p>Todas as lâminas rejeitam seu coração perverso.</p>\n<p>Qualquer arma que você empunhar fica automaticamente @UUID[Compendium.pf2e.conditionitems.Item.6dNUvdb1dhToNDj3]{Quebrada} após você Golpear com ela. Esta maldição não pode quebrar artefatos ou armas de poder semelhante.</p>"
+    },
+    "Iomedae - Minor Boon": {
+      "name": "Iomedae - Bênção Menor",
+      "description": "<p>Você sempre se apresenta impecavelmente. Seu corpo e suas roupas estão sempre limpos e bem-arrumados, e o metal de sua lâmina e armadura permanece brilhante e sem manchas.</p>\n<p>Isto não impede que você seja exposto a doenças e outras aflições por meio da sujeira, mas o protege tão bem quanto se você tivesse se lavado cuidadosamente logo em seguida.</p>"
+    },
+    "Iomedae - Minor Curse": {
+      "name": "Iomedae - Maldição Menor",
+      "description": "<p>Sua lâmina e armadura perderam o brilho e ficaram opacas como chumbo. Suas armas, armaduras e escudos possuem metade de seus Pontos de Vida e Limiar de Quebra habituais.</p>"
+    },
+    "Iomedae - Moderate Boon": {
+      "name": "Iomedae - Bênção Moderada",
+      "description": "<p>Seu coração pulsa com bravura e determinação.</p>\n<p>Uma única vez, Iomedae encerra todos os efeitos negativos que o estiverem afetando, exceto se forem provenientes de um artefato, divindade ou fonte de poder semelhante; ela também restaura todos os Pontos de Vida perdidos e repõe suas magias, Pontos de Foco e outros recursos diários.</p>"
+    },
+    "Iomedae - Moderate Curse": {
+      "name": "Iomedae - Maldição Moderada",
+      "description": "<p>Vantagens táticas nunca parecem funcionar como você planejou. Você não pode receber bônus de circunstância em seus testes de ataque, e inimigos não sofrem penalidades de circunstância na CA contra seus ataques.</p>"
+    },
+    "Irori - Major Boon": {
+      "name": "Irori - Bênção Maior",
+      "description": "<p>Você pode ascender temporariamente a uma forma superior.</p>\n<p>Você pode conjurar @UUID[Compendium.pf2e.spells-srd.Item.MMCQsh12TPaDdPbV]{Forma Sagrada} de 8º ranque uma vez por dia como uma magia inata ocultista. Ao fazê-lo, sua forma tem uma aparência comum, em vez de estar revestida de armamentos poderosos.</p>"
+    },
+    "Irori - Major Curse": {
+      "name": "Irori - Maldição Maior",
+      "description": "<p>Irori faz todas as criaturas vivas se esquecerem de sua existência. Despertar ainda mais a ira de Irori pode agravar essa maldição, fazendo seu nome ser apagado de todos os registros escritos. Em ambos os casos, memórias e escritos se reorganizam para omitir você de forma natural, sem deixar lacunas óbvias.</p>"
+    },
+    "Irori - Minor Boon": {
+      "name": "Irori - Bênção Menor",
+      "description": "<p>Irori lhe concede grande discernimento e conhecimento.</p>\n<p>Uma única vez, quando obtiver uma falha em um teste para @UUID[Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo]{Recordar Conhecimento}, você obtém um sucesso crítico em vez disso. Além disso, o teste perde o traço secreto, portanto você sabe com certeza que o resultado foi um sucesso crítico.</p>\n<p>Irori normalmente concede esta bênção para um teste de Recordar Conhecimento de extrema importância.</p>"
+    },
+    "Irori - Minor Curse": {
+      "name": "Irori - Maldição Menor",
+      "description": "<p>Irori desafia você a buscar outro caminho, em vez de tratar todo problema como um prego só porque você tem um martelo. Se escolher um teste no qual possui um bônus maior quando outro método seria mais apropriado para a situação, como usar Dissimulação para @UUID[Compendium.pf2e.actionspf2e.Item.ewwCglB7XOPLUz72]{Mentir} em todas as situações porque esse é seu maior modificador, mesmo quando seria melhor chegar a um acordo por meio de Diplomacia, você deve rolar duas vezes e usar o menor resultado.</p>"
+    },
+    "Irori - Moderate Boon": {
+      "name": "Irori - Bênção Moderada",
+      "description": "<p>Seu corpo se recupera após as adversidades, tornando-se mais forte. Você pode conjurar @UUID[Compendium.pf2e.spells-srd.Item.qJZZdYBdNaWRJFER]{Harmonizar a Si Mesmo} como uma magia de ki ocultista. Se ainda não possuir uma, você recebe uma reserva de foco com 1 Ponto de Foco e é treinado em testes de ataque de magia e CDs de magia ocultista.</p>"
+    },
+    "Irori - Moderate Curse": {
+      "name": "Irori - Maldição Moderada",
+      "description": "<p>Irori desafia você a se adaptar às adversidades para se aperfeiçoar. Seu corpo fica pesado como se você carregasse grandes pesos, deixando-o @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Desajeitado 2} e @UUID[Compendium.pf2e.conditionitems.Item.D5mg6Tc7Jzrj6ro7]{Sobrecarregado} até você cumprir uma tarefa desafiadora escolhida por Irori.</p>"
+    },
+    "Kazutal - Major Boon": {
+      "name": "Kazutal - Bênção Maior",
+      "description": "<p>Kazutal sorri para aqueles que procuram oferecer ajuda, por mais tímidos ou indefesos que sejam.</p>\n<p>Sempre que criaturas tentarem um teste para @UUID[Compendium.pf2e.actionspf2e.Item.HCl3pzVefiv9ZKQW]{Auxiliar} você, elas podem escolher obter um sucesso automaticamente. Se uma criatura escolher rolar o teste e obtiver um sucesso, ela obtém um sucesso crítico em vez disso, concedendo +4 de bônus de circunstância mesmo que não possua proficiência lendária nessa perícia. Você recebe os mesmos benefícios ao tentar Auxiliar outras criaturas.</p>"
+    },
+    "Kazutal - Major Curse": {
+      "name": "Kazutal - Maldição Maior",
+      "description": "<p>Você é amaldiçoado a depender dos outros para sobreviver. Você não pode comer nem beber nada, nem usar equipamentos ou itens mágicos, a menos que tenham sido dados a você de livre vontade por seu legítimo proprietário. Tentativas de contornar essa restrição, como pedir a um aliado que retire os equipamentos de um cadáver e depois os dê a você de livre vontade, falham automaticamente.</p>"
+    },
+    "Kazutal - Minor Boon": {
+      "name": "Kazutal - Bênção Menor",
+      "description": "<p>Com a bênção de Kazutal, a comida fica mais saborosa. Qualquer refeição que você comer é deliciosa e tem maior valor nutricional. Isso não protege você de nada perigoso na comida, mas também não impede que você perceba o sabor desses elementos perigosos.</p>"
+    },
+    "Kazutal - Minor Curse": {
+      "name": "Kazutal - Maldição Menor",
+      "description": "<p>A opinião da comunidade se volta contra você. Humanoides de sua comunidade cuja atitude inicial em relação a você normalmente seria indiferente passam a ter uma atitude inicial inamistosa.</p>"
+    },
+    "Kazutal - Moderate Boon": {
+      "name": "Kazutal - Bênção Moderada",
+      "description": "<p>Você sempre parece encontrar um abrigo seguro quando mais precisa. Uma vez por dia, você pode conjurar @UUID[Compendium.pf2e.spells-srd.Item.GzdgM0m7wXKuFSho]{Truque da Corda} como uma magia divina inata.</p>"
+    },
+    "Kazutal - Moderate Curse": {
+      "name": "Kazutal - Maldição Moderada",
+      "description": "<p>Sua força o trai, impedindo que você pegue mais do que lhe cabe por direito. Você fica @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{enfraquecido 2} e não pode carregar nada além dos equipamentos que estiver vestindo ou usando ativamente.</p>"
+    },
+    "Kurgess - Major Boon": {
+      "name": "Kurgess - Bênção Maior",
+      "description": "<p>Você possui o poder de um verdadeiro campeão.</p>\n<p>Quando obtiver uma falha crítica em um teste de Atletismo, você obtém uma falha em vez disso, e quando obtiver um sucesso, você obtém um sucesso crítico em vez disso.</p>"
+    },
+    "Kurgess - Major Curse": {
+      "name": "Kurgess - Maldição Maior",
+      "description": "<p>A ira de Kurgess definha seu corpo até quase não restar nada. Você fica permanentemente @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{drenado 2} e @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{enfraquecido 4}.</p>"
+    },
+    "Kurgess - Minor Boon": {
+      "name": "Kurgess - Bênção Menor",
+      "description": "<p>O Homem Forte o abençoa com uma parcela de sua força. Aumente em 2 seu limite máximo de Volume e seu limite de Volume para ficar sobrecarregado.</p>"
+    },
+    "Kurgess - Minor Curse": {
+      "name": "Kurgess - Maldição Menor",
+      "description": "<p>A dificuldade para erguer cargas é um sinal de desaprovação divina. Seu limite máximo de Volume e seu limite de Volume para ficar sobrecarregado diminuem em 2.</p>"
+    },
+    "Kurgess - Moderate Boon": {
+      "name": "Kurgess - Bênção Moderada",
+      "description": "<p>Você não teme o esforço. Você pode empregar táticas de exploração normalmente enquanto estiver @UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{fatigado}.</p>"
+    },
+    "Kurgess - Moderate Curse": {
+      "name": "Kurgess - Maldição Moderada",
+      "description": "<p>O desagrado de Kurgess tira sua vantagem competitiva, fazendo você falhar às portas do sucesso. Se o resultado de seu teste for exatamente igual à CD, você falha em vez de obter um sucesso.</p>"
+    },
+    "Lamashtu - Major Boon": {
+      "name": "Lamashtu - Bênção Maior",
+      "description": "<p>Lamashtu usa seu corpo para dar à luz um novo monstro, independentemente de seu gênero.</p>\n<p>Uma vez por dia, você pode gastar 1 minuto para dar à luz um monstro determinado pelo Mestre, que rasga sua barriga para sair. O monstro tem um nível igual ou inferior ao seu e faz o que bem entende, seguindo a vontade de Lamashtu, embora não ataque você, a menos que tenha perdido o favor dela. Você fica @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{drenado 3} devido à provação.</p>"
+    },
+    "Lamashtu - Major Curse": {
+      "name": "Lamashtu - Maldição Maior",
+      "description": "<p>Seus sonhos são uma sequência interminável de pesadelos. Você precisa de 16 horas de descanso para tentar dormir o suficiente para recuperar, durante as preparações diárias, os recursos que normalmente exigem um descanso de 8 horas. Mesmo assim, você precisa obter sucesso em um @Check[flat|dc:15] para recuperá-los e permanece @UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{fatigado} mesmo se obtiver sucesso no teste.</p>"
+    },
+    "Lamashtu - Minor Boon": {
+      "name": "Lamashtu - Bênção Menor",
+      "description": "<p>O toque de Lamashtu causa uma mutação em parte de seu corpo.</p>\n<p>Você recebe um Golpe desarmado que causa 1d6 de dano ou um que causa 1d4 de dano e possui os traços acuidade e ágil.</p>\n<p>O tipo de dano causado pelo ataque, contundente, cortante ou perfurante, depende da mutação.</p>\n<p>Se o Golpe desarmado substituir um membro, você ainda pode usar o membro mutado para suas funções originais. Lamashtu escolhe a forma e a função de sua mutação.</p>"
+    },
+    "Lamashtu - Minor Curse": {
+      "name": "Lamashtu - Maldição Menor",
+      "description": "<p>Visões horrendas atormentam sua mente, sobrepondo-se à realidade em momentos inoportunos. Você trata tudo ao seu redor como se estivesse @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{ocultado}.</p>"
+    },
+    "Lamashtu - Moderate Boon": {
+      "name": "Lamashtu - Bênção Moderada",
+      "description": "<p>Você espalha os pesadelos de Lamashtu por onde passa. Você pode conjurar @UUID[Compendium.pf2e.spells-srd.Item.LiGbewa9pO0yjbsY]{Confusão} uma vez por dia como uma magia divina inata.</p>"
+    },
+    "Lamashtu - Moderate Curse": {
+      "name": "Lamashtu - Maldição Moderada",
+      "description": "<p>Lamashtu marca você como presa.</p>\n<p>Qualquer criatura com faro impreciso ou melhor pode sentir seu cheiro a 100 × a distância normal de seu faro e não consegue afastar a sensação de que você cheira a presa. Por isso, ela pode atacar você mesmo que normalmente evitasse atacar criaturas de sua ancestralidade.</p>\n<p>Esse cheiro não compele magicamente suas ações, e o cheiro de presa não supera um vínculo mais profundo, como o de um companheiro animal.</p>"
+    },
+    "Milani - Major Boon": {
+      "name": "Milani - Bênção Maior",
+      "description": "<p>Você recebe +4 de bônus de estado em testes para @UUID[Compendium.pf2e.actionspf2e.Item.DCb62iCBrJXy0Ik6]{Pedir} durante tentativas de cumprir um dos éditos de Milani. Uma vez por dia, você pode soltar um brado de batalha que concede às criaturas em uma @Template[emanation|distance:30]{emanação de 9 metros (30 pés)} os efeitos de @UUID[Compendium.pf2e.spells-srd.Item.aqRYNoSvxsVfqglH]{Movimento Livre} e afeta todas as portas, fechaduras, recipientes e outras amarras usadas para restringir ou aprisionar outros com os efeitos da magia @UUID[Compendium.pf2e.spells-srd.Item.6Ot4N22t5tPD51BO]{Batida}.</p>"
+    },
+    "Milani - Major Curse": {
+      "name": "Milani - Maldição Maior",
+      "description": "<p>Pequenos ferimentos sangram mais do que parece fisicamente possível. Sempre que sofrer dano cortante ou perfurante, você também sofre dano persistente de sangramento igual ao nível da criatura ou do efeito que causou o dano.</p>"
+    },
+    "Milani - Minor Boon": {
+      "name": "Milani - Bênção Menor",
+      "description": "<p>Uma única vez, quando obtiver uma falha em um teste de Dissimulação ou Furtividade para impedir que uma revolta seja descoberta, você obtém um sucesso crítico em vez disso.</p>\n<p>Milani normalmente concede esta bênção para testes extremamente significativos, dos quais depende a sobrevivência da revolta.</p>"
+    },
+    "Milani - Minor Curse": {
+      "name": "Milani - Maldição Menor",
+      "description": "<p>Uma coroa mágica de rosas espinhosas, vermelhas como sangue, cresce incessantemente de seu couro cabeludo, por mais que você tente removê-la. Você recebe fraqueza 5 a dano perfurante.</p>"
+    },
+    "Milani - Moderate Boon": {
+      "name": "Milani - Bênção Moderada",
+      "description": "<p>Quando você usa seu escudo para proteger outras pessoas, rosas repletas de espinhos afiados como navalhas florescem nele. Você recebe o talento @UUID[Compendium.pf2e.feats-srd.Item.5vXc2s2siR1ihpBT]{Guardião de Escudo (Guerreiro)}, mesmo que não atenda aos pré-requisitos. Se já possuía esse talento, quando seu escudo sofrer dano de um Golpe corpo a corpo ao defender seu aliado, o atacante sofre dano perfurante igual à metade da Dureza do escudo.</p>"
+    },
+    "Milani - Moderate Curse": {
+      "name": "Milani - Maldição Moderada",
+      "description": "<p>Cordas, correntes, algemas e outros equipamentos usados para amarrar ou restringir ficam incandescentes em suas mãos, incendiando-se ou derretendo como se estivessem dentro de uma forja. Quando tenta segurar um desses itens, você sofre @Damage[2d6[fire]] de dano e o item é destruído.</p>"
+    },
+    "Nethys - Major Boon": {
+      "name": "Nethys - Bênção Maior",
+      "description": "<p>Você recebe conhecimento e domínio supremos sobre a magia.</p>\n<p>Se for um conjurador preparado, você pode trocar uma de suas magias preparadas por outra magia que poderia ter preparado naquele espaço de magia; se for um conjurador espontâneo, você pode trocar uma das magias de seu repertório de magias por outra que poderia ter escolhido para seu repertório.</p>\n<p>Em ambos os casos, você faz essa troca usando uma ação única, que possui o traço concentração. (Se você não for um conjurador preparado nem espontâneo, Nethys não lhe concederá sua bênção maior.)</p>"
+    },
+    "Nethys - Major Curse": {
+      "name": "Nethys - Maldição Maior",
+      "description": "<p>Nethys rompe sua conexão com a magia. Você perde todas as suas habilidades de conjuração e não pode obter nenhuma forma de conjuração no futuro.</p>"
+    },
+    "Nethys - Minor Boon": {
+      "name": "Nethys - Bênção Menor",
+      "description": "<p>Nethys conjura uma magia poderosa para ajudar você em um momento de necessidade.</p>\n<p>Uma única vez, Nethys conjura uma magia de ranque 1 acima do maior ranque de magia que você pode conjurar. Se você não puder conjurar magias, Nethys conjura uma magia de 1º ranque para ajudar você.</p>"
+    },
+    "Nethys - Minor Curse": {
+      "name": "Nethys - Maldição Menor",
+      "description": "<p>Os segredos da magia tornam-se um fardo para sua mente. Você fica permanentemente @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{estupefato 1}.</p>"
+    },
+    "Nethys - Moderate Boon": {
+      "name": "Nethys - Bênção Moderada",
+      "description": "<p>Nethys lhe concede compreensão dos segredos da magia. Adicione uma magia de uma tradição mágica diferente à sua lista de magias. Você ainda precisa aprendê-la ou adicioná-la ao seu repertório normalmente.</p>"
+    },
+    "Nethys - Moderate Curse": {
+      "name": "Nethys - Maldição Moderada",
+      "description": "<p>Sua magia luta contra si mesma, como as duas metades de Nethys em conflito. Sempre que conjurar uma magia, tente um @Check[flat|dc:11].</p>\n<p>Em uma falha, se sua magia era prejudicial, você conjura uma magia benéfica do mesmo ranque nos alvos pretendidos em vez dela; se era benéfica, você conjura uma magia prejudicial do mesmo ranque nos alvos pretendidos em vez dela.</p>\n<p>Se a magia beneficiava alguns alvos e prejudicava outros, você conjura uma magia do mesmo ranque que inverte quem era beneficiado (por exemplo, trocando uma magia @UUID[Compendium.pf2e.spells-srd.Item.rfZpqmj0AIIdkVIs]{Curar} que prejudicava mortos-vivos e curava os vivos por uma magia @UUID[Compendium.pf2e.spells-srd.Item.wdA52JJnsuQWeyqz]{Ferir} que cura mortos-vivos e prejudica os vivos).</p>\n<p>Você ainda perde o espaço de magia da magia que estava tentando conjurar.</p>"
+    },
+    "Nivi Rhombodazzle - Major Boon": {
+      "name": "Nivi Rhombodazzle - Bênção Maior",
+      "description": "<p>Aqueles que muito fizeram para agradar Nivi desaparecem de vista quando necessário.</p>\n<p>Sempre que tentar um teste de Furtividade para @UUID[Compendium.pf2e.actionspf2e.Item.XMcnh4cSI32tljXa]{Esconder-se} ou @UUID[Compendium.pf2e.actionspf2e.Item.VMozDqMMuK5kpoX4]{Esgueirar-se}, você também recebe os efeitos das magias @UUID[Compendium.pf2e.spells-srd.Item.XXqE1eY3w3z6xJCB]{Invisibilidade} de 2º ranque e @UUID[Compendium.pf2e.spells-srd.Item.aEM2cttJ2eYcLssW]{Passo Veloz} para ajudar a escapar de seus inimigos. Esses efeitos duram até o final de seu próximo turno ou até você parar de Esconder-se ou Esgueirar-se, o que ocorrer primeiro (você pode continuar a Esconder-se ou Esgueirar-se, turno após turno, para prolongar esses efeitos).</p>"
+    },
+    "Nivi Rhombodazzle - Major Curse": {
+      "name": "Nivi Rhombodazzle - Maldição Maior",
+      "description": "<p>Nivi amaldiçoa seguidores indignos com imprudência. Sempre que lhe propuserem uma aposta, você é compelido a aceitá-la, independentemente de suas chances. Se obtiver sucesso em um salvamento de @Check[will|dc:40], você pode ao menos tentar alterar os termos da aposta a seu favor, mas ainda precisa aceitá-la.</p>"
+    },
+    "Nivi Rhombodazzle - Minor Boon": {
+      "name": "Nivi Rhombodazzle - Bênção Menor",
+      "description": "<p>Aqueles que conquistaram a confiança de Nivi são abençoados com reviravoltas surpreendentes de sorte nas piores circunstâncias.</p>\n<p>Uma única vez, em vez de tentar o teste que faria normalmente, você tenta um @Check[flat|dc:11], com os mesmos resultados.</p>\n<p>Nivi sempre concede essa bênção quando as chances estão contra você (embora esse mesmo efeito seja uma alternativa à maldição menor dela quando usado em um teste no qual você teria grandes chances de obter sucesso).</p>"
+    },
+    "Nivi Rhombodazzle - Minor Curse": {
+      "name": "Nivi Rhombodazzle - Maldição Menor",
+      "description": "<p>Aqueles que traem a confiança de Nivi encontram a derrota onde a vitória era certa. Uma única vez, quando você obtiver um 20 natural em um dado, o resultado se torna um 1 natural. Nivi costuma usar essa maldição para que a justiça poética seja a maior possível.</p>"
+    },
+    "Nivi Rhombodazzle - Moderate Boon": {
+      "name": "Nivi Rhombodazzle - Bênção Moderada",
+      "description": "<p>Nivi concede uma fração de sua habilidade de adiar consequências. Uma vez por dia, após tentar um teste, você pode jogar uma segunda vez. Você deve usar o resultado da segunda jogada, mesmo que seja pior. Este é um efeito de fortúnio. A qualquer momento após você usar essa bênção, o Mestre pode substituir o resultado de um de seus testes pelo primeiro resultado do teste que você tentou ao usar essa bênção; esse resultado adiado não pode ser novamente adiado, impedido ou afetado de nenhuma forma, nem mesmo por outras intercessões divinas.</p>"
+    },
+    "Nivi Rhombodazzle - Moderate Curse": {
+      "name": "Nivi Rhombodazzle - Maldição Moderada",
+      "description": "<p>Aqueles que despertam a ira de Nivi ficam presos à terra, sem lugar para se esconder. Você fica envolto em @UUID[Compendium.pf2e.spells-srd.Item.HRb2doyaLtaoCfi3]{Fogo Feérico} constante e é constantemente afetado por @UUID[Compendium.pf2e.spells-srd.Item.gPvtmKMRpg9I9D7H]{Prender à Terra}, e qualquer efeito que conceda @UUID[Compendium.pf2e.conditionitems.Item.zJxUflt9np0q4yML]{Invisibilidade} não funciona em você.</p>"
+    },
+    "Nocticula - Major Boon": {
+      "name": "Nocticula - Bênção Maior",
+      "description": "<p>Você se torna uma versão idealizada de si mesmo, como se tivesse sido criado por um artista divino.</p>\n<p>Você recebe permanentemente um conjunto de 4 incrementos de atributo que seguem as mesmas regras dos incrementos de atributo recebidos a cada 5 níveis.</p>"
+    },
+    "Nocticula - Major Curse": {
+      "name": "Nocticula - Maldição Maior",
+      "description": "<p>Você é condenado à solidão. Você não pode se comunicar com nenhuma outra criatura, nem sentir o toque de outras criaturas.</p>"
+    },
+    "Nocticula - Minor Boon": {
+      "name": "Nocticula - Bênção Menor",
+      "description": "<p>O céu noturno inspira você de uma maneira específica.</p>\n<p>Uma única vez, quando obtiver uma falha em um teste de Manufatura ou Performance sob o céu noturno, você obtém um sucesso crítico em vez disso.</p>\n<p>Nocticula costuma conceder essa bênção para uma obra de arte ou apresentação de grande importância.</p>"
+    },
+    "Nocticula - Minor Curse": {
+      "name": "Nocticula - Maldição Menor",
+      "description": "<p>A meia-noite se aproxima e obscurece seu destino. Você só consegue enxergar até 18 metros (60 pés) de distância, independentemente da iluminação ou dos sentidos que possui.</p>"
+    },
+    "Nocticula - Moderate Boon": {
+      "name": "Nocticula - Bênção Moderada",
+      "description": "<p>Você recorre ao poder da meia-noite para guiar suas jornadas. Você recebe visão no escuro. Se já possuía visão no escuro, pode conjurar @UUID[Compendium.pf2e.spells-srd.Item.4GE2ZdODgIQtg51c]{Escuridão} uma vez por dia como uma magia divina inata.</p>"
+    },
+    "Nocticula - Moderate Curse": {
+      "name": "Nocticula - Maldição Moderada",
+      "description": "<p>Você é atormentado por dúvidas sobre suas próprias habilidades. Você é sempre destreinado em Manufatura, Performance e uma outra perícia (determinada pelo Mestre, mas relacionada ao evento que provocou sua maldição), independentemente de qualquer efeito que melhoraria sua proficiência. Você não pode retreinar essas perícias.</p>"
+    },
+    "Norgorber - Major Boon": {
+      "name": "Norgorber - Bênção Maior",
+      "description": "<p>Você se torna um segredo vivo.</p>\n<p>Você é imune a efeitos de adivinhação e a tentativas de alterar magicamente sua memória, a menos que escolha ser afetado ou que esses efeitos provenham de uma divindade, artefato ou fonte de poder semelhante. Você também nunca pode ser enganado ou forçado por meios mundanos a revelar um segredo que deseje guardar.</p>"
+    },
+    "Norgorber - Major Curse": {
+      "name": "Norgorber - Maldição Maior",
+      "description": "<p>Norgorber rouba suas memórias.</p>\n<p>Uma vez por dia, ao despertar de seu descanso, jogue [[/r 1d4 #Curse]].</p>\n<p>Com um resultado 1, você esquece para sempre os eventos do dia anterior.</p>\n<p>Com um resultado 2, você sofre temporariamente de amnésia retrógrada completa durante esse dia, incapaz de recordar informações do passado, incluindo quem você é.</p>\n<p>Com um resultado 3, você esquece temporariamente um único assunto importante durante esse dia (Norgorber costuma escolher intencionalmente uma memória para causar sofrimento, como fazer você esquecer seu cônjuge no aniversário de casamento).</p>\n<p>Com um resultado 4, você tem temporariamente falsas memórias sobre um único assunto importante durante esse dia, misturadas de forma imperceptível às suas memórias verdadeiras.</p>"
+    },
+    "Norgorber - Minor Boon": {
+      "name": "Norgorber - Bênção Menor",
+      "description": "<p>Norgorber protege seus segredos e mentiras.</p>\n<p>Uma única vez, quando obtiver uma falha em um teste de Dissimulação para @UUID[Compendium.pf2e.actionspf2e.Item.ewwCglB7XOPLUz72]{Mentir}, você obtém um sucesso crítico em vez disso.</p>\n<p>Norgorber costuma conceder esta bênção para proteger uma mentira de consequências extremamente importantes.</p>"
+    },
+    "Norgorber - Minor Curse": {
+      "name": "Norgorber - Maldição Menor",
+      "description": "<p>Norgorber permite que ladrões tirem vantagem de você.</p>\n<p>Sempre que @UUID[Compendium.pf2e.actionspf2e.Item.QyzlsLrqM0EEwd7j]{Ganhar Proventos}, você recebe dinheiro como se a tarefa fosse 2 níveis inferior devido a furtos, perdas ou azar.</p>"
+    },
+    "Norgorber - Moderate Boon": {
+      "name": "Norgorber - Bênção Moderada",
+      "description": "<p>Seus venenos são duradouros.</p>\n<p>Se seu Golpe com uma arma envenenada resultar em uma falha crítica, ou em um sucesso que não cause dano cortante ou perfurante, o veneno não é gasto. O veneno ainda é gasto quando aplicado com sucesso a uma criatura.</p>"
+    },
+    "Norgorber - Moderate Curse": {
+      "name": "Norgorber - Maldição Moderada",
+      "description": "<p>Venenos debilitam você rapidamente. Quando obtiver uma falha em um salvamento de Fortitude contra um veneno, você obtém uma falha crítica em vez disso.</p>"
+    },
+    "Pharasma - Major Boon": {
+      "name": "Pharasma - Bênção Maior",
+      "description": "<p>Pharasma mantém você vivo para cumprir seu destino.</p>\n<p>O Mestre escolhe em segredo um destino que Pharasma sabe que você deve cumprir. Até cumprir esse destino, sempre que fosse morrer, um infortúnio grave, mas não fatal, acomete você em vez disso.</p>\n<p>Você leva pelo menos um dia inteiro para se recuperar e pode sofrer consequências permanentes, mas não morre. Se você tivesse morrido ao menos uma vez sem esta bênção, assim que cumprir seu destino, você dá um último suspiro e morre em paz.</p>"
+    },
+    "Pharasma - Major Curse": {
+      "name": "Pharasma - Maldição Maior",
+      "description": "<p>Pharasma decreta o fim de sua vida e de sua genealogia. Você se torna incapaz de ter filhos (ou de procriar por quaisquer meios, incluindo habilidades de criar cria) e fica permanentemente @UUID[Compendium.pf2e.conditionitems.Item.3uh1r86TzbQvosxv]{condenado 2}.</p>"
+    },
+    "Pharasma - Minor Boon": {
+      "name": "Pharasma - Bênção Menor",
+      "description": "<p>Você tem um vislumbre profético e momentâneo de seu destino.</p>\n<p>Uma única vez, você recebe +2 de bônus de estado em um único teste; você pode aplicar esse bônus após determinar o resultado, podendo alterar o grau de sucesso.</p>"
+    },
+    "Pharasma - Minor Curse": {
+      "name": "Pharasma - Maldição Menor",
+      "description": "<p>Visões horripilantes ou sedutoras de seu julgamento final distraem você da tarefa em andamento. Você sofre –2 de penalidade de estado em jogadas de iniciativa.</p>"
+    },
+    "Pharasma - Moderate Boon": {
+      "name": "Pharasma - Bênção Moderada",
+      "description": "<p>Você adquire maior domínio sobre as energias da vida e da morte.</p>\n<p>Seus Golpes causam 1 de dano vital a mortos-vivos.</p>\n<p>Suas magias que causam dano vital a mortos-vivos recebem +1 de bônus de estado no dano por ranque de magia, e suas magias que curam os vivos recebem +1 de bônus de estado nos Pontos de Vida restaurados por ranque de magia.</p>"
+    },
+    "Pharasma - Moderate Curse": {
+      "name": "Pharasma - Maldição Moderada",
+      "description": "<p>O destino se volta contra você e revela presságios terríveis. Adivinhações como @UUID[Compendium.pf2e.spells-srd.Item.41TZEjhO6D1nWw2X]{Augúrio} conjuradas por você ou que envolvam você sempre indicam desgraça. Uma vez por dia, após você tentar um teste, o Mestre pode transformar o resultado da jogada em um 1 natural.</p>"
+    },
+    "Rovagug - Major Boon": {
+      "name": "Rovagug - Bênção Maior",
+      "description": "<p>Você pode rachar a superfície de Golarion, acelerando a libertação da Besta Bruta.</p>\n<p>Você recebe o talento de bárbaro @UUID[Compendium.pf2e.feats-srd.Item.FMjihpGLn9eQ14Gw]{Pisão do Tremor}.</p>"
+    },
+    "Rovagug - Major Curse": {
+      "name": "Rovagug - Maldição Maior",
+      "description": "<p>Você serve apenas como um farol de destruição.</p>\n<p>Você fica permanentemente @UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{confuso}, atacando desenfreadamente tudo e todos à sua vista, e causa 18 de dano adicional com seus Golpes desarmados e com armas.</p>"
+    },
+    "Rovagug - Minor Boon": {
+      "name": "Rovagug - Bênção Menor",
+      "description": "<p>Seu ataque se torna mais destrutivo.</p>\n<p>Uma única vez, um de seus ataques que tenha resultado em falha ou sucesso se torna um acerto crítico, e sua arma ou ataque desarmado recebe o traço mortal d12 para esse ataque, substituindo qualquer traço mortal que já possuísse.</p>\n<p>@UUID[Compendium.pf2e.boons-and-curses.Item.epHQeILdRs3NuxMZ]{Efeito: Destruição de Rovagug}</p>\n<p>Rovagug costuma conceder esta bênção quando o acerto crítico pode destruir algo precioso ou significativo.</p>"
+    },
+    "Rovagug - Minor Curse": {
+      "name": "Rovagug - Maldição Menor",
+      "description": "<p>Sempre que é aprisionado, você se debate e treme enquanto sua mente se enche de desespero.</p>\n<p>Sempre que estiver restringido ou aprisionado de outra forma (como ao ser encarcerado), você também fica @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{desajeitado 2} e @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{estupefato 2}.</p>"
+    },
+    "Rovagug - Moderate Boon": {
+      "name": "Rovagug - Bênção Moderada",
+      "description": "<p>Você pode devorar tudo. Sua boca cresce e se transforma em uma horrível bocarra circular de inseto, repleta de dentes semelhantes a agulhas.</p>\n<p>Você recebe um ataque desarmado de mordida que causa 1d8 de dano perfurante.</p>\n<p>Além disso, seu estômago suporta qualquer coisa que passe por sua garganta — até mesmo pedras ou objetos pequenos.</p>\n<p>Você recebe +4 de bônus de estado em salvamentos decorrentes de algo que tenha comido, como doenças, venenos ou outros efeitos do objeto ingerido. Isso não permite que você digira itens mágicos que normalmente seriam difíceis ou impossíveis de destruir, como itens amaldiçoados ou artefatos.</p>"
+    },
+    "Rovagug - Moderate Curse": {
+      "name": "Rovagug - Maldição Moderada",
+      "description": "<p>Sua fúria destrutiva busca permanecer sem amarras.</p>\n<p>Qualquer armadura que você vestir fica automaticamente @UUID[Compendium.pf2e.conditionitems.Item.6dNUvdb1dhToNDj3]{quebrada}. Outros itens em sua posse ocasionalmente ficam quebrados com o passar do tempo.</p>"
+    },
+    "Sarenrae - Major Boon": {
+      "name": "Sarenrae - Bênção Maior",
+      "description": "<p>Você é uma voz em favor da paz e da reabilitação.</p>\n<p>Quando obtiver um sucesso em um teste para @UUID[Compendium.pf2e.actionspf2e.Item.DCb62iCBrJXy0Ik6]{Pedir} algo, você obtém um sucesso crítico em vez disso.</p>\n<p>Além disso, todas as criaturas, exceto ínferos, mortos-vivos e criaturas acéfalas, concedem a você uma oportunidade de se manifestar e fazer pedidos antes de entrar em combate. Se você ou um aliado usar o tempo dedicado ao pedido para obter uma vantagem em um combate subsequente (por exemplo, conjurando magias preparatórias, posicionando-se para o combate ou esperando que as magias preparatórias de seu oponente terminem), Sarenrae revoga imediatamente esta bênção, ou pode amaldiçoar seu aliado.</p>"
+    },
+    "Sarenrae - Major Curse": {
+      "name": "Sarenrae - Maldição Maior",
+      "description": "<p>Sarenrae restringe sua capacidade de ferir os outros.</p>\n<p>Todos os ataques que você faz, magias que conjura e outras fontes de dano que você causa são não letais, exceto contra ínferos e mortos-vivos, e você nunca pode torná-los letais.</p>\n<p>Você causa dano mínimo, exceto contra ínferos e mortos-vivos.</p>\n<p>Todas as criaturas, exceto ínferos e mortos-vivos, recebem +4 de bônus de estado na CA e em salvamentos contra seus ataques e outros efeitos.</p>"
+    },
+    "Sarenrae - Minor Boon": {
+      "name": "Sarenrae - Bênção Menor",
+      "description": "<p>Suas mãos curandeiras são abençoadas com uma chama cálida.</p>\n<p>Uma única vez, ao curar outra criatura, em vez de curar a quantidade normal, você restaura todos os Pontos de Vida dela, independentemente de quanto dano ela tenha sofrido.</p>\n<p>Sarenrae normalmente concede esta bênção em circunstâncias de extrema importância.</p>"
+    },
+    "Sarenrae - Minor Curse": {
+      "name": "Sarenrae - Maldição Menor",
+      "description": "<p>O sol queima você por sua transgressão. Você sofre uma queimadura solar que o deixa permanentemente @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{desajeitado 1}.</p>"
+    },
+    "Sarenrae - Moderate Boon": {
+      "name": "Sarenrae - Bênção Moderada",
+      "description": "<p>Sua lâmina queima aqueles que não podem ser redimidos. Seus ataques causam 1d6 de dano de fogo adicional que ignora resistência a fogo.</p>"
+    },
+    "Sarenrae - Moderate Curse": {
+      "name": "Sarenrae - Maldição Moderada",
+      "description": "<p>O sol ilumina tudo o que você diz.</p>\n<p>Você se torna incapaz de @UUID[Compendium.pf2e.actionspf2e.Item.ewwCglB7XOPLUz72]{Mentir} e, se tentar fazê-lo, acaba revelando compulsivamente a verdade sobre o assunto em questão. Você ainda pode reter informações ou mentir por omissão.</p>"
+    },
+    "Shelyn - Major Boon": {
+      "name": "Shelyn - Bênção Maior",
+      "description": "<p>Sua beleza interior e seu amor envolvem você em uma aura.</p>\n<p>Desde que você não lhes deseje mal, todas as criaturas, exceto ínferos, mortos-vivos e criaturas acéfalas, começam com uma atitude amistosa em relação a você, a menos que fossem prestativas. Isso não significa que estejam dispostas a mudar de vida ou de planos por você, e esta bênção não impede que suas atitudes piorem caso você tente frustrar seus objetivos. Este efeito não funciona contra divindades e criaturas de poder semelhante.</p>\n<p>Além disso, o amor que você compartilha com seus amigos os inspira. Você e seus aliados recebem +3 de bônus de estado em salvamentos e testes de perícia enquanto puderem ver uns aos outros.</p>\n<p>@UUID[Compendium.pf2e.boons-and-curses.Item.qACkkLk3F5WeACHO]{Efeito: Amor de Shelyn}</p>"
+    },
+    "Shelyn - Major Curse": {
+      "name": "Shelyn - Maldição Maior",
+      "description": "<p>Aqueles que espalham sofrimento por meio de um falso amor enfrentam a maior maldição de Shelyn.</p>\n<p>Você perde a capacidade de distinguir um ser vivo de outro pela aparência, voz, cheiro ou meios sensoriais semelhantes. Você consegue distinguir o tamanho físico (portanto, não confundiria uma formiga com um cavalo), mas nada além disso.</p>\n<p>Se você era apenas superficial, todas as criaturas que vê têm feições genéricas e sem graça, mas, se seus atos foram vis, você vê apenas os rostos daqueles que prejudicou.</p>"
+    },
+    "Shelyn - Minor Boon": {
+      "name": "Shelyn - Bênção Menor",
+      "description": "<p>Uma única vez, quando obtiver uma falha em um teste de Diplomacia, você obtém um sucesso crítico em vez disso.</p>\n<p>Shelyn normalmente concede esta bênção apenas quando o teste de Diplomacia serviria para aumentar o amor ou oferecer uma chance de redenção.</p>"
+    },
+    "Shelyn - Minor Curse": {
+      "name": "Shelyn - Maldição Menor",
+      "description": "<p>Seu coração se revira de remorso. A cada dia, você fica @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{enjoado 1} enquanto a culpa faz com que uma transgressão específica se repita sem parar em sua mente.</p>\n<p>Você não pode remover esta condição, embora ela se atenue o suficiente para que você coma e beba rapidamente quando necessário. Se você reparar o mal causado ou buscar sinceramente a redenção pela transgressão de outra forma, a condição enjoado desaparece completamente naquele dia.</p>"
+    },
+    "Shelyn - Moderate Boon": {
+      "name": "Shelyn - Bênção Moderada",
+      "description": "<p>Você recebe inspiração para criar grandes obras e se torna um virtuoso em todas as artes. Você recebe o talento @UUID[Compendium.pf2e.feats-srd.Item.QLeMH5mQgh28sa5o]{Especialidade de manufatura} e o talento @UUID[Compendium.pf2e.feats-srd.Item.lFwfUvH2708rl6i3]{Artista virtuoso} em todas as categorias de Manufatura e Performance.</p>"
+    },
+    "Shelyn - Moderate Curse": {
+      "name": "Shelyn - Maldição Moderada",
+      "description": "<p>Os outros reconhecem suas traições passadas de forma subconsciente.</p>\n<p>Sempre que você tentar um teste de Diplomacia e obtiver uma falha, obtém uma falha crítica em vez disso e, se obtiver um sucesso crítico, obtém um sucesso em vez disso.</p>"
+    },
+    "Shizuru - Major Boon": {
+      "name": "Shizuru - Bênção Maior",
+      "description": "<p>Shizuru concede a você uma armadura dourada feita de luz solar ou transforma sua armadura favorita para que assuma esse aspecto.</p>\n<p>Uma vez por hora, enquanto você estiver vestindo a armadura, se um ataque fosse reduzir seus Pontos de Vida a 0, o ataque é completamente anulado em vez disso.</p>"
+    },
+    "Shizuru - Major Curse": {
+      "name": "Shizuru - Maldição Maior",
+      "description": "<p>Aqueles que provocam a ira pessoal de Shizuru atraem o ódio de todos os seus súditos. Todos os dragões imperiais e animais que você encontra são automaticamente hostis a você, e você recebe fraqueza 15 a sopros de dragões.</p>"
+    },
+    "Shizuru - Minor Boon": {
+      "name": "Shizuru - Bênção Menor",
+      "description": "<p>Seus ataques ajudam a erradicar a escuridão.</p>\n<p>Quando você acerta um Golpe em um adversário, sua arma emite luz forte até 18 metros (60 pés) por 1 minuto. Este é um efeito de luz com um ranque de neutralização igual à metade de seu nível, arredondada para cima.</p>\n<p>@UUID[Compendium.pf2e.boons-and-curses.Item.i8hVCNQTBFPJ1qEG]{Efeito: Luz de Shizuru}</p>"
+    },
+    "Shizuru - Minor Curse": {
+      "name": "Shizuru - Maldição Menor",
+      "description": "<p>Seu equipamento se volta contra você por um ato desonroso. Na próxima vez que você fizer um ataque, sua arma ou armadura recebe a condição @UUID[Compendium.pf2e.conditionitems.Item.6dNUvdb1dhToNDj3]{quebrado}.</p>"
+    },
+    "Shizuru - Moderate Boon": {
+      "name": "Shizuru - Bênção Moderada",
+      "description": "<p>A luz de Shizuru flui por sua lâmina. Suas armas e ataques desarmados causam 1d6 de dano de fogo ou 1d6 de dano espiritual adicional; você escolhe a cada ataque que fizer.</p>"
+    },
+    "Shizuru - Moderate Curse": {
+      "name": "Shizuru - Maldição Moderada",
+      "description": "<p>Shizuru decreta que sua luz não é mais sua aliada. Você recebe @UUID[Compendium.pf2e.bestiary-ability-glossary-srd.Item.I0HYG0ctCLP5JRsW]{Cegueira à luz}.</p>"
+    },
+    "Sivanah - Major Boon": {
+      "name": "Sivanah - Bênção Maior",
+      "description": "<p>Você espalha suas ilusões por uma área maior.</p>\n<p>Você pode designar uma área para receber permanentemente os efeitos de @UUID[Compendium.pf2e.spells-srd.Item.HBJPsonQnWcC3qdX]{Miragem}. Todas as criaturas nessa área recebem os efeitos de @UUID[Compendium.pf2e.spells-srd.Item.i35dpZFI7jZcRoBo]{Disfarce ilusório}, mudando suas formas conforme você desejar. Você pode designar uma nova área como uma atividade de 1 minuto, mas isso dispensa quaisquer áreas designadas anteriormente.</p>"
+    },
+    "Sivanah - Major Curse": {
+      "name": "Sivanah - Maldição Maior",
+      "description": "<p>Espelhos se quebram sempre que você passa diante deles. Você não pode ser ocultado por magia de ilusão de qualquer tipo (a magia falha automaticamente), e todas as criaturas que veem você conhecem sua verdadeira identidade.</p>"
+    },
+    "Sivanah - Minor Boon": {
+      "name": "Sivanah - Bênção Menor",
+      "description": "<p>Sivanah impede seus inimigos de arrancarem seu véu.</p>\n<p>Uma única vez, quando um adversário obtiver um sucesso em um teste de Percepção para desacreditar sua ilusão, ele obtém uma falha crítica em vez disso.</p>\n<p>Sivanah normalmente concede este benefício para proteger um engodo ilusório elaborado ou de grande importância, e nunca o usa para melhorar o efeito de uma ilusão nociva.</p>"
+    },
+    "Sivanah - Minor Curse": {
+      "name": "Sivanah - Maldição Menor",
+      "description": "<p>Seu cabelo assume uma variedade extravagante de cores, que não podem ser alteradas por meios mundanos ou mágicos, e de alguma forma cresce para fora de qualquer gorro, lenço ou outro acessório usado na cabeça para disfarçá-lo. Você sofre -2 de penalidade de estado em testes da perícia Dissimulação para @UUID[Compendium.pf2e.actionspf2e.Item.AJstokjdG6iDjVjE]{Personificar} qualquer outra pessoa.</p>"
+    },
+    "Sivanah - Moderate Boon": {
+      "name": "Sivanah - Dádiva Moderada",
+      "description": "<p>Você veste um véu de ilusão aonde quer que vá. Você pode conjurar @UUID[Compendium.pf2e.spells-srd.Item.i35dpZFI7jZcRoBo]{Disfarce ilusório} à vontade como uma magia divina inata.</p>"
+    },
+    "Sivanah - Moderate Curse": {
+      "name": "Sivanah - Maldição Moderada",
+      "description": "<p>Aqueles que revelam os segredos alheios têm seus próprios segredos expostos. Cada pessoa de quem você esconde um segredo descobre imediatamente um de seus segredos que a envolva. Esta maldição não revela os segredos de outras pessoas que você guarda, apenas os seus.</p>"
+    },
+    "Torag - Major Boon": {
+      "name": "Torag - Dádiva Maior",
+      "description": "<p>Montar guarda ou vigiar um local conta como descanso para você, impedindo que fique @UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{fatigado} por falta de descanso, desde que monte guarda por pelo menos 6 horas por dia.</p>\n<p>Você pode recuperar seus Pontos de Foco (se os tiver) montando guarda, além de quaisquer outras opções disponíveis.</p>\n<p>Enquanto monta guarda, você recebe +4 de bônus de estado em Percepção para perceber emboscadas e outros perigos que se aproximem.</p>\n<p>Enquanto segurar um escudo, você está sempre @UUID[Compendium.pf2e.actionspf2e.Item.cYtYKa1gDEl7y2N0]{Defendendo} durante a exploração sem precisar se mover à metade de sua Velocidade de viagem, e também pode realizar outra atividade de exploração.</p>\n<p>Enquanto você usa um escudo, a Dureza dele aumenta em 5.</p>"
+    },
+    "Torag - Major Curse": {
+      "name": "Torag - Maldição Maior",
+      "description": "<p>Você é banido para sempre de seu lar. As atitudes dos membros de sua comunidade em relação a você pioram em duas categorias, de modo que aqueles que eram prestativos agora são indiferentes, aqueles que eram amistosos agora são inamistosos e todos os demais agora são hostis. Isso não resulta necessariamente em violência, mas os membros hostis da comunidade geralmente buscam seu exílio permanente.</p>"
+    },
+    "Torag - Minor Boon": {
+      "name": "Torag - Dádiva Menor",
+      "description": "<p>Torag repara seu equipamento para que você possa continuar sua vigília.</p>\n<p>Uma única vez, um escudo, arma ou outro item que você esteja segurando ou vestindo recupera todos os Pontos de Vida. A Dureza do item dobra por 1 minuto.</p>\n<p>@UUID[Compendium.pf2e.boons-and-curses.Item.HN5Fp1pNudfwzyx2]{Efeito: Reparos de Torag}</p>\n<p>Torag pode conceder esta dádiva no exato momento em que o item seria destruído, impedindo sua destruição.</p>\n<p>Ocasionalmente, ele concede esta dádiva para restaurar um item importante para a história enânica que já tenha sido completamente destruído.</p>"
+    },
+    "Torag - Minor Curse": {
+      "name": "Torag - Maldição Menor",
+      "description": "<p>O trabalho de baixa qualidade revela suas falhas. Sempre que um item que você estiver usando sofrer dano, ele fica @UUID[Compendium.pf2e.conditionitems.Item.6dNUvdb1dhToNDj3]{quebrado}.</p>"
+    },
+    "Torag - Moderate Boon": {
+      "name": "Torag - Dádiva Moderada",
+      "description": "<p>Torag e seus seguidores consideram você parte da família.</p>\n<p>Você recebe os efeitos de um único talento de ancestralidade de anão à escolha de Torag, mesmo que não seja um anão, enquanto mantiver a bênção de Torag.</p>"
+    },
+    "Torag - Moderate Curse": {
+      "name": "Torag - Maldição Moderada",
+      "description": "<p>Você deve provar sua habilidade como artesão produzindo seu próprio equipamento.</p>\n<p>Você recebe bônus de item apenas de itens que você mesmo produzir.</p>"
+    },
+    "Tsukiyo - Major Boon": {
+      "name": "Tsukiyo - Dádiva Maior",
+      "description": "<p>Tsukiyo compartilha parte de sua própria natureza e pode conduzir uma alma favorecida de volta pelo mesmo caminho que ele percorreu.</p>\n<p>Na próxima vez que você morreria, em vez disso, você recupera instantaneamente todos os Pontos de Vida e fica livre de todas as condições negativas que o afetem.</p>"
+    },
+    "Tsukiyo - Major Curse": {
+      "name": "Tsukiyo - Maldição Maior",
+      "description": "<p>Quando Tsukiyo realmente perde a paciência com alguém, ele força essa pessoa a vivenciar as dificuldades dos outros. Sempre que você tocar outra criatura ou outra criatura tocar você, você imediatamente passa a sofrer todas as maldições, doenças e condições negativas que a afetam. Esses efeitos se transmitem a você mesmo quando você faz um Golpe contra outra criatura ou uma criatura faz um Golpe contra você.</p>"
+    },
+    "Tsukiyo - Minor Boon": {
+      "name": "Tsukiyo - Dádiva Menor",
+      "description": "<p>A demonstração mais simples de gratidão de Tsukiyo é uma dádiva de clareza.</p>\n<p>Uma única vez, quando você obtiver uma falha em um salvamento contra um efeito mental, obtém um sucesso crítico em vez disso.</p>\n<p>Tsukiyo costuma conceder esta dádiva contra um efeito mental de consequências particularmente graves.</p>"
+    },
+    "Tsukiyo - Minor Curse": {
+      "name": "Tsukiyo - Maldição Menor",
+      "description": "<p>Aqueles que ofendem Tsukiyo descobrem que a luz os evita ativamente. Você perde qualquer visão na penumbra ou visão no escuro que possua e trata todos os níveis de iluminação como uma categoria abaixo.</p>"
+    },
+    "Tsukiyo - Moderate Boon": {
+      "name": "Tsukiyo - Dádiva Moderada",
+      "description": "<p>Tsukiyo zela por você e protege seu sono. Você tem a garantia de uma noite de descanso tranquila, independentemente das condições em que estiver dormindo. Nem mesmo pesadelo e habilidades similares podem perturbar seu sono, a menos que provenham de uma divindade, artefato ou fonte de poder semelhante.</p>"
+    },
+    "Tsukiyo - Moderate Curse": {
+      "name": "Tsukiyo - Maldição Moderada",
+      "description": "<p>Se Tsukiyo ficar particularmente ofendido com alguém, essa pessoa pode se perder em delírios ao luar. Ao tentar se orientar ou encontrar algo à noite, se obtiver um sucesso ou sucesso crítico em seu teste de Percepção, Sobrevivência ou outro teste para esse fim, você obtém uma falha em vez disso.</p>"
+    },
+    "Urgathoa - Major Boon": {
+      "name": "Urgathoa - Dádiva Maior",
+      "description": "<p>Quando você contrai doenças contagiosas, tem sonhos febris repletos de revelações.</p>\n<p>Ao ser afligido por uma doença, você recebe os efeitos de @UUID[Compendium.pf2e.spells-srd.Item.qsNeG9KZpODSACMq]{Presciência}, tendo a si mesmo como alvo, até não estar mais afligido por nenhuma doença.</p>"
+    },
+    "Urgathoa - Major Curse": {
+      "name": "Urgathoa - Maldição Maior",
+      "description": "<p>Urgathoa ensina a você que vidas sem propósito, escravizadas pela morte e pela moralidade, estão fadadas a terminar em tragédia.</p>\n<p>Você desenvolve uma doença degenerativa incurável que o deixa @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{desajeitado 2}, @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{enfraquecido 2} e incapaz de se mover, exceto ao @UUID[Compendium.pf2e.actionspf2e.Item.Tj055UcNm6UEgtCg]{Rastejar}. Esta doença nunca progride a ponto de matá-lo, mas é transmitida a seus amigos e entes queridos pelo mero contato visual, consumindo-os até a morte diante de seus olhos e fazendo com que se ergam como mortos-vivos para assombrá-lo.</p>"
+    },
+    "Urgathoa - Minor Boon": {
+      "name": "Urgathoa - Dádiva Menor",
+      "description": "<p>Você se banqueteia com os despojos da vida e da morte.</p>\n<p>Você recebe os benefícios da herança @UUID[Compendium.pf2e.heritages.Item.gyoN45SVfRZwHMkk]{Goblin bucho-de-ferro}, independentemente de sua ancestralidade. Se já possuir esta herança, o bônus de circunstância aumenta para +4.</p>"
+    },
+    "Urgathoa - Minor Curse": {
+      "name": "Urgathoa - Maldição Menor",
+      "description": "<p>Você precisa comer em excesso ou participar de banquetes proibidos para se sentir minimamente saciado.</p>\n<p>Você precisa comer 20 vezes mais comida que o normal para evitar a inanição, embora sempre sinta fome, independentemente de quanto coma.</p>\n<p>Se você se alimentar da carne e do sangue de criaturas sapientes, precisa comer apenas a quantidade normal dessas refeições, e sua fome se abranda.</p>"
+    },
+    "Urgathoa - Moderate Boon": {
+      "name": "Urgathoa - Dádiva Moderada",
+      "description": "<p>Urgathoa abençoa você como um de seus filhos. Você recebe cura por eversão.</p>"
+    },
+    "Urgathoa - Moderate Curse": {
+      "name": "Urgathoa - Maldição Moderada",
+      "description": "<p>Urgathoa corta sua conexão com a energia vital sem lhe conceder a bênção da não-morte. Você sofre dano de efeitos de vitalidade e não recupera Pontos de Vida por meio deles, como se fosse um morto-vivo ou tivesse cura eversiva, mas ainda sofre dano de efeitos de eversão normalmente.</p>"
+    },
+    "Zon-Kuthon - Major Boon": {
+      "name": "Zon-Kuthon - Bênção Maior",
+      "description": "<p>As sombras são mais profundas ao seu redor.</p>\n<p>Visão no escuro e visão no escuro maior não podem penetrar a escuridão a até 18 metros (60 pés) de você, mas você pode enxergar através dela normalmente.</p>"
+    },
+    "Zon-Kuthon - Major Curse": {
+      "name": "Zon-Kuthon - Maldição Maior",
+      "description": "<p>Zon-Kuthon rouba sua alegria, deixando-lhe apenas dor.</p>\n<p>Você perde para sempre aquilo que mais estima e perde a capacidade de sentir alegria. Você não pode receber benefícios de efeitos de emoção baseados em emoções positivas.</p>\n<p>Se Zon-Kuthon considerar que você está pronto para renunciar àquilo que antes mais estimava, destruí-lo, mutilá-lo ou torturá-lo, ele pode devolvê-lo a você para permitir que o faça.</p>"
+    },
+    "Zon-Kuthon - Minor Boon": {
+      "name": "Zon-Kuthon - Bênção Menor",
+      "description": "<p>O Senhor da Meia-Noite transforma seu sangue e sua dor em correntes de escuridão para destruir seus adversários.</p>\n<p>Uma única vez, durante 1 minuto, sempre que você sofrer dano cortante, perfurante ou de sangramento, correntes irrompem de seu corpo, afetando criaturas em uma linha a partir de sua posição na direção do ataque (ou em uma direção à sua escolha, no caso de dano de sangramento ou se você mesmo causar o dano) com o efeito de uma magia @UUID[Compendium.pf2e.spells-srd.Item.k34hDOfIIMAxNL4a]{Gavinhas sombrias} cujo ranque é igual à metade de seu nível, arredondada para cima, e cuja CD é sua maior CD de magia (ou 10 + seu nível + seu modificador de Sabedoria, se você não tiver uma CD de magia).</p>"
+    },
+    "Zon-Kuthon - Minor Curse": {
+      "name": "Zon-Kuthon - Maldição Menor",
+      "description": "<p>Você é cercado por correntes espectrais que fazem com que fique sempre @UUID[Compendium.pf2e.conditionitems.Item.D5mg6Tc7Jzrj6ro7]{sobrecarregado} e que possuem os mesmos efeitos de uma armadura com o traço barulhenta.</p>"
+    },
+    "Zon-Kuthon - Moderate Boon": {
+      "name": "Zon-Kuthon - Bênção Moderada",
+      "description": "<p>A cada manhã, durante suas preparações diárias, cicatrizes se agrupam em sua carne, formando palavras.</p>\n<p>As cicatrizes funcionam como um pergaminho de uma magia divina à escolha de Zon-Kuthon.</p>\n<p>Após você usar o pergaminho ou receber cura mágica, a bênção termina pelo restante do dia, embora algumas ou todas as cicatrizes possam permanecer como um lembrete.</p>"
+    },
+    "Zon-Kuthon - Moderate Curse": {
+      "name": "Zon-Kuthon - Maldição Moderada",
+      "description": "<p>Você compartilha a dor dos outros, e até ferimentos leves lhe causam uma dor incrível.</p>\n<p>Sempre que você vir (ou perceber de outra forma) uma criatura sofrer dano, você sofre @Damage[1d6[mental]] de dano.</p>\n<p>Sempre que sofrer dano de qualquer outra fonte que não seja a primeira parte desta maldição, você sofre 1d6 de dano mental devido à dor intensificada e fica @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{enjoado 1}. O dano mental desta maldição ignora qualquer resistência a dano mental que você possua.</p>"
+    }
+  }
+}

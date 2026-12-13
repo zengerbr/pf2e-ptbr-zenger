@@ -1,0 +1,1620 @@
+{
+  "label": "Veículos",
+  "mapping": {
+    "crew": "system.details.crew",
+    "description": {
+      "converter": "translateActorDescription",
+      "path": "system.details.description"
+    },
+    "items": {
+      "converter": "translateActorItems",
+      "path": "items"
+    },
+    "name": {
+      "converter": "translateDualLanguage",
+      "path": "name"
+    },
+    "pilotingCheck": "system.details.pilotingCheck",
+    "portrait": {
+      "converter": "updateActorImage",
+      "path": "img"
+    },
+    "source": {
+      "converter": "translateSource",
+      "path": "system.details.publication.title"
+    },
+    "speed": "system.details.speed",
+    "tokenImage": {
+      "converter": "updateTokenImage",
+      "path": "prototypeToken.texture.src"
+    },
+    "tokenName": {
+      "converter": "translateTokenName",
+      "path": "prototypeToken.name"
+    }
+  },
+  "entries": {
+    "Adaptable Paddleboat": {
+      "name": "Barco de Rodas Adaptável",
+      "crew": "1 piloto",
+      "description": "<p>Este barco anfíbio de mecanismo se desloca pela água usando rodas de pás movidas por engrenagens para manter um ritmo lento e constante. Quando necessário, o barco usa um engenhoso mecanismo para reposicionar as rodas de pás e transformá-las em rodas adequadas para se locomover em terra.</p>",
+      "pilotingCheck": "Saber (Condução) (CD 16), Saber (Navegação) (CD 16) ou Manufatura (CD 18)",
+      "speed": "natação 4,5 metros (15 pés) (mecanismo)",
+      "items": {
+        "action->Deploy Wheels": {
+          "name": "Acionar Rodas",
+          "description": "<p>O piloto aciona uma alavanca que ativa os componentes do mecanismo para transformar as rodas de pás do barco de rodas adaptável em rodas para se locomover pelo solo. Isto concede ao barco de rodas adaptável Velocidade de 6 metros (20 pés) e reduz sua Velocidade de natação para 1,5 metro (5 pés). Esta transformação dura até o piloto recolher as rodas usando esta atividade novamente.</p>"
+        },
+        "action->Wind-Up": {
+          "name": "Dar Corda",
+          "description": "<p>10 minutos para dar corda, 1 hora de funcionamento, CD 16, modo de espera</p>"
+        }
+      }
+    },
+    "Air Cycle": {
+      "name": "Aerociclo",
+      "crew": "1 piloto",
+      "description": "<p>Este veículo de mecanismo consiste em uma pequena plataforma com rodas sob um par de asas feitas de uma armação leve de madeira coberta por tecido resistente. Um aerociclo deve ser lançado de uma grande altitude, como um planador. Porém, uma vez no ar, o aerociclo pode ser mantido em voo e controlado por um sistema de pedais e guidões que regula sua velocidade e direção. Se você parar de pedalar o aerociclo, ele funciona como um planador.</p>",
+      "pilotingCheck": "Atletismo (CD 21) ou Saber (Pilotagem) (CD 19)",
+      "speed": "voo 7,5 metros (25 pés) (mecanismo, eólica)",
+      "items": {
+        "action->Aerial Launch": {
+          "name": "Lançamento Aéreo",
+          "description": "<p>Aerociclos podem ser transportados para a batalha sob um dirigível maior e lançados de grandes altitudes.</p>"
+        },
+        "action->Wind-Up": {
+          "name": "Dar Corda",
+          "description": "<p>10 minutos para dar corda, 1 hora de funcionamento, [[/act disable-device dc=19]]{CD 19}, modo de espera.</p>"
+        }
+      }
+    },
+    "Airship": {
+      "name": "Dirigível",
+      "crew": "1 piloto, 5 tripulantes",
+      "pilotingCheck": "Arcanismo (CD 32), Manufatura (CD 32), Natureza (CD 32) ou Saber (Pilotagem) (CD 30)",
+      "speed": "voo 15 metros (50 pés) (alquímica, mágica)",
+      "items": {
+        "action->Sluggish": {
+          "name": "Vagaroso",
+          "description": "<p>Este veículo precisa se mover o dobro de seu comprimento para cada curva de 90 graus que fizer.</p>"
+        }
+      }
+    },
+    "Ambling Surveyor": {
+      "name": "Topógrafo Andante",
+      "crew": "1 piloto, 2 tripulantes",
+      "description": "<p>Este enorme veículo mágico de mecanismo se desloca sobre uma esteira contínua de placas pesadas, que facilita sua locomoção em diversas condições adversas. Ele contém pássaros mágicos de mecanismo que podem transmitir informações visuais de volta ao topógrafo.</p>",
+      "pilotingCheck": "Saber (Condução) (CD 32) ou Manufatura (CD 34)",
+      "speed": "4,5 metros (15 pés) (mecanismo, mágica)",
+      "items": {
+        "action->Continous Track": {
+          "name": "Esteira Contínua",
+          "description": "<p>Este veículo se desloca sobre uma esteira contínua de placas pesadas, acionada por uma série de engrenagens e rodas, que lhe permite atravessar terrenos acidentados com facilidade. Terra, rocha, detritos, encostas e vegetação rasteira não são terreno difícil para um topógrafo andante. O topógrafo andante ignora terreno difícil causado por terra, rocha, detritos, encostas e vegetação rasteira, e terreno difícil maior causado por esses elementos é terreno difícil normal para ele.</p>"
+        },
+        "action->Sluggish": {
+          "name": "Vagaroso",
+          "description": "<p>Este veículo precisa se mover o dobro de seu comprimento para cada curva de 90 graus que fizer.</p>"
+        },
+        "action->Survey": {
+          "name": "Mapear",
+          "description": "<p><strong>Requerimentos</strong> O topógrafo andante não está em movimento</p>\n<hr />\n<p><strong>Efeito</strong> O piloto e a tripulação soltam um conjunto de seis pássaros de mecanismo, que passam duas horas sobrevoando a área em um raio de 1,6 quilômetro (1 milha) ao redor do topógrafo andante. Tudo que os pássaros veem é transmitido magicamente à tripulação do topógrafo andante na forma de imagens ilusórias, que a tripulação deve catalogar em tempo real se quiser usar as informações para fazer um levantamento completo da área e criar um mapa. Após duas horas, os pássaros retornam. Os pássaros usam as estatísticas básicas de um @UUID[Compendium.pf2e.pathfinder-monster-core-2.Actor.9Uc7T3x3cxNo7lvY]{Espião de Mecanismo} se forem atacados ou se sua Percepção for importante para determinar o que conseguem ver, embora só realizem a ação Mapear e não possuam nenhuma das outras habilidades de um espião de mecanismo. Cada pássaro de reposição custa 250 po.</p>"
+        },
+        "action->Wind-Up": {
+          "name": "Dar Corda",
+          "description": "<p>10 minutos para dar corda, 1 hora de funcionamento, CD 32, modo de espera</p>"
+        }
+      }
+    },
+    "Apparatus of the Octopus": {
+      "name": "Aparato do Polvo",
+      "crew": "1 piloto",
+      "description": "<p>Este aparato, que tem a forma de um polvo (ou, mais raramente, de uma lula ou outra criatura aquática), usa propulsão quase inteiramente mágica. Peças de mecanismo compõem os controles e mecanismos que aprimoram algumas de suas funções, mas é a magia que move as rodas dentadas e engrenagens do veículo. Embora precise apenas de um piloto, ele também pode acomodar um segundo tripulante, o que pode ser útil se esse tripulante controlar as mãos ou os olhos do aparato.</p>",
+      "pilotingCheck": "Saber (Condução) (CD 28) ou Manufatura (CD 30)",
+      "speed": "1,5 metro (5 pés), natação 12 metros (40 pés) (mecanismo, mágica)",
+      "items": {
+        "action->Manipulate Hands": {
+          "name": "Manipular Mãos",
+          "description": "<p>Um tripulante opera uma alavanca de comando que lhe permite estender e manipular as mãos do aparato. As mãos não podem atacar nem realizar ações delicadas, como @UUID[Compendium.pf2e.actionspf2e.Item.cYdz2grcOcRt4jk6]{Desabilitar Dispositivo}, @UUID[Compendium.pf2e.actionspf2e.Item.RDXXE7wMrSPCLv5k]{Furtar} algo ou abrir a rolha de um frasco de poção, mas podem agarrar e segurar até 50 de Volume.</p>"
+        },
+        "action->Open Eyes": {
+          "name": "Abrir Olhos",
+          "description": "<p>Um tripulante puxa uma alavanca para abrir os olhos do aparato, que emitem luz forte em um raio de 6 metros (20 pés) e luz fraca por mais 6 metros (20 pés). Um tripulante pode realizar esta ação novamente para fechar os olhos.</p>"
+        },
+        "action->Open Portholes": {
+          "name": "Abrir Escotilhas",
+          "description": "<p>Um tripulante puxa uma alavanca para abrir duas escotilhas, permitindo que a tripulação veja o exterior do aparato e que outras criaturas vejam seu interior. Um tripulante pode realizar esta ação novamente para fechar as escotilhas.</p>"
+        },
+        "action->Submersible": {
+          "name": "Submersível",
+          "description": "<p>O aparato do polvo pode proteger sua tripulação e seus passageiros da pressão da água até uma profundidade máxima de 1.500 metros (5.000 pés) e contém ar suficiente para 12 horas com apenas um piloto ou 6 horas com um piloto e um passageiro ou tripulante.</p>"
+        }
+      }
+    },
+    "Armored Carriage": {
+      "name": "Carruagem Blindada",
+      "crew": "1 piloto",
+      "description": "<p>Lenta, mas constante, uma carruagem blindada combina um mecanismo com uma carcaça protetora para proporcionar uma viagem segura e confortável.</p>",
+      "pilotingCheck": "Saber (Condução) (CD 20) ou Manufatura (CD 22)",
+      "speed": "7,5 metros (25 pés) (mecanismo)",
+      "items": {
+        "action->Weapon Mount": {
+          "name": "Suporte para Arma",
+          "description": "<p>Este veículo possui um suporte traseiro para arma que pode ser equipado com uma arma a distância. No momento da compra, este suporte está vazio. Instalar ou remover uma arma deste suporte exige 10 minutos e um sucesso em um @Check[crafting|dc:20|name:Attach weapon], além de uma arma apropriada para instalar.</p>"
+        },
+        "action->Wind-Up": {
+          "name": "Dar Corda",
+          "description": "<p>10 minutos para dar corda, 1 hora de funcionamento, CD 20, modo de espera</p>"
+        }
+      }
+    },
+    "Armored Sleigh": {
+      "name": "Trenó Blindado",
+      "crew": "2 pilotos, 8 tripulantes",
+      "description": "<p>Projetados para atravessar regiões de clima gélido, trenós blindados são construídos com pesadas vigas de carvalho revestidas de ferro. Esses veículos enormes podem atravessar com facilidade o solo congelado e coberto de neve enquanto protegem os pilotos e a tripulação do frio.</p>",
+      "pilotingCheck": "Saber (Condução) (CD 36) ou Natureza (CD 38 a CD 46, dependendo das criaturas que o puxam)",
+      "speed": "a Velocidade da criatura mais lenta que o estiver puxando (puxado por 4 criaturas Enormes)",
+      "items": {
+        "action->Space": {
+          "name": "Espaço",
+          "description": "<p>18 metros (60 pés) de comprimento, 9 metros (30 pés) de largura, 6 metros (20 pés) de altura</p>"
+        },
+        "action->Ice Traverser": {
+          "name": "Travessia do Gelo",
+          "description": "<p>O trenó blindado ignora terreno difícil causado por gelo ou neve.</p>"
+        },
+        "action->Insulated": {
+          "name": "Isolamento Térmico",
+          "description": "<p>A parte dianteira deste veículo incorpora proteções contra a paisagem gélida, proporcionando abrigo contra o frio. Os pilotos e a tripulação ficam protegidos contra frio severo e extremo. O piloto também recebe resistência 10 a todo dano de frio.</p>"
+        },
+        "action->Sluggish": {
+          "name": "Vagaroso",
+          "description": "<p>Este veículo precisa se mover o dobro de seu comprimento para cada curva de 90 graus que fizer.</p>"
+        }
+      }
+    },
+    "Atakebune": {
+      "name": "Atakebune",
+      "crew": "1 piloto, 8 remadores",
+      "description": "<p>A estrutura destas embarcações imensas é inteiramente revestida de ferro. Elas se assemelham mais a fortalezas flutuantes do que a verdadeiros navios de guerra e costumam ser usadas em operações costeiras e bloqueios fluviais. Usam remos para propulsão, pois o revestimento completo de ferro, somado ao seu porte, dificulta a propulsão por velas.</p>\n<p>Muitas destas embarcações possuem belos adornos vermelhos e dourados incrustados no revestimento de ferro. Esse peso adicional só agrava sua estabilidade duvidosa.</p>",
+      "pilotingCheck": "Saber (Navegação) (CD 27), Diplomacia (CD 29) ou Intimidação (CD 29)",
+      "speed": "9 metros (30 pés) (remos)",
+      "items": {
+        "action->Sluggish": {
+          "name": "Vagaroso",
+          "description": "<p>Este veículo precisa se mover o dobro de seu comprimento para cada curva de 90 graus que fizer.</p>"
+        }
+      }
+    },
+    "Augustana's Pride": {
+      "name": "Orgulho de Augustana",
+      "crew": "1 piloto, 50 tripulantes",
+      "description": "<p>O majestoso <em>Orgulho de Augustana</em> costuma permanecer atracado no porto de mesmo nome, mas entra em serviço ativo em momentos de grande necessidade. Construído quase inteiramente de madeira crepuscular, com detalhes pintados nas cores azul e dourada de Andoran, este navio de guerra é a joia da marinha.</p>",
+      "pilotingCheck": "Saber (Navegação) (CD 40), Diplomacia (CD 42) ou Intimidação (CD 42)",
+      "speed": "natação 10,5 metros (35 pés) (vento)",
+      "items": {
+        "action->Inspiring Presence": {
+          "name": "Presença Inspiradora",
+          "description": "<p>90 metros (300 pés). A visão da nau capitânia da marinha de Andoran fortalece sua frota e sua tripulação. No início de seus turnos ou quando entram na aura, criaturas aliadas a bordo do navio e criaturas aliadas em uma @Template[type:emanation|distance:300]{emanação de 90 metros (300 pés)} que possam ver o navio recebem +1 de bônus de estado em testes de ataque, jogadas de dano e salvamentos contra medo por 1 turno de combate.</p>"
+        },
+        "action->Weapon Mounts": {
+          "name": "Suportes para Armas",
+          "description": "<p>Este veículo possui 6 suportes para armas, três de cada lado. No momento da compra, esses suportes estão vazios. Instalar ou remover uma arma de um suporte requer 1 dia, um sucesso em um teste de @Check[crafting|dc:40] e uma arma apropriada. Os suportes podem ser equipados com armas de cerco à distância Enormes ou menores.</p>"
+        }
+      }
+    },
+    "Automated Cycle": {
+      "name": "Bicicleta Automatizada",
+      "crew": "1 piloto",
+      "description": "<p>Esta bicicleta mecânica obtém a maior parte de sua mobilidade de rodas dentadas e engrenagens, que permitem que se mova a uma velocidade razoável sem exigir muito esforço do piloto ao pedalar. O piloto usa um sistema de pedais e direção para controlar a velocidade e o rumo do veículo. O veículo vem equipado com dois carros laterais, um de cada lado do piloto.</p>",
+      "pilotingCheck": "Saber (Condução) (CD 15) ou Manufatura (CD 17)",
+      "speed": "9 metros (30 pés) (mecanismo de corda)",
+      "items": {
+        "action->Sidecars": {
+          "name": "Carros Laterais",
+          "description": "<p>Cada um dos dois carros laterais pode transportar 1 passageiro ou 10 de Volume. A Velocidade da bicicleta automatizada é reduzida em 1,5 metro (5 pés) para cada carro lateral que contenha um passageiro ou carga.</p>"
+        },
+        "action->Wind-Up": {
+          "name": "Dar Corda",
+          "description": "<p>10 minutos para dar corda, 1 hora de funcionamento, CD 14, modo de espera</p>"
+        }
+      }
+    },
+    "Backpack Balloon": {
+      "name": "Mochila-Balão",
+      "crew": "1 piloto",
+      "description": "<p>O que parece ser uma mochila simples, embora volumosa, esconde dispositivos mecânicos capazes de inflar dois grandes balões, transportando seu usuário pelo ar por breves períodos. Além disso, hélices permitem que o piloto se desloque enquanto está no ar.</p>",
+      "pilotingCheck": "Atletismo (CD 24) ou Saber (Pilotagem) (CD 22)",
+      "speed": "voo 6 metros (20 pés) (alquímico, mecanismo de corda, vento)",
+      "items": {
+        "action->Deploy Balloons": {
+          "name": "Liberar Balões",
+          "description": "<p>O piloto aciona uma alavanca que ativa os componentes mecânicos para lançar dois grandes balões presos por cabos e enchê-los com um gás mais leve que o ar. Na parte externa da mochila há uma pequena hélice mecânica. Isso permite ao usuário dar corda e pilotar o veículo.</p>\n<p>Esta transformação dura até o piloto recolher os balões usando esta atividade novamente.</p>"
+        },
+        "action->Stowable": {
+          "name": "Dobrável",
+          "description": "<p>Após o piloto recolher os balões da mochila, pode gastar 10 minutos para dobrá-los e guardá-los novamente.</p>"
+        },
+        "action->Wind-Up": {
+          "name": "Dar Corda",
+          "description": "<p>10 minutos para dar corda, 30 minutos de funcionamento, [[/act disable-device dc=22]]{CD 22}, modo de espera</p>\n<hr />\n<p>Para que um mecanismo de corda possa agir, outra criatura deve lhe dar corda com uma chave exclusiva. Isso leva 1 minuto. Após receber corda, ele permanece em funcionamento pelo tempo indicado, geralmente 24 horas. Depois desse período, deixa de perceber seus arredores e não pode agir até receber corda novamente. Algumas habilidades dos mecanismos de corda exigem que gastem parte do tempo de funcionamento restante. Eles não podem gastar mais tempo do que possuem e desligam imediatamente quando seu tempo restante chega a 0. Se não estiver claro quando um mecanismo recebeu corda pela última vez, a maioria dos responsáveis por esses mecanismos dá corda em todos eles em um horário fixo, geralmente às 8 da manhã.</p>\n<p>Um mecanismo de corda cuja entrada Dar Corda indique modo de espera pode entrar nesse modo com uma atividade de 3 ações. Seu tempo de funcionamento não diminui no modo de espera, mas ele pode perceber seus arredores (sofrendo –2 de penalidade em Percepção). Ele não pode agir, com uma exceção: quando percebe uma criatura, pode sair do modo de espera como uma reação (fazendo um teste de iniciativa, se apropriado).</p>\n<p>Uma criatura pode tentar Desabilitar Dispositivo para reduzir a corda de um mecanismo (com a CD indicada na entrada Dar Corda). Para cada sucesso, o mecanismo perde 1 hora de funcionamento. Isso pode ser feito mesmo que o mecanismo esteja no modo de espera.</p>"
+        }
+      }
+    },
+    "Baochuan": {
+      "name": "Baochuan",
+      "crew": "1 piloto, 200 tripulantes",
+      "description": "<p>A quilha destas embarcações consiste em vigas de madeira unidas por aros de ferro para proporcionar maior estabilidade nas travessias oceânicas. Durante tempestades, orifícios na proa se enchem parcialmente de água quando o navio se inclina para a frente, reduzindo a turbulência violenta causada pelas ondas. Renomados por sua navegabilidade, os baochuans eram frequentemente escolhidos para transportar tesouros valiosos ou emissários importantes nas estações de tempestades. Por isso, costumam ser chamados de \"navios do tesouro\" e são presas muito cobiçadas por piratas.</p>",
+      "pilotingCheck": "Saber (Navegação) (CD 31) ou Natureza (CD 33)",
+      "speed": "natação 9 metros (30 pés) (vento)",
+      "items": {
+        "action->Weakness 10 fire until broken": {
+          "name": "Fraqueza 10 a Fogo Até Ficar Quebrado"
+        }
+      }
+    },
+    "Bathysphere": {
+      "name": "Batisfera",
+      "crew": "1 piloto",
+      "pilotingCheck": "Manufatura (CD 22), Saber (Engenharia) (CD 20) ou Saber (Pilotagem) (CD 20)",
+      "speed": "natação 6 metros (20 pés) (alquímico; somente debaixo d'água)",
+      "items": {
+        "action->Cable": {
+          "name": "Cabo",
+          "description": "<p>A batisfera é erguida e baixada por um cabo a partir da superfície e só pode se mover na vertical.</p>"
+        },
+        "action->Tether Buoy": {
+          "name": "Boia de Ancoragem",
+          "description": "<p>Tripulantes e passageiros podem respirar enquanto o veículo estiver submerso a uma profundidade de até 150 metros (500 pés).</p>"
+        },
+        "action->Ballast Release": {
+          "name": "Liberar Lastro",
+          "description": "<p>O piloto libera o lastro da batisfera. Ao final do turno do piloto, a batisfera se move 3 vezes sua Velocidade em direção à superfície.</p>"
+        }
+      }
+    },
+    "Battery Tower": {
+      "name": "Torre de Artilharia",
+      "crew": " 1 piloto, 150 operadores de cabrestante, 2,200 empurradores",
+      "description": "<p>Torres de cerco de pólvora negra usam as mesmas regras das demais torres de cerco.</p>",
+      "pilotingCheck": "Diplomacia (CD 37), Intimidação (CD 37) ou Saber (Guerra) (CD 35)",
+      "speed": " 3 metros (10 pés) (empurrado, cabrestante)",
+      "items": {
+        "action->Sluggish": {
+          "name": "Lerdo",
+          "description": "<p>Este veículo deve se mover uma distância igual ao dobro de seu comprimento para cada curva de 90 graus que fizer.</p>"
+        },
+        "action->Tiered": {
+          "name": "Andares",
+          "description": "<p>Uma torre de artilharia possui cinco andares. Os tripulantes operam no andar inferior, girando um cabrestante gigante, e até quatro passageiros podem ocupar esse piso, o suficiente para uma tripulação completa de uma bombarda. Os demais andares transportam 50 passageiros cada. Os andares são projetados especificamente para oferecer proteção e concedem cobertura maior a quem estiver dentro da torre de artilharia (ou cobertura padrão se a torre de artilharia estiver quebrada). Uma escada enorme atravessa diagonalmente o centro da torre de artilharia, da frente do andar superior até a parte traseira do andar inferior. A escada é larga o suficiente para que dois tripulantes ou passageiros subam simultaneamente.</p>"
+        },
+        "action->Weaponry": {
+          "name": "Armamento",
+          "description": "<p>Uma torre de artilharia costuma ser equipada com armas de cerco de pólvora negra para ataques pesados, com bombardas nos dois andares inferiores e canhões nos demais. O Preço dessas armas está incluído no da torre de artilharia. Ao construir uma torre de artilharia, você pode substituir qualquer uma delas por outras armas de cerco de Preço menor. Se quiser uma arma de cerco mais cara, deve Manufaturá-la separadamente. Passageiros da torre de artilharia podem atuar como tripulantes dessas armas de cerco.</p>"
+        }
+      }
+    },
+    "Battle Dirigible": {
+      "name": "Dirigível de Batalha",
+      "crew": "1 piloto, 9 tripulantes",
+      "description": "<p>Estes dirigíveis rígidos e fortemente blindados são mantidos no ar por uma série de enormes bolsas de gás alojadas na estrutura do casco, protegidas contra danos por um revestimento de couro e metal. Usados para controlar o campo de batalha pelo ar, estes dirigíveis transportam tanto seu próprio armamento quanto um ou mais planadores montados em trilhos nas laterais e na parte superior, prontos para serem lançados rapidamente.</p>",
+      "pilotingCheck": "Arcanismo (CD 37), Manufatura (CD 37) ou Saber (Pilotagem) (CD 35)",
+      "speed": "voo 15 metros (50 pés) (alquímico, mágico)",
+      "items": {
+        "action->Sluggish": {
+          "name": "Lerdo",
+          "description": "<p>Este veículo deve se mover uma distância igual ao dobro de seu comprimento para cada curva de 90 graus que fizer.</p>"
+        },
+        "action->Weapon Mounts": {
+          "name": "Suportes para Armas",
+          "description": "<p>Este veículo possui quatro suportes para armas, um em cada canto da gôndola. No momento da compra, esses suportes estão vazios. Instalar ou remover uma arma de um suporte requer 3 horas, um sucesso em um teste de @Check[crafting|dc:35] e uma arma apropriada. Três desses suportes podem ser equipados com armas de cerco à distância Médias ou menores, e o quarto pode ser equipado com uma arma de cerco à distância Grande ou menor.</p>"
+        },
+        "action->Space": {
+          "name": "Espaço",
+          "description": "<p>30 metros (100 pés) de comprimento, 15 metros (50 pés) de largura, 15 metros (50 pés) de altura</p>"
+        }
+      }
+    },
+    "Bone Ship": {
+      "name": "Navio de Ossos",
+      "crew": "1 piloto, 12 tripulantes",
+      "description": "<p>Raramente algo vivo resta após a passagem de um navio de ossos — apenas morte, destruição e ondas vermelhas como sangue que se chocam e espumam em seu rastro. Quando um navio de ossos se forma, magia necromântica retira grandes ossos do leito marinho e lentamente os verga e encaixa com intenção maligna. Costelas de baleias costumam formar o vigamento do casco, e suas enormes colunas vertebrais se retorcem para formar mastros altíssimos. Músculos e tendões mantêm o navio unido, contraindo e relaxando para fazê-lo mudar de direção com precisão enquanto navega.</p>\n<p>Quando um navio de ossos encontra outra embarcação ou alguma outra oportunidade de semear a morte, cadáveres menores espalhados pelo navio se animam para formar uma tripulação e um grupo de abordagem. Cada tripulante se assemelha a um esqueleto humanoide, mas pode ser composto de ossos de várias criaturas. Para a batalha, o navio também cria canhões mágicos feitos de ossos, que disparam lascas de ossos e detritos com rajadas de magia. As pequenas gemas negras que pontilham a estrutura do navio abrigam as almas de uma tripulação afogada, pois um navio de ossos é o legado amaldiçoado de marinheiros mortos.</p>\n<p>Quando ocorre uma morte em massa no mar — muitas vezes pelo naufrágio de um navio inteiro longe da costa —, a angústia das vítimas agonizantes pode dar origem a um navio de ossos. Isso pode acontecer quando um marinheiro faz uma última súplica a um deus sombrio ou quando uma divindade aproveita a oportunidade para unir as almas de muitos marinheiros mortos em uma demonstração destrutiva de poder divino. Quando não é criado por intervenção divina, um navio de ossos pode se desenvolver lenta e organicamente a partir de um dos navios pilotados pelos marinheiros mortos-vivos conhecidos como @UUID[Compendium.pf2e.pathfinder-monster-core-2.Actor.lCDygpomjUnutb5b]{Draugr}. Conforme os navios draugr assolam os mares e afundam outras embarcações, podem reunir mais almas e ossos, até se tornarem navios de ossos. Essas embarcações diferem de muitos outros navios de ossos por sua aparência remendada ou assimétrica.</p>\n<p>Um navio de ossos é quase glutão, possuindo um apetite incessante por morte, destruição e novas almas para incorporar. Esses desejos têm uma causa subjacente, implantada no navio por seu criador ou formada pelo acúmulo dos últimos desejos dispersos das almas dos mortos que o compõem. Por exemplo, uma divindade pode enviar um navio de ossos em uma missão especial para levar uma mensagem ou se livrar de um adversário ou incômodo particularmente persistente. Embora navios de ossos costumem navegar sobre as ondas, eles não precisam respirar e podem realizar missões subaquáticas a mando de seu criador.</p>\n<p>Navios de ossos têm uma reputação lendária entre marinheiros. Esses mortos-vivos podem surgir do nada para causar destruição e, se os corpos de uma tripulação não forem encontrados em um naufrágio, a calamidade pode ser atribuída a um navio de ossos. O mar pode trazer a morte repentinamente de muitas maneiras, mas a escravização eterna da alma representa um destino mais aterrorizante do que apenas a morte.</p>",
+      "pilotingCheck": "Saber (Navegação) (CD 40), Religião (CD 38); a propulsão do navio é por vento se Saber (Navegação) for usado, ou mágica se Religião for usada",
+      "speed": "natação 12 metros (40 pés)"
+    },
+    "Bunta": {
+      "name": "Bunta",
+      "crew": "1 piloto",
+      "description": "<p>Este barco redondo trançado à mão parece comportar apenas uma pessoa. Entretanto, quando você o pilota, pode levar até uma dúzia de passageiros, que viajam em sua alma. Enquanto estiverem lá, seus corpos e equipamentos são absorvidos por você — eles percebem tudo o que você sente e podem se comunicar telepaticamente com você ou com os outros passageiros, mas só podem agir para Recordar Conhecimento e usar ações que exijam apenas o uso da mente (conforme determinado pelo Mestre). Eles podem sair de sua alma, ou você pode remover qualquer quantidade deles usando uma ação única — que possui o traço concentração —, fazendo-os aparecer em um espaço adjacente a <em>Bunta</em>. Se você sair de <em>Bunta</em> ou for morto, quaisquer criaturas em sua alma saem imediatamente de seu corpo para o espaço disponível mais próximo. Se sair de <em>Bunta</em> após pilotá-lo, você pode usar uma ação única, que possui o traço concentração, para guardar o barco em sua alma. Você pode retirá-lo de sua alma para um quadrado adjacente com outra ação desse tipo. Se <em>Bunta</em> sofrer dano suficiente para ser destruído, ele se desfaz em uma névoa dourada e se reconstitui ao longo de 24 horas na alma de seu último piloto.</p>",
+      "pilotingCheck": "Arcanismo (CD 30), Natureza (CD 30) ou Saber de Navegação (CD 32)",
+      "speed": "voar 12 metros (40 pés) (mágico), nadar 12 metros (40 pés) (mágico), nadar 6 metros (20 pés) (remos)",
+      "items": {
+        "action->Activate": {
+          "name": "Ativar",
+          "description": "<p><strong>Ativar</strong> <span class=\"action-glyph\">T</span> comando, visualizar, Interagir</p>\n<p><strong>Requerimentos</strong> Você está pilotando <em>Bunta</em></p>\n<p><strong>Efeito</strong> Um rio prateado flui de seu coração, avançando em uma linha que contorna obstáculos como água corrente. Se <em>Bunta</em> percorrer pelo menos sua Velocidade ao longo do rio a cada turno de combate durante 10 minutos, você chega a outro plano como se tivesse conjurado @UUID[Compendium.pf2e.spells-srd.Item.5bTt2CvYHPvaR7QQ]{Teleporte Interplanar}. Você chega a um destino que especificar, ou a um local aleatório se não tiver uma escolha. Se, em algum turno de combate, <em>Bunta</em> não percorrer pelo menos sua Velocidade, você pode interromper esta ativação. Se continuar, você tem uma chance cumulativa de 1% de acabar em um local extraplanar aleatório para cada turno de combate em que <em>Bunta</em> não percorreu pelo menos sua Velocidade, até uma chance máxima de 60% se <em>Bunta</em> não percorrer pelo menos sua Velocidade durante todos os 10 minutos. Enquanto permanecer em <em>Bunta</em>, você fica protegido de quaisquer efeitos nocivos do ambiente do plano.</p>"
+        },
+        "action->Secret of Souls": {
+          "name": "Segredo das Almas",
+          "description": "<p>Você pilota <em>Bunta</em> para dentro da alma de uma criatura, encontrando e restaurando sua verdadeira natureza. <em>Bunta</em> tenta neutralizar todos os efeitos mágicos sobre a criatura. Seu ranque de neutralização é 20, com um modificador de neutralização de [[/r 1d20+40 #Counteract]]{+40}.</p>"
+        },
+        "action->Destruction": {
+          "name": "Destruição",
+          "description": "<p><em>Bunta</em> só pode ser destruído permanentemente se Old-Mage Jatembe desfizer seu trançado e depois submergir cada junco no Rio Styx, na base da Torre de Pharasma.</p>"
+        },
+        "action->Spirit Ship": {
+          "name": "Embarcação Espiritual",
+          "description": "<p><em>Bunta</em> pode sofrer dano de magias como @UUID[Compendium.pf2e.spells-srd.Item.PHVHBbdHeQRfjLmE]{Explosão Espiritual}, que causam dano diretamente ao espírito de uma criatura, e esses efeitos ignoram a Dureza de <em>Bunta</em>.</p>"
+        }
+      }
+    },
+    "Caisson": {
+      "name": "Armão",
+      "crew": "1 piloto",
+      "description": "<p>Este vagão fortemente blindado foi projetado para transportar pólvora negra e outras munições inflamáveis dentro e ao redor de zonas de combate. Ele possui placas de blindagem adicionais que o tornam várias vezes mais pesado que um vagão comum. Devido a esse peso extra, o vagão blindado é bastante lento.</p>",
+      "pilotingCheck": "Saber de Condução (CD 19) ou Manufatura (CD 21)",
+      "speed": "4,5 metros (15 pés) (mecanismo de corda)",
+      "items": {
+        "action->Sluggish": {
+          "name": "Lento",
+          "description": "<p>Este veículo deve se mover o dobro de seu comprimento para cada curva de 90 graus que fizer.</p>"
+        },
+        "action->Wind-Up": {
+          "name": "Dar Corda",
+          "description": "<p>1 hora para dar corda, 6 horas de funcionamento, [[/act disable-device dc=19]]{CD 19}, espera</p>\n<hr />\n<p>Para que um mecanismo de corda possa agir, outra criatura deve lhe dar corda com uma chave exclusiva. Isso leva 1 minuto. Após receber corda, ele permanece em funcionamento pelo tempo indicado, geralmente 24 horas, depois do qual deixa de perceber seus arredores e não pode agir até receber corda novamente. Algumas habilidades dos mecanismos de corda exigem que eles gastem parte de seu tempo de funcionamento restante. Eles não podem gastar mais tempo do que possuem e desligam imediatamente quando não resta mais tempo de funcionamento. Se não estiver claro quando um mecanismo de corda recebeu corda pela última vez, a maioria dos responsáveis por essas máquinas dá corda em todas elas em um horário fixo, normalmente às 8 horas da manhã.</p>\n<p>Um mecanismo de corda que inclua espera em sua entrada Dar Corda pode entrar em modo de espera com uma atividade de 3 ações. Seu tempo de funcionamento não diminui enquanto estiver em espera, mas ele pode perceber seus arredores (sofrendo uma penalidade de -2 em Percepção). Ele não pode agir, com uma exceção: quando percebe uma criatura, pode sair do modo de espera como uma reação (rolando iniciativa, se apropriado).</p>\n<p>Uma criatura pode tentar Desabilitar Dispositivo para fazer um mecanismo de corda perder corda (com a CD indicada na entrada Dar Corda). A cada sucesso, o mecanismo de corda perde 1 hora de funcionamento. Isso pode ser feito mesmo se o mecanismo de corda estiver em modo de espera.</p>"
+        },
+        "action->Space": {
+          "name": "Espaço",
+          "description": "<p>3 metros (10 pés) de comprimento, 3 metros (10 pés) de largura, 2,4 metros (8 pés) de altura</p>"
+        }
+      }
+    },
+    "Carriage": {
+      "name": "Carruagem",
+      "crew": "1 piloto",
+      "pilotingCheck": "Saber de Condução (CD 16) ou Natureza (CD 18 a CD 26, dependendo da criatura de tração)",
+      "speed": "a Velocidade da criatura de tração mais lenta (puxada por 2 criaturas Grandes)"
+    },
+    "Cart": {
+      "name": "Carroça",
+      "crew": "1 piloto",
+      "pilotingCheck": "Saber de Condução (CD 14) ou Natureza (CD 16 a CD 24, dependendo da criatura de tração)",
+      "speed": "a Velocidade da criatura de tração mais lenta (puxada por 1 criatura Grande)"
+    },
+    "Cauldron of Flying": {
+      "name": "Caldeirão Voador",
+      "crew": "1 piloto",
+      "description": "<p>Um grande caldeirão de cozinha com 1,2 metros (4 pés) de altura e 1,5 metros (5 pés) de diâmetro, ligeiramente abaulado no meio e com uma abertura alargada no topo.</p>",
+      "pilotingCheck": "Arcanismo (CD 24), Ocultismo (CD 20) ou Saber de Pilotagem (CD 22)",
+      "speed": "voar 9 metros (30 pés) (mágico)",
+      "items": {
+        "action->Iron Rim": {
+          "name": "Borda de Ferro",
+          "description": "<p>O caldeirão concede @UUID[Compendium.pf2e.other-effects.Item.I9lfZUiCwMiGogVi]{Cobertura Padrão} ao seu piloto, embora essa cobertura normalmente não conceda bônus em testes de Furtividade, pois um caldeirão voador é tanto visível quanto suspeito.</p>"
+        }
+      }
+    },
+    "Cavern Crawler": {
+      "name": "Rastejador das Cavernas",
+      "crew": "1 piloto, 3 tripulantes",
+      "description": "<p>Este imenso veículo morto-vivo é criado construindo-se um compartimento de pilotagem e carga dentro da carcaça de um enorme vorme da caverna e, em seguida, infundindo os restos com energia de eversão. Esse compartimento possui ar respirável e aberturas para armas que podem ser vedadas. Projetados especificamente para escavar por baixo das posições inimigas e emergir atrás delas, rastejadores das cavernas podem atacar os flancos dos inimigos ou levar suprimentos e reforços para tropas muito além das linhas inimigas.</p>",
+      "pilotingCheck": "Arcanismo (CD 42) ou Saber de Condução (CD 40)",
+      "speed": "9 metros (30 pés), escavar 9 metros (30 pés) (mecanismo de corda, mágico)",
+      "items": {
+        "action->Space": {
+          "name": "Espaço",
+          "description": "<p>30 metros (100 pés) de comprimento, 9 metros (30 pés) de largura, 9 metros (30 pés) de altura</p>"
+        },
+        "action->Tunnel": {
+          "name": "Túnel",
+          "description": "<p>O rastejador das cavernas pode escavar através de pedra sólida com uma Velocidade de 4,5 metros (15 pés). O piloto pode escolher deixar um túnel.</p>"
+        },
+        "action->Swallow": {
+          "name": "Engolir",
+          "description": "<p>Dois tripulantes realizam, cada um, uma atividade de 3 ações em seu turno para abrir a boca do rastejador das cavernas e engolir uma criatura Enorme ou menor adjacente ao veículo, que deve tentar um salvamento de @Check[fortitude|dc:40]. Uma criatura pode escolher falhar. Em uma falha, a criatura é engolida pelo rastejador das cavernas, movida para o compartimento de passageiros e fica @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Prostrada}. Esta ação falha se o compartimento de passageiros estiver cheio.</p>"
+        }
+      }
+    },
+    "Chariot (Heavy)": {
+      "name": "Biga (Pesada)",
+      "crew": "1 piloto",
+      "pilotingCheck": "Saber de Condução (CD 18) ou Natureza (CD 20 a CD 28, dependendo da criatura de tração)",
+      "speed": "a Velocidade da criatura de tração mais lenta (puxada por 2 criaturas Grandes)",
+      "tokenName": "Biga Pesada"
+    },
+    "Chariot (Light)": {
+      "name": "Biga (Leve)",
+      "crew": "1 piloto",
+      "pilotingCheck": "Saber de Condução (CD 14) ou Natureza (CD 16 a CD 24, dependendo da criatura de tração)",
+      "speed": "a Velocidade da criatura de tração (puxada por 1 criatura Grande)",
+      "tokenName": "Biga Leve"
+    },
+    "Cliff Crawler": {
+      "name": "Escalador de Penhascos",
+      "crew": "1 piloto, 2 tripulantes",
+      "pilotingCheck": "Arcanismo (CD 29), Saber de Engenharia (CD 27), Saber de Pilotagem (CD 27) ou Natureza (CD 29)",
+      "speed": "escalada 12 metros (40 pés) (mágico)",
+      "items": {
+        "action->Mountain Traverser": {
+          "name": "Travessia de Montanhas",
+          "description": "<p>Rochas e pedras não são terreno difícil para um escalador de penhascos, e ele pode percorrer a maioria das superfícies verticais de rocha e pedra com até metade de sua Velocidade.</p>"
+        }
+      }
+    },
+    "Clockwork Borer": {
+      "name": "Perfurador de Engrenagens",
+      "crew": "1 piloto",
+      "description": "<p>Um perfurador de engrenagens é essencialmente uma broca enorme de adamantino acoplada a uma grande carruagem com rodas. As engrenagens internas movimentam o próprio perfurador e giram a broca, permitindo que ele escave rapidamente materiais soltos e até mesmo pedra sólida, embora mais lentamente.</p>",
+      "pilotingCheck": "Saber de Condução (CD 26) ou Manufatura (CD 28)",
+      "speed": "6 metros (20 pés), escavação 3 metros (10 pés) (engrenagens)",
+      "items": {
+        "action->Adamantine Drill": {
+          "name": "Broca de Adamantino",
+          "description": "<p>Embora a maioria das Velocidades de escavação permita que uma criatura ou veículo se mova apenas através de solo ou terra solta, este veículo é equipado com uma broca de adamantino e pode escavar rocha maciça e pedra à velocidade de 1,5 metro (5 pés) por minuto.</p>"
+        },
+        "action->Pivoting Seats": {
+          "name": "Assentos Articulados",
+          "description": "<p>Os assentos deste veículo são montados em uma plataforma com contrapesos que gira conforme o veículo se move, ajustando automaticamente sua posição de acordo com a gravidade. Criaturas sentadas permanecem na posição vertical, independentemente da posição ou do ângulo do veículo.</p>"
+        },
+        "action->Sluggish": {
+          "name": "Lento",
+          "description": "<p>Por ser lento, este veículo deve se mover o dobro de seu comprimento para cada curva de 90 graus que fizer.</p>"
+        },
+        "action->Wind-Up": {
+          "name": "Dar Corda",
+          "description": "<p>10 minutos para dar corda, 1 hora de funcionamento, CD 26, espera</p>"
+        }
+      }
+    },
+    "Clockwork Bumblebee": {
+      "name": "Mamangava de Engrenagens",
+      "crew": "1 piloto, 2 tripulantes",
+      "description": "<p>Este veículo extravagante transporta um pequeno número de passageiros e tripulantes. Ele pode voar por breves períodos, mas o peso dos mecanismos de engrenagens impede o voo prolongado. O piloto, os tripulantes e o passageiro viajam sobre o dorso, montados em selas integradas ao casco.</p>",
+      "pilotingCheck": "Manufatura (CD 28) ou Saber de Condução (CD 26)",
+      "speed": "voo 9 metros (30 pés) (engrenagens)",
+      "items": {
+        "action->Wind Up": {
+          "name": "Dar Corda",
+          "description": "<p>(10 minutos para dar corda, 10 minutos de funcionamento, CD 26, espera)</p>\n<p>Para que um mecanismo de engrenagens possa agir, outra criatura deve lhe dar corda com uma chave exclusiva. Isso leva 1 minuto. Após receber corda, ele permanece em funcionamento pelo tempo indicado, normalmente 24 horas, após o qual deixa de perceber os arredores e não pode agir até receber corda novamente. Algumas habilidades dos mecanismos de engrenagens exigem que gastem parte do tempo de funcionamento restante. Eles não podem gastar mais tempo do que lhes resta e desligam imediatamente quando seu tempo restante chega a 0. Se não estiver claro quando um mecanismo de engrenagens recebeu corda pela última vez, a maioria dos responsáveis por esses mecanismos dá corda em todos eles em um horário fixo, normalmente às 8 da manhã.</p>\n<p>Um mecanismo de engrenagens cuja entrada Dar Corda indique espera pode entrar em modo de espera como uma atividade de 3 ações. Seu tempo de funcionamento não diminui durante a espera, mas ele pode perceber os arredores (sofrendo –2 de penalidade em Percepção). Ele não pode agir, com uma exceção: ao perceber uma criatura, pode sair do modo de espera como uma reação (jogando iniciativa, se apropriado).</p>\n<p>Uma criatura pode tentar Desabilitar Dispositivo para descarregar a corda de um mecanismo de engrenagens (com a CD indicada na entrada Dar Corda). A cada sucesso, o mecanismo de engrenagens perde 1 hora de funcionamento. Isso pode ser feito mesmo que ele esteja em modo de espera.</p>"
+        }
+      }
+    },
+    "Clockwork Castle": {
+      "name": "Castelo de Engrenagens",
+      "crew": "1 piloto, 2 tripulantes",
+      "description": "<p>Embora o nome exagere um pouco seu tamanho, um castelo mágico de engrenagens ainda é uma fortaleza móvel considerável, erguida sobre dez pernas de engrenagens semelhantes às de uma aranha, com três andares de acomodações palacianas em seu interior. Lendas falam de um castelo de engrenagens único, imensamente maior até mesmo que este, talvez um verdadeiro artefato.</p>",
+      "pilotingCheck": "Saber de Condução (CD 35), Arcanismo (CD 39) ou Manufatura (CD 37)",
+      "speed": "12 metros (40 pés) (engrenagens, mágico)",
+      "items": {
+        "action->Environmental Protections": {
+          "name": "Proteções Ambientais",
+          "description": "<p>A temperatura interna deste veículo é mantida magicamente. Criaturas em seu interior são protegidas contra frio severo, calor severo, frio extremo e calor extremo.</p>"
+        },
+        "action->Luxurious Accommodations": {
+          "name": "Acomodações Luxuosas",
+          "description": "<p>Este veículo contém uma ponte de comando, uma sala de máquinas, dormitórios privativos para até 13 criaturas e quatro cômodos adicionais (normalmente uma sala de jantar, uma cozinha, um lavatório e uma sala de reuniões).</p>"
+        },
+        "action->Maneuverable": {
+          "name": "Manobrável",
+          "description": "<p>Este veículo é montado sobre dez pernas semelhantes às de uma aranha que permitem fazer curvas rapidamente, girar sem sair do lugar e até se mover para trás. Cada curva de 90 graus feita em uma distância inferior ao comprimento do veículo custa 1,5 metro (5 pés) adicional de movimento; por exemplo, custa 3 metros (10 pés) de movimento para o veículo dar meia-volta e começar a se mover para trás. Este veículo perde esses benefícios quando está @UUID[Compendium.pf2e.conditionitems.Item.6dNUvdb1dhToNDj3]{quebrado}.</p>"
+        },
+        "action->Weapon Mounts": {
+          "name": "Suportes de Armas",
+          "description": "<p>Este veículo possui quatro suportes de armas no teto, um em cada canto. Ao ser comprado, esses suportes de armas estão vazios. Instalar ou remover uma arma de um suporte exige 10 minutos, um sucesso em @Check[crafting|dc:35|name:Attach a weapon] e uma arma apropriada. Três desses suportes podem ser equipados com armas à distância, e o quarto pode ser equipado com uma arma de cerco à distância de tamanho Grande ou menor.</p>"
+        },
+        "action->Skewering Step": {
+          "name": "Passo Empalador",
+          "description": "<p>Dois tripulantes realizam, cada um, uma atividade de 3 ações em seu turno para empalar inimigos próximos com as pernas do castelo de engrenagens. Todas as criaturas sob o veículo ou adjacentes a ele no final do turno do segundo personagem sofrem @Damage[7d8[piercing]] de dano (@Check[reflex|dc:35|basic|name:Avoid leg]).</p>"
+        },
+        "action->Wind-Up": {
+          "name": "Dar Corda",
+          "description": "<p>10 minutos para dar corda, 1 hora de funcionamento, CD 35, espera</p>"
+        }
+      }
+    },
+    "Clockwork Hopper": {
+      "name": "Saltador de Engrenagens",
+      "crew": "1 piloto",
+      "description": "<p>Um saltador de engrenagens tem a forma de um grande coelho e se desloca aos saltos para evitar obstáculos do terreno, embora os solavancos possam sacudir e enjoar alguns ocupantes.</p>",
+      "pilotingCheck": "Saber de Condução (CD 22) ou Manufatura (CD 24)",
+      "speed": "Velocidade 10,5 metros (35 pés) (engrenagens)",
+      "items": {
+        "action->Hopper": {
+          "name": "Saltador",
+          "description": "<p>Este veículo se desloca aos saltos pelo solo. O saltador de engrenagens ignora terreno difícil causado por terra, rochas, detritos, encostas e vegetação rasteira, e trata terreno difícil maior causado por esses elementos como terreno difícil normal.</p>"
+        },
+        "action->Wind-Up": {
+          "name": "Dar Corda",
+          "description": "<p>10 minutos para dar corda, 1 hora de funcionamento, CD 22, espera</p>"
+        },
+        "action->Massive Jump": {
+          "name": "Salto Colossal",
+          "description": "<p>O piloto aciona um mecanismo de molas que lança o saltador de engrenagens ao ar em um grande salto. O veículo salta em linha reta na direção em que está voltado, sem tocar o solo, aterrissando em um espaço de solo firme até 21 metros (70 pés) à frente e até 9 metros (30 pés) acima. Criaturas adjacentes aos espaços em que um saltador aterrissa sofrem @Damage[4d10[bludgeoning]] de dano com um @Check[reflex|dc:22|basic|name:Avoid clockwork hopper] e ficam @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{prostradas} em uma falha crítica. O saltador de engrenagens não pode usar Salto Colossal novamente por 1 minuto. Salto Colossal deixa de funcionar se o saltador de engrenagens estiver @UUID[Compendium.pf2e.conditionitems.Item.6dNUvdb1dhToNDj3]{quebrado}.</p>"
+        }
+      }
+    },
+    "Clockwork Wagon": {
+      "name": "Carroça de Engrenagens",
+      "crew": "1 piloto",
+      "description": "<p>Uma carroça de engrenagens é uma carroça lenta e volumosa, com rodas dentadas e engrenagens por todo o interior e exterior, que lhe permitem puxar cerca do dobro da carga de uma carroça comum. Entretanto, ela possui menos espaço para passageiros que uma carreta comum.</p>",
+      "pilotingCheck": "Saber de Condução (CD 18) ou Manufatura (CD 20)",
+      "speed": "6 metros (20 pés) (engrenagens)",
+      "items": {
+        "action->Hauler": {
+          "name": "Transportador",
+          "description": "<p>Este veículo foi projetado para transportar cargas pesadas por longas distâncias. Ele pode comportar 400 de Volume de carga.</p>"
+        },
+        "action->Sluggish": {
+          "name": "Lento",
+          "description": "<p>Este veículo deve se mover o dobro de seu comprimento para cada curva de 90 graus que fizer.</p>"
+        },
+        "action->Wind-Up": {
+          "name": "Dar Corda",
+          "description": "<p>1 hora para dar corda, 8 horas de funcionamento, CD 18, espera</p>"
+        }
+      }
+    },
+    "Clunkerjunker": {
+      "name": "Carroça de Sucata",
+      "crew": "1 piloto",
+      "description": "<p>Um dos veículos favoritos dos goblins, a carroça de sucata é essencialmente uma carreta blindada construída com sucata que usa substâncias químicas voláteis e inflamáveis, explosões e reações alquímicas para avançar aos solavancos. Embora a ideia inicial seja impressionante e o custo de construção seja surpreendentemente baixo, essas carroças infelizmente apresentam uma forte tendência a falhar, e basta um solavanco mais forte para provocar um desastre.</p>",
+      "pilotingCheck": "Saber de Condução (CD 16) ou Manufatura (CD 18)",
+      "speed": "9 metros (30 pés) (alquímico)",
+      "items": {
+        "action->Volatile Flamethrower": {
+          "name": "Lança-chamas Volátil",
+          "description": "<p>O piloto realiza uma atividade de três ações em seu turno para expelir fogo alquímico pelas laterais deste veículo. Isso exige três frascos de fogo alquímico mínimo, que o piloto coloca no respiradouro como parte da atividade. O piloto deve então tentar um @Check[flat|dc:5]. Em um sucesso, criaturas adjacentes a este veículo sofrem @Damage[1d8[fire]] de dano (@Check[reflex|dc:15|basic|name:Avoid Flames]). Em uma falha, o fogo sai pela direção errada, causando @Damage[1d8[fire]] de dano ao piloto e a quaisquer passageiros, sem salvamento.</p>"
+        },
+        "action->Fall Apart": {
+          "name": "Desmontar",
+          "description": "<p>Quando este veículo sofre dano físico, o piloto deve tentar um @Check[flat|dc:11] (ou um @Check[flat|dc:20] quando o veículo sofre um acerto crítico). Em uma falha, o casco blindado racha, e o veículo perde sua Dureza e sofre –4 de penalidade de circunstância na CA.</p>"
+        },
+        "action->Smog": {
+          "name": "Fumaça Tóxica",
+          "description": "<p>3 metros (10 pés). Sempre que este veículo está sendo pilotado, ele emite continuamente uma névoa fina de fumaça e substâncias químicas. Criaturas na aura (incluindo o piloto e os passageiros) sofrem –1 de penalidade de circunstância em testes visuais de Percepção.</p>"
+        }
+      }
+    },
+    "Combat Catamaran": {
+      "name": "Catamarã de Combate",
+      "crew": "2 pilotos, 5 tripulantes",
+      "description": "<p>Este veleiro de alta velocidade foi projetado para perseguir embarcações em fuga. Ao navegar a favor do vento, o catamarã de combate pode desfraldar um par de enormes velas-balão semelhantes a pipas que aumentam drasticamente sua velocidade.</p>",
+      "pilotingCheck": "Natureza (CD 33) ou Saber de Navegação (CD 31)",
+      "speed": "natação 9 metros (30 pés) ou 15 metros (50 pés) usando velas-balão (vento)",
+      "items": {
+        "action->Space": {
+          "name": "Espaço",
+          "description": "<p>12 metros (40 pés) de comprimento, 12 metros (40 pés) de largura, 24 metros (80 pés) de altura</p>"
+        },
+        "action->Deploy Spinnakers": {
+          "name": "Desfraldar Velas-balão",
+          "description": "<p>Este veículo possui enormes velas-balão semelhantes a pipas. Para desfraldar ou recolher essas velas-balão, dois tripulantes devem realizar, cada um, uma atividade de 3 ações em seu turno. Enquanto as velas-balão estiverem desfraldadas, as armas instaladas nos suportes de armas não podem disparar.</p>"
+        },
+        "action->Weapon Mounts": {
+          "name": "Suportes de Armas",
+          "description": "<p>Este veículo possui 2 suportes de armas, um em cada casco. Ao ser comprado, esses suportes de armas estão vazios. Instalar ou remover uma arma de um suporte exige 1 dia, um sucesso em um teste de @Check[crafting|dc:31] e uma arma apropriada. Os suportes de armas podem ser equipados com armas de cerco à distância de tamanho Enorme ou menor.</p>"
+        }
+      }
+    },
+    "Combat Kite": {
+      "name": "Pipa de Combate",
+      "crew": "1 piloto",
+      "pilotingCheck": "Natureza (CD 24) ou Saber de Pilotagem (CD 22)",
+      "speed": "voo 4,5 metros (15 pés) (mágico, vento)",
+      "items": {
+        "action->Cargo Release": {
+          "name": "Soltar Carga",
+          "description": "<p>A pipa de combate pode carregar um planador ou até 20 de Volume de materiais. O planador ou os materiais podem ser soltos à distância ao Interagir com a amarra mágica.</p>"
+        }
+      }
+    },
+    "Combat Transport": {
+      "name": "Transporte de Combate",
+      "crew": "1 piloto, 3 tripulantes",
+      "description": "<p>Estes veículos imensos combinam várias bolsas cheias de gás com tecnologia de relojoaria para desembarcar tropas rapidamente em batalha. Com uma grande fuselagem ladeada por bolsas de gás igualmente grandes, os transportes de combate usam ventiladores de relojoaria instalados na traseira e na parte inferior para se mover e pairar.</p>",
+      "pilotingCheck": "Manufatura (CD 36) ou Saber de Pilotagem (CD 34)",
+      "speed": "voo 12 metros (40 pés) (alquímico, relojoaria, vento)",
+      "items": {
+        "action->Space": {
+          "name": "Espaço",
+          "description": "<p>24 metros (80 pés) de comprimento, 18 metros (60 pés) de largura, 9 metros (30 pés) de altura</p>"
+        },
+        "action->Hover": {
+          "name": "Pairar",
+          "description": "<p>Os transportes de combate possuem um conjunto de seis grandes ventiladores de relojoaria embutidos na parte inferior plana da fuselagem. Estes ventiladores podem ser ativados ao Parar o veículo, permitindo que ele paire a até 1,5 metro (5 pés) da superfície para que as tropas desembarquem rapidamente pelas rampas dianteira e traseira, independentemente do tipo de terreno.</p>"
+        },
+        "action->Sluggish": {
+          "name": "Lento",
+          "description": "<p>Este veículo deve se mover uma distância igual ao dobro de seu comprimento para cada curva de 90 graus que fizer.</p>"
+        },
+        "action->Wind-Up": {
+          "name": "Dar Corda",
+          "description": "<p>30 minutos para dar corda, 3 horas de funcionamento, [[/act disable-device dc=34]]{CD 34}, espera</p>\n<hr />\n<p>Para que um mecanismo de relojoaria possa agir, outra criatura deve dar corda nele com uma chave única. Isto leva 1 minuto. Após receber corda, ele permanece em funcionamento pelo tempo indicado, geralmente 24 horas. Depois disso, deixa de perceber seus arredores e não pode agir até receber corda novamente. Algumas habilidades dos mecanismos de relojoaria exigem que eles gastem parte do tempo de funcionamento restante. Eles não podem gastar mais tempo do que têm e desligam imediatamente quando o tempo restante chega a 0. Se não estiver claro quando um mecanismo de relojoaria recebeu corda pela última vez, a maioria dos responsáveis por estes mecanismos dá corda em todos eles em um horário fixo, geralmente às 8 horas da manhã.</p>\n<p>Um mecanismo de relojoaria que inclua espera em sua entrada Dar Corda pode entrar em modo de espera com uma atividade de 3 ações. Seu tempo de funcionamento não diminui durante a espera, mas ele pode perceber seus arredores (sofrendo –2 de penalidade em Percepção). Ele não pode agir, com uma exceção: ao perceber uma criatura, pode sair do modo de espera como uma reação (jogando iniciativa, se apropriado).</p>\n<p>Uma criatura pode tentar Desabilitar Dispositivo para reduzir a corda de um mecanismo de relojoaria (com a CD indicada na entrada Dar Corda). A cada sucesso, o mecanismo perde 1 hora de funcionamento. Isto pode ser feito mesmo que o mecanismo esteja em modo de espera.</p>"
+        }
+      }
+    },
+    "Cook's Caravan": {
+      "name": "Caravana do Cozinheiro",
+      "crew": "5 pilotos, 25 tripulantes",
+      "description": "<p>Um exército marcha com o estômago, e este comboio de carroças foi projetado para mantê-lo cheio. Composta por cinco carroças pesadas conectadas por uma série de corredores flexíveis, esta caravana transporta provisões e fornece refeições às tropas. A primeira carroça e a carroça central contêm cozinhas completas, enquanto a segunda e a quarta estão abarrotadas de alimentos. A última carroça da caravana contém uma caldeira e instalações para lavar utensílios de cozinha e louça. No teto de cada carroça há uma horta de ervas para garantir temperos frescos em todas as refeições, e sob todas as carroças há reservatórios de água e cerveja. Cada caravana do cozinheiro transporta suprimentos suficientes para alimentar sua tripulação, seus passageiros, 12 criaturas Grandes e 500 soldados por um mês antes de precisar ser reabastecida.</p>",
+      "pilotingCheck": "Saber de Condução (CD 40) ou Natureza (CD 42 a CD 45, dependendo das criaturas que a puxam)",
+      "speed": "a Velocidade da criatura mais lenta que a puxa (puxada por 12 criaturas Grandes)",
+      "items": {
+        "action->Space": {
+          "name": "Espaço",
+          "description": "<p>30 metros (100 pés) de comprimento, 9 metros (30 pés) de largura, 6 metros (20 pés) de altura</p>"
+        },
+        "action->Sluggish": {
+          "name": "Lento",
+          "description": "<p>Este veículo deve se mover uma distância igual ao dobro de seu comprimento para cada curva de 90 graus que fizer.</p>"
+        }
+      }
+    },
+    "Cutter": {
+      "name": "Cúter",
+      "crew": "1 piloto, 3 tripulantes",
+      "pilotingCheck": "Natureza (CD 24), Saber de Navegação (CD 22)",
+      "speed": "natação 9 metros (30 pés) (vento)",
+      "items": {
+        "action->Sluggish": {
+          "name": "Lento",
+          "description": "<p>Este veículo deve se mover uma distância igual ao dobro de seu comprimento para cada curva de 90 graus que fizer.</p>"
+        }
+      }
+    },
+    "Djong": {
+      "name": "Djong",
+      "crew": "1 piloto, 400 remadores",
+      "description": "<p>Djongs são embarcações imensas com vários conveses e flutuadores laterais, usadas pelos tian-sing para viajar pelo arquipélago de Minata. Semelhantes em construção às karakoas menores, os djongs possuem cascos abertos que os tornam muito rápidos e excepcionalmente estáveis, capazes de transportar centenas de remadores em seus conveses, além de uma grande vela triangular tecida, presa a um mastro. As plataformas largas dos djongs os tornaram excelentes para transportar cargas, e seu tamanho e estabilidade permitiram que transportassem centenas de guerreiros e seus equipamentos. Em tempos de paz, os djongs costumam sediar grandes celebrações e casamentos importantes, com dignitários trazendo grandes comitivas em seus próprios djongs e depois amarrando suas embarcações às dos outros participantes para formar uma aldeia flutuante.</p>\n<p>O tamanho dos djongs é limitado pela disponibilidade das grandes peças de madeira necessárias para formar cada um de seus dois cascos. Muitas das árvores gigantes adequadas à construção de djongs já foram derrubadas, tornando os djongs remanescentes ainda mais valiosos. Seu comprimento total passou a ser uma medida do prestígio de seus proprietários.</p>",
+      "pilotingCheck": "Saber de Navegação (CD 34), Diplomacia (CD 36) ou Intimidação (CD 36)",
+      "speed": "natação 15 metros (50 pés) (remos, vento)",
+      "items": {
+        "action->Sluggish": {
+          "name": "Lento",
+          "description": "<p>Este veículo deve se mover uma distância igual ao dobro de seu comprimento para cada curva de 90 graus que fizer.</p>"
+        }
+      }
+    },
+    "Duskwood Corvette": {
+      "name": "Corveta de Madeira Crepuscular",
+      "crew": "1 piloto, 10 tripulantes, 10 remadores",
+      "description": "<p>Este navio de guerra de três mastros é construído principalmente com a resistente madeira crepuscular trazida de Darkmoon Vale, em Andoran. Capitães navais devem provar seu valor antes de obter um posto em uma embarcação tão valiosa.</p>",
+      "pilotingCheck": "Saber de Navegação (CD 28), Diplomacia (CD 31) ou Intimidação (CD 31)",
+      "speed": "natação 12 metros (40 pés) (remos, vento)",
+      "items": {
+        "action->Stealthy": {
+          "name": "Furtivo",
+          "description": "<p>Devido à sua coloração negra como ébano, uma corveta de madeira crepuscular é difícil de detectar sob certas condições. Ela fica @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{ocultada} em luz fraca.</p>"
+        },
+        "action->Weapon Mounts": {
+          "name": "Suportes de Armas",
+          "description": "<p>Este veículo possui 2 suportes de armas, um de cada lado do veículo. No momento da compra, estes suportes estão vazios. Instalar ou remover uma arma de um suporte requer 1 dia, um sucesso em um teste de @Check[crafting|dc:28] e uma arma apropriada. Os suportes podem ser equipados com armas de cerco à distância Enormes ou menores.</p>"
+        }
+      }
+    },
+    "Firefly": {
+      "name": "Vaga-Lume",
+      "crew": "1 piloto",
+      "description": "<p>Um vaga-lume combina magia e tecnologia, usando magia elétrica e magnetismo para pairar logo acima do solo. Embora seu formato lembre mais uma caixa do que um inseto, ele recebe esse nome pelo brilho constante das magias de luz e eletricidade que o alimentam, bem como pelos ímãs estabilizadores que se projetam de suas laterais aproximadamente onde ficariam as asas.</p>",
+      "pilotingCheck": "Saber de Pilotagem (CD 20), Arcanismo (CD 22) ou Manufatura (CD 22)",
+      "speed": "pairar 6 metros (20 pés) (elétrico, mágico)",
+      "items": {
+        "action->Flash": {
+          "name": "Clarão",
+          "description": "<p>O piloto sobrecarrega o veículo, fazendo-o emitir um clarão intenso de luz. Todas as criaturas na luz forte de sua aura de brilho devem obter sucesso em um salvamento de @Check[fortitude|dc:19|name:Avoid flash] ou ficam @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{ofuscadas} por 1 minuto. A luz do vaga-lume enfraquece por 10 minutos, reduzindo seu brilho a 3 metros (10 pés) de luz fraca. Durante esse tempo, ele não pode usar Clarão. Clarão deixa de funcionar se o vaga-lume estiver quebrado.</p>"
+        },
+        "action->Glow": {
+          "name": "Brilho",
+          "description": "<p>Alimentado por relâmpagos mágicos, este veículo emite luz forte a até 6 metros (20 pés) e luz fraca por mais 6 metros (20 pés).</p>"
+        },
+        "action->Hover": {
+          "name": "Pairar",
+          "description": "<p>Este veículo é mantido no ar por hélices que giram rapidamente, permitindo que paire a 0,3 metro (1 pé) de altura. Ele não pode voar mais alto e, quando o piloto interrompe a magia ou o veículo quebra, desce 0,3 metro (1 pé) até o solo.</p>"
+        }
+      }
+    },
+    "Firework Pogo": {
+      "name": "Pula-Pula Pirotécnico",
+      "crew": "1 piloto",
+      "pilotingCheck": "Manufatura (CD 21) ou Saber de Pilotagem (CD 19)",
+      "speed": "Salto a Jato (Alquímico)",
+      "items": {
+        "action->Jump Jet": {
+          "name": "Salto a Jato",
+          "description": "<p>O pula-pula pirotécnico se move exclusivamente ao @UUID[Compendium.pf2e.actionspf2e.Item.d5I6018Mci2SWokk]{Pular}. Para cada ação gasta para @UUID[Compendium.pf2e.actionspf2e.Item.uS3qDAgOkZ7b8ERL]{Conduzir}, o pula-pula Pula 6 metros (20 pés) na horizontal ou 3 metros (10 pés) na vertical.</p>"
+        },
+        "action->Unstable Launch": {
+          "name": "Lançamento Instável",
+          "description": "<p>Quando o piloto usa uma atividade de 3 ações para @UUID[Compendium.pf2e.actionspf2e.Item.uS3qDAgOkZ7b8ERL]{Conduzir} o pula-pula pirotécnico de forma imprudente, ele emite uma explosão de chamas ao saltar, causando @Damage[3d6[fire]] de dano ao piloto, ao próprio pula-pula e a cada criatura em um raio de 3 metros (10 pés) (salvamento básico de @Check[reflex|dc:19|basic]).</p>"
+        }
+      }
+    },
+    "Floating Camouflage Blind": {
+      "name": "Abrigo Camuflado Flutuante",
+      "crew": "1 piloto",
+      "description": "<p>O abrigo camuflado flutuante consiste em uma plataforma de madeira fixada a um par de flutuadores e é movido por um pequeno motor de engrenagens. A plataforma possui quatro paredes baixas e uma cobertura de lona que oferece proteção contra as intempéries. Normalmente, o exterior do abrigo é pintado para se confundir com a vegetação ao redor. Abrigos camuflados flutuantes costumam ser posicionados perto da foz de vias navegáveis estratégicas, permitindo monitorar o tráfego furtivamente.</p>",
+      "pilotingCheck": "Manufatura (CD 21) ou Saber de Navegação (CD 19",
+      "speed": "natação 3 metros (10 pés) (engrenagens)",
+      "items": {
+        "action->Wind-Up": {
+          "name": "Dar Corda",
+          "description": "<p>10 minutos para dar corda, 1 hora de funcionamento, [[/act disable-device dc=19]]{CD 19}, espera</p>\n<hr />\n<p>Para uma criatura de engrenagens agir, outra criatura deve lhe dar corda com uma chave exclusiva. Isso leva 1 minuto. Após receber corda, ela permanece em funcionamento pelo tempo indicado, normalmente 24 horas. Depois desse período, deixa de perceber seus arredores e não pode agir até receber corda novamente. Algumas habilidades de criaturas de engrenagens exigem que elas gastem parte do tempo de funcionamento restante. Elas não podem gastar mais tempo do que possuem e desligam imediatamente quando seu tempo restante chega a 0. Se não estiver claro quando uma criatura de engrenagens recebeu corda pela última vez, a maioria dos responsáveis por essas criaturas dá corda em todas elas em um horário fixo, normalmente às 8 horas da manhã.</p>\n<p>Uma criatura de engrenagens cuja entrada Dar Corda indique espera pode entrar em modo de espera como uma atividade de 3 ações. Seu tempo de funcionamento não diminui durante a espera, mas ela pode perceber seus arredores (com uma penalidade de -2 em Percepção). Ela não pode agir, com uma exceção: ao perceber uma criatura, pode sair do modo de espera como uma reação (jogando iniciativa, se apropriado).</p>\n<p>Uma criatura pode tentar Desabilitar Dispositivo para reduzir a corda de uma criatura de engrenagens (com a CD indicada na entrada Dar Corda). Para cada sucesso, a criatura de engrenagens perde 1 hora de funcionamento. Isso pode ser feito mesmo se ela estiver em modo de espera.</p>"
+        }
+      }
+    },
+    "Flying Fortress": {
+      "name": "Fortaleza Voadora",
+      "crew": "1 piloto, 25 tripulantes",
+      "description": "<p>O mais completo centro de comando para o campo de batalha, este castelo aéreo imenso serve como plataforma para lançar ataques aéreos contra posições inimigas em terra e no mar. Ao pairar sobre uma posição inimiga, a fortaleza voadora pode devastar inimigos que não disponham de armas de cerco para enfrentá-la, disparando de cima contra suas defesas na linha de frente.</p>",
+      "pilotingCheck": "Arcanismo (CD 42) ou Saber de Pilotagem (CD 40)",
+      "speed": "voo 9 metros (30 pés) (engrenagens, mágica, vento)",
+      "items": {
+        "action->Space": {
+          "name": "Espaço",
+          "description": "<p>21 metros (70 pés) de comprimento, 21 metros (70 pés) de largura, 24 metros (80 pés) de altura</p>"
+        },
+        "action->Sluggish": {
+          "name": "Lento",
+          "description": "<p>Este veículo deve se mover o dobro de seu comprimento para cada curva de 90 graus que fizer.</p>"
+        },
+        "action->Weapon Mounts": {
+          "name": "Suportes de Armas",
+          "description": "<p>Este veículo possui oito suportes de armas, dois em cada lado da fortaleza. No momento da compra, esses suportes de armas estão vazios. Instalar ou remover uma arma de um suporte requer 1 dia, um teste de @Check[crafting|dc:40] bem-sucedido e uma arma apropriada. Esses suportes podem ser equipados com armas de cerco à distância Enormes ou menores.</p>"
+        }
+      }
+    },
+    "Flying Submersible": {
+      "name": "Submersível Voador",
+      "crew": "1 piloto, 3 tripulantes",
+      "description": "<p>Este veículo tubular voa com o auxílio de um par de grandes balões cheios de gás. Uma hélice de popa movida por engrenagens permite que o veículo avance, desde que não haja ventos contrários extremos. Ao pousar na água, os balões são esvaziados e guardados dentro do veículo, enquanto a hélice de popa continua a movê-lo pela superfície da água. Ao encher um longo tanque de lastro na quilha, o veículo pode submergir e viajar debaixo d'água. Ele pode permanecer submerso por apenas 1 hora antes de precisar voltar à superfície para renovar seu suprimento de oxigênio. As armas deste veículo ficam em um compartimento especial que permite dispará-las e recarregá-las debaixo d'água.</p>",
+      "pilotingCheck": "Atletismo (CD 38), Saber de Pilotagem (CD 38), Saber de Navegação (CD 36)",
+      "speed": "natação 9 metros (30 pés) (alquímica, engrenagens)",
+      "items": {
+        "action->Space": {
+          "name": "Espaço",
+          "description": "<p>18 metros (60 pés) de comprimento, 12 metros (40 pés) de largura, 12 metros (40 pés) de altura</p>"
+        },
+        "action->Amphibious": {
+          "name": "Anfíbio",
+          "description": "<p>Este veículo pode pousar na água e então submergir até uma profundidade de 60 metros (200 pés).</p>"
+        },
+        "action->Deploy Balloons": {
+          "name": "Lançar Balões",
+          "description": "<p>O piloto aciona uma alavanca que ativa os componentes de engrenagens para lançar dois balões imensos presos por amarras e enchê-los com gás mais leve que o ar. Isso concede ao submersível voador uma Velocidade de voo de 9 metros (30 pés), mas remove sua Velocidade de natação. Essa transformação dura até o piloto desativar os balões ao realizar esta ação novamente.</p>"
+        },
+        "action->Weapon Mounts": {
+          "name": "Suportes de Armas",
+          "description": "<p>Este veículo possui dois suportes de armas. No momento da compra, esses suportes de armas estão vazios. Instalar ou remover uma arma de um suporte requer 1 dia, um teste de @Check[crafting|dc:36] bem-sucedido e uma arma apropriada. Os suportes podem ser equipados com armas de cerco à distância Enormes ou menores.</p>"
+        }
+      }
+    },
+    "Galley": {
+      "name": "Galé",
+      "crew": "1 piloto, 20 remadores",
+      "pilotingCheck": "Saber de Navegação (CD 27), Diplomacia (CD 29) ou Intimidação (CD 29)",
+      "speed": "natação 9 metros (30 pés) (remos, vento)",
+      "items": {
+        "action->Maneuverable": {
+          "name": "Manobrável",
+          "description": "<p>Com uma equipe completa de remadores qualificados, uma galé movida a remos pode fazer curvas rapidamente, girar no lugar e até remar para trás. Cada curva de 90 graus feita em uma distância inferior ao comprimento do veículo custa 1,5 metros (5 pés) adicionais de movimento. Ela pode remar para trás no máximo à metade de sua Velocidade e não pode fazer curvas enquanto rema para trás.</p>"
+        }
+      }
+    },
+    "Geobukseon": {
+      "name": "Geobukseon",
+      "crew": "1 piloto, 80 remadores",
+      "description": "<p>Estas embarcações baixas e largas são construídas com uma cobertura protetora semelhante a um casco de tartaruga sobre o convés, em vez do convés principal aberto da maioria das embarcações à vela. O convés completamente coberto protege os 80 remadores e o contingente de 50 soldados da embarcação contra flechas e armas incendiárias. Além disso, esse convés blindado é coberto de espigões de ferro para desencorajar tentativas de abordagem inimigas.</p>\n<p>Na proa da embarcação, há uma cabeça de dragão que pode emitir fumaça de enxofre para ocultar seus movimentos em combate a curta distância. Sob a cabeça de dragão, há uma grande âncora com um ornamento de madeira em forma de rosto, e esse conjunto pode ser usado para abalroar navios inimigos.</p>",
+      "pilotingCheck": "Saber de Navegação (CD 30), Diplomacia (CD 32) ou Intimidação (CD 32)",
+      "speed": "natação 9 metros (30 pés) (remos)",
+      "items": {
+        "action->Smoking Breath": {
+          "name": "Sopro de Fumaça",
+          "description": "<p>Quando o geobukseon Para, ele fica @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Ocultado} pela fumaça por 1 turno de combate ou até se mover novamente. O geobukseon não pode usar essa ocultação para @UUID[Compendium.pf2e.actionspf2e.Item.XMcnh4cSI32tljXa]{Esconder-se} ou @UUID[Compendium.pf2e.actionspf2e.Item.VMozDqMMuK5kpoX4]{Esgueirar-se}.</p>"
+        },
+        "action->Turtleback Spikes": {
+          "name": "Espigões do Casco de Tartaruga",
+          "description": "<p>A cobertura de um geobukseon é terreno difícil e terreno perigoso. Uma criatura que se mova sobre a cobertura sofre @Damage[1d6[piercing]] de dano para cada quadrado dessa área em que entrar. Uma criatura que fique @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Prostrada} sobre a cobertura do geobukseon sofre @Damage[5d6[piercing]] de dano.</p>"
+        }
+      }
+    },
+    "Glider": {
+      "name": "Planador",
+      "crew": "1 piloto",
+      "pilotingCheck": "Saber de Pilotagem (CD 14) ou Natureza (CD 16)",
+      "speed": "voo 7,5 metros (25 pés) (vento)",
+      "items": {
+        "action->Starting Drop": {
+          "name": "Queda Inicial",
+          "description": "<p>A única maneira de lançar um planador é saltar de uma encosta íngreme em condições de vento favoráveis. O planador fica desgovernado e cai 18 metros (60 pés) a cada turno de combate até o piloto @UUID[Compendium.pf2e.actionspf2e.Item.yh9O9BQjwWrAIiuf]{Assumir o Controle} com sucesso. Se o planador atingir o chão antes de o piloto Assumir o Controle com sucesso, tanto o piloto quanto o planador sofrem dano de queda.</p>"
+        }
+      }
+    },
+    "Helepolis": {
+      "name": "Helépolis",
+      "crew": "1 piloto, 200 operadores de cabrestante, 3000 empurradores",
+      "description": "<p>A helépolis utiliza tanto propulsão por empurrão quanto propulsão por rotação para girar um cabrestante. A propulsão por rotação usa as mesmas regras da propulsão a remos. A propulsão por empurrão usa as mesmas regras da propulsão por tração.</p>",
+      "pilotingCheck": "Diplomacia (CD 37), Intimidação (CD 37) ou Saber de Guerra (CD 35)",
+      "speed": "3 metros (10 pés) (empurrão, rotação)",
+      "items": {
+        "action->Sluggish": {
+          "name": "Lento",
+          "description": "<p>Este veículo deve se mover o dobro de seu comprimento para cada curva de 90 graus que fizer.</p>"
+        },
+        "action->Tiered": {
+          "name": "Andares",
+          "description": "<p>Uma helépolis possui seis andares. A tripulação opera no andar inferior, girando um cabrestante gigante. Nesse andar, ainda há espaço para até seis passageiros (o suficiente para uma guarnição completa de balista pesada; veja Armamento). Cada um dos outros cinco andares comporta até 60 passageiros. Os andares são projetados especificamente para proteger seus ocupantes e concedem cobertura maior a quem estiver dentro da helépolis (ou cobertura padrão se a helépolis estiver @UUID[Compendium.pf2e.conditionitems.Item.6dNUvdb1dhToNDj3]{Quebrada}). Uma escada imensa atravessa diagonalmente o centro da helépolis, da frente do andar superior até a parte de trás do andar inferior. A escada é larga o suficiente para dois tripulantes ou passageiros subirem simultaneamente.</p>"
+        },
+        "action->Weaponry": {
+          "name": "Armamento",
+          "description": "<p>A torre de cerco é repleta de armas de cerco — normalmente, balistas pesadas se projetam do primeiro e do segundo andares, e balistas do terceiro, do quarto e do quinto. O Preço dessas armas está incluído no da helépolis. Ao construir uma helépolis, você pode optar por substituir qualquer uma delas por outras armas de cerco de Preço inferior. Se quiser uma arma de cerco mais cara, você deve Manufaturá-la separadamente. Devido à estrutura da helépolis, qualquer arma de cerco em seu interior deve lançar seus projéteis diretamente para a frente. Por exemplo, uma balista ou uma espringarda poderia funcionar em uma helépolis, mas uma catapulta ou um trabuco não. Os passageiros da helépolis podem operar essas armas de cerco.</p>"
+        }
+      }
+    },
+    "Hellclad Trireme": {
+      "name": "Trirreme de Blindagem Infernal",
+      "crew": "1 piloto, 10 tripulantes, 10 remadores",
+      "description": "<p>Este imponente navio de guerra é conhecido por se transformar em uma força irrefreável de couraça metálica quando placas de ferro enegrecido cobertas de espigões são baixadas sobre suas aberturas para remos. A maioria das trirremes de blindagem infernal possui figuras de proa ameaçadoras em forma de diabos gritando.</p>",
+      "pilotingCheck": "Saber de Navegação (CD 31), Diplomacia (CD 33) ou Intimidação (CD 33)",
+      "speed": "natação 9 metros (30 pés) (remos, vento)",
+      "items": {
+        "action->Armor of Nessus": {
+          "name": "Armadura de Nessus",
+          "description": "<p>Ao longo de 1 minuto, a tripulação do navio baixa placas de metal com espigões sobre seções importantes do casco. O navio recebe um bônus de circunstância de +2 na CA e imunidade a dano de precisão. Seu dano de colisão se torna dano perfurante. Sua fraqueza a fogo é reduzida para 5, mas sua Velocidade de natação é reduzida para 4,5 metros (15 pés) e ele não pode mais ser movido a remos. A tripulação pode recolher as placas gastando mais um minuto.</p>"
+        },
+        "action->Weapon Mounts": {
+          "name": "Suportes de Armas",
+          "description": "<p>Este veículo possui 2 suportes de armas, um em cada lado do veículo. No momento da compra, esses suportes de armas estão vazios. Instalar ou remover uma arma de um suporte requer 1 dia, um teste de @Check[crafting|dc:31] bem-sucedido e uma arma apropriada. Os suportes podem ser equipados com armas de cerco à distância Enormes ou menores.</p>"
+        }
+      }
+    },
+    "Hillcross Glider": {
+      "name": "Planador de Hillcross",
+      "crew": "1 piloto",
+      "description": "<p>Os planadores de Hillcross são feitos de ossos e couro esticado, unidos por tendões e vedados com uma cola feita de gordura animal.</p>",
+      "pilotingCheck": "Saber (Pilotagem) (CD 19) ou Natureza (CD 21)",
+      "speed": "voo 10,5 metros (35 pés) (vento)",
+      "items": {
+        "action->Starting Drop": {
+          "name": "Queda Inicial",
+          "description": "<p>A única maneira de lançar um planador de Hillcross é saltar de uma encosta íngreme em condições de vento favoráveis. O planador fica descontrolado e cai 18 metros (60 pés) a cada turno de combate até o piloto conseguir @UUID[Compendium.pf2e.actionspf2e.Item.yh9O9BQjwWrAIiuf]{Assumir Controle}. Se o planador atingir o solo antes de o piloto Assumir Controle, tanto o piloto quanto o planador sofrem dano de queda.</p>"
+        }
+      }
+    },
+    "Hot Air Balloon": {
+      "name": "Balão de Ar Quente",
+      "crew": "1 piloto",
+      "pilotingCheck": "Saber (Pilotagem) (CD 16) ou Natureza (CD 18)",
+      "speed": "voo 6 metros (20 pés) (vento)",
+      "items": {
+        "action->Drifter": {
+          "name": "À Deriva",
+          "description": "<p>O balão de ar quente não possui um mecanismo de direção e depende de correntes de vento favoráveis para levá-lo na direção certa. Se o piloto não conseguir manter o controle do balão de ar quente, o balão fica à deriva na direção em que o vento o levar, movendo-se até quatro vezes sua Velocidade a cada turno de combate, conforme determinado pelo Mestre.</p>"
+        }
+      }
+    },
+    "Ice Breaker": {
+      "name": "Quebra-Gelo",
+      "crew": "1 piloto, 25 tripulantes",
+      "description": "<p>Os oceanos mais frios costumam ser cobertos por espessas camadas de gelo marinho, que oferecem a alguns reinos barreiras naturais contra ataques e bombardeios vindos do mar. Para superar esse obstáculo, além de reabastecer as tropas nessas áreas, engenheiros projetaram enormes quebra-gelos movidos a vapor. Alimentados por uma dúzia de caldeiras a vapor aquecidas por chamas arcanas, esses navios conseguem atravessar extensos campos de gelo que esmagariam a maioria das embarcações, deixando para trás um canal aberto para outros navios seguirem.</p>",
+      "pilotingCheck": "Arcanismo (CD 42) ou Saber (Navegação) (CD 40)",
+      "speed": "natação 12 metros (40 pés) ou 6 metros (20 pés) em gelo espesso (mecanismo, mágico)",
+      "items": {
+        "action->Space": {
+          "name": "Espaço",
+          "description": "<p>36 metros (120 pés) de comprimento, 12 metros (40 pés) de largura, 15 metros (50 pés) de altura</p>"
+        },
+        "action->Ice Passage": {
+          "name": "Passagem pelo Gelo",
+          "description": "<p>Esta embarcação pode atravessar gelo marinho de até 6 metros (20 pés) de espessura, deixando um caminho de águas abertas para trás.</p>"
+        },
+        "action->Sluggish": {
+          "name": "Vagaroso",
+          "description": "<p>Este veículo deve se mover o dobro de seu comprimento para cada curva de 90 graus que fizer.</p>"
+        },
+        "action->Weapon Mounts": {
+          "name": "Suportes de Armas",
+          "description": "<p>Este veículo possui oito suportes de armas: um na proa, um na popa e três em cada lateral. No momento da compra, esses suportes de armas estão vazios. Instalar ou remover uma arma de um suporte requer 1 dia, um teste de @Check[crafting|dc:40] bem-sucedido e uma arma apropriada. Os suportes de armas podem ser equipados com armas de cerco à distância Enormes ou menores.</p>"
+        }
+      }
+    },
+    "Iceboat": {
+      "name": "Barco de Gelo",
+      "crew": "1 piloto, 1 tripulante",
+      "description": "<p>Além de navegar em águas abertas, esta embarcação também pode viajar em alta velocidade sobre rios, lagos, oceanos e fiordes congelados.</p>",
+      "pilotingCheck": "Natureza (CD 24) ou Saber (Navegação) (CD 22)",
+      "speed": "15 metros (50 pés) sobre gelo (vento), natação 9 metros (30 pés) (vento)",
+      "items": {
+        "action->Ice Traverser": {
+          "name": "Travessia do Gelo",
+          "description": "<p>Gelo não é terreno difícil para barcos de gelo. Entretanto, eles não podem viajar por terra a menos que ela esteja completamente coberta de gelo.</p>"
+        },
+        "action->Steel Keel": {
+          "name": "Quilha de Aço",
+          "description": "<p>Barcos de gelo possuem lâminas de aço fixadas às quilhas e aos flutuadores laterais que lhes permitem viajar sobre o gelo em velocidade extraordinária.</p>"
+        }
+      }
+    },
+    "Ironclad": {
+      "name": "Navio Encouraçado",
+      "crew": "1 piloto, 19 tripulantes",
+      "description": "<p>Esta canhoneira pesada possui vigas maciças de madeira de lei revestidas com grossas placas de ferro rebitadas umas às outras para proteger as partes da embarcação acima da linha d'água. Essas vigas se inclinam para dentro para reduzir a eficácia de projéteis de cerco e tiros de canhão. A embarcação é movida por dois pares de hélices acionadas pelo vapor de caldeiras aquecidas magicamente, que expelem fumaça azul luminosa por seus dois pares de chaminés. Navios encouraçados são tão formidáveis que há relatos de um único deles bloquear sozinho um porto inteiro contra navios de madeira mais tradicionais.</p>",
+      "pilotingCheck": "Arcanismo (CD 42) ou Saber (Navegação) (CD 40)",
+      "speed": "natação 12 metros (40 pés) (mágico)",
+      "items": {
+        "action->Space": {
+          "name": "Espaço",
+          "description": "<p>30 metros (100 pés) de comprimento, 18 metros (60 pés) de largura, 6 metros (20 pés) de altura</p>"
+        },
+        "action->Sluggish": {
+          "name": "Vagaroso",
+          "description": "<p>Este veículo deve se mover o dobro de seu comprimento para cada curva de 90 graus que fizer.</p>"
+        },
+        "action->Weapon Mounts": {
+          "name": "Suportes de Armas",
+          "description": "<p>Este veículo possui quatro suportes de armas, dois em cada lateral do veículo. No momento da compra, esses suportes de armas estão vazios. Instalar ou remover uma arma de um suporte requer 1 dia, um teste de @Check[crafting|dc:40] bem-sucedido e uma arma apropriada. Os suportes de armas podem ser equipados com armas de cerco à distância Enormes ou menores.</p>"
+        }
+      }
+    },
+    "Karakoa": {
+      "name": "Karakoa",
+      "crew": "1 piloto, 20 remadores",
+      "description": "<p>Karakoas são grandes embarcações de casco duplo com flutuadores laterais, usadas pelos Tian-Sing para viajar pelo imenso arquipélago de Minata. Velozes e resistentes, as karakoas se distinguem de outras embarcações tianas por suas plataformas para transportar guerreiros e combater no mar. Em tempos de paz, também são usadas como navios mercantes, capazes de transportar mercadorias e passageiros. Embora possam atravessar oceanos, seu casco aberto pode ter um desempenho ruim em mares agitados, pois as ondas que arrebentam podem inundar a embarcação.</p>",
+      "pilotingCheck": "Saber (Navegação) (CD 20) ou Atletismo (CD 22)",
+      "speed": "natação 12 metros (40 pés) (remos, vento)",
+      "items": {
+        "action->Weakness 10 fire until broken": {
+          "name": "Fraqueza 10 a fogo até ficar quebrado"
+        }
+      }
+    },
+    "Longship": {
+      "name": "Dracar",
+      "crew": "1 piloto, 10 remadores",
+      "pilotingCheck": "Saber (Navegação) (CD 26), Diplomacia (CD 28) ou Intimidação (CD 28)",
+      "speed": "natação 12 metros (40 pés) (remos, vento)",
+      "items": {
+        "action->Maneuverable": {
+          "name": "Manobrável",
+          "description": "<p>Com uma tripulação completa de remadores qualificados, um dracar movido a remos pode fazer curvas rapidamente, girar sem sair do lugar e até remar para trás. Cada curva de 90 graus feita em uma distância inferior ao comprimento do veículo custa 1,5 metro (5 pés) adicional de movimento. Ele pode remar para trás a, no máximo, metade de sua Velocidade e não pode fazer curvas enquanto rema para trás.</p>"
+        }
+      }
+    },
+    "Medical Wagon": {
+      "name": "Carroça Médica",
+      "crew": "1 piloto, 1 tripulante",
+      "description": "<p>Carroças médicas são comuns nas proximidades do campo de batalha. Essas carroças transportam diversos suprimentos médicos mundanos e mágicos e geralmente contam com um médico. Uma pequena maca é instalada na traseira da carroça para transportar pessoas ou servir como mesa de cirurgia de emergência.</p>",
+      "speed": "a Velocidade da criatura mais lenta que a puxa (puxada por 1 criatura Grande)",
+      "items": {
+        "action->Enhanced Medicinal Tools": {
+          "name": "Ferramentas Médicas Aprimoradas",
+          "description": "<p>Ao tentar um teste de Medicina dentro de uma carroça médica, você recebe +2 de bônus de item.</p>"
+        }
+      }
+    },
+    "Mobile Command Post": {
+      "name": "Posto de Comando Móvel",
+      "crew": "1 piloto, 9 tripulantes",
+      "description": "<p>Este veículo utilitário se assemelha a um pequeno acampamento, com barreiras de proteção, uma cozinha, dormitórios e escritórios separados por divisórias, tudo montado sobre vigas de madeira revestidas de ferro. Sob essas vigas há uma série de engrenagens e rodas, envolvidas por uma esteira robusta feita de placas de ferro. Essas esteiras permitem que o posto de comando móvel se desloque por todos os tipos de terreno, embora lentamente. Quando o veículo chega à posição desejada, as esteiras se dobram para cima, permitindo que sua base se apoie no chão e proporcionando proteção adicional às laterais.</p>",
+      "pilotingCheck": "Arcanismo (CD 37), Manufatura (CD 37) ou Saber (Condução) (CD 35)",
+      "speed": "6 metros (20 pés) (mecanismo de relógio, mágica)",
+      "items": {
+        "action->Space": {
+          "name": "Espaço",
+          "description": "<p>27 metros (90 pés) de comprimento, 15 metros (50 pés) de largura, 6 metros (20 pés) de altura</p>"
+        },
+        "action->Sluggish": {
+          "name": "Vagaroso",
+          "description": "<p>Este veículo precisa se mover o dobro de seu comprimento para cada curva de 90 graus que fizer.</p>"
+        }
+      }
+    },
+    "Mobile Inn": {
+      "name": "Estalagem Móvel",
+      "crew": "1 piloto",
+      "description": "<p>Uma estalagem móvel é uma versão mais sofisticada da carruagem blindada, que oferece as comodidades limitadas de uma estalagem simples (e apertada) para tornar as viagens de longa distância mais suportáveis para viajantes abastados. Essencialmente uma minúscula estalagem sobre rodas, movida por catalisadores alquímicos e um motor a vapor, o veículo é equipado com fogão, armário, lavatório, mesa, dois bancos e um mezanino compacto para dormir, grande o suficiente para acomodar quatro pessoas. Pode ser modificado para acomodar um único passageiro com muito mais conforto ou para transportar facilmente 5 passageiros ao remover as acomodações.</p>",
+      "pilotingCheck": "Saber (Condução) (CD 24) ou Manufatura (CD 26)",
+      "speed": "Velocidade 9 metros (30 pés) (alquímica)"
+    },
+    "Necro Roamer": {
+      "name": "Necroandarilho",
+      "crew": "1 piloto, 2 tripulantes",
+      "description": "<p>Preferido pelos necromantes, este veículo é um abrigo de madeira blindado e fortemente fortificado, montado sobre as pernas de uma dúzia de criaturas mortas-vivas.</p>",
+      "pilotingCheck": "Arcanismo (CD 36) ou Saber (Condução) (CD 34)",
+      "speed": "9 metros (30 pés) (mágica)",
+      "items": {
+        "action->Weapon Mounts": {
+          "name": "Suportes para Armas",
+          "description": "<p>Este veículo possui dois suportes para armas no teto. No momento da compra, esses suportes estão vazios. Instalar ou remover uma arma de um suporte requer 1 dia, um teste de @Check[crafting|dc:36] bem-sucedido e uma arma apropriada. Esses suportes podem ser equipados com armas de cerco à distância Grandes ou menores.</p>"
+        }
+      }
+    },
+    "Nighthawk": {
+      "name": "Falcão Noturno",
+      "crew": "1 piloto",
+      "pilotingCheck": "Atletismo (CD 29) ou Saber (Pilotagem) (CD 27)",
+      "speed": "voo 10,5 metros (35 pés) (eólica)",
+      "items": {
+        "action->Aerial Launch": {
+          "name": "Lançamento Aéreo",
+          "description": "<p>Falcões noturnos podem ser transportados para a batalha sob um dirigível maior e soltos de altitudes mais elevadas.</p>"
+        }
+      }
+    },
+    "Raft": {
+      "name": "Jangada",
+      "crew": "1 piloto",
+      "pilotingCheck": "Atletismo (CD 14) ou Saber (Navegação) (CD 12)",
+      "speed": "natação 3 metros (10 pés) (remada)",
+      "items": {
+        "action->Portaged": {
+          "name": "Transportável",
+          "description": "<p>A jangada pode ser carregada por terra por 2 criaturas Médias ou 1 Grande. Essas criaturas ficam sobrecarregadas.</p>"
+        }
+      }
+    },
+    "Rowboat": {
+      "name": "Barco a Remo",
+      "crew": "1 piloto",
+      "pilotingCheck": "Atletismo (CD 16) ou Saber (Navegação) (CD 14)",
+      "speed": "natação 6 metros (20 pés) (remada)",
+      "items": {
+        "action->Portaged": {
+          "name": "Transportável",
+          "description": "<p>O barco a remo pode ser carregado por terra por 2 criaturas Médias ou 1 Grande. Essas criaturas ficam sobrecarregadas.</p>"
+        }
+      }
+    },
+    "Sailing Ship": {
+      "name": "Veleiro",
+      "crew": "1 piloto, 8 tripulantes",
+      "pilotingCheck": "Saber (Navegação) (CD 26), Diplomacia (CD 28) ou Intimidação (CD 28)",
+      "speed": "natação 12 metros (40 pés) (eólica)",
+      "items": {
+        "action->Sluggish": {
+          "name": "Vagaroso",
+          "description": "<p>Este veículo precisa se mover o dobro de seu comprimento para cada curva de 90 graus que fizer.</p>"
+        }
+      }
+    },
+    "Sand Barge": {
+      "name": "Barcaça de Areia",
+      "crew": "1 piloto, 2 tripulantes",
+      "pilotingCheck": "Diplomacia (CD 24), Intimidação (CD 24) ou Saber (Navegação) (CD 22)",
+      "speed": "12 metros (40 pés) (remada, eólica)",
+      "items": {
+        "action->Sand Skimmer": {
+          "name": "Deslizar na Areia",
+          "description": "<p>A barcaça de areia pode se deslocar sobre areia, água e areia movediça com a mesma facilidade, mas não pode atravessar terreno sólido.</p>"
+        }
+      }
+    },
+    "Sand Diver": {
+      "name": "Mergulhador de Areia",
+      "crew": "1 piloto",
+      "description": "<p>Um mergulhador de areia é um veículo com formato que lembra um escorpião e usa reações alquímicas para se propulsionar. A estrutura semelhante a uma cauda atua como dissipador de calor e libera vapores alquímicos atrás do mergulhador enquanto ele escava. Em vez de pinças, ele possui dois mecanismos de escavação na parte dianteira que permitem que cave pela areia.</p>",
+      "pilotingCheck": "Saber de Condução (CD 18) ou Manufatura (CD 20)",
+      "speed": "6 metros (20 pés), escavação 3 metros (10 pés) (alquímica)",
+      "items": {
+        "action->Shard Trail": {
+          "name": "Rastro de Estilhaços",
+          "description": "<p>Um mergulhador de areia só pode @UUID[Compendium.pf2e.actionspf2e.Item.H6v1VgowHaKHnVlG]{Escavar} pela areia, usando o calor e as chamas de seu núcleo alquímico para abrir caminho lentamente. Os vapores alquímicos que deixa para trás ficam presos no subsolo enquanto ele Escava, catalisando temporariamente fragmentos de areia em um subproduto semelhante a vidro. Criaturas que Escavarem por um espaço pelo qual este veículo tenha Escavado nas últimas 24 horas sofrem @Damage[1d12[piercing]] de dano dos estilhaços (@Check[fortitude|dc:17|basic|name:Avoid shards]). Uma criatura que continuar Escavando por um trecho do mesmo espaço pelo qual o mergulhador de areia tenha Escavado recentemente deve continuar tentando este salvamento na primeira vez em cada turno de combate que Escavar pelos estilhaços.</p>"
+        },
+        "action->Sluggish": {
+          "name": "Lento",
+          "description": "<p>Este veículo deve se mover uma distância igual ao dobro de seu comprimento para cada curva de 90 graus que fizer.</p>"
+        }
+      }
+    },
+    "Sand Racer": {
+      "name": "Corredor de Areia",
+      "crew": "1 piloto",
+      "pilotingCheck": "Saber de Condução (CD 30), Manufatura (CD 35) ou Arcanismo (CD 36)",
+      "speed": "27 metros (90 pés) (thasteron)",
+      "items": {
+        "action->Burning Exhaust": {
+          "name": "Exaustão Incandescente",
+          "description": "<p>Tente um teste de Pilotagem de duas ações para Conduzir o corredor de areia.</p>\n<hr />\n<p><strong>Sucesso Crítico</strong> O corredor de areia se move até sua Velocidade e pode fazer curvas normalmente. Escolha até duas criaturas às quais o corredor de areia estava adjacente quando começou este movimento. Ambas as criaturas sofrem @Damage[6d6[fire]] de dano da exaustão incandescente do corredor de areia (@Check[reflex|dc:30|basic]).</p>\n<p><strong>Sucesso</strong> Como sucesso crítico, mas escolha apenas uma criatura.</p>\n<p><strong>Falha</strong> Como sucesso, mas a criatura recebe +4 de bônus de circunstância em seu salvamento de Reflexos, e o corredor de areia se move uma distância igual à sua Velocidade em linha reta.</p>\n<p><strong>Falha Crítica</strong> Você não consegue atingir nenhuma criatura com a exaustão incandescente. O corredor de areia se move uma distância igual à sua Velocidade em linha reta e fica descontrolado.</p>"
+        },
+        "action->Speed Boost": {
+          "name": "Impulso de Velocidade",
+          "description": "<p><strong>Frequência</strong> uma vez a cada 10 minutos</p>\n<hr />\n<p><strong>Efeito</strong> O piloto aciona uma injeção de thasteron diretamente no motor do corredor de areia para aumentar brevemente sua velocidade. Por 1 turno de combate, a Velocidade do corredor de areia se torna 54 metros (180 pés), todos os testes de pilotagem com o corredor de areia recebem o traço imprudente e o piloto recebe +2 de bônus de circunstância em quaisquer testes de Acrobatismo ou pilotagem feitos para transpor desafios específicos. Um impulso de velocidade é extremamente ineficiente e consome combustível suficiente para um dia.</p>"
+        },
+        "action->Exploratory Kit": {
+          "name": "Kit de Exploração",
+          "description": "<p>Corredores de areia foram construídos para auxiliar na exploração de longa distância dos ermos arenosos de Akiton e têm capacidade para armazenar @UUID[Compendium.pf2e.equipment-srd.Item.L9ZV076913otGtiB]{Rações} para sustentar uma criatura Média por 14 dias e combustível para 14 dias. Eles também possuem um pequeno compartimento de armazenamento na parte dianteira, projetado para guardar um @UUID[Compendium.pf2e.equipment-srd.Item.vLGDUFrg4yGzpTQX]{Kit de Reparo} e peças de reposição para os componentes mais delicados do maquinário</p>"
+        }
+      }
+    },
+    "Sandsailer": {
+      "name": "Veleiro de Areia",
+      "crew": "1 piloto, 2 tripulantes",
+      "pilotingCheck": "Atletismo (CD 39), Saber de Condução (CD 34), Saber de Navegação (CD 34) ou Natureza (CD 39)",
+      "speed": "24 metros (80 pés) (vento)"
+    },
+    "Sea Fort": {
+      "name": "Forte Marítimo",
+      "crew": "1 piloto, 8 tripulantes",
+      "description": "<p>Massas descomunais de aço mantidas à tona por magia, os fortes marítimos foram originalmente desenvolvidos pela armada de Corentyn para impor bloqueios. Embora não sejam particularmente rápidos nem manobráveis, sua alta resistência a dano e sua capacidade de ampliar o alcance com muralhas adicionais tornam difícil ignorá-los. Armadas costumam mantê-los ancorados para proteger um canal estreito ou um alvo vulnerável em terra, ou usá-los para proteger embarcações menores e mais ágeis enquanto preparam um ataque.</p>",
+      "pilotingCheck": "Arcanismo (CD 29) ou Saber de Navegação (CD 27)",
+      "speed": "natação 4,5 metros (15 pés) (mágica)",
+      "items": {
+        "action->Extend Blockade": {
+          "name": "Estender Bloqueio",
+          "description": "<p>O piloto desdobra muralhas de aço que se estendem por 15 metros (50 pés) em cada direção a partir do casco do navio, aumentando seu comprimento para 75 metros (250 pés). O forte marítimo só pode Estender Bloqueio enquanto sua Velocidade de natação for 0, e Estender Bloqueio não pode estar ativo ao mesmo tempo que Erguer Muralhas.</p>"
+        },
+        "action->Hunker Down": {
+          "name": "Firmar Posição",
+          "description": "<p>O piloto lança a âncora do forte marítimo, reduzindo sua Velocidade de natação para 0 e fixando-o em sua posição atual no mar. Enquanto estiver ancorado, ele recebe +2 de bônus de circunstância em sua CA e em seus salvamentos de Fortitude. O piloto pode usar esta atividade novamente para içar a âncora.</p>"
+        },
+        "action->Raise Ramparts": {
+          "name": "Erguer Muralhas",
+          "description": "<p>O piloto desdobra muralhas de aço magnetizadas que se estendem a partir das laterais do forte marítimo, aumentando sua altura para 18 metros (60 pés). As muralhas possuem CA 20, Dureza 10 e 80 PV (LQ 40). Graças às runas magnéticas, projéteis de metal disparados contra o forte marítimo atingem primeiro as muralhas e não podem danificar o próprio navio até que elas estejam quebradas. O forte marítimo só pode Erguer Muralhas enquanto sua Velocidade de natação for 0, e Erguer Muralhas não pode estar ativo ao mesmo tempo que Estender Bloqueio. Se as muralhas forem destruídas, Erguer Muralhas não pode ser usado até que elas sejam reparadas.</p>"
+        }
+      }
+    },
+    "Second Kiss": {
+      "name": "Segundo Beijo",
+      "crew": "1 piloto, 3 tripulantes",
+      "description": "<p>O Segundo Beijo é um enorme dirigível rígido. Um invólucro oval de tecido, esticado sobre uma armação de madeira e metal, contém uma dúzia de bolsas seladas de gás floranine que fornecem sustentação para erguer a embarcação no ar. Um par de hélices movidas por mecanismos de relojoaria, montadas em naceles de cada lado da cabine da tripulação, proporciona o movimento para a frente. A tripulação dirige a embarcação com lemes e ailerons em quatro enormes estabilizadores de cauda.</p>",
+      "pilotingCheck": "Saber de Pilotagem (CD 30) ou Manufatura (CD 32)",
+      "speed": "voo 9 metros (30 pés)",
+      "items": {
+        "action->Sluggish": {
+          "name": "Lento",
+          "description": "<p>Este veículo deve se mover uma distância igual ao dobro de seu comprimento para cada curva de 90 graus que fizer.</p>"
+        }
+      }
+    },
+    "Shadow Chaser": {
+      "name": "Caçador de Sombras",
+      "crew": "1 piloto, 4 tripulantes",
+      "description": "<p>Um <em>caçador de sombras</em> pode se mover acima ou abaixo da superfície da água, reunindo informações sobre navios e criaturas aquáticas com magia furtiva. <em>Caçadores de sombras</em> são projetados para observação, em vez de combate direto, e frequentemente atraem perseguidores para confrontos com embarcações de superfície mais bem armadas.</p>",
+      "pilotingCheck": "Arcanismo (CD 24), Saber de Navegação (CD 22) ou Furtividade (CD 24)",
+      "speed": "natação 12 metros (40 pés) (mágica)",
+      "items": {
+        "action->Air Bubble": {
+          "name": "Bolha de Ar",
+          "description": "<p><strong>Frequência</strong> uma vez por hora</p>\n<hr />\n<p><strong>Efeito</strong> O piloto ativa runas que geram uma bolha de ar ao redor do navio por 10 minutos. O ar adensado permite que criaturas a bordo respirem enquanto o caçador de sombras estiver submerso e desvia projéteis, concedendo ao veículo +2 de bônus de circunstância na CA contra ataques físicos à distância.</p>",
+          "selfEffect": "Efeito: Bolha de Ar"
+        },
+        "action->Submerge": {
+          "name": "Submergir",
+          "description": "<p>O <em>caçador de sombras</em> afunda até 6 metros (20 pés) abaixo da superfície da água, ficando @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Ocultado} para todas as criaturas e objetos na superfície. Esta atividade pode ser usada novamente para retornar à superfície e, se o veículo estiver abaixo de outra criatura ou objeto, o contato é tratado como uma colisão.</p>"
+        }
+      }
+    },
+    "Shark Diver": {
+      "name": "Mergulhador Tubarão",
+      "crew": "1 piloto, 4 tripulantes",
+      "pilotingCheck": "Manufatura (CD 30) ou Saber de Pilotagem (CD 28)",
+      "speed": "natação 12 metros (40 pés) (alquímica)",
+      "items": {
+        "action->Electrify": {
+          "name": "Eletrificar",
+          "description": "<p><strong>Frequência</strong> uma vez por minuto</p>\n<hr />\n<p><strong>Efeito</strong> Dois tripulantes realizam, cada um, uma atividade de 2 ações em seu turno para emitir um pulso elétrico, causando @Damage[6d6[electricity]] de dano a todas as criaturas a até @Template[emanation|distance:10]{3 metros (10 pés)} do mergulhador tubarão. A tripulação e os passageiros do mergulhador tubarão não são afetados. As criaturas afetadas devem tentar um salvamento de @Check[fortitude|dc:28|basic].</p>"
+        },
+        "action->Submersible": {
+          "name": "Submersível",
+          "description": "<p>O mergulhador tubarão pode viajar sob a superfície da água e transporta um reservatório de ar suficiente para sustentar 11 criaturas Médias por até 24 horas. O mergulhador tubarão pode alcançar com segurança profundidades de até 90 metros (300 pés). Se estiver quebrado, o mergulhador tubarão perde ar de seu reservatório, reduzindo o ar armazenado em 10 minutos por turno de combate. Um mergulhador tubarão quebrado tem sua profundidade máxima reduzida à metade.</p>"
+        }
+      }
+    },
+    "Siege Barge": {
+      "name": "Barcaça de Cerco",
+      "crew": "1 piloto, 4 tripulantes",
+      "description": "<p>Estas barcaças especiais foram projetadas para sitiar fortalezas e acampamentos inimigos às margens de rios e oceanos. Além de transportar duas armas de cerco enormes e suas guarnições, estas barcaças também carregam diversas pedras e outros projéteis de cerco.</p>",
+      "pilotingCheck": "Natureza (CD 41 a 46, dependendo das criaturas que a puxam) ou Saber de Navegação (CD 39)",
+      "speed": "a Velocidade da criatura mais lenta que a puxa (puxada por 4 criaturas Enormes)",
+      "items": {
+        "action->Space": {
+          "name": "Espaço",
+          "description": "<p>18 metros (60 pés) de comprimento, 9 metros (30 pés) de largura, 6 metros (20 pés) de altura</p>"
+        },
+        "action->Sluggish": {
+          "name": "Lento",
+          "description": "<p>Este veículo deve se mover uma distância igual ao dobro de seu comprimento para cada curva de 90 graus que fizer.</p>"
+        },
+        "action->Weapon Mounts": {
+          "name": "Suportes de Armas",
+          "description": "<p>Este veículo possui dois suportes de armas. No momento da compra, esses suportes estão vazios. Instalar ou remover uma arma de um suporte requer 1 dia, um teste de @Check[crafting|dc:39] bem-sucedido e uma arma apropriada. Os suportes de armas podem ser equipados com armas de cerco à distância de tamanho Enorme ou menor.</p>"
+        }
+      }
+    },
+    "Siege Dragon": {
+      "name": "Dragão de Cerco",
+      "crew": "1 piloto, 3 tripulantes",
+      "description": "<p>Fabricado para parecer, à distância, um dragão corpulento de adamantino, este veículo foi projetado para assustar civis e intimidar exércitos inimigos no campo de batalha abaixo.</p>",
+      "pilotingCheck": "Arcanismo (CD 41), Manufatura (CD 41) ou Saber (Pilotagem) (CD 39)",
+      "speed": "40 voo 36 metros (120 pés) (mecanismo de relógio, mágico, vento)",
+      "items": {
+        "action->Frightful": {
+          "name": "Aterrador",
+          "description": "<p>Uma criatura a até 30 metros (100 pés) de um dragão de cerco no início do turno dela deve obter sucesso em um salvamento de @Check[will|dc:39] ou fica @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{assustada 2}. Independentemente do resultado do salvamento, a criatura fica temporariamente imune a este efeito por 24 horas.</p>"
+        },
+        "action->Weapon Mounts": {
+          "name": "Suportes de Armas",
+          "description": "<p>Este veículo possui um suporte de arma. No momento da compra, esse suporte está vazio. Instalar ou remover uma arma do suporte requer 3 horas, um sucesso em um teste de @Check[crafting|dc:39] e uma arma apropriada. O suporte pode ser equipado com uma arma de cerco à distância Grande ou menor.</p>"
+        }
+      }
+    },
+    "Siege Tower": {
+      "name": "Torre de Cerco",
+      "crew": "1 piloto, 9 empurradores",
+      "description": "<p>A torre de cerco usa propulsão por empurrão, que segue as mesmas regras da propulsão por tração.</p>",
+      "pilotingCheck": "Diplomacia (CD 21), Intimidação (CD 21) ou Saber (Guerra) (CD 19)",
+      "speed": "3 metros (10 pés) (empurrada pelos empurradores da tripulação)",
+      "items": {
+        "action->Sluggish": {
+          "name": "Lerdo",
+          "description": "<p>Este veículo deve se mover o dobro de seu comprimento para cada curva de 90 graus que fizer.</p>"
+        },
+        "action->Tiered": {
+          "name": "Andares",
+          "description": "<p>Uma torre de cerco possui cinco andares. O andar inferior abriga a tripulação, e cada andar acima dele comporta até 10 passageiros. Os andares são projetados especificamente para proteger e concedem cobertura maior a quem estiver dentro da torre de cerco (ou cobertura padrão se a torre de cerco estiver quebrada). Cada andar é conectado ao andar acima por uma escada de 2,1 metros (7 pés).</p>\n<p>A torre de cerco possui um corvo em seu andar mais alto: uma ponte vertical que pode ser baixada para permitir que criaturas atravessem vãos. Baixar o corvo requer um total de 3 ações Interagir. Mover a torre de cerco enquanto o corvo está baixado é extremamente perigoso, especialmente para quem estiver sobre ele. Quando ele está aberto, as criaturas no andar superior não têm cobertura pelo lado do corvo, e as criaturas sobre o corvo baixado só têm cobertura contra ataques vindos de baixo.</p>"
+        }
+      }
+    },
+    "Skimmer": {
+      "name": "Hidrofólio",
+      "crew": "1 piloto, 3 tripulantes",
+      "description": "<p>Esta embarcação de linhas elegantes geralmente se parece com um catamarã veloz. Um par de mecanismos de relógio permite erguer os cascos principais para fora da água, deixando apenas as lâminas estreitas de suas quilhas ligeiramente abaixo da superfície. Isso transforma a embarcação em um hidrofólio ainda mais veloz, dobrando sua Velocidade normal.</p>",
+      "pilotingCheck": "Natureza (CD 30) ou Saber (Navegação) (CD 28)",
+      "speed": "natação 9 metros (30 pés) ou 18 metros (60 pés) usando as asas submersas (vento)",
+      "items": {
+        "action->Deploy Hydrofoil": {
+          "name": "Estender Asas Submersas",
+          "description": "<p>As asas submersas do hidrofólio são estendidas ao puxar uma alavanca, dobrando a Velocidade normal do veículo. Entretanto, isso reduz sua capacidade de manobra, e ele deve se mover o dobro de seu comprimento para cada curva de 90 graus que fizer enquanto as asas submersas estiverem estendidas. O piloto pode usar esta ação novamente para recolher as asas submersas e restaurar a Velocidade e a capacidade de manobra normais do hidrofólio.</p>"
+        }
+      }
+    },
+    "Sky Chariot (Heavy)": {
+      "name": "Biga Celeste (Pesada)",
+      "crew": "1 piloto",
+      "pilotingCheck": "Arcanismo (CD 33), Natureza (CD 33 a 41, dependendo da criatura que a puxa) ou Saber (Pilotagem) (CD 31)",
+      "speed": "a Velocidade de voo da criatura mais lenta que a puxa (puxada por 6 criaturas Grandes, 2 criaturas Enormes ou 1 criatura Imensa)",
+      "tokenName": "Biga Celeste Pesada"
+    },
+    "Sky Chariot (Light)": {
+      "name": "Biga Celeste (Leve)",
+      "crew": "1 piloto",
+      "pilotingCheck": "Arcanismo (CD 25), Natureza (CD 25 a 33, dependendo da criatura que a puxa) ou Saber (Pilotagem) (CD 23)",
+      "speed": "a Velocidade de voo da criatura mais lenta que a puxa (puxada por 2 criaturas Grandes ou 1 criatura Enorme)",
+      "tokenName": "Biga Celeste Leve"
+    },
+    "Sky Chariot (Medium)": {
+      "name": "Biga Celeste (Média)",
+      "crew": "1 piloto",
+      "pilotingCheck": "Arcanismo (CD 29), Natureza (CD 29 a 37, dependendo da criatura que a puxa) ou Saber (Pilotagem) (CD 27)",
+      "speed": "a Velocidade de voo da criatura mais lenta que a puxa (puxada por 4 criaturas Grandes, 2 criaturas Enormes ou 1 criatura Imensa)",
+      "tokenName": "Biga Celeste Média"
+    },
+    "Sky Chariot, Armored": {
+      "name": "Biga Celeste, Blindada",
+      "crew": "1 piloto, 2 tripulantes",
+      "description": "<p>Este veículo aberto é construído de forma semelhante a um trenó, com quatro rodas no lugar dos patins e um par de grandes asas que se estendem de suas laterais. O corpo de madeira do veículo é blindado para proteger os ocupantes, que podem disparar armas portáteis por cima das amuradas e receber cobertura contra ataques à distância.</p>",
+      "pilotingCheck": "Arcanismo (CD 34), Natureza (CD 34 a 42, dependendo da criatura que a puxa) ou Saber (Pilotagem) (CD 32)",
+      "speed": "a Velocidade de voo da criatura mais lenta que a puxa (puxada por 6 criaturas Grandes, 2 criaturas Enormes ou 1 criatura Imensa)",
+      "items": {
+        "action->Alchemical Launcher": {
+          "name": "Lançador Alquímico",
+          "description": "<p>Dois tripulantes realizam, cada um em seu turno, uma atividade de 3 ações para lançar uma enorme mistura alquímica da biga. A mistura explode com o impacto, causando @Damage[10d6[fire]|options:area-damage] de dano a cada criatura em uma @Template[type:burst|distance:15]{explosão de 4,5 metros (15 pés)} a até 15 metros (50 pés) de distância (salvamento básico de @Check[reflex|dc:30|basic]).</p>"
+        }
+      }
+    },
+    "Sled": {
+      "name": "Trenó",
+      "crew": "1 piloto",
+      "pilotingCheck": "Saber (Condução) (CD 14) ou Natureza (CD 16 a CD 24, dependendo da criatura que o puxa)",
+      "speed": "a Velocidade da criatura mais lenta que o puxa (puxado por 2 criaturas Médias ou 4 criaturas Pequenas)",
+      "items": {
+        "action->Ice Traverser": {
+          "name": "Travessia no Gelo",
+          "description": "<p>Gelo e neve não são terreno difícil para um trenó, mas todos os outros terrenos são terreno difícil para ele.</p>"
+        },
+        "action->Sluggish": {
+          "name": "Lerdo",
+          "description": "<p>Este veículo deve se mover o dobro de seu comprimento para cada curva de 90 graus que fizer.</p>"
+        }
+      }
+    },
+    "Sleigh": {
+      "name": "Trenó",
+      "crew": "1 piloto",
+      "pilotingCheck": "Saber de Condução (CD 15) ou Natureza (CD 17 a CD 25, dependendo da criatura que o puxa)",
+      "speed": "a Velocidade da criatura mais lenta que o puxa (puxado por 2 criaturas Grandes ou 6 criaturas Médias)",
+      "items": {
+        "action->Ice Traverser": {
+          "name": "Travessia no Gelo",
+          "description": "<p>Gelo e neve não são terreno difícil para um trenó, mas todos os outros terrenos são terreno difícil para ele.</p>"
+        },
+        "action->Sluggish": {
+          "name": "Lento",
+          "description": "<p>Este veículo deve se mover o dobro de seu comprimento para cada curva de 90 graus que fizer.</p>"
+        }
+      }
+    },
+    "Smuggler's Speronara": {
+      "name": "Speronara de Contrabandista",
+      "crew": "1 piloto, 2 tripulantes, 4 remadores",
+      "description": "<p>Esta embarcação mercante não possui convés e tem apenas um mastro. Seu casco relativamente raso permite armazenar carga, mas também contém vários compartimentos escondidos para contrabandear mercadorias ilícitas.</p>",
+      "pilotingCheck": "Saber de Navegação (CD 23), Diplomacia (CD 25) ou Intimidação (CD 25)",
+      "speed": "natação 9 metros (30 pés) (remos, vento)",
+      "items": {
+        "action->Maneuverable": {
+          "name": "Manobrável",
+          "description": "<p>Com uma equipe completa de remadores qualificados, uma speronara movida a remos pode fazer curvas rapidamente, girar no lugar e até remar para trás. Cada curva de 90 graus feita em uma distância inferior ao comprimento do veículo custa 1,5 metro (5 pés) adicional de movimento. Ela pode remar para trás até a metade de sua Velocidade e não pode fazer curvas enquanto rema para trás.</p>"
+        },
+        "action->Smuggling Compartments": {
+          "name": "Compartimentos de Contrabando",
+          "description": "<p>A speronara pode armazenar até 20 de Volume de itens em compartimentos secretos que exigem um teste de @Check[perception|dc:23] bem-sucedido para serem encontrados.</p>"
+        }
+      }
+    },
+    "Snail Coach": {
+      "name": "Carruagem Caracol",
+      "crew": "1 piloto",
+      "description": "<p>Com o formato do animal que lhe dá nome, uma carruagem caracol é um vagão movido por uma combinação de magia e adesivos alquímicos, com uma carapaça externa rígida que o protege de ataques. O rastro adesivo permite que ela escale e dificulta a passagem de adversários que a perseguem.</p>",
+      "pilotingCheck": "Saber de Condução (CD 23) ou Manufatura (CD 25)",
+      "speed": "4,5 metros (15 pés), escalada 4,5 metros (15 pés) (alquímico, mágico)",
+      "items": {
+        "action->Adhesive Secretions": {
+          "name": "Secreções Adesivas",
+          "description": "<p>Este veículo secreta um adesivo alquímico que lhe permite aderir a superfícies sólidas e escalá-las. Os espaços por onde a carruagem caracol passa se tornam terreno difícil por 1 turno de combate. Qualquer criatura que encerrar seu turno sobre o adesivo deve obter sucesso em um @Check[reflex|dc:23|name:Avoid adhesive] ou sofrer uma penalidade de estado de –3 metros (–10 pés) em suas Velocidades por 1 turno de combate. Em uma falha crítica, a criatura também fica @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{Imobilizada} por 1 turno de combate ([[/act escape dc=23]]).</p>"
+        }
+      }
+    },
+    "Speedster": {
+      "name": "Velocista",
+      "crew": "1 piloto",
+      "description": "<p>Um velocista é um chassi alquímico leve e aerodinâmico que combina mecanismos de engrenagens e propulsão a vapor. Seu formato lembra um cavalo ou outra criatura adaptada à velocidade. Velocistas são construídos para manter um ritmo acelerado, que pode aumentar ainda mais por breves períodos ao liberar a pressão de vapor acumulada para uma arrancada extra.</p>",
+      "pilotingCheck": "Saber de Condução (CD 27) ou Manufatura (CD 29)",
+      "speed": "15 metros (50 pés) (alquímico, mecânico)",
+      "items": {
+        "action->Speed Boost": {
+          "name": "Impulso de Velocidade",
+          "description": "<p>O piloto libera a pressão acumulada no motor alquímico a vapor do velocista para aumentar temporariamente sua velocidade. Por [[/r 1d4 #rounds]]{1d4 turnos de combate}, a Velocidade do velocista se torna 24 metros (80 pés), e todas as ações de movimento que o piloto realizar recebem o traço imprudente. Quando o piloto realiza uma ação que já teria o traço imprudente, ele usa o resultado um grau de sucesso pior que o obtido no teste de pilotagem. O velocista não pode usar Impulso de Velocidade novamente por 1 hora, pois a pressão precisa de tempo para se acumular.</p>"
+        },
+        "action->Streamlined": {
+          "name": "Aerodinâmico",
+          "description": "<p>Este veículo leve não possui espaço adicional para armazenar carga.</p>"
+        },
+        "action->Wind-Up": {
+          "name": "Dar Corda",
+          "description": "<p>10 minutos para dar corda, 2 horas de funcionamento, CD 28, modo de espera</p>"
+        }
+      }
+    },
+    "Steam Cart": {
+      "name": "Carroça a Vapor",
+      "crew": "1 piloto",
+      "description": "<p>Uma carroça a vapor se parece com uma carroça equipada com um caldeirão alquímico que produz vapor para movimentá-la por meio de um motor simples.</p>",
+      "pilotingCheck": "Saber de Condução (CD 16) ou Manufatura (CD 18)",
+      "speed": "7,5 metros (25 pés) (alquímico)",
+      "items": {
+        "action->Steam Cloud": {
+          "name": "Nuvem de Vapor",
+          "description": "<p>Sempre que a carroça a vapor sofre dano de colisão, seu motor expele uma nuvem densa de vapor em uma @Template[emanation|distance:5]{emanação de 1,5 metro (5 pés)}. A carroça a vapor e todas as criaturas no vapor ficam @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Ocultadas}, e criaturas fora do vapor ficam ocultadas para criaturas dentro dele. O vapor se dissipa em 1 turno de combate.</p>"
+        }
+      }
+    },
+    "Steam Giant": {
+      "name": "Gigante a Vapor",
+      "crew": "1 piloto, 3 tripulantes",
+      "pilotingCheck": "Saber de Condução (CD 32) ou Manufatura (CD 34)",
+      "speed": "6 metros (20 pés) (alquímico)",
+      "items": {
+        "action->Flame Jet": {
+          "name": "Jato de Chamas",
+          "description": "<p>Dois tripulantes realizam, cada um, uma atividade de 3 ações em seu turno para produzir uma rajada de chamas que irrompe ao final do turno do segundo personagem, a partir de qualquer canto de qualquer espaço ocupado pelo gigante a vapor. As chamas causam @Damage[6d8[fire]] de dano a cada criatura em um @Template[cone|distance:30]{cone de 9 metros (30 pés)} (salvamento básico de @Check[reflex|dc:32|basic]). O jato de chamas para de funcionar se o gigante a vapor estiver quebrado.</p>"
+        }
+      }
+    },
+    "Steam Trolley": {
+      "name": "Vagão a Vapor",
+      "crew": "1 piloto, 1 tripulante",
+      "description": "<p>Um vagão a vapor é essencialmente uma carroça a vapor muito maior, com um caldeirão alquímico mais robusto e uma fornalha que alimentam um motor a vapor maior.</p>",
+      "pilotingCheck": "Saber de Condução (CD 19) ou Manufatura (CD 21)",
+      "speed": "7,5 metros (25 pés) (alquímico)"
+    },
+    "Steam Turtle": {
+      "name": "Tartaruga a Vapor",
+      "crew": "1 piloto, 3 tripulantes",
+      "description": "<p>Este veículo aquático fortemente blindado se assemelha a uma tartaruga marinha imensa coberta de placas de aço. A tartaruga a vapor foi projetada para desembarques em praias e ataques a instalações portuárias. Após desativar as fortificações inimigas, ela estende uma longa prancha de embarque para que as tropas desembarquem e assumam suas posições.</p>",
+      "pilotingCheck": "Manufatura (CD 37) ou Saber de Navegação (CD 35)",
+      "speed": "natação 9 metros (30 pés) (alquímico)",
+      "items": {
+        "action->Space": {
+          "name": "Espaço",
+          "description": "<p>24 metros (80 pés) de comprimento, 15 metros (50 pés) de largura, 12 metros (40 pés) de altura</p>"
+        },
+        "action->Sluggish": {
+          "name": "Lento",
+          "description": "<p>Este veículo deve se mover o dobro de seu comprimento para cada curva de 90 graus que fizer.</p>"
+        },
+        "action->Release Steam": {
+          "name": "Liberar Vapor",
+          "description": "<p><strong>Frequência</strong> uma vez por hora</p>\n<hr />\n<p><strong>Efeito</strong> Dois tripulantes realizam, cada um, uma atividade de 3 ações em seu turno para liberar uma enorme quantidade de vapor acumulado ao redor do veículo, causando @Damage[11d6[fire]|options:area-damage] de dano a cada criatura em uma @Template[type:emanation|distance:10]{emanação de 3 metros (10 pés)} (salvamento básico de @Check[reflex|dc:35|basic]). O mecanismo de liberação para de funcionar se o veículo estiver quebrado.</p>"
+        }
+      }
+    },
+    "Steelstone Assault Engine": {
+      "name": "Máquina de Assalto de Pedra-Aço",
+      "crew": "1 piloto, 5 tripulantes",
+      "description": "<p>Este veículo movido a vapor possui oito eixos, cada um com um par de enormes rodas de metal com cravos, acionadas de forma independente e capazes de subir e descer individualmente. Isso permite que a máquina mantenha uma velocidade constante mesmo em terreno difícil. Sobre o veículo há um suporte giratório de arma equipado com um canhão de pedra-aço.</p>",
+      "pilotingCheck": "Manufatura (CD 41) ou Saber de Condução (CD 39)",
+      "speed": "7,5 metros (25 pés) (alquímico, mecânico)"
+    },
+    "Strider": {
+      "name": "Andador",
+      "crew": "1 piloto",
+      "pilotingCheck": "Arcanismo (CD 25), Manufatura (CD 25), Saber de Engenharia (CD 23) ou Saber de Pilotagem (CD 23)",
+      "speed": "9 metros (30 pés) (alquímico, mágico)",
+      "items": {
+        "action->Long Reach": {
+          "name": "Alcance Longo",
+          "description": "<p>O andador pode atravessar uma abertura de até 9 metros (30 pés) de largura ao Andar sobre ela.</p>"
+        }
+      }
+    },
+    "The Dark Prince": {
+      "name": "O Príncipe Sombrio",
+      "crew": "1 piloto, 50 tripulantes",
+      "description": "<p>Um imenso navio de guerra vermelho e negro, o <em>Príncipe Sombrio</em> ostenta uma imponente figura de proa de Asmodeus e rostos aterrorizantes esculpidos ao longo de suas amuradas. Ele patrulha a região ao redor do Arch of Aroden, mantendo as águas livres de piratas e inimigos.</p>",
+      "pilotingCheck": "Saber de Navegação (CD 40), Diplomacia (CD 42) ou Intimidação (CD 42)",
+      "speed": "natação 6 metros (20 pés) (vento)",
+      "items": {
+        "action->Dreadful Aura": {
+          "name": "Aura Terrível",
+          "description": "<p>A nau capitânia da marinha de Cheliax exala uma atmosfera malévola. No início de seus turnos ou quando entram na aura, criaturas inimigas a bordo do navio e criaturas inimigas dentro de uma @Template[type:emanation|distance:300]{emanação de 90 metros (300 pés)} que possam ver o navio devem obter sucesso em um salvamento de @Check[will|dc:39] ou ficam @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Assustadas 1} (ou @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Assustadas 2} em uma falha crítica). Independentemente do resultado, a criatura fica temporariamente imune a esta aura por 1 minuto. Entretanto, uma criatura inimiga a bordo não pode reduzir sua condição assustado para menos de 1 até deixar o navio.</p>"
+        },
+        "action->Weapon Mounts": {
+          "name": "Suportes de Armas",
+          "description": "<p>Este veículo possui 6 suportes de armas, três de cada lado. No momento da compra, esses suportes estão vazios. Instalar ou remover uma arma de um suporte requer 1 dia, um teste bem-sucedido de @Check[crafting|dc:40] e uma arma apropriada. Os suportes podem ser equipados com armas de cerco à distância Enormes ou menores.</p>"
+        }
+      }
+    },
+    "Titanic Stomper": {
+      "name": "Pisoteador Titânico",
+      "crew": "1 piloto, 3 tripulantes",
+      "description": "<p>Entre os veículos mais perigosos criados em Ustalav com uma combinação de magia e da nova tecnologia stasiana, o pisoteador titânico tem a forma de um lagarto ou behir longo e sinuoso, com bobinas stasianas cuidadosamente posicionadas e oito grandes pernas que pisoteiam o chão. Os pisoteadores titânicos foram concebidos para devastar os exércitos de mortos-vivos. Existem apenas dois, o que os torna quase únicos, e os esforços para criar mais foram frustrados: alguns dos inventores essenciais foram mortos ao tentar desenvolver uma tecnologia sucessora, uma armadura mecanizada menor, porém mais poderosa, chamada Grobelarch, que acabou entrando em frenesi e matando seus criadores.</p>",
+      "pilotingCheck": "Saber de Condução (CD 34) ou Manufatura",
+      "speed": "12 metros (40 pés), (elétrico, mágico)",
+      "items": {
+        "action->Bolt Blast": {
+          "name": "Rajada de Relâmpagos",
+          "description": "<p>Dois tripulantes realizam, cada um em seu turno, uma atividade de três ações para disparar uma linha de relâmpagos ao final do turno do segundo personagem. Essa linha de relâmpagos irrompe da frente do pisoteador titânico em um ângulo à escolha dos tripulantes e causa @Damage[5d12[electricity]] de dano a cada criatura em uma linha de 36 metros (120 pés) (@Check[reflex|dc:34|basic|name:Avoid the blast]). A Rajada de Relâmpagos deixa de funcionar se o pisoteador titânico estiver @UUID[Compendium.pf2e.conditionitems.Item.6dNUvdb1dhToNDj3]{Quebrado}.</p>"
+        },
+        "action->Electrical Absorption": {
+          "name": "Absorção Elétrica",
+          "description": "<p><strong>Acionamento</strong> O pisoteador titânico é alvo de um efeito que causa dano de eletricidade ou está na área dele</p>\n<hr />\n<p><strong>Efeito</strong> O piloto usa sua reação para ativar as bobinas stasianas, que canalizam a eletricidade para o motor elétrico do pisoteador titânico. Na próxima vez que a Rajada de Relâmpagos for usada no próximo minuto, o dano que ela causa aumenta para @Damage[7d12[electricity]] de dano.</p>"
+        },
+        "action->Quaking Step": {
+          "name": "Passo Sísmico",
+          "description": "<p>O chão treme a cada passo de um pisoteador titânico. Sempre que este veículo se move, criaturas no chão a até 6 metros (20 pés) do trajeto de seu movimento devem tentar um salvamento de @Check[reflex|dc:32|name:Stay standing]. Em uma falha, elas ficam @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Desprevenidas} por 1 turno de combate e, em uma falha crítica, são derrubadas e ficam @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Prostradas}.</p>"
+        }
+      }
+    },
+    "Two-Person Submersible": {
+      "name": "Submersível para Duas Pessoas",
+      "crew": "1 piloto",
+      "description": "<p>Este veículo mecânico pode viajar logo abaixo da superfície da água por curtos períodos para contornar bloqueios inimigos ou desembarcar discretamente em praias inimigas.</p>",
+      "pilotingCheck": "Manufatura (CD 18) ou Saber de Navegação (CD 16)",
+      "speed": "natação 6 metros (20 pés) (mecânico)",
+      "items": {
+        "action->Wind-Up": {
+          "name": "Dar Corda",
+          "description": "<p>30 minutos para dar corda, 3 horas de funcionamento, [[/act disable-device dc=16]]{CD 16}, modo de espera</p>\n<hr />\n<p>Para que um mecanismo possa agir, outra criatura deve lhe dar corda com uma chave exclusiva. Isso leva 1 minuto. Após receber corda, ele permanece em funcionamento pelo tempo indicado, geralmente 24 horas. Depois disso, deixa de perceber seus arredores e não pode agir até receber corda novamente. Algumas habilidades dos mecanismos exigem que eles consumam parte do tempo de funcionamento restante. Eles não podem consumir mais tempo do que possuem e desligam imediatamente quando o tempo restante chega a 0. Se não estiver claro quando um mecanismo recebeu corda pela última vez, a maioria dos responsáveis por mecanismos dá corda em todos eles em um horário fixo, normalmente às 8 horas da manhã.</p>\n<p>Um mecanismo cuja entrada Dar Corda indique modo de espera pode entrar nesse modo como uma atividade de 3 ações. Seu tempo de funcionamento não diminui no modo de espera, mas ele pode perceber seus arredores (sofrendo –2 de penalidade em Percepção). Ele não pode agir, com uma exceção: quando percebe uma criatura, pode sair do modo de espera como uma reação (rolando iniciativa, se apropriado).</p>\n<p>Uma criatura pode tentar Desabilitar Dispositivo para reduzir a corda de um mecanismo (com a CD indicada na entrada Dar Corda). Para cada sucesso, o mecanismo perde 1 hora de funcionamento. Isso pode ser feito mesmo que o mecanismo esteja no modo de espera.</p>"
+        },
+        "action->Submersible": {
+          "name": "Submersível",
+          "description": "<p>Este veículo pode viajar logo abaixo da superfície da água.</p>"
+        }
+      }
+    },
+    "Undersurf Boat": {
+      "name": "Barco Submersível",
+      "crew": "1 piloto, 2 remadores",
+      "description": "<p>Semelhante a um grande caiaque a remo com escotilhas que podem ser fechadas, o barco submersível foi projetado por construtores navais azarketis para navegar sobre e sob as ondas.</p>",
+      "pilotingCheck": "Saber de Navegação (CD 20), Diplomacia (CD 22), Intimidação (CD 22) ou Natureza (CD 22)",
+      "speed": "natação 9 metros (30 pés) (remos)",
+      "items": {
+        "action->Submersible": {
+          "name": "Submersível",
+          "description": "<p>Este veículo pode viajar abaixo da superfície da água, geralmente a uma profundidade máxima de 18 metros (60 pés). Embora seja fechado, ele não é estanque, portanto, tripulantes e passageiros devem prender a respiração ou ser capazes de respirar debaixo d'água.</p>"
+        }
+      }
+    },
+    "Velocipede": {
+      "name": "Velocípede",
+      "crew": "1 piloto",
+      "pilotingCheck": "Atletismo (CD 15), Saber de Pilotagem (CD 17)",
+      "speed": "A Velocidade do piloto (pedais [como remos])",
+      "items": {
+        "action->Fragile": {
+          "name": "Frágil",
+          "description": "<p>Conduzir o velocípede em terreno difícil aumenta a CD em mais 2 e recebe o traço imprudente.</p>"
+        },
+        "action->Portable": {
+          "name": "Portátil",
+          "description": "<p>Uma criatura Média pode puxar o velocípede pelo chão sobre sua roda. A criatura fica sobrecarregada.</p>"
+        }
+      }
+    },
+    "Vonthos's Golden Bridge": {
+      "name": "Ponte Dourada de Vonthos",
+      "crew": "1 piloto",
+      "description": "<p>Manufaturado pelo mago Vonthos como parte de seus preparativos para tentar o Teste da Pedra Estelar em Absalom, este estranho veículo é considerado uma maravilha mágica e tecnológica. A Ponte Dourada de Vonthos é uma esfera voadora composta por um trono cercado por vários anéis mecânicos cobertos de ouro e gemas, infundidos com poderosas abjurações adaptativas que lhe concedem habilidades únicas.</p>",
+      "pilotingCheck": "Saber de Condução (CD 36) ou Arcanismo (CD 38)",
+      "speed": "voo 12 metros (40 pés) (mecânico, mágico)",
+      "items": {
+        "action->Captivating Wealth": {
+          "name": "Riqueza Cativante",
+          "description": "<p>12 metros (40 pés). O ouro, as gemas e os demais adornos desta esfera voadora emitem um esplendor cintilante capaz de cativar criaturas. Cada criatura que começar seu turno dentro da aura deve tentar um salvamento de @Check[will|dc:36|traits:magic]; em uma falha, a criatura fica @UUID[Compendium.pf2e.conditionitems.Item.AdPVz7rbaVSRxHFg]{Fascinada} e @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Estupefata 2} enquanto permanecer dentro da aura. Uma criatura que obtiver sucesso fica temporariamente imune por 1 hora. Cada vez que Defesa Prismática é ativada, a área de Riqueza Cativante é reduzida em 3 metros (10 pés) por 1 hora, até um mínimo de 0 metros (0 pés).</p>"
+        },
+        "action->Protective Barrier": {
+          "name": "Barreira Protetora",
+          "description": "<p>Embora os anéis giratórios do veículo não cubram completamente o piloto, eles oferecem uma proteção incrível, mantendo magicamente a temperatura interna e atenuando ataques físicos. O piloto fica protegido contra frio severo, calor severo, frio extremo e calor extremo. O piloto também recebe resistência 10 a todo dano físico (exceto adamantino).</p>\n<p>@UUID[Compendium.pf2e.equipment-effects.Item.exwQF6E1FWmuxwBc]{Efeito: Barreira Protetora}</p>"
+        },
+        "action->Prismatic Defense": {
+          "name": "Defesa Prismática",
+          "description": "<p>O piloto canaliza o poder das gemas mágicas escondidas entre os adornos extravagantes deste veículo para lhe conceder defesas adicionais. Este veículo recebe resistência 20 a um dos seguintes tipos de dano de energia: ácido, frio, eletricidade, fogo, força ou sônico. Essa imunidade dura até que Defesa Prismática seja ativada novamente.</p>"
+        },
+        "action->Wind-Up": {
+          "name": "Dar Corda",
+          "description": "<p>10 minutos para dar corda, 1 hora de funcionamento, CD 37, modo de espera</p>"
+        }
+      }
+    },
+    "Wagon": {
+      "name": "Carroça",
+      "crew": "1 piloto",
+      "pilotingCheck": "Saber de Condução (CD 15) ou Natureza (CD 17 a CD 25, dependendo da criatura que a puxa)",
+      "speed": "a Velocidade da criatura mais lenta que a puxa (puxada por 2 criaturas Grandes)"
+    },
+    "War Strider": {
+      "name": "Caminhante de Guerra",
+      "crew": "1 piloto, 5 tripulantes",
+      "description": "<p>Este veículo imenso movido a vapor lembra um inseto gigante com seis pernas articuladas e uma torre bulbosa, capaz de girar 360 graus para apontar suas armas frontais contra inimigos em qualquer direção. Há aberturas para armas em ambos os lados da cabeça, que parecem olhos. Suas longas pernas mecanizadas permitem que ele transponha obstáculos e atravesse abismos largos com facilidade.</p>",
+      "pilotingCheck": "Manufatura (CD 40) ou Saber de Condução (CD 38)",
+      "speed": "9 metros (30 pés) (alquímico, mecânico), ignora terreno difícil",
+      "items": {
+        "action->Weapon Mounts": {
+          "name": "Suportes para Armas",
+          "description": "<p>Este veículo tem dois suportes frontais para armas. No momento da compra, esses suportes estão vazios. Instalar ou remover uma arma de um suporte requer 1 dia, um sucesso em um teste de @Check[crafting|dc:37] e uma arma apropriada. Os suportes podem ser equipados com armas de cerco à distância Enormes ou menores.</p>"
+        },
+        "action->Long Stride": {
+          "name": "Passada Longa",
+          "description": "<p>Um caminhante de guerra pode transpor uma abertura de até 9 metros (30 pés) de largura durante uma ação de movimento, desde que ainda tenha movimento suficiente.</p>"
+        }
+      }
+    },
+    "War Wagon": {
+      "name": "Carroça de Guerra",
+      "crew": "1 piloto, 1 tripulante",
+      "description": "<p>Frequentemente adornada com espigões e outras contramedidas defensivas, uma carroça de guerra é uma visão intimidadora em qualquer campo de batalha. Ela pode transportar soldados e uma arma de cerco.</p>",
+      "pilotingCheck": "Saber de Condução (CD 24) ou Natureza (CD 26 a CD 34, dependendo das criaturas que a puxam",
+      "speed": "a Velocidade da criatura mais lenta que a puxa (puxada por 6 criaturas Grandes)",
+      "items": {
+        "action->Weapon Mounts": {
+          "name": "Suportes para Armas",
+          "description": "<p>Este veículo tem um suporte para arma. No momento da compra, o suporte está vazio. Instalar ou remover uma arma de um suporte requer 1 dia, um sucesso em um teste de @Check[crafting|dc:24] e uma arma apropriada. Este suporte pode ser equipado com uma arma de cerco à distância Grande ou menor.</p>"
+        },
+        "action->Countermeasures": {
+          "name": "Contramedidas",
+          "description": "<p>Uma criatura que Golpear uma carroça de guerra com uma arma corpo a corpo sem alcance ou com um ataque desarmado sofre @Damage[3d8[piercing]] de dano (salvamento básico de @Check[reflex|dc:24|basic]).</p>"
+        }
+      }
+    },
+    "Yellow-Sailed Schooner": {
+      "name": "Escuna de Velas Amarelas",
+      "crew": "1 piloto, 10 tripulantes",
+      "description": "<p>Originária de Okeno, esta escuna costuma manter sua afiliação em segredo até se aproximar o suficiente para uma abordagem e desfraldar suas velas cor de açafrão.</p>",
+      "pilotingCheck": "Saber de Navegação (CD 26), Diplomacia (CD 28) ou Intimidação (CD 28)",
+      "speed": "natação 9 metros (30 pés) (vento)",
+      "items": {
+        "action->Unfurl Yellow Sails": {
+          "name": "Desfraldar Velas Amarelas",
+          "description": "<p>Ao puxar uma corda, o piloto ou um dos tripulantes desfralda as velas amarelas pelas quais os piratas de Okeno são tão infames. Cada criatura inimiga em uma @Template[type:emanation|distance:100]{emanação de 30 metros (100 pés)} que puder ver as velas deve obter sucesso em um salvamento de @Check[will|dc:26] ou ficar @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Assustado 1} (ou @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Assustado 2} em uma falha crítica). Independentemente do resultado do salvamento, a criatura fica temporariamente imune a Desfraldar Velas Amarelas por 24 horas.</p>"
+        }
+      }
+    }
+  }
+}

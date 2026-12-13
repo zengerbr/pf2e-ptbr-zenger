@@ -1,0 +1,825 @@
+{
+  "label": "Perigos",
+  "mapping": {
+    "description": {
+      "converter": "translateActorDescription",
+      "path": "system.details.description"
+    },
+    "disable": "system.details.disable",
+    "hpDetails": "system.attributes.hp.details",
+    "items": {
+      "converter": "translateActorItems",
+      "path": "items"
+    },
+    "name": {
+      "converter": "translateDualLanguage",
+      "path": "name"
+    },
+    "portrait": {
+      "converter": "updateActorImage",
+      "path": "img"
+    },
+    "reset": "system.details.reset",
+    "routine": "system.details.routine",
+    "source": {
+      "converter": "translateSource",
+      "path": "system.details.publication.title"
+    },
+    "stealth": "system.attributes.stealth.details",
+    "tokenImage": {
+      "converter": "updateTokenImage",
+      "path": "prototypeToken.texture.src"
+    },
+    "tokenName": {
+      "converter": "translateTokenName",
+      "path": "prototypeToken.name"
+    }
+  },
+  "entries": {
+    "Armageddon Orb": {
+      "name": "Orbe do armagedon",
+      "description": "<p>Um orbe vermelho revoluto, forjado a partir de uma gota do sangue do deus Rovagug, faz chover fogo do céu quando uma condição específica é atendida.</p>",
+      "disable": "<p>@Check[thievery|dc:48|name:Imbue Thieves' Tools|traits:action:disable-a-device] (lendário) para imbuir um conjunto de ferramentas de ladrão com aspectos representando Asmodeus e Sarenrae e usá-los para drenar o poder do orbe ao longo de 10 minutos; o personagem que fizer este teste sofre @Damage[5[fire]] de dano a cada turno de combate até que o orbe se esgote</p>",
+      "stealth": "ou <em>detectar magia</em>",
+      "items": {
+        "action->Burn It All": {
+          "name": "Queimar Tudo",
+          "description": "<p><strong>Acionamento</strong> Uma condição especial definida pelo criador da armadilha ocorre, normalmente o evento de sua morte.</p>\n<hr />\n<p><strong>Efeito</strong> Chove fogo do céu em um raio de 150 quilômetros (100 milhas), causando @Damage[10d6[fire]] de dano a criaturas e objetos que estiverem na área. Cada criatura ou objeto pode tentar um salvamento @Check[reflex|dc:46|basic]. Qualquer criatura reduzida a 0 PV por esse dano morre instantaneamente. Isso não é dano suficiente para queimar completamente uma floresta ou destruir uma montanha ou cidade inteira, mas normalmente mata a maioria das criaturas.</p>"
+        }
+      }
+    },
+    "Banshee's Symphony": {
+      "name": "Sinfonia da Banshee",
+      "description": "<p>Uma magia <em>lamento da banshee</em> magicamente contagiosa está aprisionada na laringe de um elfo mumificado e invisível.</p>",
+      "disable": "<p>@Check[thievery|dc:42|name:Pierce Larynx|traits:action:disable-a-device] (mestre) para perfurar a laringe invisível com tamanha precisão que a magia se dissipa aos poucos antes que a armadilha seja ativada, @Check[thievery|dc:44|name:Deconstruct Larynx|traits:action:disable-a-device] (lendário) três vezes para desmontar a laringe enquanto a armadilha estiver ativa de forma a desfazer a magia, ou CD de magia 38 (9º ranque) para neutralizar o <em>lamento da banshee</em> antes que a armadilha seja ativada</p>",
+      "reset": "<p>A armadilha encerra seu efeito quando não consegue fazer uma criatura gritar (normalmente porque nenhuma criatura falhou no salvamento no turno anterior ou porque todas as criaturas já obtiveram um sucesso crítico). Ela então se reajusta ao longo de 24 horas, enquanto um novo grito se acumula na laringe mumificada.</p>",
+      "routine": "<p>(1 ação) A armadilha usa sua ação para forçar uma criatura aleatória que falhou no salvamento contra <em>lamento da banshee</em> no turno anterior a emitir um <em>lamento da banshee</em> com as mesmas estatísticas do primeiro. A criatura emite o lamento mesmo que esteja morta ou seja incapaz de falar, independentemente de sua distância da armadilha. Diferentemente da conjuração da magia, a condição drenado das magias <em>lamento da banshee</em> desta armadilha aumenta os valores da condição drenado dos alvos. Uma criatura que obtiver um sucesso crítico em qualquer um de seus salvamentos ainda pode ser afetada pela armadilha em turnos de combate futuros, mas não pode ser forçada por ela a emitir um lamento.</p>",
+      "stealth": "<p>(lendário)</p>",
+      "items": {
+        "action->Scream": {
+          "name": "Gritar",
+          "description": "<p><strong>Acionamento</strong> Três ou mais criaturas vivas permanecem a até 30 metros (100 pés) da armadilha por 6 segundos ou mais.</p>\n<hr />\n<p><strong>Efeito</strong> A armadilha libera um <em>lamento da banshee</em> arcano (CD 40) com uma emanação de 30 metros (100 pés) de raio em vez de 12 metros (40 pés), tendo todas as criaturas vivas na área como alvos, e joga a iniciativa.</p>"
+        }
+      }
+    },
+    "Bloodthirsty Urge": {
+      "name": "Impulso sanguinário",
+      "description": "<p>Um objeto assombrado pelos ecos de uma mente cruel tenta matar alguém que se aproxima.</p>",
+      "disable": "<p>@Check[religion|dc:29|name:Exorcise Spirit] (mestre) para exorcizar o espírito ou @Check[diplomacy|dc:31|name:Talk Down the Spirit] (especialista) para acalmá-lo</p>",
+      "stealth": "<p>(treinado)</p>",
+      "items": {
+        "action->Quietus": {
+          "name": "Libertação da Vida",
+          "description": "<p><strong>Acionamento</strong> Uma criatura se move a até 3 metros (10 pés) do objeto assombrado</p>\n<hr />\n<p><strong>Efeito</strong> A assombração assume o controle da criatura que a acionou, forçando-a a atacar a si mesma. A criatura precisa fazer um salvamento de @Check[will|dc:29].</p>\n<hr />\n<p><strong>Sucesso crítico</strong> O alvo não é afetado.</p>\n<p><strong>Sucesso</strong> O alvo faz um Golpe contra si mesmo e acerta automaticamente; além de ficar @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{assustado 1}.</p>\n<p><strong>Falha</strong> O alvo faz um Golpe contra si mesmo e acerta automaticamente um acerto crítico; além de ficar @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{assustado 2}.</p>\n<p><strong>Falha crítica</strong> O alvo faz um salvamento de Fortitude. Se ele for bem-sucedido, o efeito é como na falha. Se o alvo falhar, será reduzido a 0 PV e morre</p>"
+        }
+      }
+    },
+    "Bottomless Pit": {
+      "name": "Fosso sem fundo",
+      "description": "<p>Um alçapão de ferro cobre um fosso quadrado de 3 metros (10 pés) de lado com profundidade infinita.</p>",
+      "disable": "<p>@Check[thievery|dc:28|name:Remove Trapdoor|traits:action:disable-a-device] (treinado) para remover o alçapão</p>",
+      "reset": "<p>A armadilha ainda faz com que as criaturas caiam para sempre, mas o alçapão precisa ser reposicionado manualmente para que a armadilha fique escondida outra vez.</p>",
+      "stealth": "<p>(ou 0 se o alçapão estiver desabilitado ou quebrado) ou <em>detectar magia</em></p>",
+      "items": {
+        "action->Infinite Pitfall": {
+          "name": "Queda Infinita",
+          "description": "<p><strong>Acionamento</strong> Uma criatura caminha até o alçapão</p>\n<hr />\n<p><strong>Efeito</strong> A criatura que acionou a armadilha cai continuamente, talvez para sempre. Ela pode tentar @UUID[Compendium.pf2e.actionspf2e.Item.3yoajuKjwHZ9ApUY]{Segurar Beirada} para evitar a queda. A CD para Escalar as paredes ou Segurar Beirada é 26. O fosso contém muitos apoios para as mãos, então a criatura que está caindo pode tentar Segurar Beirada outra vez a cada 6 segundos. Se ela for bem-sucedida, pode começar a Escalar a partir daquele ponto (embora possa ser uma escalada muito longa, dependendo de quão longe ela caiu). Como a criatura cai sem parar, ela pode descansar e até preparar magias enquanto cai, embora itens derrubados durante a queda geralmente sejam perdidos para sempre.</p>"
+        }
+      }
+    },
+    "Brown Mold": {
+      "name": "Mofo Marrom",
+      "description": "<p>Este fungo de aparência inofensiva absorve o calor do ar.</p>",
+      "disable": "<p>@Check[survival|dc:18|name:Remove Brown Mold|traits:environmental,fungus] (treinado) para remover o mofo com segurança</p>",
+      "reset": "<p>Após se expandir, o mofo marrom não pode crescer novamente por 1 dia.</p>",
+      "stealth": "<p>(treinado)</p>",
+      "items": {
+        "action->Emit Cold": {
+          "name": "Emitir Frio",
+          "description": "<p>1,5 metro (5 pés). O mofo marrom causa @Damage[2d6[cold]] de dano a criaturas próximas.</p>"
+        },
+        "action->Leech Warmth": {
+          "name": "Absorver Calor",
+          "description": "<p><strong>Acionamento</strong> Fogo se aproxima a até 1,5 metro (5 pés) do mofo marrom.</p>\n<hr />\n<p><strong>Efeito</strong> O mofo marrom se expande para todos os quadrados adjacentes ao seu espaço. Conforme cresce, absorve mais calor dos arredores, causando @Damage[(2d6+6)[cold]] de dano (salvamento @Check[fortitude|dc:18|basic]) a criaturas a até 3 metros (10 pés) dele após a expansão.</p>"
+        }
+      }
+    },
+    "Confounding Betrayal": {
+      "name": "Traição confusa",
+      "description": "<p>Aliados parecem remover seus disfarces, se revelando como monstros malévolos.</p>",
+      "disable": "<p>@Check[deception|dc:28|name:Confound the Haunt] (especialista) duas vezes para confundir a assombração com suas próprias dissimulações, ou @Check[occultism|dc:28|name:Create a Ward Against Influence] (treinado) duas vezes para criar uma proteção contra a influência mental dela</p>",
+      "reset": "<p>A assombração é desabilitada 1 minuto após todas as criaturas deixarem a área, mas é reajustada imediatamente depois.</p>",
+      "routine": "<p>(1 ação; ilusão, incapacitação, ocultista) A assombração continua a confundir os sentidos das vítimas e a inspirá-las a cometer violência umas contra as outras. Cada criaturas na área da assombração deve tentar um salvamento de @Check[will|dc:26].</p>\n<hr />\n<p><strong>Sucesso crítico</strong> A criatura não é afetada e fica temporariamente imune por 1 minuto.</p>\n<p><strong>Sucesso</strong> A criatura não é afetada.</p>\n<p><strong>Falha</strong> A criatura fica @UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{confusa} por 1 turno de combate.</p>\n<p><strong>Falha crítica</strong> A criatura fica confusa por 1 minuto.</p>",
+      "stealth": "<p>(especialista)</p>",
+      "items": {
+        "action->Unmask": {
+          "name": "Desmascarar",
+          "description": "<p><strong>Acionamento</strong> Duas ou mais criaturas entram na área da assombração</p>\n<hr />\n<p><strong>Efeito</strong> Cada criatura vê as formas de criaturas próximas mudarem, parecendo se transformar em seres diabólicos ou aberrantes com sede de sangue. Cada criatura na área deve fazer um salvamento de @Check[will|dc:30]. A assombração então joga a iniciativa.</p>\n<hr />\n<p><strong>Sucesso crítico</strong> A criatura enxerga através das ilusões e fica temporariamente imune à rotina da assombração por 1 minuto.</p>\n<p><strong>Sucesso</strong> A criatura não é afetada pelas estranhas imagens.</p>\n<p><strong>Falha</strong> A criatura acredita que as ilusões são verdadeiras; se ela ficar @UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{confusa} com a rotina da assombração, não poderá fazer testes simples para encerrar a condição confuso quando sofrer dano.</p>\n<p><strong>Falha crítica</strong> Como na falha, mas a criatura fica com uma suspeita persistente em relação aos outros e não pode se beneficiar de reações de Auxiliar por 24 horas.</p>"
+        }
+      }
+    },
+    "Dance Of Death": {
+      "name": "Dança da Morte",
+      "description": "<p>Uma orquestra sinistra obriga todos que a ouvem a dançar até desmaiarem de exaustão.</p>",
+      "disable": "<p>@Check[intimidation|dc:42|name:Frighten the Orchestra|traits:action:demoralize] (especialista) três vezes para assustar os dançarinos e músicos espectrais e afastá-los da performance mortal, @Check[performance|dc:40|name:Disrupt Compulsion] (mestre) duas vezes para produzir uma melodia discordante o suficiente para interromper a compulsão, ou @Check[religion|dc:42|name:Banish Spirits] (mestre) três vezes para banir os espíritos com orações.</p>",
+      "reset": "<p>A orquestra sinistra passa uma hora afinando seus instrumentos fantasmagóricos, e depois disso está pronta para recomeçar sua rotina.</p>",
+      "routine": "<p>(1 ação; auditiva, incapacitação, mental, ocultista) A orquestra executa uma melodia estridente, obrigando todas as criaturas que a ouvirem a gastar ações dançando. A cada turno de combate, a criatura precisa fazer um salvamento de @Check[will|dc:37]; os resultados desse teste modificam a quantidade de ações que ela precisa gastar dançando a cada turno de combate. Se isso fizer com que a criatura gaste mais ações dançando do que pode usar em seu turno, ela sofre @Damage[10d6] de dano (ou o dobro, em caso de falha crítica) por se mover mais rápido do que seu corpo consegue.</p>\n<hr />\n<p><strong>Sucesso crítico</strong> A criatura diminui em 1 a quantidade de ações que precisa gastar dançando.</p>\n<p><strong>Sucesso</strong> Sem efeito.</p>\n<p><strong>Falha</strong> A criatura aumenta em 1 a quantidade de ações que precisa gastar dançando.</p>\n<p><strong>Falha crítica</strong> A criatura aumenta em 2 a quantidade de ações que precisa gastar dançando.</p>",
+      "stealth": "<p>(mestre)</p>",
+      "items": {
+        "action->Prelude": {
+          "name": "Prelúdio",
+          "description": "<p><strong>Acionamento</strong> Uma criatura se aproxima a até 9 metros (30 pés) da orquestra</p>\n<hr />\n<p><strong>Efeito</strong> A orquestra obriga todas as criaturas que podem ouvi-la a começarem a dançar. Cada criatura deve tentar um salvamento de @Check[will|dc:41], com os seguintes efeitos. A assombração então joga a iniciativa.</p>\n<hr />\n<p><strong>Sucesso crítico</strong> A criatura não é afetada.</p>\n<p><strong>Sucesso</strong> A criatura fica @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenida} e não pode usar reações. Além disso, ela deve gastar 1 de suas ações a cada turno de combate dançando. Dançar é uma ação de movimento que permite que a criatura Ande até metade de sua Velocidade.</p>\n<p><strong>Falha</strong> Como no sucesso, exceto que ela precisa gastar 2 ações a cada turno de combate dançando.</p>\n<p><strong>Falha crítica</strong> Como na falha, exceto que ela precisa gastar 3 ações a cada turno de combate dançando.</p>"
+        }
+      }
+    },
+    "Drowning Pit": {
+      "name": "Fosso de Afogamento",
+      "description": "<p>Um alçapão cobre um fosso quadrado de 3 metros (10 pés) de lado, 9 metros (30 pés) de profundidade e 1,5 metro (5 pés) de água no fundo. Quatro canos nas paredes conectam-se a tanques de água escondidos. Cada cano se estende de uma parede diferente, a 15 centímetros (6 polegadas) do topo do poço.</p>",
+      "disable": "<p>@Check[thievery|dc:18] (treinado) para fechar cada cano de água, @Check[thievery|dc:22] (treinado) para abrir o alçapão ou @Check[athletics|dc:22] para @UUID[Compendium.pf2e.action-macros.Macro.yMTKMnaYSGtDz4wk]{Forçar} o alçapão</p>",
+      "hpDetails": "Dureza dos canos 8, PVs dos canos 32 (LQ 16)",
+      "reset": "<p>A armadilha pode ser reajustada se a porta for reajustada manualmente e os tanques de água forem reabastecidos; ela pode ser reajustada sem drenar o poço, mas isso deixa ele menos eficaz.</p>",
+      "routine": "<p>(4 ações) A armadilha perde 1 ação por turno para cada cano de água desabilitado. Em cada uma das ações dela, um cano despeja água, aumentando a profundidade da água em 1,5 metro (5 pés). Quando o poço estiver cheio de água, ele para de usar ações, mas as criaturas que estiverem no poço começam a se afogar.</p>",
+      "stealth": "<p>(treinado); @Check[perception|dc:22|traits:action:seek] (especialista) para notar os canos de água quando o fosso abrir</p>",
+      "items": {
+        "action->Pitfall": {
+          "name": "Queda",
+          "description": "<p><strong>Acionamento</strong> Uma criatura caminha até o alçapão</p>\n<hr />\n<p><strong>Efeito</strong> A criatura que acionou a armadilha cai e sofre dano de queda, reduzido por 1,5 metro (5 pés) por cair na água (geralmente @Damage[12[bludgeoning]|options:fall-damage] de dano contundente). Ela pode tentar @UUID[Compendium.pf2e.actionspf2e.Item.3yoajuKjwHZ9ApUY]{Segurar Beirada} para evitar a queda. O alçapão então se fecha com força, e o perigo joga a iniciativa.</p>"
+        }
+      }
+    },
+    "Electric Latch Rune": {
+      "name": "Runa de Trinco Elétrico",
+      "description": "<p>Uma runa invisível impressa na trava de uma porta libera uma poderosa descarga elétrica.</p>",
+      "disable": "<p>@Check[thievery|dc:20|name:Scratch Out the Rune|traits:action:disable-a-device] (especialista) para riscar a runa sem permitir que a eletricidade flua, ou @UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{dissipar magia} (2º ranque; neutralizar CD 18) para neutralizar a runa</p>",
+      "stealth": "<p>(treinado)</p>",
+      "items": {
+        "action->Electrocution": {
+          "name": "Eletrocussão",
+          "description": "<p><strong>Acionamento</strong> Uma criatura agarra a trava da porta diretamente ou com uma ferramenta</p>\n<hr />\n<p><strong>Efeito</strong> A armadilha causa @Damage[3d12[electricity]] de dano de eletricidade à criatura que a acionou (salvamento básico de @Check[reflex|dc:22|basic]).</p>"
+        }
+      }
+    },
+    "Eternal Flame": {
+      "name": "Chama Eterna",
+      "description": "<p>Um furioso incêndio espectral surge do nada, fortalecendo todas as criaturas mortas-vivas que estiverem dentro da sua área. Esta assombração geralmente surge dos restos carbonizados de um grupo de três pessoas que morreram queimadas, seja em um acidente terrível ou em uma execução deliberada, e suas almas não vingadas ardem de raiva.</p>",
+      "disable": "<p>@Check[diplomacy|dc:27|name:Calm the Spirit's Rage] (especialista) para acalmar temporariamente a fúria de um dos três espíritos, ou @Check[religion|dc:30|name:Exorcise Spirit] (treinado) para exorcizar um deles; três sucessos são necessários para desabilitar a assombração</p>",
+      "reset": "<p>As chamas cessam 1 minuto após todas as criaturas vivas deixarem a área, mas, após 1 hora, a raiva e a dor aumentam e a assombração está pronta para ser acionada outra vez.</p>",
+      "routine": "<p>(1 ação) Chamas fantasmagóricas assolam a área assombrada, causando @Damage[4d6[fire]] de dano de fogo a cada criatura viva que estiver na área (salvamento básico de @Check[will|dc:23|basic]). As criaturas mortas-vivas que estiverem na área são infundidas com chamas no turno de combate seguinte. Elas recebem o traço fogo e imunidade a fogo, e todos os ataques causam @Damage[1d6[fire]] de dano de fogo adicional. Os objetos que estiverem na área não são afetados.</p>",
+      "stealth": "<p>(especialista)</p>",
+      "items": {
+        "action->Searing Agony": {
+          "name": "Agonia Cauterizante",
+          "description": "<p><strong>Acionamento</strong> Uma criatura viva se aproxima a até 3 metros (10 pés) dos restos mortais de uma vítima da chama original</p>\n<hr />\n<p><strong>Efeito</strong> Memórias da dor sofrida pelas vítimas anteriores atacam a mente da criatura acionadora. A criatura precisa fazer um salvamento de @Check[will|dc:25], e então a assombração joga a iniciativa.</p>\n<hr />\n<p><strong>Sucesso crítico</strong> A criatura não é afetada.</p>\n<p><strong>Sucesso</strong> A criatura fica @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{enjoada 1}.</p>\n<p><strong>Falha</strong> A criatura fica @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{enjoada 2}.</p>\n<p><strong>Falha crítica</strong> A criatura fica @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{enjoada 3}, além de @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenida} enquanto permanecer na área da assombração e por 3 turnos de combate depois disso.</p>"
+        }
+      }
+    },
+    "Fireball Rune": {
+      "name": "Runa de Bola de Fogo",
+      "description": "<p>Uma runa invisível cria um sensor mágico esférico invisível com um raio de 6 metros (20 pés).</p>",
+      "disable": "<p>@Check[thievery|dc:22|name:Erase the Rune] (especialista) para riscar a runa sem ativar o sensor ou @UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{dissipar magia} (3º ranque; neutralizar CD 20) para neutralizar a runa</p>",
+      "stealth": "<p>(especialista)</p>",
+      "items": {
+        "action->Fireball": {
+          "name": "Bola de Fogo",
+          "description": "<p><strong>Acionamento</strong> Uma criatura viva entra na área do sensor</p>\n<hr />\n<p><strong>Efeito</strong> A runa detona uma @UUID[Compendium.pf2e.spells-srd.Item.sxQZ6yqTn0czJxVd]{bola de fogo} centrada no quadrado da criatura que a acionou. Isso é uma magia bola de fogo de 3º ranque que causa @Damage[6d6[fire]] de dano de fogo (salvamento básico de @Check[reflex|dc:22|basic]).</p>"
+        }
+      }
+    },
+    "Flensing Blades": {
+      "name": "Lâminas Esfoladoras",
+      "description": "<p>Um tornado rodopiante de vidro e aço movido por forças espectrais fatia tudo o que toca.</p>",
+      "disable": "<p>@Check[thievery|dc:35|name:Adjust Blades|traits:action:disable-a-device] (mestre) para ajustar as lâminas com precisão para que elas se destruam, ou @Check[religion|dc:38|name:Weaken the Haunt] (especialista) para enfraquecer a assombração; quatro sucessos são necessários para desabilitá-la</p>",
+      "reset": "<p>A assombração atrai estilhaços de volta para sua área ao longo de uma hora, depois pode ser acionada outra vez.</p>",
+      "routine": "<p>(3 ações) O tornado de lâminas usa 3 ações para se mover, viajando até 9 metros (30 pés) com cada ação e causando @Damage[(2d10+10)[slashing]] de dano cortante. Todas as criaturas que estiverem no seu caminho devem tentar um salvamento de @Check[reflex|dc:33].</p>\n<p><strong>Sucesso crítico</strong> A criatura não é afetada.</p>\n<p><strong>Sucesso</strong> A criatura sofre metade do dano.</p>\n<p><strong>Falha</strong> A criatura sofre o dano total mais @Damage[1d10[bleed]] de dano persistente de sangramento.</p>\n<p><strong>Falha crítica</strong> A criatura sofre o dobro do dano e @Damage[1d10[bleed]] de dano persistente de sangramento. Ela também fica @UUID[Compendium.pf2e.conditionitems.Item.Yl48xTdMh3aeQYL2]{ferida 1} (ou aumenta seu valor de ferida em 1, se já estiver ferida).</p>\n<p>Cada teste bem-sucedido para desabilitar este perigo reduz o movimento da assombração em 9 metros (30 pés), e o quarto sucesso o desabilita completamente.</p>",
+      "stealth": "<p>(especialista)</p>",
+      "items": {
+        "action->Whirling Blades": {
+          "name": "Lâminas Giratórias",
+          "description": "<p><strong>Acionamento</strong> Três ou mais criaturas entram na área da assombração</p>\n<hr />\n<p><strong>Efeito</strong> Fragmentos afiados se erguem do chão e começam a girar em círculos rápidos, ocupando um quadrado de 1,5 metro (5 pés). A assombração joga a iniciativa.</p>"
+        }
+      }
+    },
+    "Frozen Moment": {
+      "name": "Momento Congelado",
+      "description": "<p>Uma magia de proteção tenta aprisionar intrusos ou pretensos ladrões em um fluxo temporal distorcido.</p>",
+      "disable": "<p>@Check[thievery|dc:38|name:Disassemble Spell Components|traits:action:disable-a-device] (lendário) para desmontar rapidamente os inúmeros componentes da magia em um único piscar de olhos; ou @UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{Dissipar Magia} (9º ranque; CD de neutralização 36) para neutralizar a armadilha antes que seja acionada ou para neutralizar o efeito sobre uma criatura após o acionamento da armadilha</p>",
+      "stealth": "<p>(mestre)</p>",
+      "items": {
+        "action->Adrift in Time": {
+          "name": "À Deriva no Tempo",
+          "description": "<p><strong>Acionamento</strong> Uma criatura toca o objeto ou a área sob proteção.</p>\n<hr />\n<p><strong>Efeito</strong> A criatura acionadora e todas as criaturas a até 9 metros (30 pés) ficam aprisionadas em um fluxo temporal distorcido (@Check[fortitude|dc:38] anula). As mentes das criaturas se movem tão rapidamente que cada turno de combate parece durar um século, mas seus corpos e energias mágicas se movem tão lentamente que elas não podem usar nenhuma ação exceto Recordar Conhecimento. Uma criatura afetada deve tentar um salvamento de @Check[will|dc:36] contra uma magia <em>distorcer mente</em> imediatamente e novamente a cada minuto de tempo real que passar enquanto estiver aprisionada no momento congelado. Este efeito tem duração ilimitada, mas pode ser neutralizado.</p>"
+        }
+      }
+    },
+    "Ghostly Choir": {
+      "name": "Coro Fantasmagórico",
+      "description": "<p>Um coro de almas perdidas surge do chão, entoando um cântico sinistro que aterroriza os ouvintes e atinge seus corpos com paredes de som.</p>",
+      "disable": "<p>@Check[performance|dc:28|name:Sing a Different Tune|traits:haunt] (treinado) para interromper a ressonância da música com outra melodia ou @Check[religion|dc:28|name:Ritually Silence the Haunt|traits:haunt] (treinado) para silenciar ritualmente os espíritos</p>",
+      "stealth": "<p>(especialista)</p>",
+      "items": {
+        "action->Profane Chant": {
+          "name": "Cântico Profano",
+          "description": "<p><strong>Acionamento</strong> Uma criatura se move a até 3 metros (10 pés) da parte do chão de onde o coro pode surgir</p>\n<hr />\n<p><strong>Efeito</strong> O coro se ergue, e sua canção causa @Damage[(4d8+18)[mental]] de dano em criaturas vivas que estiverem a até 9 metros (30 pés) das formas espectrais das almas. Criaturas afetadas precisam fazer um salvamento de @Check[will|dc:24|traits:damaging-effect].</p>\n<hr />\n<p><strong>Sucesso Crítico</strong> A criatura não é afetada.</p>\n<p><strong>Sucesso</strong> A criatura sofre metade do dano e fica @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{assustada 1}.</p>\n<p><strong>Falha</strong> A criatura sofre o dano total e fica @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{assustada 2}.</p>\n<p><strong>Falha Crítica</strong> A criatura sofre o dobro do dano. Ela também fica @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{assustada 3} e @UUID[Compendium.pf2e.conditionitems.Item.sDPxOjQ9kx2RZE8D]{fugindo} por 1 turno de combate.</p>"
+        }
+      }
+    },
+    "Grasp Of The Damned": {
+      "name": "Garras dos Condenados",
+      "description": "<p>Estes espíritos desesperados são os ecos de pessoas que cometeram grandes atrocidades em nome de um deus maligno. Agora, resta-lhes apenas a certeza de que suas almas foram condenadas e a crença inabalável de que podem melhorar seu destino oferecendo sacrifícios poderosos a seus mestres ínferos.</p>",
+      "disable": "<p>@Check[religion|dc:46|name:Call For Divine Intervention] (mestre) para inspirar uma divindade a intervir e neutralizar o ritual</p>",
+      "reset": "<p>1 dia</p>",
+      "stealth": "<p>(mestre)</p>",
+      "items": {
+        "action->Mark for Damnation": {
+          "name": "Marcar para a Danação",
+          "description": "<p><strong>Acionamento</strong> Três ou mais criaturas vivas sencientes de 13º nível ou superior entram na área da assombração.</p>\n<hr />\n<p><strong>Efeito</strong> A assombração causa @Damage[(6d12+35)[void]] de dano a cada criatura na área da assombração, e cada criatura deve tentar um salvamento de @Check[will|dc:40|traits:damaging-effect].</p>\n<hr />\n<p><strong>Sucesso Crítico</strong> A criatura não sofre dano e fica condenada 1.</p>\n<p><strong>Sucesso</strong> A criatura sofre metade do dano e fica condenada 1.</p>\n<p><strong>Falha</strong> A criatura sofre o dano total, fica condenada 2 e é marcada para a danação.</p>\n<p><strong>Falha Crítica</strong> A criatura sofre o dobro do dano, fica condenada 3 e é marcada para a danação.</p>\n<p>Se uma criatura marcada para a danação morrer nas próximas 24 horas, inclusive devido ao dano da assombração, sua alma é imediatamente arrastada para o plano da divindade maligna à qual os espíritos condenados serviam, onde fica aprisionada por um dos servos poderosos dessa divindade. Somente <em>desejo</em> e efeitos de potência semelhante podem recuperar diretamente a alma perdida; contudo, também é possível recuperá-la viajando até o plano maligno e derrotando seu captor.</p>"
+        }
+      }
+    },
+    "Gravehall Trap": {
+      "name": "Armadilha do Corredor Sepulcral",
+      "description": "<p>Quando uma criatura viva cruza o ponto central do túnel com a armadilha, magia necromântica anima parcialmente os cadáveres enterrados nas paredes e no teto.</p>",
+      "disable": "<p>@Check[thievery|dc:24|name:Disrupt Magical Trigger|traits:action:disable-a-device] (especialista) para interromper o acionamento mágico antes que o perigo jogue iniciativa, ou @Check[religion|dc:18|name:Overwhelm the Area with Vitality Energy] (treinado) para inundar a área com energia vital e impedir que o perigo use sua rotina por 1 turno de combate; no terceiro teste bem-sucedido de Religião, as energias necromânticas são interrompidas e o perigo é destruído.</p>",
+      "routine": "<p>(1 ação) Punhos de mortos-vivos atacam todas as criaturas no corredor, causando @Damage[4d6[bludgeoning]] de dano. Criaturas no corredor devem tentar um salvamento de @Check[reflex|dc:21].</p>\n<hr />\n<p><strong>Sucesso Crítico</strong> O alvo não é afetado.</p>\n<p><strong>Sucesso</strong> O alvo sofre metade do dano.</p>\n<p><strong>Falha</strong> O alvo sofre o dano total, e suas Velocidades são reduzidas em 3 metros (10 pés), até um mínimo de 1,5 metro (5 pés), por 1 turno de combate.</p>\n<p><strong>Falha Crítica</strong> O alvo sofre o dobro do dano e fica @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{imobilizado} por 1 turno de combate.</p>",
+      "items": {
+        "action->Lunging Dead": {
+          "name": "Investida dos Mortos",
+          "description": "<p><strong>Acionamento</strong> Uma criatura viva cruza o ponto central do túnel</p>\n<hr />\n<p><strong>Efeito</strong> Os mortos estendem os braços para fora das paredes e do teto, gemendo e vomitando larvas que se contorcem. Criaturas na sala devem tentar um salvamento de @Check[will|dc:21]. A armadilha então joga iniciativa.</p>\n<hr />\n<p><strong>Sucesso Crítico</strong> O alvo não é afetado.</p>\n<p><strong>Sucesso</strong> O alvo fica @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{assustado}</p>\n<p><strong>Falha</strong> O alvo fica @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{assustado 2}. Ele não pode reduzir sua condição assustado para menos de 1 enquanto estiver na área da armadilha.</p>\n<p><strong>Falha Crítica</strong> Como falha, e o alvo fica @UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{paralisado} por 1 turno de combate.</p>"
+        }
+      }
+    },
+    "Green Slime": {
+      "name": "Gosma Verde",
+      "description": "<p>Uma película verde cáustica se agarra ao teto, à espreita de presas que passem sob ela.</p>",
+      "disable": "<p>@Check[survival|dc:33|name:Peel the Slime Off the Ceiling] (especialista) para desprender cuidadosamente a gosma do teto sem tocá-la</p>",
+      "reset": "<p>1 hora, enquanto a gosma se banqueteia e depois rasteja lentamente de volta ao teto</p>",
+      "stealth": "<p>(especialista)</p>",
+      "items": {
+        "action->Dissolving Ambush": {
+          "name": "Emboscada Dissolvente",
+          "description": "<p><strong>Acionamento</strong> Uma criatura passa sob a gosma.</p>\n<hr />\n<p><strong>Efeito</strong> A gosma verde cai sobre a criatura, tentando dissolvê-la em uma pasta nutritiva. O alvo deve tentar um salvamento de @Check[reflex|dc:28].</p>\n<hr />\n<p><strong>Sucesso Crítico</strong> O alvo salta para fora do caminho e não é afetado.</p>\n<p><strong>Sucesso</strong> Uma pequena quantidade de gosma respinga no alvo. O alvo fica drenado 1.</p>\n<p><strong>Falha</strong> A gosma cai sobre o alvo. O alvo fica drenado 1, e o valor desta condição aumenta em 1 ao final do turno dele a cada turno de combate até que a gosma seja removida. Se o alvo chegar a drenado 4, na próxima vez que seu valor de drenado aumentaria, ele morre e desmancha em uma pasta de nutrientes. Uma gosma que esteja cobrindo um alvo não pode mais ser removida com testes de Sobrevivência, e o dano causado à gosma também é causado ao alvo (aplicando as imunidades, fraquezas e resistências do alvo em vez das da gosma verde).</p>\n<p><strong>Falha Crítica</strong> A gosma recobre completamente o alvo. Isto tem o mesmo efeito de uma falha, exceto que o alvo fica imediatamente drenado 2, fica drenado 4 após 1 turno de combate e morre após 2 turnos de combate.</p>"
+        }
+      }
+    },
+    "Hallucination Powder Trap": {
+      "name": "Armadilha de Pó de Alucinação",
+      "description": "<p>Um tubo de pó alucinógeno armado com um explosivo em miniatura é conectado a uma maçaneta ou tranca similar.</p>",
+      "disable": "<p>@Check[thievery|dc:26|name:Disable Hammer|traits:action:disable-a-device] (especialista) para desabilitar o martelo que atinge a cápsula de percussão</p>",
+      "stealth": "<p>(especialista)</p>",
+      "items": {
+        "action->Powder Burst": {
+          "name": "Explosão de Pó",
+          "description": "<p><strong>Acionamento</strong> A trava é aberta ou o tubo é quebrado.</p>\n<hr />\n<p><strong>Efeito</strong> O tubo explode, espalhando pó alucinógeno por um @Template[cone|distance:30]{cone de 9 metros (30 pés)}. As criaturas que estiverem no cone precisam ser bem-sucedidas em um salvamento de @Check[will|dc:24] ou ficarão confusas por 1 turno de combate e sofrerão -2 de penalidade de estado em testes de Percepção e salvamento contra efeitos mentais por [[/gmr 1d4 #hours]]{1d4 horas}. Em caso de falha crítica, a penalidade é -4.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.6OpwHz0f55wPawHI]{Efeito: Explosão de Pó}</p>"
+        }
+      }
+    },
+    "Hammer Of Forbiddance": {
+      "name": "Martelo da Proibição",
+      "description": "<p>Um enorme martelo posicionado na entrada de um edifício balança para baixo na tentativa de causar dano a uma criatura que entrar na área, empurrá-la para trás e impedi-la de avançar.</p>",
+      "disable": "<p>@Check[thievery|dc:28|name:Prevent Hammer from Swinging|traits:action:disable-a-device] (especialista) uma vez no martelo e uma vez em sua articulação para evitar que o martelo golpeie</p>",
+      "hpDetails": "Dureza da articulação: 16, PV da articulação: 64 (LQ 32)",
+      "reset": "<p>A armadilha é reajustada ao longo do turno de combate e fica pronta para ser acionada outra vez 1 turno de combate depois.</p>",
+      "stealth": "<p>(especialista)</p>",
+      "items": {
+        "action->Forbid Entry": {
+          "name": "Entrada Proibida",
+          "description": "<p><strong>Acionamento</strong> Uma criatura tenta passar pela entrada.</p>\n<hr />\n<p><strong>Efeito</strong> O martelo desce, fazendo um Golpe contra a criatura que o acionou.</p>"
+        },
+        "strike-melee->Hammer": {
+          "name": "Martelo",
+          "description": "<p>Em um acerto, o alvo é empurrado 3 metros (10 pés) e precisa ser bem-sucedido em um salvamento de @Check[will|dc:30] ou não conseguirá entrar na construção por nenhuma entrada por 24 horas (em um acerto crítico, o alvo falha automaticamente no salvamento de Vontade); sem penalidade por ataques múltiplos</p>"
+        }
+      }
+    },
+    "Hampering Web": {
+      "name": "Teia Impeditiva",
+      "description": "<p>Camadas semitransparentes de teia cobrem a passagem, prontas para capturar pequenos insetos ou dificultar a passagem de criaturas maiores.</p>",
+      "disable": "<p>@Check[survival|dc:17|name:Dislodge Web] (treinado) para desprender a teia</p>",
+      "stealth": "<p>(especialista)</p>",
+      "items": {
+        "action->Ensnare": {
+          "name": "Enredar",
+          "description": "<p><strong>Acionamento</strong> Uma criatura que não seja uma aranha entra na teia</p>\n<hr />\n<p><strong>Efeito</strong> A teia envolve o corpo da criatura que a acionou, aderindo a seus membros. A criatura deve ser bem-sucedida em um salvamento de @Check[reflex|dc:20] ou sofre –3 metros (–10 pés) de penalidade de circunstância em todas as suas Velocidades até @UUID[Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9]{Escapar} da teia (CD 20). Em uma falha crítica, a teia também adere ao rosto da criatura, deixando-a @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{enjoada 1}, e ela não pode tentar reduzir essa condição até Escapar da teia.</p>"
+        }
+      }
+    },
+    "Hidden Pit": {
+      "name": "Fosso Escondido",
+      "description": "<p>Um alçapão de madeira cobre um fosso quadrado de 3 metros (10 pés) de lado e 6 metros (20 pés) de profundidade.</p>",
+      "disable": "@Check[thievery|dc:12|name:Remove the Trapdoor] para remover o alçapão",
+      "reset": "<p>A armadilha ainda faz com que as criaturas caiam, mas o alçapão precisa ser reposicionado manualmente para que a armadilha fique escondida outra vez.</p>",
+      "stealth": "<p>(ou 0 se o alçapão estiver desabilitado ou quebrado)</p>",
+      "items": {
+        "action->Pitfall": {
+          "name": "Queda",
+          "description": "<p><strong>Acionamento</strong> Uma criatura caminha até o alçapão.</p>\n<hr />\n<p><strong>Efeito</strong> A criatura que acionou a armadilha cai e sofre dano de queda (geralmente @Damage[10[bludgeoning]|options:fall-damage] de dano). Ela pode usar a reação @UUID[Compendium.pf2e.actionspf2e.Item.3yoajuKjwHZ9ApUY]{Segurar Beirada} para evitar a queda.</p>"
+        }
+      }
+    },
+    "Insistent Privacy Fence": {
+      "name": "Cerca de Privacidade Insistente",
+      "description": "<p>Um trecho de cerca é eletrificado por uma bobina stasiana escondida.</p>",
+      "disable": "<p>@Check[thievery|dc:28|name:Disconnect the coil from the fence|traits:electricity,hazard,trap,mechanical] (especialista) para desconectar cuidadosamente a bobina da cerca ou @Check[crafting|dc:30|name:Jury-rig a grounding device|traits:electricity,hazard,trap,mechanical] (mestre) para improvisar um dispositivo de aterramento que anule o choque</p>",
+      "reset": "<p>A armadilha é desativada e reajustada após 1 minuto.</p>",
+      "stealth": "<p>(especialista)</p>",
+      "items": {
+        "action->Shock": {
+          "name": "Choque",
+          "description": "<p><strong>Acionamento</strong> Uma criatura toca a cerca diretamente ou com uma ferramenta ou arma</p>\n<hr />\n<p><strong>Efeito</strong> A cerca causa @Damage[7d12[electricity]] de dano à criatura que a acionou (salvamento básico de @Check[reflex|dc:26|basic|traits:electricity,mechanical,trap,hazard]).</p>"
+        }
+      }
+    },
+    "Jealous Abjurer": {
+      "name": "Abjurador Invejoso",
+      "description": "<p>Um espírito trajando um robe emerge do chão, apontando um dedo acusador.</p>",
+      "disable": "<p>@Check[arcana|dc:36|name:Convince the Spirit], @Check[nature|dc:36|name:Convince the Spirit], @Check[occultism|dc:36|name:Convince the Spirit] ou @Check[religion|dc:36|name:Convince the Spirit] (mestre) para convencer o espírito de que o conhecimento mágico do alvo é grande demais para ser desafiado</p>",
+      "reset": "<p>1 hora</p>",
+      "stealth": "<p>(mestre)</p>",
+      "items": {
+        "action->Rend Magic": {
+          "name": "Despedaçar Magia",
+          "description": "<p><strong>Acionamento</strong> Uma criatura atualmente afetada por uma magia benéfica se aproxima a até 9 metros (30 pés) do abjurador.</p>\n<hr />\n<p><strong>Efeito</strong> Invejando a fama e o poder mágico alheios, o abjurador invejoso tenta provocar uma falha catastrófica na magia benéfica de maior ranque que esteja afetando seu alvo. Ele tenta um teste de neutralização com um modificador de +26. Se o teste de neutralização for bem-sucedido, a magia é dissipada e a criatura que ela afetava sofre @Damage[(4d12+30)[force]] de dano quando a magia implode violentamente (salvamento básico de @Check[reflex|dc:32|basic]).</p>"
+        }
+      }
+    },
+    "Lava Flume Tube": {
+      "name": "Dutos de Lava",
+      "description": "<p>Quatro canais com comportas, escavados na pedra, permitem que lava flua para uma sala de 4,5 metros (15 pés) de altura; o piso pode se retrair para permitir que a lava endurecida caia em uma câmara abaixo.</p>",
+      "disable": "<p>@Check[thievery|dc:29|name:Block a Channel|traits:action:disable-a-device] (especialista) para bloquear um canal, ou @Check[thievery|dc:31|name:Release Floor Latch|traits:action:disable-a-device] (mestre) para soltar a trava do piso e escapar para a câmara abaixo</p>",
+      "hpDetails": "para destruir a comporta de um canal (isso impede que esse canal seja desativado e que a armadilha seja reajustada); <strong>Dureza do piso</strong> 18; <strong>PV do piso</strong> 72 (LQ 36)",
+      "reset": "<p>A armadilha é desativada e reajustada após 1 hora, retraindo o piso, partindo a lava endurecida e despejando-a (junto com quaisquer criaturas presas nela) na câmara. As criaturas caem 12 metros (40 pés), sofrendo dano de queda (geralmente @Damage[17[bludgeoning]|options:fall-damage] de dano).</p>",
+      "routine": "<p>(4 ações) A armadilha perde 1 ação por canal desativado a cada turno. A cada ação, um canal diferente expele lava, causando @Damage[4d6[fire]] de dano a cada criatura a até 3 metros (10 pés) do canal (salvamento básico de @Check[reflex|dc:27|basic]) e aumentando a profundidade da lava na sala em 0,3 metro (1 pé) (1,2 metro (4 pés) por turno de combate se todos os canais estiverem ativos).</p>\n<p>Uma criatura que começar seu turno na lava sofre @Damage[8d6[fire]] de dano e fica @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{imobilizada} até @UUID[Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9]{Escapar} da lava em processo de endurecimento (CD 27). A criatura pode sufocar se ficar coberta de lava.</p>\n<p>A lava do turno de combate anterior endurece completamente no início do turno da armadilha, efetivamente elevando o piso da sala. Quando a sala fica cheia de lava, a armadilha para de realizar ações, mas as criaturas na sala permanecem presas até que o piso se abra e a armadilha seja reajustada.</p>",
+      "stealth": "<p>(treinado)</p>",
+      "items": {
+        "action->Flume Activation": {
+          "name": "Ativação dos Dutos",
+          "description": "<p><strong>Acionamento</strong> Uma criatura tenta sair da sala.</p>\n<hr />\n<p><strong>Efeito</strong> As saídas se selam instantaneamente e a armadilha joga iniciativa.</p>"
+        }
+      }
+    },
+    "Malevolent Mannequins": {
+      "name": "Manequins Malévolos",
+      "description": "<p>Uma hoste de espíritos violentos possui três manequins de engrenagens, e cada um ataca qualquer criatura que ouse se aproximar.</p>",
+      "disable": "<p>@Check[thievery|dc:37|name:Jam a mannequin's clockwork mechanisms|traits:clockwork,haunt,mechanical,hazard]{Ladroagem (mestre)} para emperrar os mecanismos de engrenagens de um manequim ou dois testes de @Check[religion|dc:35|name:Exorcise a spirit from a mannequin|traits:clockwork,haunt,mechanical,hazard]{Religião (especialista)} para exorcizar um espírito de um manequim.</p>",
+      "reset": "<p>A assombração é desativada quando não há mais criaturas que possa alvejar e é reajustada conforme os manequins retornam às suas posições originais, geralmente ao longo de 1 turno de combate. Se um manequim estiver a mais de 45 metros (150 pés) de sua posição original, a assombração demora mais para ser reajustada, pois o manequim percorre 45 metros (150 pés) de volta a cada turno de combate.</p>",
+      "routine": "<p>(9 ações) Cada manequim usa três ações da assombração a cada turno, e a assombração perde três ações a cada turno para cada manequim desativado ou destruído. Cada manequim usa sua primeira ação para Andar até 15 metros (50 pés) e suas duas ações restantes para fazer Golpes de punho de engrenagens. Cada um tem sua própria penalidade por ataques múltiplos.</p>",
+      "items": {
+        "action->Awaken": {
+          "name": "Despertar",
+          "description": "<p><strong>Acionamento</strong> Uma criatura se aproxima a até 9 metros (30 pés) de um manequim</p>\n<hr />\n<p><strong>Efeito</strong> Todos os manequins avançam aos solavancos em direção à criatura acionadora, Andando até 15 metros (50 pés), e então jogam a iniciativa.</p>"
+        },
+        "strike-melee->Clockwork Fist": {
+          "name": "Punho de Engrenagens"
+        }
+      }
+    },
+    "Perilous Flash Flood": {
+      "name": "Enxurrada Perigosa",
+      "description": "<p>Seja uma torrente de água que percorre as ruas e arrasta detritos perigosos pelo caminho ou uma substância menos natural que escapa de seu recipiente, esta inundação implacável golpeia tudo em seu caminho.</p>",
+      "disable": "<p>Três testes de @Check[athletics|dc:35|name:Move Barricade], @Check[crafting|dc:35|name:Construct Barricade] ou @Check[survival|dc:35|name:Construct Barricade] para mover ou construir barricadas fortes o suficiente para criar um abrigo contra a inundação. Embora isso crie um local seguro para permanecer, criaturas fora da área protegida pelas barricadas ainda podem estar em perigo, dependendo da natureza e da origem da inundação.</p>",
+      "routine": "<p>(1 ação) A inundação avança 18 metros (60 pés), atingindo todas as criaturas em sua área. Cada criatura deve tentar um salvamento de @Check[fortitude|dc:30] enquanto as águas da inundação a golpeiam e arrastam correnteza abaixo. A quantidade e o tipo de dano causado dependem da natureza da inundação, e certos tipos de inundação impõem efeitos adicionais. Devido à turbulência das águas, criaturas na área da inundação devem tentar um teste de @Check[athletics|dc:20|name:Swim|traits:action:swim] para Nadar a fim de se mover, e aquelas que não obtiverem sucesso em um teste para Nadar a cada turno de combate podem se afogar.</p>\n<hr />\n<p><strong>Sucesso Crítico</strong> A criatura não sofre dano.</p>\n<p><strong>Sucesso</strong> A criatura sofre metade do dano.</p>\n<p><strong>Falha</strong> A criatura sofre o dano integral e é movida 3 metros (10 pés) junto com a água.</p>\n<p><strong>Falha Crítica</strong> A criatura sofre o dobro do dano e é movida 6 metros (20 pés) junto com a água.</p>\n<hr />\n<ul>\n<li><strong>Escoamento Ácido</strong> Esta inundação cáustica dissolve carne enquanto avança, causando @Damage[1d12[bludgeoning],(1d12+8)[acid]]{1d12 de dano contundente e 1d12+8 de dano de ácido}. Além disso, causa @Damage[2d6[persistent,acid]] de dano a criaturas que obtiverem uma falha crítica em seus salvamentos de Fortitude.</li>\n<li><strong>Ondas Impactantes</strong> Esta inundação de águas velozes causa @Damage[(2d12+10)[bludgeoning]] de dano.</li>\n<li><strong>Dejetos Repulsivos</strong> Esta inundação arrastou objetos contaminados ou infestados de doenças, como dejetos de esgoto ou alimentos em decomposição. Ela causa @Damage[(2d12+8)[bludgeoning]] de dano. Cada criatura exposta à inundação deve tentar um salvamento de @Check[fortitude|dc:29], ficando @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{enjoada 1} em uma falha ou @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{enjoada 2} em uma falha crítica. Além disso, criaturas que entrarem em contato com as águas da inundação são expostas à febre imunda (@Check[fortitude|dc:20]).</li>\n<li><strong>Detritos Afiados</strong> As águas arrastaram diversos objetos, alguns dos quais são particularmente afiados. A inundação causa @Damage[1d12[bludgeoning]] de dano e @Damage[(1d12+12)[piercing]] de dano.</li>\n<li><strong>Gosma Pegajosa</strong> A substância é particularmente pegajosa. Ela causa @Damage[(2d12+6)[bludgeoning]] de dano. Além disso, cada criatura na inundação deve tentar um salvamento de @Check[reflex|dc:29] no início de seu turno a cada turno de combate. Em uma falha no salvamento, ela sofre –3 metros (–10 pés) de penalidade de circunstância em todas as suas Velocidades por 1 turno de combate. Em uma falha crítica, em vez disso, ela fica @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{imobilizada} por 1 turno de combate.</li>\n</ul>",
+      "stealth": "<p>(especialista)</p>",
+      "items": {
+        "action->Burst Free": {
+          "name": "Romper a Contenção",
+          "description": "<p><strong>Acionamento</strong> Uma criatura ou efeito rompe a contenção da inundação.</p>\n<hr />\n<p><strong>Efeito</strong> O perigo joga a iniciativa enquanto a inundação avança impetuosamente.</p>"
+        },
+        "action->Filth Fever": {
+          "name": "Febre Imunda",
+          "description": "<p>As condições enjoado e @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{inconsciente} causadas pela febre imunda não melhoram por conta própria até que a doença seja curada.</p>\n<p><strong>Salvamento</strong> @Check[fortitude|dc:20]</p>\n<p><strong>Estágio 1</strong> portador sem efeitos prejudiciais ([[/gmr 1d4 #hours]]{1d4 horas})</p>\n<p><strong>Estágio 2</strong> @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{enjoado 1} (1 dia)</p>\n<p><strong>Estágio 3</strong> enjoado 1 e @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{desacelerado 1} enquanto permanecer enjoado (1 dia)</p>\n<p><strong>Estágio 4</strong> inconsciente (1 dia)</p>\n<p><strong>Estágio 5</strong> morto</p>"
+        }
+      }
+    },
+    "Pharaoh's Ward": {
+      "name": "Proteção do Faraó",
+      "description": "<p>Uma maldição está imbuída na soleira de uma entrada.</p>",
+      "disable": "<p>@Check[thievery|dc:27|name:Remove the Lintel] (mestre) para meticulosamente remover o lintel sem acionar a magia, ou @UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{Dissipar Magia} (4º ranque; neutralizar CD 25) para neutralizar a runa</p>",
+      "reset": "<p>A armadilha é reajustada quando a porta é fechada.</p>",
+      "stealth": "<p>(especialista)</p>",
+      "items": {
+        "action->Curse the Intruders": {
+          "name": "Amaldiçoar os Intrusos",
+          "description": "<p><strong>Acionamento</strong> O selo da tumba é quebrado por fora.</p>\n<hr />\n<p><strong>Efeito</strong> Cada criatura viva que estiver a até 18 metros (60 pés) precisa ser bem-sucedida em um salvamento de @Check[will|dc:23] ou ficará sujeita à maldição do faraó. Criaturas amaldiçoadas sofrem -2 de penalidade de estado em salvamento de Fortitude, e toda cura natural ou mágica que receberem é reduzida pela metade. A maldição permanece até ser suspensa por @UUID[Compendium.pf2e.spells-srd.Item.SUKaxVZW2TlM8lu0]{Purificar Aflição} ou magia semelhante.</p>"
+        }
+      }
+    },
+    "Planar Rift": {
+      "name": "Fenda Planar",
+      "description": "<p>Uma fenda tenta atrair criaturas para outro plano (o Mestre escolhe o plano específico).</p>",
+      "disable": "<p>@Check[thievery|dc:33|name:Assemble a Rift Seal|traits:action:disable-a-device] (mestre) para reunir um selo de fenda usando objetos com uma grande ligação com seu plano, ou @UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{Dissipar Magia} (7º ranque; neutralizar CD 31) para neutralizar a fenda</p>",
+      "stealth": "<p>(treinado)</p>",
+      "items": {
+        "action->Into the Great Beyond": {
+          "name": "Rumo ao Grande Além",
+          "description": "<p><strong>Acionamento</strong> Uma criatura se move a até 3 metros (10 pés) da fenda.</p>\n<hr />\n<p><strong>Efeito</strong> A criatura que acionou a fenda e todas as criaturas que estiverem a até 9 metros (30 pés) da fenda são atraídas para outro plano. Cada criatura pode fazer um salvamento de @Check[reflex|dc:33] para evitar esse destino.</p>"
+        }
+      }
+    },
+    "Plummeting Doom": {
+      "name": "Queda Fatal",
+      "description": "<p>Quatro espíritos vingativos agarram intrusos e os arremessam da beira de um penhasco próximo com 36 metros (120 pés) de altura.</p>",
+      "disable": "<p>@Check[athletics|dc:40|name:Forcefully Push Spirits Back] (treinado) para empurrar os espíritos com tanta força que eles temam ser arremessados do penhasco, ou @Check[religion|dc:40|name:Seal the Spirits] (especialista) para selar os espíritos temporariamente</p>",
+      "reset": "<p>1 hora</p>",
+      "stealth": "<p>(mestre) para ouvir os ecos de um objeto distante se chocando contra o chão</p>",
+      "items": {
+        "action->Call of the Ground": {
+          "name": "Chamado do Chão",
+          "description": "<p><strong>Acionamento</strong> Uma criatura se aproxima a até 4,5 metros (15 pés) da beira do penhasco.</p>\n<hr />\n<p><strong>Efeito</strong> Cada espírito tenta arremessar do penhasco uma criatura que esteja a até 18 metros (60 pés) de sua beira, tentando um teste com um modificador de +26 contra a CD de Fortitude do alvo. Se a assombração obtiver sucesso, o alvo é arremessado para além da beira do penhasco e cai 36 metros (120 pés) até o chão. Até que a assombração seja derrotada, cada criatura a até 18 metros (60 pés) da beira do penhasco deve tentar um salvamento de @Check[will|dc:40] sempre que for gastar uma ação ou reação para Atenuar Queda, Voar, Segurar Beirada ou evitar a queda de outra forma; se falhar no salvamento, a ação é interrompida. A assombração tenta automaticamente neutralizar magias que reduziriam a velocidade de uma queda ou atenuariam seus efeitos, como <em>queda suave</em>, com um modificador de neutralização de +32.</p>"
+        }
+      }
+    },
+    "Poisoned Dart Gallery": {
+      "name": "Galeria de Dardos Envenenados",
+      "description": "<p>Inúmeros buracos feitos para lançar dardos envenenados se alinham em um longo corredor com um painel de controle escondido no final.</p>",
+      "disable": "<p>@Check[thievery|dc:21|name:Disable Trap (Control Panel)|traits:action:disable-a-device] (especialista) no painel de controle desabilita a armadilha.</p>",
+      "hpDetails": "para destruir o painel de controle e desabilitar a armadilha",
+      "reset": "<p>A armadilha é desabilitada e reajustada após 1 minuto.</p>",
+      "routine": "<p>(1 ação) A armadilha lança um dardo contra cada criatura que estiver na galeria, usando apenas 1 ação. Como lança dardos continuamente, a armadilha também pode usar a ação livre Saraivada Contínua (a seguir) para lançar dardos em cada criatura durante o turno daquela criatura.</p>",
+      "stealth": "<p>(especialista) ou @Check[perception|dc:31|traits:action:seek] (mestre) para notar o painel de controle</p>",
+      "items": {
+        "action->Dart Volley": {
+          "name": "Saraivada de Dardos",
+          "description": "<p><strong>Acionamento</strong> Uma criatura entra no corredor ou encerra seu turno nele</p>\n<hr />\n<p><strong>Efeito</strong> A armadilha faz um Golpe de dardo envenenado contra a criatura acionadora e, em seguida, joga a iniciativa.</p>"
+        },
+        "strike-melee->Poisoned Dart": {
+          "name": "Dardo Envenenado",
+          "description": "<p>Sem penalidade por ataques múltiplos</p>"
+        },
+        "action->Continuous Barrage": {
+          "name": "Saraivada Contínua",
+          "description": "<p><strong>Acionamento</strong> Uma criatura finaliza a ação dentro da galeria ativa</p>\n<hr />\n<p><strong>Efeito</strong> A armadilha faz um Golpe de dardo envenenado contra a criatura acionadora.</p>"
+        },
+        "action->Flesset Poison": {
+          "name": "Veneno Flesset",
+          "description": "<p><strong>Salvamento</strong> @Check[fortitude|dc:22]</p>\n<p><strong>Duração Máxima</strong> 6 turnos de combate</p>\n<p><strong>Estágio 1</strong> @Damage[1d6[poison]] de dano e @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{desajeitado 1} (1 turno de combate)</p>\n<p><strong>Estágio 2</strong> @Damage[2d6[poison]] de dano e @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{desajeitado 2} (1 turno de combate)</p>\n<p><strong>Estágio 3</strong> @Damage[3d6[poison]] de dano e @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{desajeitado 3} (1 turno de combate)</p>"
+        }
+      }
+    },
+    "Poisoned Lock": {
+      "name": "Tranca Envenenada",
+      "description": "<p>Uma agulha envenenada impulsionada por uma mola está escondida perto do buraco da fechadura. Desabilitar ou quebrar a armadilha não desabilita nem quebra a tranca.</p>",
+      "disable": "<p>@Check[thievery|dc:17|name:Disarm Lock Trap|traits:mechanical,trap] (treinado) para remover o mecanismo</p>",
+      "stealth": "<p>(treinado)</p>",
+      "items": {
+        "action->Spring": {
+          "name": "Furar Dedo",
+          "description": "<p><strong>Acionamento</strong> Uma criatura tenta destrancar ou Abrir a Fechadura.</p>\n<hr />\n<p><strong>Efeito</strong> Uma agulha se estende para Golpear a criatura que acionou a armadilha.</p>"
+        },
+        "strike-melee->Spine": {
+          "name": "Agulha"
+        },
+        "action->Cladis Poison": {
+          "name": "Veneno Cladis",
+          "description": "<p><strong>Salvamento</strong> @Check[fortitude|dc:19]</p>\n<p><strong>Duração máxima</strong> 4 horas</p>\n<p><strong>Estágio 1</strong> @Damage[1d6[poison]] de dano de veneno e @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{drenado 1} (1 hora)</p>\n<p><strong>Estágio 2</strong> @Damage[2d6[poison]] de dano de veneno e @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{drenado 2} (1 hora)</p>\n<p><strong>Estágio 3</strong> @Damage[3d6[poison]] de dano de veneno e drenado 2 (1 hora)</p>"
+        }
+      }
+    },
+    "Poisonous Mold": {
+      "name": "Mofo Venenoso",
+      "description": "<p>Este fungo grotesco libera esporos venenosos quando criaturas se aproximam.</p>",
+      "disable": "<p>@Check[survival|dc:18] (treinado) para remover o fungo com segurança</p>",
+      "reset": "<p>A menos que seja completamente erradicado (normalmente com ácido ou fogo), o mofo volta a crescer ao longo de 2 semanas.</p>",
+      "stealth": "<p>(treinado)</p>",
+      "items": {
+        "action->Feed on Decay": {
+          "name": "Alimentar-se de Decomposição",
+          "description": "<p>O mofo se expande quando se alimenta de sangue ou decomposição. Se em algum momento uma criatura sofrer dano de sangramento enquanto estiver adjacente ao mofo ou um corpo morto ou moribundo estiver adjacente ao mofo, este fungo cresce e se expande para cada quadrado adjacente ao seu espaço atual. Isso pode acontecer apenas uma vez por dia.</p>"
+        },
+        "action->Spore Burst": {
+          "name": "Explosão de Esporos",
+          "description": "<p><strong>Frequência</strong> uma vez por dia</p>\n<p><strong>Acionamento</strong> Uma criatura toca, atinge ou fere o mofo</p>\n<hr />\n<p><strong>Efeito</strong> O mofo irrompe em uma explosão de esporos e aglomerados de mofo, causando @Damage[(2d6+6)[poison]] de dano de veneno a criaturas a até 3 metros (10 pés) dele, com direito a um salvamento básico de @Check[fortitude|dc:18|basic].</p>"
+        },
+        "action->Floating Spores": {
+          "name": "Esporos Flutuantes",
+          "description": "<p>1,5 metro (5 pés). Se uma criatura entrar ou começar o turno dela dentro da aura, sofrerá @Damage[2d6[poison]] de dano de veneno.</p>"
+        }
+      }
+    },
+    "Polymorph Trap": {
+      "name": "Armadilha de Polimorfia",
+      "description": "<p>Um glifo druídico tenta transformar um invasor em um animal.</p>",
+      "disable": "<p>@Check[thievery|dc:32|name:Drain Glyph's Power|traits:action:disable-a-device] (mestre) para drenar o poder do glifo sem acioná-lo, ou @UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{Dissipar Magia} (6º ranque; neutralizar CD 30) para neutralizar o glifo</p>",
+      "stealth": "<p>(treinado)</p>",
+      "items": {
+        "action->Cursed Metamorphosis": {
+          "name": "Metamorfose Amaldiçoada",
+          "description": "<p><strong>Acionamento</strong> Uma criatura se move a até 9 metros (30 pés) do glifo sem falar a senha em druídico</p>\n<hr />\n<p><strong>Efeito</strong> A criatura é alvo de @UUID[Compendium.pf2e.spells-srd.Item.dN8QBNuTiaBHCKUe]{Metamorfose Amaldiçoada} (salvamento de @Check[will|dc:32]).</p>"
+        }
+      }
+    },
+    "Quicksand": {
+      "name": "Areia Movediça",
+      "description": "<p>Um trecho de água e areia com 4,5 metros (15 pés) de largura tenta submergir criaturas que pisarem nele.</p>",
+      "disable": "<p>@Check[survival|dc:18|name:Safely Disturb the Surface] (treinado) para perturbar a superfície</p>",
+      "reset": "<p>O perigo ainda submerge qualquer um que entre, mas a superfície só fica escondida outra vez depois de se estabilizar ao longo de 24 horas.</p>",
+      "routine": "<p>(1 ação) Na sua iniciativa, a areia movediça puxa para baixo as criaturas que estiverem nela. Criaturas que estavam submersas até a cintura ficam submersas até o pescoço, e criaturas que estavam submersas até o pescoço são puxadas para baixo e precisam prender a respiração para evitar sufocamento. As criaturas que estiverem submersas até o pescoço ou pior podem fazer um teste de @Check[athletics|dc:20|traits:action:swim] para Nadar e, assim, irem para cima em um passo; se estiverem submersas apenas até a cintura, podem fazer o mesmo teste para moverem-se 1,5 metro (5 pés). Em caso de falha crítica, a criatura é puxada um passo para baixo. Criaturas que Nadarem para fora da areia movediça fogem do perigo e ficam @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{prostradas} em um espaço adjacente ao trecho de areia movediça. Outras criaturas podem ajudar a criatura, normalmente usando uma corda ou auxílio similar, ou tentar puxá-la para fora com seu próprio teste de @Check[athletics|dc:20|name:Aid Another Creature in Quicksand], com os mesmos resultados de se a criatura fizesse o teste.</p>",
+      "stealth": "<p>(treinado) (ou -10 e sem proficiência mínima se a superfície for perturbada)</p>",
+      "items": {
+        "action->Submerge": {
+          "name": "Submergir",
+          "description": "<p><strong>Acionamento</strong> Uma criatura Enorme ou menor caminha para a areia movediça</p>\n<hr />\n<p><strong>Efeito</strong> A criatura acionadora afunda na areia movediça até a cintura. A areia movediça joga a iniciativa, se ainda não o fez.</p>"
+        }
+      }
+    },
+    "Scythe Blades": {
+      "name": "Lâminas Ceifadoras",
+      "description": "<p>Duas lâminas, cada uma escondida em uma ranhura de 4,5 metros (15 pés) de comprimento no teto, estão conectadas a um fio de disparo.</p>",
+      "disable": "<p>@Check[thievery|dc:21|name:Disable a Blade] (treinado) para desabilitar cada lâmina</p>",
+      "reset": "<p>A armadilha é reajustada após 15 minutos.</p>",
+      "stealth": "<p>(treinado)</p>",
+      "items": {
+        "action->Falling Scythes": {
+          "name": "Queda das Foices",
+          "description": "<p><strong>Acionamento</strong> O fio de disparo é puxado ou cortado.</p>\n<hr />\n<p><strong>Efeito</strong> Ambas as lâminas balançam para baixo, cada uma atingindo todas as criaturas que estiverem sob as ranhuras do teto.</p>"
+        },
+        "strike-melee->Scythe": {
+          "name": "Segadeira",
+          "description": "<p>Sem penalidade por ataques múltiplos</p>"
+        }
+      }
+    },
+    "Second Chance": {
+      "name": "Segunda Chance",
+      "description": "<p>Uma poderosa magia de proteção vinculada a um objeto ou local tenta fazer uma criatura e seus aliados regredirem em idade.</p>",
+      "disable": "<p>@Check[thievery|dc:46|name:Dismantle Spell|traits:action:disable-a-device] (lendário) para desmontar a magia aos poucos, uma minúscula parte por vez, de olhos fechados, enquanto relembra em ordem todas as memórias vívidas de sua vida, começando pela mais antiga</p>",
+      "stealth": "<p>(lendário)</p>",
+      "items": {
+        "action->In the Beginning": {
+          "name": "No Princípio",
+          "description": "<p><strong>Acionamento</strong> Uma criatura tenta roubar o objeto ou invadir o local. Se alguém usar um intermediário ou uma pessoa enganada para cometer o roubo ou a invasão, a armadilha infalivelmente afeta o verdadeiro responsável ou responsáveis a qualquer distância — mesmo entre planos.</p>\n<hr />\n<p><strong>Efeito</strong> A criatura acionadora e até cinco cúmplices voltam instantaneamente a ser bebês, perdendo todas as memórias, habilidades de classe e outras capacidades adquiridas ao longo da vida (um salvamento de @Check[fortitude|dc:44] anula o efeito). Reverter este efeito é quase impossível, exigindo magia poderosa, como @UUID[Compendium.pf2e.spells-srd.Item.6dDtGIUerazSHIOu]{Desejo}.</p>"
+        }
+      }
+    },
+    "Shrieker": {
+      "name": "Gritador",
+      "description": "<p>Este cogumelo roxo do tamanho de um humano emite um grito estridente quando perturbado.</p>",
+      "disable": "<p>@Check[survival|dc:18|name:Disable Air Sac|traits:environmental,fungus] para se aproximar cuidadosamente e cortar o saco de ar do cogumelo sem acionar o gritador</p>",
+      "reset": "<p>1 minuto</p>",
+      "items": {
+        "action->Shriek": {
+          "name": "Grito",
+          "description": "<p><strong>Acionamento</strong> Uma criatura ou fonte de luz se aproxima a até 3 metros (10 pés) do gritador, ou o gritador sofre dano.</p>\n<hr />\n<p><strong>Efeito</strong> O gritador emite um guincho ensurdecedor que causa @Damage[1d6[sonic]] de dano a criaturas em uma emanação de @Template[emanation|distance:30]{9 metros (30 pés)} (salvamento básico de @Check[fortitude|dc:16|basic|traits:auditory]; criaturas que sofrerem uma falha crítica neste salvamento ficam @UUID[Compendium.pf2e.conditionitems.Item.9PR9y0bi4JPKnHPR]{ensurdecidas} por 1 minuto).</p>"
+        }
+      }
+    },
+    "Slamming Door": {
+      "name": "Porta Bloqueadora",
+      "description": "<p>Pisos sensíveis à pressão conectam-se a uma laje de pedra escondida no teto de um corredor.</p>",
+      "disable": "<p>@Check[thievery|dc:15|name:Disable Floor Panel] (treinado) para remover os pisos antes que a laje caia</p>",
+      "stealth": "<p>(treinado)</p>",
+      "items": {
+        "action->Slam Shut": {
+          "name": "Bloquear com Estrondo",
+          "description": "<p><strong>Acionamento</strong> Uma pressão é aplicada em qualquer ladrilho de piso da armadilha.</p>\n<hr />\n<p><strong>Efeito</strong> A porta cai, fechando o corredor. A laje de pedra causa @Damage[3d8[bludgeoning]] de dano a qualquer criatura que estiver abaixo ou adjacente a ela quando cair, empurrando-as para fora do espaço em uma direção aleatória. Quem for bem-sucedido em um salvamento de @Check[reflex|dc:17|traits:damaging-effect] não sofre dano e consegue rolar para fora do caminho em uma direção aleatória. Em caso de sucesso crítico, a criatura pode escolher a direção.</p>\n<p>Erguer a laje requer um teste bem-sucedido de @Check[athletics|dc:25|name:Lift a Slab Athletics|showDC:all].</p>\n<p>Golpear os pisos ligados à armadilha a aciona. A laje usa a mesma CA e os mesmos salvamentos da armadilha, mas tem Dureza 12, 48 PVs (LQ 24).</p>"
+        }
+      }
+    },
+    "Snowfall": {
+      "name": "Queda de Neve",
+      "description": "<p>Neve solta e gelo se acumularam em uma superfície alta, como um galho de árvore ou um telhado. Sua aderência à superfície é tênue e é provável que caia se a superfície se mover.</p>",
+      "disable": "<p>@Check[survival|dc:19|name:Safely Dislodge the Snow] (treinado) para remover a neve com segurança, ou causar qualquer quantidade de dano de fogo para destruir o perigo sem acioná-lo</p>",
+      "stealth": "<p>(treinado)</p>",
+      "items": {
+        "action->Snowdrop": {
+          "name": "Neve em Queda",
+          "description": "<p><strong>Acionamento</strong> Uma criatura se move abaixo de onde a neve está acumulada.</p>\n<hr />\n<p><strong>Efeito</strong> Gelo e neve caem sobre a criatura que acionou o perigo, causando @Damage[(2d6+3)[bludgeoning]] de dano (salvamento básico de @Check[reflex|dc:18|basic]) e encharca as roupas. Até que troque de roupa ou passe pelo menos uma hora em uma área de temperatura normal ou mais alta, a criatura trata ambientes frios como se estivessem um passo mais frios (por exemplo, frio moderado como frio severo).</p>"
+        }
+      }
+    },
+    "Spear Launcher": {
+      "name": "Disparador de Lança",
+      "description": "<p>Uma parede carregada com uma lança oculta se conecta a um ladrilho de piso em um quadrado de 1,5 metro (5 pés).</p>",
+      "disable": "<p>@Check[thievery|dc:18|name:Disable Thievery] (treinado) para remover o mecanismo ou a lança</p>",
+      "stealth": "<p>(treinado)</p>",
+      "items": {
+        "action->Spear": {
+          "name": "Lança",
+          "description": "<p><strong>Acionamento</strong> Uma pressão é aplicada ao piso.</p>\n<hr />\n<p><strong>Efeito</strong> A armadilha dispara uma lança, fazendo um Golpe contra a criatura ou objeto no piso.</p>"
+        },
+        "strike-melee->Spear": {
+          "name": "Lança"
+        }
+      }
+    },
+    "Spectral Reflection": {
+      "name": "Reflexo Espectral",
+      "description": "<p>O reflexo no espelho se distorce e contorce sutilmente, com sua expressão assumindo um enervante sorriso de malícia.</p>",
+      "disable": "<p>@Check[religion|dc:23|name:Exorcise Spirit] (treinado) para exorcizar o espírito ou @Check[thievery|dc:23|name:Cover the Mirror|traits:action:disable-a-device] (treinado) para cobrir rápido o espelho</p>",
+      "reset": "<p>A assombração se reformula após 1 minuto, manifestando-se em qualquer espelho dentro de sua área infundida (ver Especial, a seguir).</p>",
+      "stealth": "<p>(especialista)</p>",
+      "items": {
+        "action->Spectral Impale": {
+          "name": "Empalamento Espectral",
+          "description": "<p><strong>Acionamento</strong> Uma criatura viva se aproxima a até 4,5 metros (15 pés) do espelho, e o espelho está iluminado por luz fraca ou forte.</p>\n<hr />\n<p><strong>Efeito</strong> Farpas sombrias empalam o corpo da criatura refletida enquanto a assombração faz um Golpe com as farpas sombrias.</p>"
+        },
+        "strike-melee->Shadow Barbs": {
+          "name": "Farpas Sombrias"
+        },
+        "action->Sap Vitality": {
+          "name": "Sugar Vitalidade",
+          "description": "<p>Criaturas atingidas pelas farpas sombrias precisam fazer um salvamento de @Check[fortitude|dc:22] conforme a assombração tenta extrair uma porção da essência vital delas para dentro do espelho. O alvo fica @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{drenado 1} se falhar no salvamento, ou @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{drenado 2} em uma falha crítica.</p>"
+        },
+        "action->Special": {
+          "name": "Especial",
+          "description": "<p>Reflexões espectrais geralmente infundem construções inteiras, manifestando-se em qualquer espelho grande o bastante. Os Pontos de Vida e Dureza do exemplo representam um espelho típico reforçado pela assombração; ao seu critério, ela pode aparecer em superfícies reflexivas que são mais difíceis destruir. Derrotar uma manifestação causando dano destrói a superfície, impedindo que a assombração a utilize outra vez. Se essa assombração aparecer em uma área com muitos espelhos, considere dar aos PdJs o dobro ou até o triplo de XP de um perigo simples típico.</p>"
+        }
+      }
+    },
+    "Spinning Blade Pillar": {
+      "name": "Pilar de Lâminas Rodopiantes",
+      "description": "<p>Um pilar de metal com três lâminas giratórias afiadas fica escondido no chão, conectado a placas de acionamento em até oito peças do piso e a um painel de controle escondido a até 9 metros (30 pés).</p>",
+      "disable": "<p>@Check[thievery|dc:21|name:Disable Pillar|traits:action:disable-a-device] (treinado) duas vezes no pilar, ou @Check[thievery|dc:19|name:Disable Trap (Control Panel)|traits:action:disable-a-device] (especialista) uma vez no painel de controle, para desabilitar a armadilha. Quebrar o painel de controle impede que a armadilha seja desabilitada através do painel e impede que a armadilha se desabilite automaticamente (ver Reajuste).</p>",
+      "hpDetails": "Dureza do painel: 5, PVs do painel: 20 (LQ 10)",
+      "reset": "<p>A armadilha é desabilitada e reajustada após 1 minuto.</p>",
+      "routine": "<p>(3 ações) A armadilha usa a primeira ação para fazer um Golpe de lâmina giratória contra cada criatura adjacente, a segunda ação para se mover em linha reta em uma direção aleatória (jogue [[/gmr 1d4 #Direction]] para determinar a direção) e a terceira ação para fazer um Golpe de lâmina giratória contra cada criatura adjacente. A armadilha não sofre penalidade por ataques múltiplos.</p>",
+      "stealth": "<p>(treinado) ou @Check[perception|dc:26|traits:action:seek] (especialista) para notar o painel de controle</p>",
+      "items": {
+        "action->Rising Pillar": {
+          "name": "Pilar Ascendente",
+          "description": "<p><strong>Acionamento</strong> Uma criatura pisa em um dos pisos conectados à armadilha</p>\n<hr />\n<p><strong>Efeito</strong> A armadilha se ergue de uma interseção de quadrados do mapa e faz um Golpe de lâmina giratória contra uma criatura adjacente (se houver), então joga a iniciativa.</p>"
+        },
+        "action->Speed": {
+          "name": "Velocidade",
+          "description": "<p>3 metros (10 pés)</p>"
+        },
+        "strike-melee->Spinning Blade": {
+          "name": "Lâmina Giratória"
+        }
+      }
+    },
+    "Sportlebore": {
+      "name": "Furatripas",
+      "description": "<p>Um furatripas se esconde entre os alimentos de um prato de comida ou dentro de um pacote de rações de viagem.</p>",
+      "disable": "<p>Uma criatura que perceba o furatripas pode removê-lo automaticamente da comida em que está escondido com uma ação de Interagir.</p>",
+      "stealth": "<p>(especialista)</p>",
+      "items": {
+        "action->Mimic Food": {
+          "name": "Imitar Comida",
+          "description": "<p><strong>Acionamento</strong> Uma criatura come a comida em que o furatripas está escondido</p>\n<hr />\n<p><strong>Efeito</strong> O furatripas se multiplica rapidamente no estômago do hospedeiro, expondo-o à infestação de furatripas</p>"
+        },
+        "action->Sportlebore Infestation": {
+          "name": "Infestação de Furatripas",
+          "description": "<p><strong>Salvamento</strong> @Check[fortitude|dc:22|basic]</p>\n<p><strong>Estágio 1</strong> portador sem efeitos nocivos (1 dia)</p>\n<p><strong>Estágio 2</strong> @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Enfraquecido 1} (1 hora)</p>\n<p><strong>Estágio 3</strong> @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Enfraquecido 2} (1 hora)</p>\n<p><strong>Estágio 4</strong> @Damage[4d6[bludgeoning]] de dano (salvamento básico de @Check[fortitude|dc:25|basic]) conforme o hospedeiro vomita dolorosamente um enxame de furatripas e retorna ao estágio 1</p>"
+        }
+      }
+    },
+    "Steam Vents": {
+      "name": "Respiradouros de Vapor",
+      "description": "<p>Grandes canos pressurizados conectados a um fio de tropeço são preparados para liberar uma rajada de vapor contra invasores.</p>",
+      "disable": "<p>@Check[thievery|dc:22|name:Disconnect the trip wire|traits:mechanical,trap,hazard]{Ladroagem (treinado)} para desconectar o fio de tropeço ou @Check[crafting|dc:24|name:Reduce the pressure|traits:mechanical,trap,hazard]{Manufatura (especialista)} para reduzir cuidadosamente a pressão e impedir a rajada</p>",
+      "stealth": "<p>(treinado)</p>",
+      "items": {
+        "action->Steam Blast": {
+          "name": "Rajada de Vapor",
+          "description": "<p><strong>Acionamento</strong> O fio de tropeço é puxado ou cortado, normalmente porque uma criatura atravessou o quadrado onde ele está</p>\n<hr />\n<p><strong>Efeito</strong> Vapor irrompe dos canos, causando @Damage[3d6[bludgeoning],3d6[fire]]{3d6 de dano contundente e 3d6 de dano de fogo} (@Check[reflex|dc:24|basic|name:Avoid the erupting steam|traits:mechanical,trap,hazard]) a todas as criaturas a até 4,5 metros (15 pés). Criaturas que obtiverem uma falha crítica no salvamento ficam @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{prostradas}.</p>"
+        }
+      }
+    },
+    "Summoning Rune": {
+      "name": "Runa de Convocação",
+      "description": "<p>Uma nuvem de sensores mágicos invisíveis em um raio de 3 metros (10 pés) circunda uma parede invisível ou uma runa de chão do tamanho da criatura a ser convocada.</p>",
+      "disable": "<p>@Check[acrobatics|dc:15|name:Approach Rune] para se aproximar da runa sem acionar a armadilha, seguido de um teste de @Check[thievery|dc:17|name:Erase Rune|traits:action:disable-a-device] (treinado) para apagar a runa ou @UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{Dissipar Magia} (1º ranque; neutralizar CD 15) para neutralizar a runa</p>",
+      "reset": "<p>A armadilha é reajustada ao amanhecer de cada dia.</p>",
+      "stealth": "<p>(treinado)</p>",
+      "items": {
+        "action->Summon Monster": {
+          "name": "Convocar Monstro",
+          "description": "<p><strong>Acionamento</strong> Uma criatura entra na nuvem de sensores mágicos</p>\n<hr />\n<p><strong>Efeito</strong> Esta armadilha convoca uma criatura específica de 1º nível, determinada quando a armadilha é criada. A criatura joga a iniciativa e permanece por [[/br 2d6 #rounds]]{2d6 turnos de combate}, depois a magia se encerra e a criatura desaparece. A criatura também desaparece se alguém desabilitar a armadilha antes que a duração se encerre. A criatura convocada pode usar 3 ações a cada turno de combate e pode usar reações, diferentemente da maioria das criaturas convocadas.</p>"
+        }
+      }
+    },
+    "Telekinetic Swarm Trap": {
+      "name": "Armadilha de Enxame Telecinético",
+      "description": "<p>Três decorações aparentemente inofensivas imbuídas de magia telecinética atraem objetos e partes da própria sala, formando nuvens giratórias de detritos que atacam todas as criaturas na sala.</p>",
+      "disable": "<p>@Check[thievery|dc:27|name:Take Apart Cloud|traits:action:disable-a-device] (especialista) para desfazer uma nuvem telecinética, @Check[thievery|dc:32|name:Disable Telekinetic Decoration|traits:action:disable-a-device] (mestre) para desativar cada decoração telecinética ou @UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{Dissipar Magia} (6º ranque; neutralizar CD 30) para neutralizar cada decoração telecinética</p>",
+      "hpDetails": "por nuvem telecinética",
+      "reset": "<p>A armadilha é desativada e reajustada 10 minutos após ficar sem criaturas-alvo (porque as criaturas se afastaram demais ou morreram).</p>",
+      "routine": "<p>(9 ações) Cada decoração usa 3 das ações da armadilha a cada turno, e a armadilha perde 3 ações a cada turno para cada decoração desativada. Uma decoração usa sua primeira ação para mover sua nuvem de objetos até 60 metros (200 pés), sua segunda ação para fazer os objetos desferirem um Golpe e sua terceira ação para adicionar mais objetos à nuvem, aumentando seu dano em 1d12 (até o máximo de 4d12+10). Se a nuvem de uma decoração já estiver causando o dano máximo, ela não faz nada com sua terceira ação.</p>\n<p>Se a nuvem de uma decoração tiver sido destruída, a decoração gasta sua primeira ação para criar uma nova nuvem de objetos dentro da sala (usando o valor inicial de dano) e, em seguida, sua segunda e terceira ações para fazer a nuvem se mover e atacar.</p>",
+      "stealth": "<p>(especialista)</p>",
+      "items": {
+        "action->Agitate": {
+          "name": "Agitar",
+          "description": "<p><strong>Acionamento</strong> Uma criatura permanece na sala por pelo menos 6 segundos.</p>\n<hr />\n<p><strong>Efeito</strong> Cada decoração telecinética forma uma nuvem de objetos na sala (três nuvens ao todo), e a armadilha joga a iniciativa. As criaturas presentes na sala quando a armadilha é acionada se tornam seus alvos, independentemente de saírem da sala ou de outras criaturas entrarem nela depois. Cada decoração escolhe uma criatura diferente como alvo, se possível. Uma criatura-alvo que se afaste pelo menos 1,6 quilômetro (1 milha) da armadilha deixa de ser um alvo, e a decoração então escolhe um novo alvo.</p>"
+        },
+        "strike-melee->Objects": {
+          "name": "Objetos"
+        }
+      }
+    },
+    "Titanic Flytrap": {
+      "name": "Dioneia Titânica",
+      "description": "<p>De relance, uma dioneia titânica parece ser um exemplar comum da planta carnívora, mas, sob águas turvas, ela esconde um conjunto muito maior de mandíbulas, com até 3 metros (10 pés) de diâmetro, reforçadas com galhos nodosos revestidos com pelos paralisantes.</p>",
+      "disable": "<p>@Check[survival|dc:22|name:Mislead the Flytrap's Senses] (treinado) para despistar o senso de peso e pressão da dioneia</p>",
+      "reset": "<p>1 hora (ou mais, após uma refeição grande)</p>",
+      "stealth": "<p>(treinado)</p>",
+      "items": {
+        "action->Snap Shut": {
+          "name": "Travar Mandíbula",
+          "description": "<p><strong>Acionamento</strong> Uma criatura Pequena ou Média se move para um quadrado que esteja ao alcance das mandíbulas escondidas da dioneia</p>\n<hr />\n<p><strong>Efeito</strong> As mandíbulas se fecham bem rápido, Golpeando com as mandíbulas contra a criatura acionadora.</p>"
+        },
+        "strike-melee->Jaws": {
+          "name": "Mandíbulas"
+        },
+        "action->Devour": {
+          "name": "Devorar",
+          "description": "<p>O alvo fica preso nas mandíbulas da dioneia, recebendo a condição @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{agarrado} até [[/act escape dc=21]]{Escapar}. Além disso, ele é exposto à toxina da dioneia titânica presente nas centenas de pequenos pelos que revestem o interior das suas folhas. Se o Golpe da dioneia for um sucesso crítico, o alvo sofre –2 de penalidade de circunstância no salvamento contra o veneno. No fim de cada turno do alvo em que ele permanecer agarrado, sofrerá @Damage[3d6[acid]] de dano de ácido.</p>"
+        },
+        "action->Titanic Flytrap Toxin": {
+          "name": "Toxina de Dioneia Titânica",
+          "description": "<p><strong>Salvamento</strong> @Check[fortitude|dc:21]</p>\n<p><strong>Duração Máxima</strong> 4 turnos de combate</p>\n<p><strong>Estágio 1</strong> @Damage[2d6[poison]] de dano de veneno e @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{atordoado 1} (1 turno de combate)</p>\n<p><strong>Estágio 2</strong> @Damage[3d6[poison]] de dano de veneno e @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{atordoado 2} (1 turno de combate)</p>\n<p><strong>Estágio 3</strong> @Damage[4d6[poison]] de dano de veneno e @UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{paralisado} (1 turno de combate)</p>"
+        }
+      }
+    },
+    "Treacherous Scree": {
+      "name": "Cascalho Traiçoeiro",
+      "description": "<p>À primeira vista, o solo desta encosta parece firme, mas as pequenas pedras que o cobrem estão soltas e deslizam facilmente.</p>",
+      "disable": "<p>@Check[survival|dc:20|name:Navigate Safe Path] (treinado) para percorrer um caminho seguro</p>",
+      "stealth": "<p>(treinado)</p>",
+      "items": {
+        "action->Rockslide": {
+          "name": "Deslizamento de Rochas",
+          "description": "<p><strong>Acionamento</strong> Uma criatura pisa no solo instável.</p>\n<hr />\n<p><strong>Efeito</strong> As pedras rolam e deslizam sob seus pés. A criatura acionadora deve tentar um salvamento de @Check[reflex|dc:21|traits:damaging-effect] ao tombar contra as pedras, que causam @Damage[(2d10+13)[bludgeoning]] de dano.</p>\n<hr />\n<p><strong>Sucesso Crítico</strong> A criatura não sofre dano.</p>\n<p><strong>Sucesso</strong> A criatura sofre metade do dano e fica prostrada em seu espaço.</p>\n<p><strong>Falha</strong> A criatura sofre o dano total, fica prostrada em seu espaço e rola até o sopé da encosta.</p>\n<p><strong>Falha Crítica</strong> Como falha, mas o dobro do dano.</p>"
+        }
+      }
+    },
+    "Vorpal Executioner": {
+      "name": "Executor Vorpal",
+      "description": "<p>Uma lâmina de serra extremamente afiada desce e percorre sulcos em um trajeto complexo por toda a sala, tentando decapitar todos em seu interior.</p>",
+      "disable": "<p>@Check[thievery|dc:41|name:Jam Saw Blade|traits:action:disable-a-device] (especialista) em quatro junções diferentes para bloquear todos os trajetos possíveis da lâmina de serra, impedindo que ela percorra a sala</p>",
+      "hpDetails": "por junção",
+      "reset": "<p>A armadilha se reajusta ao longo do turno de combate e pode ser acionada novamente 1 turno de combate depois.</p>",
+      "stealth": "<p>(especialista)</p>",
+      "items": {
+        "action->Total Decapitation": {
+          "name": "Decapitação Total",
+          "description": "<p><strong>Acionamento</strong> Uma criatura tenta sair da sala.</p>\n<hr />\n<p><strong>Efeito</strong> A lâmina de serra percorre seu trajeto, fazendo um Golpe contra cada criatura na sala, girando e variando sua altura para maximizar as chances de decapitar seus alvos.</p>"
+        },
+        "strike-melee->Saw Blade": {
+          "name": "Lâmina de Serra",
+          "description": "<p>Sem penalidade por ataques múltiplos</p>"
+        },
+        "action->Decapitation": {
+          "name": "Decapitação",
+          "description": "<p>Em um acerto crítico, o alvo deve obter sucesso em um salvamento de @Check[fortitude|dc:39|traits:damaging-effect] ou é decapitado, morrendo instantaneamente, a menos que possa sobreviver sem a cabeça.</p>"
+        }
+      }
+    },
+    "Web Lurker Deadfall": {
+      "name": "Queda de Rochas de Espreitador de Teia",
+      "description": "<p>Um fio de teia libera um conjunto de rochas que caem sobre todos os alvos em um quadrado de 3 metros (10 pés) de lado.</p>",
+      "disable": "<p>Sobrevivência (treinado) ou Ladroagem (especialista) CD 20 para rearranjar as teias.</p>",
+      "stealth": "<p>@Check[stealth|dc:23]</p>",
+      "items": {
+        "action->Deadfall": {
+          "name": "Queda de Rochas",
+          "description": "<p><strong>Acionamento</strong> Uma criatura pisa no quadrado que contém o fio de teia.</p>\n<hr />\n<p><strong>Efeito</strong> Todas as criaturas no quadrado de 3 metros (10 pés) de lado da armadilha sofrem @Damage[2d6[bludgeoning]] de dano (salvamento básico de @Check[reflex|dc:20|basic]).</p>"
+        }
+      }
+    },
+    "Web Lurker Noose": {
+      "name": "Laço de Espreitador de Teia",
+      "description": "<p>Teias discretas à altura do pescoço prendem uma criatura que passa por elas.</p>",
+      "disable": "<p>@Check[survival|dc:18|name:Rearrange the Webbing|traits:mechanical,trap] (treinado) ou @Check[thievery|dc:18|name:Rearrange the Webbing|traits:mechanical,trap] (especialista) para rearranjar as teias.</p>",
+      "items": {
+        "action->Web Noose": {
+          "name": "Laço de Teia",
+          "description": "<p><strong>Acionamento</strong> Uma criatura pisa no quadrado que contém o fio de teia.</p>\n<hr />\n<p><strong>Efeito</strong> O laço de espreitador de teia faz um Golpe de laço contra a criatura acionadora.</p>"
+        },
+        "strike-melee->Noose": {
+          "name": "Laço",
+          "description": "<p>Em um Golpe bem-sucedido, o alvo fica @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Agarrado} e é erguido do chão ([[/act escape dc=22]]).</p>\n<p>O alvo sofre @Damage[1d6[bludgeoning]] de dano ao final de cada um de seus turnos enquanto estiver preso no laço.</p>"
+        }
+      }
+    },
+    "Wheel Of Misery": {
+      "name": "Roda da Miséria",
+      "description": "<p>Uma roda ornamentada embutida em uma parede — dividida em seis segmentos, cada um com runas coloridas — é controlada por um sensor mágico que detecta qualquer criatura a até 30 metros (100 pés) à sua frente.</p>",
+      "disable": "<p>@Check[thievery|dc:26|name:Stop Wheel from Spinning|traits:action:disable-a-device] (especialista) na roda para impedi-la de girar, @Check[thievery|dc:22|name:Erase Rune|traits:action:disable-a-device] (mestre) para apagar cada runa ou @UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{Dissipar Magia} (4º ranque; CD de neutralização 22) para neutralizar cada runa</p>",
+      "reset": "<p>A armadilha se desativa e se reajusta se passar 1 minuto sem que nenhuma criatura se mova dentro da distância de seu sensor.</p>",
+      "routine": "<p>(2 ações) Em sua iniciativa, a armadilha usa sua primeira ação para girar e então para. Role 1d6 para determinar qual segmento fica no topo quando a roda para de girar. A roda usa sua segunda ação para replicar a magia indicada para esse segmento (3º ranque, CD 24, modificador de ataque com magia +14). A magia tem como alvo a criatura mais próxima na área, ou sua área é centrada nessa criatura ou a inclui de outra forma. Isso aumenta a distância da magia para 30 metros (100 pés), se necessário. Qualquer magia conjurada por esta armadilha é arcana.</p>\n<p><strong>1</strong> @UUID[Compendium.pf2e.spells-srd.Item.o4lRVTwSxnOOn5vl]{Sono}</p>\n<p><strong>2</strong> @UUID[Compendium.pf2e.spells-srd.Item.DCQHaLrYXMI37dvW]{Paralisar}</p>\n<p><strong>3</strong> @UUID[Compendium.pf2e.spells-srd.Item.9AAkVUCwF6WVNNY2]{Relâmpago} (linha de 30 metros (100 pés))</p>\n<p><strong>4</strong> @UUID[Compendium.pf2e.spells-srd.Item.VosLNn2M8S7JH67D]{Cegueira}</p>\n<p><strong>5</strong> @UUID[Compendium.pf2e.spells-srd.Item.thAHF1zxNplLCJPO]{Explosão Cáustica}</p>\n<p><strong>6</strong> @UUID[Compendium.pf2e.spells-srd.Item.J7Y7tl0bbdz7TcCc]{Enfraquecer}</p>",
+      "stealth": "<p>(especialista) para detectar o sensor mágico; perceber a roda tem CD 0</p>",
+      "items": {
+        "action->Wheel Spin": {
+          "name": "Giro da Roda",
+          "description": "<p><strong>Acionamento</strong> Uma criatura entra na área de detecção do sensor.</p>\n<hr />\n<p><strong>Efeito</strong> A roda começa a girar e rola iniciativa.</p>"
+        }
+      }
+    },
+    "Yellow Mold": {
+      "name": "Bolor Amarelo",
+      "description": "<p>Esporos venenosos de bolor atacam criaturas próximas.</p>",
+      "disable": "<p>@Check[survival|dc:26|name:Remove the Mold] (especialista) para remover o bolor sem liberar os esporos</p>",
+      "stealth": "<p>(treinado)</p>",
+      "items": {
+        "action->Spore Explosion": {
+          "name": "Explosão de Esporos",
+          "description": "<p><strong>Acionamento</strong> Uma criatura entra no espaço do bolor ou causa dano a ele. O bolor não pode usar esta reação se estiver sob luz solar direta ou se o dano sofrido for de fogo.</p>\n<hr />\n<p><strong>Efeito</strong> A criatura acionadora e todas as criaturas em uma emanação de @Template[emanation|distance:10]{3 metros (10 pés)} são expostas aos esporos de bolor amarelo.</p>"
+        },
+        "action->Yellow Mold Spores": {
+          "name": "Esporos de Bolor Amarelo",
+          "description": "<p>Qualquer condição drenado causada pelos esporos persiste após o término da duração do veneno.</p>\n<p><strong>Salvamento</strong> @Check[fortitude|dc:26]</p>\n<hr />\n<p><strong>Duração Máxima</strong> 6 turnos de combate</p>\n<p><strong>Estágio 1</strong> @Damage[1d8[poison]] de dano e @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Drenado 1} (1 turno de combate)</p>\n<p><strong>Estágio 2</strong> @Damage[2d8[poison]] de dano e @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Drenado 2} (1 turno de combate)</p>\n<p><strong>Estágio 3</strong> @Damage[3d8[poison]] de dano e @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Drenado 3} (1 turno de combate)</p>"
+        }
+      }
+    }
+  }
+}

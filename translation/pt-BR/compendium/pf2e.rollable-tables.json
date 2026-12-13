@@ -1,0 +1,4816 @@
+{
+  "label": "Tabelas de jogadas",
+  "mapping": {
+    "description": "description",
+    "name": "name",
+    "results": {
+      "converter": "translateTableResults",
+      "path": "results"
+    }
+  },
+  "entries": {
+    "10th-Level Consumables Items": {
+      "name": "Consumíveis de 10º nível",
+      "description": "<p>Tabela de consumíveis de 10º nível</p>",
+      "results": {
+        "1-6": {
+          "name": "Antídoto (Maior)"
+        },
+        "7-12": {
+          "name": "Antipeste (Maior)"
+        },
+        "13-18": {
+          "name": "Mistura do Bravo (Moderado)"
+        },
+        "19-24": {
+          "name": "Elixir dos Olhos de Águia (Maior)"
+        },
+        "25-30": {
+          "name": "Elixir de Forma Enevoada (Maior)"
+        },
+        "31-33": {
+          "name": "Bulbo Espiritual"
+        },
+        "34-39": {
+          "name": "Acônito"
+        },
+        "40-45": {
+          "description": "Poção de resistência (Moderada)"
+        },
+        "46-51": {
+          "name": "Medalhão de Ferro"
+        },
+        "52-57": {
+          "name": "Morcego Mumificado"
+        },
+        "58-63": {
+          "name": "Moeda do Desaparecimento"
+        },
+        "64-69": {
+          "name": "Sombra-do-Submundo"
+        },
+        "70-72": {
+          "name": "Armadilha de Rocha-Lama"
+        },
+        "73-78": {
+          "name": "Arapuca de Gancho Enganchante"
+        }
+      }
+    },
+    "10th-Level Permanent Items": {
+      "name": "Itens permanentes de 10º nível",
+      "description": "<p>Tabela de itens permanentes de 10º nível</p>",
+      "results": {
+        "1-6": {
+          "name": "Pele de Enguia Elétrica"
+        },
+        "7-12": {
+          "name": "Placas das Marés"
+        },
+        "13-18": {
+          "name": "Armadura do Zéfiro"
+        },
+        "19-24": {
+          "name": "Cabana do Explorador"
+        },
+        "25-30": {
+          "name": "Instrumento do Maestro (Moderado)"
+        },
+        "31-36": {
+          "name": "Turíbulo da Revelação (Moderado)"
+        },
+        "37-42": {
+          "name": "Potência de Arma (+2)"
+        },
+        "43-48": {
+          "name": "Invisibilidade (Maior)"
+        },
+        "49-54": {
+          "name": "Runa de Reforço (Moderada)"
+        },
+        "55-57": {
+          "name": "Guardião da Forja"
+        },
+        "58-63": {
+          "name": "Escudo Robusto (Moderado)"
+        },
+        "64-69": {
+          "name": "Cajado da Forma Fluida (Maior)"
+        },
+        "70-75": {
+          "name": "Cajado do Controle (Maior)"
+        },
+        "76-81": {
+          "name": "Cajado do Poder Elemental (Maior)"
+        },
+        "82-87": {
+          "name": "Cajado dos Fantasmas (Maior)"
+        },
+        "88-93": {
+          "name": "Cajado da Proteção (Maior)"
+        },
+        "94-99": {
+          "name": "Cajado da Convocação (Maior)"
+        },
+        "100-105": {
+          "name": "Cajado dos Mortos (Maior)"
+        },
+        "106-108": {
+          "name": "Cajado do Olho Que Tudo Vê (Maior)"
+        },
+        "109-114": {
+          "name": "Varinha de Ampliação (Magia de 4º Ranque)"
+        },
+        "115-120": {
+          "description": "Arma impactante (+2)"
+        },
+        "121-126": {
+          "description": "Arma de ferro frio (Qualidade padrão)"
+        },
+        "127-132": {
+          "description": "Arma de prata (Qualidade padrão)"
+        },
+        "133-138": {
+          "description": "Bandagens das pancadas poderosas impactantes (+2)"
+        },
+        "139-144": {
+          "name": "Robe do Reconhecimento"
+        },
+        "145-147": {
+          "name": "Capa do Charlatão"
+        },
+        "148-153": {
+          "name": "Berloque da Resistência (Maior)"
+        },
+        "154-159": {
+          "name": "Gargantilha da Elocução (Maior)"
+        },
+        "160-162": {
+          "name": "Manto Clandestino (Maior)"
+        },
+        "163-168": {
+          "name": "Coroa da Bruxaria"
+        },
+        "169-174": {
+          "name": "Botas Audaciosas"
+        },
+        "175-180": {
+          "name": "Máscara Demoníaca (Maior)"
+        },
+        "181-186": {
+          "name": "Cíngulo do Animador"
+        },
+        "187-192": {
+          "name": "Manto Vivo"
+        },
+        "193-195": {
+          "name": "Anel das Mentiras"
+        },
+        "196-201": {
+          "name": "Sinete das Sombras"
+        },
+        "202-204": {
+          "name": "Símbolo do Conflito (Maior)"
+        },
+        "205-210": {
+          "name": "Sandálias Aladas"
+        },
+        "211-216": {
+          "name": "Baluarte do Líder de Guerra"
+        },
+        "217-222": {
+          "name": "Cajado da Providência (Maior)"
+        },
+        "223-228": {
+          "name": "Cajado da Tempestade (Maior)"
+        },
+        "229-234": {
+          "description": "Varinha de relâmpagos crepitantes de 4º ranque"
+        },
+        "235-240": {
+          "name": "Varinha da Noite Sem Esperança (Magia de 4º Ranque)"
+        },
+        "241-243": {
+          "name": "Anel do Salto Flamejante"
+        },
+        "244-249": {
+          "name": "Véu Prognóstico"
+        },
+        "250-255": {
+          "name": "Pingente Sanguíneo"
+        },
+        "256-261": {
+          "name": "Faixa de Proeza"
+        }
+      }
+    },
+    "11th-Level Consumables Items": {
+      "name": "Consumíveis de 11º nível",
+      "description": "<p>Tabela de consumíveis de 11º nível</p>",
+      "results": {
+        "1-6": {
+          "name": "Munição de Golpe com Magia (Tipo V)"
+        },
+        "7-12": {
+          "name": "Frasco de Ácido (Maior)"
+        },
+        "13-18": {
+          "name": "Fogo de Alquimista (Maior)"
+        },
+        "19-24": {
+          "name": "Ampola do Pavor (Maior)"
+        },
+        "25-30": {
+          "name": "Bomba de Cola (Maior)"
+        },
+        "31-33": {
+          "name": "Óleo de Gumes Afiados"
+        },
+        "34-39": {
+          "name": "Óleo de Repulsão"
+        },
+        "40-45": {
+          "name": "Lava Congelada do Maciço de Mhar"
+        },
+        "46-51": {
+          "name": "Resina de Pragardente"
+        },
+        "52-57": {
+          "name": "Poção de Natação (Maior)"
+        },
+        "58-63": {
+          "name": "Pergaminho de Magia de 6º Ranque"
+        },
+        "64-69": {
+          "name": "Troféu Macabro (Maior)"
+        },
+        "70-75": {
+          "name": "Pedra Explosiva (Maior)"
+        },
+        "76-81": {
+          "name": "Bomba de Praga (Maior)"
+        },
+        "82-87": {
+          "name": "Relâmpago Engarrafado (Maior)"
+        },
+        "88-93": {
+          "name": "Frasco de Gelo (Maior)"
+        },
+        "94-99": {
+          "name": "Carga Fantasma (Maior)"
+        },
+        "100-105": {
+          "name": "Mutagênico Bestial (Maior)"
+        },
+        "106-111": {
+          "name": "Mutagênico Cognitivo (Maior)"
+        },
+        "112-117": {
+          "name": "Mutagênico Coração de Drake (Maior)"
+        },
+        "118-123": {
+          "name": "Mutagênico do Juggernaut (Maior)"
+        },
+        "124-129": {
+          "name": "Mutagênico de Mercúrio (Maior)"
+        },
+        "130-135": {
+          "name": "Mutagênico Sereno (Maior)"
+        },
+        "136-141": {
+          "name": "Mutágeno Língua de Prata (Maior)"
+        },
+        "142-144": {
+          "name": "Poção de Disfarce (Maior)"
+        }
+      }
+    },
+    "11th-Level Permanent Items": {
+      "name": "Itens permanentes de 11º nível",
+      "description": "<p>Tabela de itens permanentes de 11º nível</p>",
+      "results": {
+        "1-6": {
+          "description": "Armadura mágica (+2 resiliente)"
+        },
+        "7-12": {
+          "description": "Armadura de ferro frio, qualidade padrão"
+        },
+        "13-18": {
+          "description": "Armadura de prata, qualidade padrão"
+        },
+        "19-24": {
+          "name": "Erupção Eterna do Maciço de Mhar"
+        },
+        "25-30": {
+          "name": "Trombeta do Exorcismo"
+        },
+        "31-36": {
+          "name": "Chave-Esqueleto (Maior)"
+        },
+        "37-42": {
+          "name": "Algibeira Espaçosa (Tipo III)"
+        },
+        "43-48": {
+          "name": "Potência de Armadura (+2)"
+        },
+        "49-54": {
+          "name": "Sagrada"
+        },
+        "55-60": {
+          "name": "Pronto (Maior)"
+        },
+        "61-66": {
+          "name": "Profana"
+        },
+        "67-69": {
+          "name": "Escudo Flutuante"
+        },
+        "70-75": {
+          "name": "Escudo de Magnetita"
+        },
+        "76-81": {
+          "name": "Varinha Mágica (Magia de 5º Ranque)"
+        },
+        "82-87": {
+          "name": "Varinha da Continuação (Magia de 4º Ranque)"
+        },
+        "88-90": {
+          "description": "Arma de adamante (Qualidade padrão)"
+        },
+        "91-93": {
+          "description": "Arma de raiaprata (Qualidade padrão)"
+        },
+        "94-96": {
+          "description": "Arma de madeira crepuscular (Qualidade padrão)"
+        },
+        "97-102": {
+          "name": "Hino do Caçador"
+        },
+        "103-105": {
+          "name": "Berloque da Neutralização"
+        },
+        "106-111": {
+          "name": "Lente do Criador (Maior)"
+        },
+        "112-117": {
+          "name": "Vestes Devotadas"
+        },
+        "118-123": {
+          "name": "Anéis da Duplicação (Maior)"
+        },
+        "124-129": {
+          "name": "Gorjeira do Rugido Primal"
+        },
+        "130-135": {
+          "name": "Óculos de Obsidiana (Maior)"
+        },
+        "136-141": {
+          "name": "Varinha da Vida Transbordante (Magia de 4º Ranque)"
+        },
+        "142-147": {
+          "name": "Varinha da Aranha (Magia de 4º Ranque)"
+        },
+        "148-153": {
+          "name": "Óculos de Alquimista (Maiores)"
+        },
+        "154-159": {
+          "name": "Elmo do Zelo"
+        },
+        "160-165": {
+          "name": "Anel dos Dispositivos Maniáticos"
+        }
+      }
+    },
+    "12th-Level Consumables Items": {
+      "name": "Consumíveis de 12º nível",
+      "description": "<p>Tabela de consumíveis de 12º nível</p>",
+      "results": {
+        "1-6": {
+          "name": "Munição Penetrante"
+        },
+        "7-12": {
+          "name": "Elixir do Toque do Mar (Moderado)"
+        },
+        "13-15": {
+          "name": "Óleo de Animação"
+        },
+        "16-21": {
+          "name": "Óleo de Potência (Maior)"
+        },
+        "22-27": {
+          "name": "Óleo da Desmorte (Maior)"
+        },
+        "28-33": {
+          "name": "Unguento de Antiparalisia (Maior)"
+        },
+        "34-36": {
+          "name": "Bulbo Espiritual (Maior)"
+        },
+        "37-42": {
+          "name": "Vinho do Torpor"
+        },
+        "43-48": {
+          "description": "Poção de sopro de energia (Moderada)"
+        },
+        "49-54": {
+          "name": "Poção de Cura (Maior)"
+        },
+        "55-57": {
+          "name": "Poção de Fala Verdadeira"
+        },
+        "58-60": {
+          "name": "Orbe Metálica (Exótica de Qualidade Padrão)"
+        },
+        "61-66": {
+          "name": "Olho de Apreensão"
+        },
+        "67-72": {
+          "name": "Arame de Desvanecer"
+        },
+        "73-78": {
+          "name": "Estilhaços de Cristal (Maior)"
+        },
+        "79-84": {
+          "name": "Catarse Engarrafada (Maior)"
+        },
+        "85-90": {
+          "name": "Elixir Refrescante (Moderado)"
+        },
+        "91-96": {
+          "name": "Soro Pulsante (Maior)"
+        },
+        "97-102": {
+          "name": "Elixir de Warg-Bruxo (Moderado)"
+        },
+        "103-108": {
+          "name": "Incenso de Morte Destilada"
+        },
+        "109-114": {
+          "name": "Veneno de Verme Cavernícola"
+        },
+        "115-120": {
+          "description": "Poção de retaliação (Maior)"
+        },
+        "121-126": {
+          "name": "Armadilha de Espinhos Sangrantes"
+        },
+        "127-132": {
+          "name": "Arapuca de Lâminas Ceifadoras"
+        },
+        "133-138": {
+          "name": "Laço Atordoante"
+        },
+        "139-144": {
+          "name": "Pena de Balisse"
+        },
+        "145-150": {
+          "name": "Equalizador de Ferro"
+        },
+        "151-156": {
+          "name": "Solvente Absoluto (Moderado)"
+        }
+      }
+    },
+    "12th-Level Permanent Items": {
+      "name": "Itens permanentes de 12º nível",
+      "description": "<p>Tabela de itens permanentes de 12º nível</p>",
+      "results": {
+        "1-3": {
+          "description": "Armadura de adamante, qualidade padrão"
+        },
+        "4-6": {
+          "description": "Armadura de raiaprata, qualidade padrão"
+        },
+        "7-9": {
+          "description": "Armadura de madeira crepuscular (Qualidade padrão)"
+        },
+        "10-15": {
+          "name": "Armadura Leonina"
+        },
+        "16-21": {
+          "name": "Vassoura Voadora"
+        },
+        "22-27": {
+          "name": "Medicamentos Maravilhosos"
+        },
+        "28-33": {
+          "name": "Brilhante"
+        },
+        "34-39": {
+          "name": "Resistente a Energia (Maior)"
+        },
+        "40-45": {
+          "name": "Aterrorizante (Maior)"
+        },
+        "46-51": {
+          "name": "Fortificação"
+        },
+        "52-57": {
+          "name": "Impactante (Maior)"
+        },
+        "58-63": {
+          "name": "Cajado dos Animais (Superior)"
+        },
+        "64-69": {
+          "name": "Cajado do Mentalista (Superior)"
+        },
+        "70-70": {
+          "name": "Cajado do Poder Arcano"
+        },
+        "71-76": {
+          "name": "Cajado do Fogo (Superior)"
+        },
+        "77-82": {
+          "name": "Cajado de Cura (Superior)"
+        },
+        "83-88": {
+          "name": "Cajado Verdejante (Maior)"
+        },
+        "89-94": {
+          "name": "Varinha de Ampliação (Magia de 5º Ranque)"
+        },
+        "95-100": {
+          "description": "Arma mágica (+1 impactante)"
+        },
+        "101-106": {
+          "description": "Bandagens das pancadas poderosas (+2 impactante maior)"
+        },
+        "107-112": {
+          "name": "Manto das Ilusões (Maior)"
+        },
+        "113-118": {
+          "name": "Anel da Escalada"
+        },
+        "119-124": {
+          "name": "Anel da Natação"
+        },
+        "125-127": {
+          "description": "Armadura de couro de dragão (Qualidade padrão)"
+        },
+        "128-130": {
+          "name": "Cajado de Visões Impossíveis (Maior)"
+        },
+        "131-136": {
+          "name": "Varinha de Bolas de Fogo Fumegantes (Magia de 5º Ranque)"
+        },
+        "137-139": {
+          "name": "Fatiador de Cães de Quatro Vias"
+        },
+        "140-145": {
+          "name": "Manto do Furioso"
+        }
+      }
+    },
+    "13th-Level Consumables Items": {
+      "name": "Consumíveis de 13º nível",
+      "description": "<p>Tabela de consumíveis de 13º nível</p>",
+      "results": {
+        "1-6": {
+          "name": "Munição Explosiva (Maior)"
+        },
+        "7-12": {
+          "name": "Munição de Golpe com Magia (Tipo VI)"
+        },
+        "13-18": {
+          "name": "Elixir da Vida (Maior)"
+        },
+        "19-24": {
+          "name": "Lava Congelada do Penhasco de Droskar"
+        },
+        "25-30": {
+          "name": "Pó de Chapéu-da-Morte"
+        },
+        "31-33": {
+          "name": "Panaceia"
+        },
+        "34-39": {
+          "name": "Poção de Proteção Temporal"
+        },
+        "40-45": {
+          "name": "Pergaminho de Magia de 7º Ranque"
+        },
+        "46-48": {
+          "name": "Malha Reparadora"
+        },
+        "49-51": {
+          "name": "Vela de Santificação"
+        }
+      }
+    },
+    "13th-Level Permanent Items": {
+      "name": "Itens permanentes de 13º nível",
+      "description": "<p>Tabela de itens permanentes de 13º nível</p>",
+      "results": {
+        "1-3": {
+          "name": "Malha Élfica (Grau Padrão)"
+        },
+        "4-9": {
+          "name": "Erupção Eterna do Rochedo de Droskar"
+        },
+        "10-15": {
+          "name": "Lousas das Cartas Distantes"
+        },
+        "16-21": {
+          "name": "Algibeira Espaçosa (Tipo IV)"
+        },
+        "22-24": {
+          "name": "Animada"
+        },
+        "25-30": {
+          "name": "Extensora (Maior)"
+        },
+        "31-33": {
+          "name": "Aguçada"
+        },
+        "34-39": {
+          "name": "Runa de Reforço (Maior)"
+        },
+        "40-42": {
+          "name": "Onda de Choque"
+        },
+        "43-45": {
+          "name": "Reservatório de Magia"
+        },
+        "46-51": {
+          "name": "Alada"
+        },
+        "52-57": {
+          "name": "Escudo Robusto (Maior)"
+        },
+        "58-63": {
+          "name": "Varinha Mágica (Magia de 6º Ranque)"
+        },
+        "64-69": {
+          "name": "Varinha da Continuação (Magia de 5º Ranque)"
+        },
+        "70-75": {
+          "name": "Varinha da Tempestade de Estilhaços (Magia de 5º Ranque)"
+        },
+        "76-81": {
+          "name": "Lâmina Calcinante"
+        },
+        "82-87": {
+          "name": "Olho da Fortuna"
+        },
+        "88-93": {
+          "name": "Botas de Fogo Infernal"
+        },
+        "94-99": {
+          "name": "Botas Propulsivas"
+        },
+        "100-102": {
+          "name": "Cinto da Recuperação (Superior)"
+        },
+        "103-108": {
+          "name": "Cota Sagrada"
+        },
+        "109-114": {
+          "name": "Placa Profana"
+        },
+        "115-120": {
+          "name": "Grito da Medusa"
+        },
+        "121-126": {
+          "name": "Varinha de Vida Transbordante (Magia de 5º Ranque)"
+        }
+      }
+    },
+    "14th-Level Consumables Items": {
+      "name": "Consumíveis de 14º nível",
+      "description": "<p>Tabela de consumíveis de 14º nível</p>",
+      "results": {
+        "1-6": {
+          "name": "Munição Fantasma"
+        },
+        "7-12": {
+          "name": "Antídoto (Superior)"
+        },
+        "13-18": {
+          "name": "Antipeste (Superior)"
+        },
+        "19-24": {
+          "name": "Elixir do Olho de Bombardeiro (Maior)"
+        },
+        "25-27": {
+          "name": "Bulbo Espiritual (Superior)"
+        },
+        "28-33": {
+          "description": "Poção de resistência (Maior)"
+        },
+        "34-39": {
+          "name": "Serpentina Pasmante"
+        },
+        "40-45": {
+          "name": "Presa de Víbora"
+        },
+        "46-51": {
+          "name": "Arapuca Engolfante"
+        },
+        "52-54": {
+          "name": "Armadilha Dilacerante"
+        },
+        "55-60": {
+          "name": "Porrete de Ferro"
+        }
+      }
+    },
+    "14th-Level Permanent Items": {
+      "name": "Itens permanentes de 14º nível",
+      "description": "<p>Tabela de itens permanentes de 14º nível</p>",
+      "results": {
+        "1-6": {
+          "description": "Armadura mágica (+2 resiliente maior)"
+        },
+        "7-12": {
+          "name": "Malha Salva-Vidas"
+        },
+        "13-18": {
+          "name": "Ferraduras Céleres (Maior)"
+        },
+        "19-21": {
+          "name": "Bola de Cristal (Quartzo Transparente)"
+        },
+        "22-27": {
+          "name": "Resiliente (Maior)"
+        },
+        "28-33": {
+          "name": "Vitalizante (Maior)"
+        },
+        "34-39": {
+          "name": "Cajado da Forma Fluida (Superior)"
+        },
+        "40-42": {
+          "name": "Cajado do Controle (Superior)"
+        },
+        "43-48": {
+          "name": "Cajado do Poder Elemental (Superior)"
+        },
+        "49-54": {
+          "name": "Cajado dos Fantasmas (Superior)"
+        },
+        "55-60": {
+          "name": "Cajado da Proteção (Superior)"
+        },
+        "61-66": {
+          "name": "Cajado da Convocação (Superior)"
+        },
+        "67-72": {
+          "name": "Cajado dos Mortos (Superior)"
+        },
+        "73-75": {
+          "name": "Cajado do Olho Que Tudo Vê (Superior)"
+        },
+        "76-81": {
+          "name": "Varinha de Ampliação (Magia de 6º Ranque)"
+        },
+        "82-87": {
+          "name": "Clarão da Tempestade"
+        },
+        "88-93": {
+          "name": "Faixas de Força (Maior)"
+        },
+        "94-99": {
+          "name": "Botas de Ressalto (Maior)"
+        },
+        "100-105": {
+          "name": "Berloque da Resistência (Superior)"
+        },
+        "106-111": {
+          "name": "Visco Primitivo (Maior)"
+        },
+        "112-117": {
+          "name": "Cajado da Providência (Superior)"
+        },
+        "118-123": {
+          "name": "Cajado da Tempestade (Superior)"
+        },
+        "124-129": {
+          "description": "Varinha de relâmpago crepitante (Magia de 6º ranque)"
+        },
+        "130-135": {
+          "name": "Varinha dos Campos Nevados (Magia de 5º Ranque)"
+        },
+        "136-138": {
+          "name": "Cálice da Justiça"
+        }
+      }
+    },
+    "15th-Level Consumables Items": {
+      "name": "Consumíveis de 15º nível",
+      "description": "<p>Tabela de consumíveis de 15º nível</p>",
+      "results": {
+        "1-6": {
+          "name": "Munição de Golpe com Magia (Tipo VII)"
+        },
+        "7-12": {
+          "name": "Bala de Pedra"
+        },
+        "13-18": {
+          "name": "Mistura do Bravo (Maior)"
+        },
+        "19-24": {
+          "name": "Elixir da Vida (Superior)"
+        },
+        "25-30": {
+          "name": "Elixir do Toque do Mar (Maior)"
+        },
+        "31-36": {
+          "name": "Óleo de Ofuscação"
+        },
+        "37-42": {
+          "name": "Lava Congelada de Ka"
+        },
+        "43-48": {
+          "name": "Bruma da Mente Enevoada"
+        },
+        "49-54": {
+          "name": "Poção de Voo (Maior)"
+        },
+        "55-60": {
+          "name": "Pergaminho de Magia de 8º Ranque"
+        },
+        "61-66": {
+          "name": "Cristal de Potência (Superior)"
+        },
+        "67-69": {
+          "name": "Virote de Desintegração"
+        }
+      }
+    },
+    "15th-Level Permanent Items": {
+      "name": "Itens permanentes de 15º nível",
+      "description": "<p>Tabela de itens permanentes de 15º nível</p>",
+      "results": {
+        "1-3": {
+          "name": "Bola de Cristal (Selenita)"
+        },
+        "4-9": {
+          "name": "Erupção Eterna de Ka"
+        },
+        "10-12": {
+          "name": "Antimagia"
+        },
+        "13-18": {
+          "name": "Astral (Maior)"
+        },
+        "19-24": {
+          "name": "Corrosiva (Maior)"
+        },
+        "25-30": {
+          "name": "Decomposição (Maior)"
+        },
+        "31-36": {
+          "name": "Flamejante (Maior)"
+        },
+        "37-42": {
+          "name": "Congelante (Maior)"
+        },
+        "43-48": {
+          "name": "Choque (Maior)"
+        },
+        "49-54": {
+          "name": "Trovejante (Maior)"
+        },
+        "55-60": {
+          "description": "Broquel de ferro frio (Qualidade alta)"
+        },
+        "61-66": {
+          "description": "Escudo de ferro frio (Qualidade alta)"
+        },
+        "67-72": {
+          "description": "Broquel de prata (Qualidade alta)"
+        },
+        "73-78": {
+          "description": "Escudo de prata (Qualidade alta)"
+        },
+        "79-84": {
+          "name": "Varinha Mágica (Magia de 7º Ranque)"
+        },
+        "85-90": {
+          "name": "Varinha da Continuação (Magia de 6º Ranque)"
+        },
+        "91-93": {
+          "name": "Berloque da Neutralização (Maior)"
+        },
+        "94-99": {
+          "name": "Manto de Deslizar na Terra"
+        },
+        "100-105": {
+          "name": "Varinha de Vida Transbordante (Magia de 6º Ranque)"
+        }
+      }
+    },
+    "16th-Level Consumables Items": {
+      "name": "Consumíveis de 16º nível",
+      "description": "<p>Tabela de consumíveis de 16º nível</p>",
+      "results": {
+        "1-6": {
+          "name": "Elixir dos Olhos de Águia (Superior)"
+        },
+        "7-12": {
+          "name": "Vapores de Enxofre"
+        },
+        "13-18": {
+          "name": "Poção de Visão Verdadeira"
+        },
+        "19-24": {
+          "name": "Orbe Metálica (Qualidade Alta)"
+        },
+        "25-30": {
+          "name": "Pó de Fantasma"
+        },
+        "31-36": {
+          "name": "Elixir Refrescante (Maior)"
+        },
+        "37-42": {
+          "name": "Elixir de Bruxowarg (Maior)"
+        },
+        "43-45": {
+          "name": "Óleo de Dinamismo (Maior)"
+        },
+        "46-48": {
+          "name": "Pó de Animação de Cadáver (Maior)"
+        },
+        "49-54": {
+          "name": "Flagelo Cerúleo"
+        },
+        "55-60": {
+          "name": "Armadilha de Chuva de Flechas"
+        },
+        "61-66": {
+          "name": "Armadilha Simples de Lanças Omnidirecionais"
+        },
+        "67-72": {
+          "name": "Pena de Balisse (Maior)"
+        },
+        "73-78": {
+          "name": "Navete de Chama"
+        }
+      }
+    },
+    "16th-Level Permanent Items": {
+      "name": "Itens permanentes de 16º nível",
+      "description": "<p>Tabela de itens permanentes de 16º nível</p>",
+      "results": {
+        "1-3": {
+          "name": "Bola de Cristal (Pedra-da-Lua)"
+        },
+        "4-9": {
+          "name": "Potência de Arma (+3)"
+        },
+        "10-10": {
+          "name": "Golpe Rápido"
+        },
+        "11-16": {
+          "name": "Runa de Reforço (Superior)"
+        },
+        "17-22": {
+          "name": "Escorregadia (Superior)"
+        },
+        "23-25": {
+          "description": "Broquel de adamante (Qualidade alta)"
+        },
+        "26-28": {
+          "description": "Escudo de adamante (Qualidade alta)"
+        },
+        "29-31": {
+          "description": "Broquel de raiaprata (Qualidade alta)"
+        },
+        "32-34": {
+          "description": "Escudo de raiaprata (Qualidade alta)"
+        },
+        "35-37": {
+          "description": "Broquel de madeira crepuscular (Qualidade alta)"
+        },
+        "38-40": {
+          "description": "Escudo de madeira crepuscular (Qualidade alta)"
+        },
+        "41-43": {
+          "description": "Escudo de corpo de madeira crepuscular (Qualidade alta)"
+        },
+        "44-46": {
+          "name": "Escudo Flutuante (Maior)"
+        },
+        "47-52": {
+          "name": "Escudo Robusto (Superior)"
+        },
+        "53-53": {
+          "name": "Cajado do Poder Arcano (Maior)"
+        },
+        "54-59": {
+          "name": "Cajado de Cura (Verdadeiro)"
+        },
+        "60-65": {
+          "name": "Varinha de Ampliação (Magia de 7º Ranque)"
+        },
+        "66-71": {
+          "description": "Arma mágica padrão da PFS (+3 impactante maior)"
+        },
+        "72-77": {
+          "name": "Sincelo"
+        },
+        "78-83": {
+          "description": "Arma de prata (Qualidade alta)"
+        },
+        "84-89": {
+          "description": "Bandagens das pancadas poderosas (+3 impactante maior)"
+        },
+        "90-92": {
+          "name": "Pedra Eônica (Amplificadora)"
+        },
+        "93-95": {
+          "name": "Pedra Eônica (Perscrutadora)"
+        },
+        "96-98": {
+          "name": "Placas Dracônicas"
+        },
+        "99-101": {
+          "description": "Broquel de couro de dragão (Qualidade alta)"
+        },
+        "102-104": {
+          "description": "Escudo de couro de dragão (Qualidade alta)"
+        },
+        "105-110": {
+          "name": "Grito da Medusa (Maior)"
+        },
+        "111-113": {
+          "name": "Cajado das Visões Impossíveis (Superior)"
+        },
+        "114-119": {
+          "name": "Varinha de Massacre (Magia de 7º Ranque)"
+        },
+        "120-125": {
+          "name": "Varinha de Bolas de Fogo Fumegantes (Magia de 7º Ranque)"
+        }
+      }
+    },
+    "17th-Level Consumables Items": {
+      "name": "Consumíveis de 17º nível",
+      "description": "<p>Tabela de consumíveis de 17º nível</p>",
+      "results": {
+        "1-6": {
+          "name": "Munição de Golpe com Magia (Tipo VIII)"
+        },
+        "7-12": {
+          "name": "Frasco de Ácido (Superior)"
+        },
+        "13-18": {
+          "name": "Fogo de Alquimista (Superior)"
+        },
+        "19-24": {
+          "name": "Ampola do Pavor (Superior)"
+        },
+        "25-30": {
+          "name": "Bomba de Cola (Superior)"
+        },
+        "31-36": {
+          "name": "Lava Congelada de Sakalayo"
+        },
+        "37-42": {
+          "name": "Cicuta"
+        },
+        "43-48": {
+          "description": "Poção de sopro de energia (Maior)"
+        },
+        "49-54": {
+          "name": "Pergaminho de Magia de 9º Ranque"
+        },
+        "55-60": {
+          "name": "Lasca Dissipante"
+        },
+        "61-66": {
+          "name": "Pedra Explosiva (Superior)"
+        },
+        "67-72": {
+          "name": "Bomba de Praga (Superior)"
+        },
+        "73-78": {
+          "name": "Relâmpago Engarrafado (Superior)"
+        },
+        "79-84": {
+          "name": "Frasco Gélido (Superior)"
+        },
+        "85-90": {
+          "name": "Carga Fantasmagórica (Superior)"
+        },
+        "91-96": {
+          "name": "Mutagênico Bestial (Superior)"
+        },
+        "97-102": {
+          "name": "Mutagênico Cognitivo (Superior)"
+        },
+        "103-108": {
+          "name": "Mutagênico de Coração de Draco (Superior)"
+        },
+        "109-114": {
+          "name": "Mutagênico do Colosso (Superior)"
+        },
+        "115-120": {
+          "name": "Mutagênico de Mercúrio (Superior)"
+        },
+        "121-126": {
+          "name": "Mutagênico Sereno (Superior)"
+        },
+        "127-132": {
+          "name": "Mutágeno Língua de Prata (Superior)"
+        }
+      }
+    },
+    "17th-Level Permanent Items": {
+      "name": "Itens permanentes de 17º nível",
+      "description": "<p>Tabela de itens permanentes de 17º nível</p>",
+      "results": {
+        "1-6": {
+          "name": "Cinto da Vida Longa"
+        },
+        "7-12": {
+          "name": "Braçadeiras da Força"
+        },
+        "13-18": {
+          "name": "Capa da Ligeireza"
+        },
+        "19-24": {
+          "name": "Coroa do Intelecto"
+        },
+        "25-30": {
+          "name": "Lenço da Sabedoria"
+        },
+        "31-36": {
+          "name": "Colar da Fascinação"
+        },
+        "37-39": {
+          "name": "Escama Impenetrável"
+        },
+        "40-42": {
+          "name": "Bola de Cristal (Peridoto)"
+        },
+        "43-48": {
+          "name": "Erupção Eterna de Sakalayo"
+        },
+        "49-54": {
+          "name": "Sombra (Superior)"
+        },
+        "55-55": {
+          "name": "Vorpal"
+        },
+        "56-56": {
+          "description": "Broquel de oricalco (Qualidade alta)"
+        },
+        "57-57": {
+          "description": "Escudo de oricalco (Qualidade alta)"
+        },
+        "58-63": {
+          "name": "Varinha Mágica (Magia de 8º Ranque)"
+        },
+        "64-69": {
+          "name": "Varinha da Continuação (Magia de 7º Ranque)"
+        },
+        "70-75": {
+          "name": "Varinha da Tempestade de Estilhaços (Magia de 7º Ranque)"
+        },
+        "76-78": {
+          "description": "Arma de adamante (Qualidade alta)"
+        },
+        "79-81": {
+          "description": "Arma de raiaprata (Qualidade alta)"
+        },
+        "82-84": {
+          "description": "Arma de madeira crepuscular (Qualidade alta)"
+        },
+        "85-90": {
+          "name": "Lâmina Calcinante (Maior)"
+        },
+        "91-96": {
+          "name": "Robe do Reconhecimento (Maior)"
+        },
+        "97-102": {
+          "name": "Braçadeiras de Atletismo (Maior)"
+        },
+        "103-108": {
+          "name": "Botas Audaciosas (Maior)"
+        },
+        "109-114": {
+          "name": "Venda do Pavor"
+        },
+        "115-120": {
+          "name": "Cíngulo do Animador (Maior)"
+        },
+        "121-126": {
+          "name": "Bolso do Engodo (Maior)"
+        },
+        "127-132": {
+          "name": "Anel do Mensageiro (Maior)"
+        },
+        "133-138": {
+          "name": "Símbolo Reluzente (Superior)"
+        },
+        "139-141": {
+          "name": "Pacote do Viajante"
+        },
+        "142-147": {
+          "name": "Varinha de Vida Transbordante (Magia de 7º Ranque)"
+        },
+        "148-153": {
+          "name": "Óculos de Alquimista (Superiores)"
+        },
+        "154-159": {
+          "name": "Pingente Sanguíneo (Maior)"
+        },
+        "160-165": {
+          "name": "Faixa de Proeza (Maior)"
+        }
+      }
+    },
+    "18th-Level Consumables": {
+      "name": "Consumíveis de 18º nível",
+      "description": "<p>Tabela de consumíveis de 18º nível</p>",
+      "results": {
+        "1-6": {
+          "name": "Óleo da Desmorte (Superior)"
+        },
+        "7-12": {
+          "name": "Poção de Cura (Superior)"
+        },
+        "13-18": {
+          "name": "Poção de Indetectabilidade"
+        },
+        "19-21": {
+          "name": "Orbe Metálica (Exótica de Qualidade Alta)"
+        },
+        "22-27": {
+          "name": "Estilhaços de Cristal (Superiores)"
+        },
+        "28-33": {
+          "name": "Catarse Engarrafada (Superior)"
+        },
+        "34-39": {
+          "name": "Soro Pulsante (Superior)"
+        },
+        "40-45": {
+          "name": "Sono do Rei"
+        },
+        "46-51": {
+          "description": "Poção de retaliação (Superior)"
+        },
+        "52-57": {
+          "name": "Solvente Absoluto (Maior)"
+        }
+      }
+    },
+    "18th-Level Permanent Items": {
+      "name": "Itens permanentes de 18º nível",
+      "description": "<p>Tabela de itens permanentes de 18º nível</p>",
+      "results": {
+        "1-6": {
+          "description": "Armadura mágica (+3 resiliente maior)"
+        },
+        "7-12": {
+          "description": "Armadura de ferro frio (Qualidade alta)"
+        },
+        "13-18": {
+          "description": "Armadura de prata (Qualidade alta)"
+        },
+        "19-24": {
+          "name": "Instrumento do Maestro (Maior)"
+        },
+        "25-30": {
+          "name": "Medicamentos Maravilhosos (Maiores)"
+        },
+        "31-36": {
+          "name": "Tomo das Possibilidades"
+        },
+        "37-42": {
+          "name": "Turíbulo da Revelação (Maior)"
+        },
+        "43-48": {
+          "name": "Potência de Armadura (+3)"
+        },
+        "49-54": {
+          "name": "Brilhante (Maior)"
+        },
+        "55-60": {
+          "name": "Fortificação (Maior)"
+        },
+        "61-61": {
+          "name": "Escudo Indestrutível"
+        },
+        "62-64": {
+          "name": "Escudo Refletivo"
+        },
+        "65-70": {
+          "name": "Varinha de Ampliação (Magia de 8º Ranque)"
+        },
+        "71-71": {
+          "description": "Arma de oricalco (Qualidade alta)"
+        },
+        "72-77": {
+          "name": "Clarão da Tempestade (Maior)"
+        },
+        "78-80": {
+          "name": "Berloque da Neutralização (Superior)"
+        },
+        "81-86": {
+          "name": "Coroa da Bruxaria (Maior)"
+        },
+        "87-92": {
+          "name": "Aparato Inexplicável"
+        },
+        "93-98": {
+          "name": "Manto Vivo (Maior)"
+        },
+        "99-104": {
+          "name": "Óculos de Obsidiana (Superior)"
+        },
+        "105-107": {
+          "name": "Símbolo do Conflito (Superior)"
+        },
+        "108-113": {
+          "name": "Baluarte do Líder de Guerra (Maior)"
+        },
+        "114-119": {
+          "name": "Varinha de Relâmpago Crepitante (Magia de 8º Ranque)"
+        },
+        "120-125": {
+          "name": "Varinha do Abate (Magia de 8º Ranque)"
+        },
+        "126-131": {
+          "name": "Varinha dos Campos Nevados (Magia de 7º Ranque)"
+        },
+        "132-137": {
+          "name": "Elmo do Zelo (Maior)"
+        },
+        "138-143": {
+          "name": "Véu Prognóstico (Maior)"
+        },
+        "144-149": {
+          "name": "Anel de Engenhocas Maníacas (Maior)"
+        }
+      }
+    },
+    "19th-Level Consumables Items": {
+      "name": "Consumíveis de 19º nível",
+      "description": "<p>Tabela de consumíveis de 19º nível</p>",
+      "results": {
+        "1-6": {
+          "name": "Munição de Golpe com Magia (Tipo IX)"
+        },
+        "7-12": {
+          "name": "Elixir da Vida (Verdadeiro)"
+        },
+        "13-18": {
+          "name": "Óleo de Potência (Superior)"
+        },
+        "19-24": {
+          "name": "Lava Congelada de Barrowsiege"
+        },
+        "25-30": {
+          "name": "Extrato de Lótus Negra"
+        },
+        "31-36": {
+          "name": "Pergaminho de Magia de 10º Ranque"
+        }
+      }
+    },
+    "19th-Level Permanent Items": {
+      "name": "Itens permanentes de 19º nível",
+      "description": "<p>Tabela de itens permanentes de 19º nível</p>",
+      "results": {
+        "1-3": {
+          "description": "Armadura de adamante, qualidade alta"
+        },
+        "4-6": {
+          "description": "Armadura de raiaprata, qualidade alta"
+        },
+        "7-9": {
+          "description": "Armadura de madeira crepuscular, qualidade alta"
+        },
+        "10-15": {
+          "name": "Armadura Leonina (Maior)"
+        },
+        "16-18": {
+          "name": "Bola de Cristal (Obsidiana)"
+        },
+        "19-24": {
+          "name": "Erupção Eterna de Cerco Tumular"
+        },
+        "25-30": {
+          "name": "Runa de Reforço (Suprema)"
+        },
+        "31-36": {
+          "name": "Impactante (Superior)"
+        },
+        "37-42": {
+          "name": "Alada (Maior)"
+        },
+        "43-48": {
+          "name": "Escudo Robusto (Supremo)"
+        },
+        "49-54": {
+          "name": "Varinha Mágica (Magia de 9º Ranque)"
+        },
+        "55-60": {
+          "name": "Varinha da Continuação (Magia de 8º Ranque)"
+        },
+        "61-66": {
+          "description": "Arma mágica (+3 impactante superior)"
+        },
+        "67-72": {
+          "description": "Bandagens das pancadas poderosas (+3 impactante superior)"
+        },
+        "73-78": {
+          "name": "Terceiro Olho"
+        },
+        "79-81": {
+          "description": "Armadura de couro de dragão (Qualidade alta)"
+        },
+        "82-87": {
+          "name": "Varinha de Vida Transbordante (8º Ranque)"
+        },
+        "88-93": {
+          "name": "Manto do Furioso (Maior)"
+        },
+        "94-99": {
+          "name": "Máscara do Diabo Sorridente (Maior)"
+        }
+      }
+    },
+    "1st-Level Consumables": {
+      "name": "Consumíveis de 1º nível",
+      "description": "<p>Tabela de consumíveis de 1º nível</p>",
+      "results": {
+        "1-6": {
+          "name": "Munição Brilhante"
+        },
+        "7-12": {
+          "name": "Frasco de Ácido (Menor)"
+        },
+        "13-18": {
+          "name": "Fogo de Alquimista (Menor)"
+        },
+        "19-24": {
+          "name": "Ampola do Pavor (Menor)"
+        },
+        "25-30": {
+          "name": "Bomba de Cola (Menor)"
+        },
+        "31-36": {
+          "name": "Antídoto (Menor)"
+        },
+        "37-42": {
+          "name": "Antipeste (Menor)"
+        },
+        "43-48": {
+          "name": "Elixir do Guepardo (Menor)"
+        },
+        "49-54": {
+          "name": "Elixir dos Olhos de Águia (Menor)"
+        },
+        "55-60": {
+          "name": "Elixir da Vida (Mínimo)"
+        },
+        "61-66": {
+          "name": "Néctar de Purificação"
+        },
+        "67-72": {
+          "name": "Óleo da Desmorte (Mínimo)"
+        },
+        "73-78": {
+          "name": "Água Benta"
+        },
+        "79-84": {
+          "name": "Miniatura Maravilhosa (Fogueira)"
+        },
+        "85-90": {
+          "name": "Miniatura Maravilhosa (Escada)"
+        },
+        "91-96": {
+          "name": "Pedra Rúnica"
+        },
+        "97-102": {
+          "name": "Água Profana"
+        },
+        "103-108": {
+          "name": "Arsênico"
+        },
+        "109-114": {
+          "name": "Poção da Lagartixa"
+        },
+        "115-120": {
+          "name": "Veneno de Centopeia Gigante"
+        },
+        "121-126": {
+          "name": "Poção de Cura (Mínima)"
+        },
+        "127-132": {
+          "name": "Poção de Fuga de Emergência"
+        },
+        "133-138": {
+          "name": "Poção de Memórias Compartilhadas"
+        },
+        "139-144": {
+          "name": "Pergaminho de Magia de 1º Ranque"
+        },
+        "145-150": {
+          "name": "Cristal de Potência"
+        },
+        "151-156": {
+          "name": "Garra do Predador"
+        },
+        "157-162": {
+          "name": "Presa de Lobo"
+        },
+        "163-168": {
+          "name": "Bastão Solar"
+        },
+        "169-174": {
+          "name": "Fósforo"
+        },
+        "175-180": {
+          "name": "Bola de Fumaça (Menor)"
+        },
+        "181-186": {
+          "name": "Óleo de Cobra"
+        },
+        "187-192": {
+          "name": "Pedra Explosiva (Menor)"
+        },
+        "193-198": {
+          "name": "Bomba de Praga (Menor)"
+        },
+        "199-204": {
+          "name": "Relâmpago Engarrafado (Menor)"
+        },
+        "205-210": {
+          "name": "Frasco Gélido (Menor)"
+        },
+        "211-216": {
+          "name": "Carga Fantasma (Menor)"
+        },
+        "217-222": {
+          "name": "Elixir de Transformação de Gênero (Menor)"
+        },
+        "223-228": {
+          "name": "Mutagênico Bestial (Menor)"
+        },
+        "229-234": {
+          "name": "Mutagênico Cognitivo (Menor)"
+        },
+        "235-240": {
+          "name": "Mutagênico Coração de Drake (Menor)"
+        },
+        "241-246": {
+          "name": "Mutagênico de Juggernaut (Menor)"
+        },
+        "247-252": {
+          "name": "Mutagênico de Mercúrio (Menor)"
+        },
+        "253-258": {
+          "name": "Mutagênico Sereno (Menor)"
+        },
+        "259-264": {
+          "name": "Mutagênico Língua de Prata (Menor)"
+        },
+        "265-270": {
+          "name": "Unguento Protetor"
+        },
+        "271-276": {
+          "description": "Poção de retaliação (Mínima)"
+        },
+        "277-282": {
+          "name": "Tônico de Ração"
+        },
+        "283-288": {
+          "name": "Armadilha de Alarme"
+        },
+        "289-294": {
+          "name": "Armadilha de Caltrops"
+        },
+        "295-300": {
+          "name": "Armadilha Estorvante"
+        },
+        "301-306": {
+          "name": "Armadilha Simples Marcadora"
+        },
+        "307-312": {
+          "name": "Armadilha de Sinalização"
+        },
+        "313-318": {
+          "name": "Arapuca de Estacas"
+        },
+        "319-324": {
+          "name": "Tintura Forense"
+        },
+        "325-330": {
+          "name": "Tinta Fantasma"
+        }
+      }
+    },
+    "1st-Level Permanent Items": {
+      "name": "Itens permanentes de 1º nível",
+      "description": "<p>Tabela de itens permanentes de 1º nível</p>",
+      "results": {
+        "1-6": {
+          "name": "Cristal da Luz Eterna"
+        },
+        "7-12": {
+          "name": "Caldeirão Ambulante"
+        },
+        "13-15": {
+          "name": "Pedra Eônica (Consumida)"
+        },
+        "16-21": {
+          "name": "Anel dos Sigilos"
+        },
+        "22-27": {
+          "name": "Moeda de Prata Previsível"
+        }
+      }
+    },
+    "20th-Level Consumable Items": {
+      "name": "Consumíveis de 20º nível",
+      "description": "<p>Tabela de consumíveis de 20º nível</p>",
+      "results": {
+        "1-1": {
+          "name": "Óleo Antimagia"
+        },
+        "2-7": {
+          "name": "Lágrimas da Morte"
+        },
+        "8-10": {
+          "name": "Elixir de Rejuvenescimento"
+        },
+        "11-16": {
+          "name": "Armadilha Simples de Roda de Lâminas Voadora"
+        },
+        "17-22": {
+          "name": "Armadilha de Evisceração Instantânea"
+        },
+        "23-25": {
+          "name": "Pedra Filosofal"
+        }
+      }
+    },
+    "20th-Level Permanent Items": {
+      "name": "Itens permanentes de 20º nível",
+      "description": "<p>Tabela de itens permanentes de 20º nível</p>",
+      "results": {
+        "1-6": {
+          "description": "Armadura mágica (+3 resiliente maior)"
+        },
+        "7-9": {
+          "name": "Malha Élfica (Qualidade Alta)"
+        },
+        "10-15": {
+          "name": "Malha Salva-Vidas (Maior)"
+        },
+        "16-16": {
+          "description": "Armadura de oricalco (Qualidade alta)"
+        },
+        "17-22": {
+          "name": "Resiliente (Superior)"
+        },
+        "23-23": {
+          "name": "Cajado do Poder Arcano (Superior)"
+        },
+        "24-29": {
+          "name": "Varinha de Ampliação (Magia de 9º Ranque)"
+        },
+        "30-30": {
+          "name": "Martelo Celeste"
+        },
+        "31-36": {
+          "name": "Faixas de Força (Superior)"
+        },
+        "37-37": {
+          "name": "Sussurro da Primeira Mentira"
+        },
+        "38-38": {
+          "name": "Pano de Nulificação"
+        },
+        "39-41": {
+          "name": "Cajado de Visões Impossíveis (Verdadeiro)"
+        },
+        "42-47": {
+          "name": "Cajado da Providência (Verdadeiro)"
+        },
+        "48-53": {
+          "name": "Varinha da Carnificina (Magia de 9º Ranque)"
+        },
+        "54-59": {
+          "name": "Varinha de Bolas de Fogo Fumegantes (Magia de 9º Ranque)"
+        }
+      }
+    },
+    "2nd-Level Consumables": {
+      "name": "Consumíveis de 2º nível",
+      "description": "<p>Tabela de consumíveis de 2º nível</p>",
+      "results": {
+        "1-6": {
+          "name": "Mistura do Bravo (Menor)"
+        },
+        "7-12": {
+          "name": "Elixir do Olho de Gato"
+        },
+        "13-18": {
+          "name": "Elixir de Visão no Escuro (Menor)"
+        },
+        "19-24": {
+          "name": "Óleo de Potência"
+        },
+        "25-30": {
+          "name": "Óleo de Leveza"
+        },
+        "31-36": {
+          "name": "Veneno de Víbora Negra"
+        },
+        "37-39": {
+          "name": "Veneno da Letargia"
+        },
+        "40-45": {
+          "name": "Pingente do Touro de Bronze"
+        },
+        "46-51": {
+          "name": "Pingente do Anjo Lacrimejante"
+        },
+        "52-57": {
+          "name": "Ampola Efervescente"
+        },
+        "58-63": {
+          "name": "Gato de Jade"
+        },
+        "64-69": {
+          "name": "Opala Mesmerizante"
+        },
+        "70-75": {
+          "name": "Broche do Macaco"
+        },
+        "76-81": {
+          "name": "Pantera de Ônix"
+        },
+        "82-87": {
+          "name": "Pantera de Ônix"
+        },
+        "88-93": {
+          "name": "Unguento Argênteo"
+        },
+        "94-99": {
+          "name": "Flecha de Galhada"
+        },
+        "100-105": {
+          "name": "Catarse Engarrafada (Mínima)"
+        },
+        "106-111": {
+          "name": "Elixir de Compreensão (Menor)"
+        },
+        "112-117": {
+          "name": "Soro Pulsante (Mínimo)"
+        },
+        "118-123": {
+          "name": "Beladona"
+        },
+        "124-126": {
+          "name": "Armadilha Peso Morto"
+        },
+        "127-132": {
+          "name": "Armadilha Simples de Sinalizador"
+        },
+        "133-138": {
+          "name": "Flagelo do Caçador"
+        }
+      }
+    },
+    "2nd-Level Permanent Items": {
+      "name": "Itens permanentes de 2º nível",
+      "description": "<p>Tabela de itens permanentes de 2º nível</p>",
+      "results": {
+        "1-6": {
+          "name": "Potência de Arma (+1)"
+        },
+        "7-12": {
+          "description": "Broquel de ferro frio (qualidade baixa)"
+        },
+        "13-18": {
+          "description": "Escudo de ferro frio (qualidade baixa)"
+        },
+        "19-24": {
+          "description": "Broquel de prata (qualidade baixa)"
+        },
+        "25-30": {
+          "description": "Escudo de prata (qualidade baixa)"
+        },
+        "31-36": {
+          "description": "Arma (+1)"
+        },
+        "37-42": {
+          "description": "Arma de ferro frio (qualidade baixa)"
+        },
+        "43-48": {
+          "description": "Arma de prata (qualidade baixa)"
+        },
+        "49-54": {
+          "description": "Bandagens das pancadas poderosas (+1)"
+        },
+        "55-60": {
+          "name": "Echarpe dos Disfarces"
+        },
+        "61-63": {
+          "name": "Bússola Desbravadora"
+        },
+        "64-69": {
+          "name": "Broquel Glamouroso"
+        }
+      }
+    },
+    "3rd-Level Consumables": {
+      "name": "Consumíveis de 3º nível",
+      "description": "<p>Tabela de consumíveis de 3º nível</p>",
+      "results": {
+        "1-6": {
+          "name": "Munição Sinalizadora"
+        },
+        "7-12": {
+          "name": "Munição de Golpe com Magia (Tipo I)"
+        },
+        "13-18": {
+          "name": "Flecha de Vinha"
+        },
+        "19-24": {
+          "name": "Frasco de Ácido (Moderado)"
+        },
+        "25-30": {
+          "name": "Fogo de Alquimista (Moderado)"
+        },
+        "31-36": {
+          "name": "Ampola do Pavor (Moderada)"
+        },
+        "37-42": {
+          "name": "Bomba de Cola (Moderado)"
+        },
+        "43-48": {
+          "name": "Óleo de Emendar"
+        },
+        "49-54": {
+          "name": "Óleo da Desmorte (Menor)"
+        },
+        "55-60": {
+          "name": "Miniatura Maravilhosa (Baú)"
+        },
+        "61-66": {
+          "name": "Raiz do Túmulo"
+        },
+        "67-72": {
+          "name": "Poção de Cura (Menor)"
+        },
+        "73-78": {
+          "name": "Poção de Respirar na Água"
+        },
+        "79-84": {
+          "name": "Pergaminho de Magia de 2º Ranque"
+        },
+        "85-90": {
+          "name": "Orbe Metálica (Qualidade Baixa)"
+        },
+        "91-96": {
+          "name": "Pedra de Passo Aprumado"
+        },
+        "97-102": {
+          "name": "Flecha do Torpor"
+        },
+        "103-108": {
+          "name": "Pedra Explosiva (Moderada)"
+        },
+        "109-114": {
+          "name": "Bomba de Praga (Moderada)"
+        },
+        "115-120": {
+          "name": "Relâmpago Engarrafado (Moderado)"
+        },
+        "121-126": {
+          "name": "Frasco de Gelo (Moderado)"
+        },
+        "127-132": {
+          "name": "Carga Fantasma (Moderada)"
+        },
+        "133-138": {
+          "name": "Elixir de Transformação de Gênero (Moderado)"
+        },
+        "139-144": {
+          "name": "Mutagênico Bestial (Moderado)"
+        },
+        "145-150": {
+          "name": "Mutagênico Cognitivo (Moderado)"
+        },
+        "151-156": {
+          "name": "Mutagênico Coração de Drake (Moderado)"
+        },
+        "157-162": {
+          "name": "Mutagênico do Colosso (Moderado)"
+        },
+        "163-168": {
+          "name": "Mutagênico de Mercúrio (Moderado)"
+        },
+        "169-174": {
+          "name": "Mutagênico Sereno (Moderado)"
+        },
+        "175-180": {
+          "name": "Mutagênico Língua de Prata (Moderado)"
+        },
+        "181-186": {
+          "name": "Óleo de Citilesh"
+        },
+        "187-192": {
+          "description": "Poção de retaliação (menor)"
+        }
+      }
+    },
+    "3rd-Level Permanent Items": {
+      "name": "Itens permanentes de 3º nível",
+      "description": "<p>Tabela de itens permanentes de 3º nível</p>",
+      "results": {
+        "1-6": {
+          "name": "Instrumento do Maestro (Menor)"
+        },
+        "7-12": {
+          "name": "Turíbulo da Revelação (Menor)"
+        },
+        "13-18": {
+          "name": "Retornante"
+        },
+        "19-24": {
+          "name": "Cajado do Fogo"
+        },
+        "25-30": {
+          "name": "Varinha Mágica (Magia de 1º Ranque)"
+        },
+        "31-36": {
+          "name": "Forquilha do Guerreiro"
+        },
+        "37-42": {
+          "name": "Machado da Retribuição"
+        },
+        "43-48": {
+          "name": "Bracelete do Ímpeto"
+        },
+        "49-54": {
+          "name": "Braçadeiras de Deflexão de Projéteis"
+        },
+        "55-57": {
+          "name": "Amuleto de Proteção Contra Canalizar"
+        },
+        "58-63": {
+          "name": "Luvas do Charlatão"
+        },
+        "64-69": {
+          "name": "Manto do Coiote"
+        },
+        "70-75": {
+          "name": "Lente do Criador"
+        },
+        "76-81": {
+          "name": "Echarpe Dançarina"
+        },
+        "82-87": {
+          "name": "Anéis da Duplicação"
+        },
+        "88-93": {
+          "name": "Chapéu de Magista"
+        },
+        "94-99": {
+          "name": "Pingente do Ocultismo"
+        },
+        "100-105": {
+          "name": "Máscara de Personagem"
+        },
+        "106-111": {
+          "name": "Símbolo Reluzente"
+        },
+        "112-117": {
+          "name": "Óculos do Rastreador"
+        },
+        "118-123": {
+          "name": "Anel do Ventríloquo"
+        },
+        "124-129": {
+          "name": "Barbante Torcido (Menor)"
+        }
+      }
+    },
+    "4th-Level Consumables Items": {
+      "name": "Consumíveis de 4º nível",
+      "description": "Tabela de consumíveis de 4º nível",
+      "results": {
+        "1-6": {
+          "name": "Virote de Escalada"
+        },
+        "7-12": {
+          "name": "Elixir do Olho de Bombardeiro (Menor)"
+        },
+        "13-18": {
+          "name": "Elixir de Visão no Escuro (Moderado)"
+        },
+        "19-24": {
+          "name": "Elixir de Forma Enevoada (Menor)"
+        },
+        "25-30": {
+          "name": "Elixir do Punho de Pedra"
+        },
+        "31-36": {
+          "name": "Miniatura Maravilhosa (Cavalo)"
+        },
+        "37-42": {
+          "name": "Néctar de Pavorosa"
+        },
+        "43-45": {
+          "name": "Poção de Invisibilidade"
+        },
+        "46-51": {
+          "name": "Poção do Carvalho"
+        },
+        "52-57": {
+          "name": "Poção de Encolhimento"
+        },
+        "58-63": {
+          "name": "Bico de Buscassangue"
+        },
+        "64-69": {
+          "name": "Escama de Tartaruga-Dragão"
+        },
+        "70-75": {
+          "name": "Gema do Medo"
+        },
+        "76-81": {
+          "name": "Flecha Víbora"
+        },
+        "82-87": {
+          "name": "Estilhaços de Cristal (Moderados)"
+        },
+        "88-93": {
+          "name": "Catarse Engarrafada (Menor)"
+        },
+        "94-99": {
+          "name": "Elixir Refrescante (Menor)"
+        },
+        "100-105": {
+          "name": "Soro Pulsante (Menor)"
+        },
+        "106-111": {
+          "name": "Elixir Witchwarg (Menor)"
+        },
+        "112-117": {
+          "name": "Perna de Chumbo"
+        },
+        "118-123": {
+          "name": "Armadilha Mordedora"
+        },
+        "124-126": {
+          "name": "Arapuca Mancante"
+        },
+        "127-129": {
+          "name": "Armadilha Simples Antiperseguidores"
+        },
+        "130-135": {
+          "name": "Laço de Derrubar"
+        },
+        "136-141": {
+          "name": "Sais Atemporais"
+        }
+      }
+    },
+    "4th-Level Permanent Items": {
+      "name": "Itens permanentes de 4º nível",
+      "description": "Tabela de itens permanentes de 4º nível",
+      "results": {
+        "1-6": {
+          "name": "Algibeira Espaçosa (Tipo I)"
+        },
+        "7-12": {
+          "name": "Toque Fantasma"
+        },
+        "13-18": {
+          "name": "Runa de Reforço (Mínima)"
+        },
+        "19-24": {
+          "name": "Impactante"
+        },
+        "25-30": {
+          "name": "Escudo Robusto (Mínimo)"
+        },
+        "31-36": {
+          "name": "Cajado dos Animais"
+        },
+        "37-42": {
+          "name": "Cajado do Mentalista"
+        },
+        "43-48": {
+          "name": "Cajado de Cura"
+        },
+        "49-54": {
+          "name": "Varinha de Ampliação (Magia de 1º Ranque)"
+        },
+        "55-60": {
+          "description": "Arma impactante (+1)"
+        },
+        "61-66": {
+          "description": "Bandagens das pancadas poderosas impactantes (+1)"
+        },
+        "67-72": {
+          "name": "Máscara Demoníaca"
+        },
+        "73-78": {
+          "name": "Luvas do Curandeiro"
+        },
+        "79-84": {
+          "name": "Cinto de Carga"
+        },
+        "85-90": {
+          "name": "Mangas de Armazenamento"
+        },
+        "91-93": {
+          "name": "Símbolo do Conflito"
+        },
+        "94-99": {
+          "name": "Óculos de Alquimista"
+        }
+      }
+    },
+    "5th-Level Consumables Items": {
+      "name": "Consumíveis de 5º nível",
+      "description": "<p>Tabela de consumíveis de 5º nível</p>",
+      "results": {
+        "1-6": {
+          "name": "Munição de Golpe com Magia (Tipo II)"
+        },
+        "7-12": {
+          "name": "Elixir do Guepardo (Moderado)"
+        },
+        "13-18": {
+          "name": "Elixir dos Olhos de Águia (Moderado)"
+        },
+        "19-24": {
+          "name": "Elixir da Vida (Menor)"
+        },
+        "25-30": {
+          "name": "Elixir do Toque do Mar (Menor)"
+        },
+        "31-36": {
+          "name": "Lava Congelada"
+        },
+        "37-42": {
+          "name": "Veneno de Aranha"
+        },
+        "43-48": {
+          "name": "Poção de Salto"
+        },
+        "49-54": {
+          "name": "Pergaminho de Magia de 3º Ranque"
+        },
+        "55-60": {
+          "name": "Gafanhoto Esmeralda"
+        },
+        "61-66": {
+          "name": "Berloque de Dente de Tubarão"
+        },
+        "67-72": {
+          "name": "Chave Sorrateira"
+        },
+        "73-78": {
+          "name": "Menuki de Tigre"
+        },
+        "79-84": {
+          "name": "Munição Congelante"
+        },
+        "85-90": {
+          "name": "Óleo da Revelação"
+        },
+        "91-96": {
+          "name": "Linimento Ardiloso"
+        },
+        "97-99": {
+          "name": "Poção de Disfarce (Menor)"
+        },
+        "100-105": {
+          "name": "Solvente Absoluto (Menor)"
+        }
+      }
+    },
+    "5th-Level Permanent Items": {
+      "name": "Itens permanentes de 5º nível",
+      "description": "<p>Tabela de itens permanentes de 5º nível</p>",
+      "results": {
+        "1-6": {
+          "description": "Armadura mágica (+1)"
+        },
+        "7-12": {
+          "description": "Armadura de ferro frio (qualidade baixa)"
+        },
+        "13-18": {
+          "description": "Armadura de prata (qualidade baixa)"
+        },
+        "19-24": {
+          "name": "Erupção Eterna"
+        },
+        "25-30": {
+          "name": "Palco de Bolso"
+        },
+        "31-36": {
+          "name": "Chave-Esqueleto"
+        },
+        "37-42": {
+          "name": "Potência de Armadura (+1)"
+        },
+        "43-48": {
+          "name": "Assustadora"
+        },
+        "49-54": {
+          "name": "Vestimenta"
+        },
+        "55-60": {
+          "name": "Sombra"
+        },
+        "61-66": {
+          "name": "Escorregadia"
+        },
+        "67-72": {
+          "name": "Vitalizante"
+        },
+        "73-78": {
+          "name": "Varinha Mágica (Magia de 2º Ranque)"
+        },
+        "79-84": {
+          "name": "Varinha da Continuação (Magia de 1º Ranque)"
+        },
+        "85-90": {
+          "name": "Varinha da Tempestade de Estilhaços (Magia de 1º Ranque)"
+        },
+        "91-96": {
+          "name": "Funda Estridente"
+        },
+        "97-102": {
+          "name": "Adaga Serpentina"
+        },
+        "103-105": {
+          "name": "Pedra Eônica (Preservadora)"
+        },
+        "106-111": {
+          "name": "Botas Arbóreas"
+        },
+        "112-117": {
+          "name": "Insígnia do Diplomata"
+        },
+        "118-123": {
+          "name": "Óculos de Obsidiana"
+        },
+        "124-126": {
+          "name": "Brigantina do Marinheiro"
+        },
+        "127-132": {
+          "name": "Barbante Retorcido (Moderado)"
+        },
+        "133-138": {
+          "name": "Escudo Explosivo"
+        },
+        "139-144": {
+          "name": "Acessório do Infiltrador"
+        }
+      }
+    },
+    "6th-Level Consumables Items": {
+      "name": "Consumíveis de 6º nível",
+      "description": "<p>Tabela de Consumíveis de 6º nível</p>",
+      "results": {
+        "1-6": {
+          "name": "Antídoto (Moderado)"
+        },
+        "7-12": {
+          "name": "Antipeste (Moderado)"
+        },
+        "13-18": {
+          "name": "Elixir de Forma Enevoada (Moderado)"
+        },
+        "19-24": {
+          "name": "Óleo da Desmorte (Moderada)"
+        },
+        "25-30": {
+          "name": "Óleo de Leveza (Maior)"
+        },
+        "31-36": {
+          "name": "Unguento de Antiparalisia"
+        },
+        "37-42": {
+          "name": "Veneno de Escorpião Gigante"
+        },
+        "43-48": {
+          "name": "Poção de Cura (Moderada)"
+        },
+        "49-54": {
+          "description": "Poção de Resistência (Menor)"
+        },
+        "55-60": {
+          "name": "Poção de Natação"
+        },
+        "61-63": {
+          "name": "Poção da Verdade"
+        },
+        "64-69": {
+          "name": "Cubo de Ferro"
+        },
+        "70-75": {
+          "name": "Munição Aterrorizante"
+        },
+        "76-81": {
+          "name": "Elixir de Transformação de Gênero (Maior)"
+        },
+        "82-87": {
+          "description": "Poção de Retaliação (Moderada)"
+        },
+        "88-93": {
+          "name": "Armadilha de Bombas"
+        },
+        "94-99": {
+          "name": "Armadilha Nauseante"
+        }
+      }
+    },
+    "6th-Level Permanent Items": {
+      "name": "Itens permanentes de 6º nível",
+      "description": "<p>Tabela de Itens permanentes de 6º nível</p>",
+      "results": {
+        "1-6": {
+          "name": "Algibeira de Nuvem"
+        },
+        "7-12": {
+          "name": "Ferramenta Versátil do Viajante"
+        },
+        "13-18": {
+          "name": "Pronta"
+        },
+        "19-24": {
+          "name": "Mutável"
+        },
+        "25-30": {
+          "name": "Escudo Leonino"
+        },
+        "31-36": {
+          "name": "Escudo de Guarda de Magia"
+        },
+        "37-42": {
+          "name": "Cajado da Forma Fluida"
+        },
+        "43-48": {
+          "name": "Cajado do Controle"
+        },
+        "49-54": {
+          "name": "Cajado do Poder Elemental"
+        },
+        "55-60": {
+          "name": "Cajado dos Fantasmas"
+        },
+        "61-66": {
+          "name": "Cajado da Proteção"
+        },
+        "67-72": {
+          "name": "Cajado da Convocação"
+        },
+        "73-78": {
+          "name": "Cajado dos Mortos"
+        },
+        "79-81": {
+          "name": "Cajado do Olho Que Tudo Vê"
+        },
+        "82-87": {
+          "name": "Cajado Verdejante"
+        },
+        "88-93": {
+          "name": "Varinha de Ampliação (Magia de 2º Ranque)"
+        },
+        "94-96": {
+          "name": "Kukri de Sangria"
+        },
+        "97-102": {
+          "description": "Cajado de Ramos Entrelaçados"
+        },
+        "103-105": {
+          "name": "Pedra Eônica (Brotante)"
+        },
+        "106-111": {
+          "name": "Berloque da Resistência"
+        },
+        "112-117": {
+          "name": "Gargantilha da Elocução"
+        },
+        "118-120": {
+          "name": "Manto Clandestino"
+        },
+        "121-126": {
+          "name": "Visco Primitivo"
+        },
+        "127-132": {
+          "name": "Anel dos Sigilos (Maior)"
+        },
+        "133-135": {
+          "name": "Couro do Ghoul"
+        },
+        "136-138": {
+          "name": "Cajado de Visões Impossíveis"
+        },
+        "139-144": {
+          "name": "Cajado da Providência"
+        },
+        "145-150": {
+          "name": "Cajado da Tormenta"
+        },
+        "151-156": {
+          "name": "Varinha da Noite Sem Esperança (Magia de 2º Ranque)"
+        }
+      }
+    },
+    "7th-Level Consumables Items": {
+      "name": "Consumíveis de 7º nível",
+      "description": "<p>Tabela de Consumíveis de 7º nível</p>",
+      "results": {
+        "1-6": {
+          "name": "Munição de Golpe com Magia (Tipo III)"
+        },
+        "7-12": {
+          "name": "Lava Congelada de Blackpeak"
+        },
+        "13-18": {
+          "description": "Poção de Sopro de Energia (Menor)"
+        },
+        "19-24": {
+          "name": "Soro de Mudança de Gênero"
+        },
+        "25-30": {
+          "name": "Pergaminho de Magia de 4º Ranque"
+        },
+        "31-36": {
+          "name": "Troféu Macabro"
+        },
+        "37-42": {
+          "name": "Nó do Assassino"
+        },
+        "43-45": {
+          "name": "Cabochão de Bloqueio Rápido"
+        },
+        "46-51": {
+          "name": "Bola de Fumaça (Maior)"
+        },
+        "52-57": {
+          "name": "Munição Corrosiva"
+        },
+        "58-63": {
+          "name": "Elixir de Compreensão (Maior)"
+        },
+        "64-69": {
+          "name": "Vela da Revelação"
+        },
+        "70-75": {
+          "name": "Toxina de Raiz Emaranhante"
+        },
+        "76-81": {
+          "name": "Tônico de Ração (Maior)"
+        },
+        "82-87": {
+          "name": "Adesivo Eterno"
+        },
+        "88-93": {
+          "name": "Unguento Costura-pele"
+        }
+      }
+    },
+    "7th-Level Permanent Items": {
+      "name": "Itens permanentes de 7º nível",
+      "description": "<p>Tabela de Itens permanentes de 7º nível</p>",
+      "results": {
+        "1-6": {
+          "name": "Malha Lunar"
+        },
+        "7-12": {
+          "name": "Ferraduras Céleres"
+        },
+        "13-18": {
+          "name": "Ar Engarrafado"
+        },
+        "19-24": {
+          "name": "Erupção Eterna de Blackpeak"
+        },
+        "25-30": {
+          "name": "Algibeira Espaçosa (Tipo II)"
+        },
+        "31-36": {
+          "name": "Runa de Reforço (Menor)"
+        },
+        "37-42": {
+          "name": "Alteradora de Tamanho"
+        },
+        "43-48": {
+          "name": "Sangrante"
+        },
+        "49-54": {
+          "description": "Broquel de Ferro Frio (Qualidade Padrão)"
+        },
+        "55-60": {
+          "description": "Escudo de Ferro Frio (Qualidade Padrão)"
+        },
+        "61-66": {
+          "description": "Broquel de Prata (Qualidade Padrão)"
+        },
+        "67-72": {
+          "description": "Escudo de Prata (Qualidade Padrão)"
+        },
+        "73-78": {
+          "name": "Escudo Espinhado"
+        },
+        "79-84": {
+          "name": "Escudo Robusto (Menor)"
+        },
+        "85-90": {
+          "name": "Varinha Mágica (Magia de 3º Ranque)"
+        },
+        "91-96": {
+          "name": "Varinha da Continuação (Magia de 2º Ranque)"
+        },
+        "97-99": {
+          "name": "Pedra Eônica (Retardante)"
+        },
+        "100-102": {
+          "name": "Pedra Eônica (Nutritiva)"
+        },
+        "103-105": {
+          "name": "Pedra Eônica (Suavizante)"
+        },
+        "106-111": {
+          "name": "Botas de Ressalto"
+        },
+        "112-117": {
+          "name": "Braçadeiras com Garras"
+        },
+        "118-123": {
+          "name": "Manto das Ilusões"
+        },
+        "124-129": {
+          "name": "Echarpe dos Disfarces (Maior)"
+        },
+        "133-135": {
+          "name": "Anel do Sustento"
+        },
+        "136-141": {
+          "name": "Barbante Retorcido (Maior)"
+        },
+        "142-147": {
+          "name": "Varinha da Aranha (Magia de 2º Ranque)"
+        },
+        "148-153": {
+          "name": "Lâmina Guarda-Magia"
+        },
+        "130-132": {
+          "name": "Cinto da Recuperação"
+        }
+      }
+    },
+    "8th-Level Consumables Items": {
+      "name": "Consumíveis de 8º nível",
+      "description": "<p>Tabela de Consumíveis de 8º nível</p>",
+      "results": {
+        "1-6": {
+          "name": "Elixir de Visão no Escuro (Maior)"
+        },
+        "7-9": {
+          "name": "Vela da Verdade"
+        },
+        "10-15": {
+          "name": "Miniatura Maravilhosa (Barco)"
+        },
+        "16-21": {
+          "name": "Veneno da Wyvern"
+        },
+        "22-27": {
+          "name": "Poção de Voo (Padrão)"
+        },
+        "28-33": {
+          "name": "Poção de Rapidez"
+        },
+        "34-39": {
+          "name": "Poção de Encolhimento (Maior)"
+        },
+        "40-45": {
+          "name": "Orbe Metálica (Qualidade Padrão)"
+        },
+        "46-51": {
+          "name": "Bico de Buscassangue (Maior)"
+        },
+        "52-57": {
+          "name": "Escama de Tartaruga-Dragão (Maior)"
+        },
+        "58-63": {
+          "name": "Dente da Forca"
+        },
+        "64-69": {
+          "name": "Catarse Engarrafada (Moderada)"
+        },
+        "70-75": {
+          "name": "Soro Pulsante (Moderado)"
+        },
+        "76-78": {
+          "name": "Óleo de Dinamismo"
+        },
+        "79-81": {
+          "name": "Pó de Animação de Cadáver"
+        },
+        "82-87": {
+          "name": "Resíduo de Urtiga"
+        },
+        "88-90": {
+          "name": "Poção de Disfarce (Moderada)"
+        },
+        "91-93": {
+          "name": "Armadilha Agarradora"
+        },
+        "94-99": {
+          "name": "Armadilha Golpeante"
+        },
+        "100-105": {
+          "name": "Berloque de Jade"
+        }
+      }
+    },
+    "8th-Level Permanent Items": {
+      "name": "Itens permanentes de 8º nível",
+      "description": "<p>Tabela de Itens permanentes de 8º nível</p>",
+      "results": {
+        "1-6": {
+          "description": "Armadura Mágica (+1 Resiliente)"
+        },
+        "7-12": {
+          "name": "Coleira da Inconspicuidade"
+        },
+        "13-13": {
+          "name": "Pião Excêntrico"
+        },
+        "14-19": {
+          "name": "Astral"
+        },
+        "20-25": {
+          "name": "Corrosivo"
+        },
+        "26-31": {
+          "name": "Decomposição"
+        },
+        "32-37": {
+          "name": "Resistente a Energia"
+        },
+        "38-43": {
+          "name": "Flamejante"
+        },
+        "44-49": {
+          "name": "Congelante"
+        },
+        "50-55": {
+          "name": "Invisibilidade"
+        },
+        "56-61": {
+          "name": "Resiliente"
+        },
+        "62-67": {
+          "name": "Choque"
+        },
+        "68-73": {
+          "name": "Escorregadia (Maior)"
+        },
+        "74-79": {
+          "name": "Trovejante"
+        },
+        "80-82": {
+          "description": "Broquel de Adamante (Qualidade Padrão)"
+        },
+        "83-85": {
+          "description": "Escudo de Adamante (Qualidade Padrão)"
+        },
+        "86-88": {
+          "description": "Broquel de Raiaprata (Qualidade Padrão)"
+        },
+        "89-91": {
+          "description": "Escudo de Raiaprata (Qualidade Padrão)"
+        },
+        "92-94": {
+          "description": "Broquel de Madeira Crepuscular (Qualidade Padrão)"
+        },
+        "95-97": {
+          "description": "Escudo de Madeira Crepuscular (Qualidade Padrão)"
+        },
+        "98-100": {
+          "description": "Escudo de Corpo de Madeira Crepuscular (Qualidade Padrão)"
+        },
+        "101-106": {
+          "name": "Cajado dos Animais (Maior)"
+        },
+        "107-112": {
+          "name": "Cajado do Mentalista (Maior)"
+        },
+        "113-118": {
+          "name": "Cajado do Fogo (Maior)"
+        },
+        "119-124": {
+          "name": "Cajado de Cura (Maior)"
+        },
+        "125-130": {
+          "name": "Cajado da Iluminação"
+        },
+        "131-136": {
+          "name": "Varinha de Ampliação (Magia de 3º Ranque)"
+        },
+        "137-139": {
+          "name": "Pedra Eônica (Visionária)"
+        },
+        "140-145": {
+          "name": "Faixas de Força"
+        },
+        "146-151": {
+          "name": "Luvas do Amante"
+        },
+        "152-154": {
+          "description": "Broquel de Couro de Dragão (Qualidade Padrão)"
+        },
+        "155-157": {
+          "description": "Escudo de Couro de Dragão (Qualidade Padrão)"
+        },
+        "158-163": {
+          "description": "Varinha de Relâmpagos Crepitantes de 3º Ranque"
+        },
+        "164-169": {
+          "name": "Varinha de Bolas de Fogo Fumegantes (Magia de 3º Ranque)"
+        },
+        "170-172": {
+          "name": "Besta de Visão Espiritual"
+        }
+      }
+    },
+    "9th-Level Consumables Items": {
+      "name": "Consumíveis de 9º nível",
+      "description": "<p>Tabela de Consumíveis de 9º nível</p>",
+      "results": {
+        "1-6": {
+          "name": "Munição Explosiva"
+        },
+        "7-12": {
+          "name": "Munição de Golpe com Magia (Tipo IV)"
+        },
+        "13-18": {
+          "name": "Elixir do Guepardo (Maior)"
+        },
+        "19-24": {
+          "name": "Elixir da Vida (Moderado)"
+        },
+        "25-30": {
+          "name": "Lava Congelada da Montanha Pálida"
+        },
+        "31-36": {
+          "name": "Tridente do Relâmpago"
+        },
+        "37-42": {
+          "name": "Raiz de Aranha"
+        },
+        "43-48": {
+          "name": "Pergaminho de Magia de 5º Ranque"
+        },
+        "49-54": {
+          "name": "Olho de Basilisco"
+        },
+        "55-60": {
+          "name": "Gafanhoto Esmeralda (Maior)"
+        },
+        "61-66": {
+          "name": "Cristal de Potência (Maior)"
+        },
+        "67-72": {
+          "name": "Flecha da Tempestade"
+        },
+        "73-78": {
+          "name": "Pó Enervante"
+        }
+      }
+    },
+    "9th-Level Permanent Items": {
+      "name": "Itens permanentes de 9º nível",
+      "description": "<p>Tabela de Itens permanentes de 9º nível</p>",
+      "results": {
+        "1-6": {
+          "name": "Coleira da Empatia"
+        },
+        "7-12": {
+          "name": "Erupção Eterna da Montanha Pálida"
+        },
+        "13-18": {
+          "name": "Extensora"
+        },
+        "19-24": {
+          "name": "Dolorosa"
+        },
+        "25-30": {
+          "name": "Sombra (Maior)"
+        },
+        "31-33": {
+          "name": "Escudo do Matador de Dragões"
+        },
+        "34-36": {
+          "name": "Escudo de Força"
+        },
+        "37-42": {
+          "name": "Varinha Mágica (Magia de 4º Ranque)"
+        },
+        "43-48": {
+          "name": "Varinha da Continuação (Magia de 3º Ranque)"
+        },
+        "49-54": {
+          "name": "Varinha da Tempestade de Estilhaços (Magia de 3º Ranque)"
+        },
+        "55-60": {
+          "name": "Porrete do Capelão"
+        },
+        "61-66": {
+          "name": "Lâmina da Melancolia"
+        },
+        "67-72": {
+          "name": "Botas Arbóreas (Maiores)"
+        },
+        "73-78": {
+          "name": "Braçadeiras de Atletismo"
+        },
+        "79-84": {
+          "name": "Braçadeiras de Deflexão de Projéteis (Maior)"
+        },
+        "85-90": {
+          "name": "Luvas do Charlatão (Maior)"
+        },
+        "91-96": {
+          "name": "Manto do Coiote (Maior)"
+        },
+        "97-102": {
+          "name": "Echarpe Dançarina (Maior)"
+        },
+        "103-108": {
+          "name": "Olhos do Gato"
+        },
+        "109-114": {
+          "name": "Luvas de Curandeiro (Maior)"
+        },
+        "115-120": {
+          "name": "Bolso do Engodo"
+        },
+        "121-126": {
+          "name": "Chapéu de Magista (Maior)"
+        },
+        "127-132": {
+          "name": "Anel do Mensageiro"
+        },
+        "133-138": {
+          "name": "Pingente do Ocultismo (Maior)"
+        },
+        "139-144": {
+          "name": "Máscara de Personagem (Maior)"
+        },
+        "145-147": {
+          "name": "Cinto da Recuperação (Maior)"
+        },
+        "148-153": {
+          "name": "Símbolo Reluzente (Maior)"
+        },
+        "154-159": {
+          "name": "Mangas de Armazenamento (Maiores)"
+        },
+        "160-165": {
+          "name": "Óculos do Rastreador (Maior)"
+        },
+        "166-171": {
+          "name": "Anel do Ventríloquo (Maior)"
+        },
+        "172-177": {
+          "name": "Couro do Assalto"
+        },
+        "178-180": {
+          "name": "Caixa da Visão Terrestre"
+        },
+        "181-186": {
+          "name": "Urna de Cinzas"
+        },
+        "187-192": {
+          "name": "Varinha de Vida Transbordante (Magia de 3º Ranque)"
+        },
+        "193-198": {
+          "name": "Disfarce do Diabo Zombeteiro"
+        }
+      }
+    },
+    "Critical Fumble Deck": {
+      "name": "Baralho de Desastres Críticos",
+      "description": "Tabela de Cartas de Desastres Críticos",
+      "results": {
+        "1-1": {
+          "name": "Baralho de Desastres Críticos #1"
+        },
+        "2-2": {
+          "name": "Baralho de Desastres Críticos #2"
+        },
+        "3-3": {
+          "name": "Baralho de Desastres Críticos #3"
+        },
+        "4-4": {
+          "name": "Baralho de Desastres Críticos #4"
+        },
+        "5-5": {
+          "name": "Baralho de Desastres Críticos #5"
+        },
+        "6-6": {
+          "name": "Baralho de Desastres Críticos #6"
+        },
+        "7-7": {
+          "name": "Baralho de Desastres Críticos #7"
+        },
+        "8-8": {
+          "name": "Baralho de Desastres Críticos #8"
+        },
+        "9-9": {
+          "name": "Baralho de Desastres Críticos #9"
+        },
+        "10-10": {
+          "name": "Baralho de Desastres Críticos #10"
+        },
+        "11-11": {
+          "name": "Baralho de Desastres Críticos #11"
+        },
+        "12-12": {
+          "name": "Baralho de Desastres Críticos #12"
+        },
+        "13-13": {
+          "name": "Baralho de Desastres Críticos #13"
+        },
+        "14-14": {
+          "name": "Baralho de Desastres Críticos #14"
+        },
+        "15-15": {
+          "name": "Baralho de Desastres Críticos #15"
+        },
+        "16-16": {
+          "name": "Baralho de Desastres Críticos #16"
+        },
+        "17-17": {
+          "name": "Baralho de Desastres Críticos #17"
+        },
+        "18-18": {
+          "name": "Baralho de Desastres Críticos #18"
+        },
+        "19-19": {
+          "name": "Baralho de Desastres Críticos #19"
+        },
+        "20-20": {
+          "name": "Baralho de Desastres Críticos #20"
+        },
+        "21-21": {
+          "name": "Baralho de Desastres Críticos #21"
+        },
+        "22-22": {
+          "name": "Baralho de Desastres Críticos #22"
+        },
+        "23-23": {
+          "name": "Baralho de Desastres Críticos #23"
+        },
+        "24-24": {
+          "name": "Baralho de Desastres Críticos #24"
+        },
+        "25-25": {
+          "name": "Baralho de Desastres Críticos #25"
+        },
+        "26-26": {
+          "name": "Baralho de Desastres Críticos #26"
+        },
+        "27-27": {
+          "name": "Baralho de Desastres Críticos #27"
+        },
+        "28-28": {
+          "name": "Baralho de Desastres Críticos #28"
+        },
+        "29-29": {
+          "name": "Baralho de Desastres Críticos #29"
+        },
+        "30-30": {
+          "name": "Baralho de Desastres Críticos #30"
+        },
+        "31-31": {
+          "name": "Baralho de Desastres Críticos #31"
+        },
+        "32-32": {
+          "name": "Baralho de Desastres Críticos #32"
+        },
+        "33-33": {
+          "name": "Baralho de Desastres Críticos #33"
+        },
+        "34-34": {
+          "name": "Baralho de Desastres Críticos #34"
+        },
+        "35-35": {
+          "name": "Baralho de Desastres Críticos #35"
+        },
+        "36-36": {
+          "name": "Baralho de Desastres Críticos #36"
+        },
+        "37-37": {
+          "name": "Baralho de Desastres Críticos #37"
+        },
+        "38-38": {
+          "name": "Baralho de Desastres Críticos #38"
+        },
+        "39-39": {
+          "name": "Baralho de Desastres Críticos #39"
+        },
+        "40-40": {
+          "name": "Baralho de Desastres Críticos #40"
+        },
+        "41-41": {
+          "name": "Baralho de Desastres Críticos #41"
+        },
+        "42-42": {
+          "name": "Baralho de Desastres Críticos #42"
+        },
+        "43-43": {
+          "name": "Baralho de Desastres Críticos #43"
+        },
+        "44-44": {
+          "name": "Baralho de Desastres Críticos #44"
+        },
+        "45-45": {
+          "name": "Baralho de Desastres Críticos #45"
+        },
+        "46-46": {
+          "name": "Baralho de Desastres Críticos #46"
+        },
+        "47-47": {
+          "name": "Baralho de Desastres Críticos #47"
+        },
+        "48-48": {
+          "name": "Baralho de Desastres Críticos #48"
+        },
+        "49-49": {
+          "name": "Baralho de Desastres Críticos #49"
+        },
+        "50-50": {
+          "name": "Baralho de Desastres Críticos #50"
+        },
+        "51-51": {
+          "name": "Baralho de Desastres Críticos #51"
+        },
+        "52-52": {
+          "name": "Baralho de Desastres Críticos #52"
+        },
+        "53-53": {
+          "name": "Baralho de Desastres Críticos #53"
+        }
+      }
+    },
+    "Critical Hit Deck": {
+      "name": "Baralho de Acertos Críticos",
+      "description": "Tabela de Cartas de Acertos Críticos",
+      "results": {
+        "1-1": {
+          "name": "Baralho de Acertos Críticos #1"
+        },
+        "2-2": {
+          "name": "Baralho de Acertos Críticos #2"
+        },
+        "3-3": {
+          "name": "Baralho de Acertos Críticos #3"
+        },
+        "4-4": {
+          "name": "Baralho de Acertos Críticos #4"
+        },
+        "5-5": {
+          "name": "Baralho de Acertos Críticos #5"
+        },
+        "6-6": {
+          "name": "Baralho de Acertos Críticos #6"
+        },
+        "7-7": {
+          "name": "Baralho de Acertos Críticos #7"
+        },
+        "8-8": {
+          "name": "Baralho de Acertos Críticos #8"
+        },
+        "9-9": {
+          "name": "Baralho de Acertos Críticos #9"
+        },
+        "10-10": {
+          "name": "Baralho de Acertos Críticos #10"
+        },
+        "11-11": {
+          "name": "Baralho de Acertos Críticos #11"
+        },
+        "12-12": {
+          "name": "Baralho de Acertos Críticos #12"
+        },
+        "13-13": {
+          "name": "Baralho de Acertos Críticos #13"
+        },
+        "14-14": {
+          "name": "Baralho de Acertos Críticos #14"
+        },
+        "15-15": {
+          "name": "Baralho de Acertos Críticos #15"
+        },
+        "16-16": {
+          "name": "Baralho de Acertos Críticos #16"
+        },
+        "17-17": {
+          "name": "Baralho de Acertos Críticos #17"
+        },
+        "18-18": {
+          "name": "Baralho de Acertos Críticos #18"
+        },
+        "19-19": {
+          "name": "Baralho de Acertos Críticos #19"
+        },
+        "20-20": {
+          "name": "Baralho de Acertos Críticos #20"
+        },
+        "21-21": {
+          "name": "Baralho de Acertos Críticos #21"
+        },
+        "22-22": {
+          "name": "Baralho de Acertos Críticos #22"
+        },
+        "23-23": {
+          "name": "Baralho de Acertos Críticos #23"
+        },
+        "24-24": {
+          "name": "Baralho de Acertos Críticos #24"
+        },
+        "25-25": {
+          "name": "Baralho de Acertos Críticos #25"
+        },
+        "26-26": {
+          "name": "Baralho de Acertos Críticos #26"
+        },
+        "27-27": {
+          "name": "Baralho de Acertos Críticos #27"
+        },
+        "28-28": {
+          "name": "Baralho de Acertos Críticos #28"
+        },
+        "29-29": {
+          "name": "Baralho de Acertos Críticos #29"
+        },
+        "30-30": {
+          "name": "Baralho de Acertos Críticos #30"
+        },
+        "31-31": {
+          "name": "Baralho de Acertos Críticos #31"
+        },
+        "32-32": {
+          "name": "Baralho de Acertos Críticos #32"
+        },
+        "33-33": {
+          "name": "Baralho de Acertos Críticos #33"
+        },
+        "34-34": {
+          "name": "Baralho de Acertos Críticos #34"
+        },
+        "35-35": {
+          "name": "Baralho de Acertos Críticos #35"
+        },
+        "36-36": {
+          "name": "Baralho de Acertos Críticos #36"
+        },
+        "37-37": {
+          "name": "Baralho de Acertos Críticos #37"
+        },
+        "38-38": {
+          "name": "Baralho de Acertos Críticos #38"
+        },
+        "39-39": {
+          "name": "Baralho de Acertos Críticos #39"
+        },
+        "40-40": {
+          "name": "Baralho de Acertos Críticos #40"
+        },
+        "41-41": {
+          "name": "Baralho de Acertos Críticos #41"
+        },
+        "42-42": {
+          "name": "Baralho de Acertos Críticos #42"
+        },
+        "43-43": {
+          "name": "Baralho de Acertos Críticos #43"
+        },
+        "44-44": {
+          "name": "Baralho de Acertos Críticos #44"
+        },
+        "45-45": {
+          "name": "Baralho de Acertos Críticos #45"
+        },
+        "46-46": {
+          "name": "Baralho de Acertos Críticos #46"
+        },
+        "47-47": {
+          "name": "Baralho de Acertos Críticos #47"
+        },
+        "48-48": {
+          "name": "Baralho de Acertos Críticos #48"
+        },
+        "49-49": {
+          "name": "Baralho de Acertos Críticos #49"
+        },
+        "50-50": {
+          "name": "Baralho de Acertos Críticos #50"
+        },
+        "51-51": {
+          "name": "Baralho de Acertos Críticos #51"
+        },
+        "52-52": {
+          "name": "Baralho de Acertos Críticos #52"
+        },
+        "53-53": {
+          "name": "Baralho de Acertos Críticos #53"
+        }
+      }
+    },
+    "Deck of Illusions Cards": {
+      "name": "Cartas do Baralho de Ilusões",
+      "description": "Possíveis ilusões sorteadas do baralho. A carta é destruída ao ser usada.",
+      "results": {
+        "1-1": {
+          "description": "Golem de ferro"
+        },
+        "2-2": {
+          "description": "Centauro"
+        },
+        "3-3": {
+          "description": "Sombra maior"
+        },
+        "4-4": {
+          "description": "Mephit da terra"
+        },
+        "5-5": {
+          "description": "Gigante das colinas"
+        },
+        "6-6": {
+          "description": "Cubo gelatinoso"
+        },
+        "7-7": {
+          "description": "Pixie"
+        },
+        "8-8": {
+          "description": "Arbóreo guardião"
+        },
+        "9-9": {
+          "description": "Glabrezu (demônio)"
+        },
+        "10-10": {
+          "description": "Quimera"
+        },
+        "11-11": {
+          "description": "Warg"
+        },
+        "12-12": {
+          "description": "Troll"
+        },
+        "13-13": {
+          "description": "Yeti"
+        },
+        "14-14": {
+          "description": "Harpia"
+        },
+        "15-15": {
+          "description": "Hidra"
+        },
+        "16-16": {
+          "description": "Esfinge"
+        },
+        "17-17": {
+          "description": "Dragão vermelho"
+        },
+        "18-18": {
+          "description": "Hienodonte"
+        },
+        "19-19": {
+          "description": "Bugbear"
+        },
+        "20-20": {
+          "description": "Ettin"
+        },
+        "21-21": {
+          "description": "Gigante das nuvens"
+        },
+        "22-22": {
+          "description": "Louva-a-deus gigante"
+        },
+        "23-23": {
+          "description": "Mamute"
+        },
+        "24-24": {
+          "description": "Tiranossauro"
+        },
+        "25-25": {
+          "description": "Lich"
+        },
+        "26-26": {
+          "description": "Dríade rainha"
+        },
+        "27-27": {
+          "description": "Escorpião gigante"
+        },
+        "28-28": {
+          "description": "Troll"
+        },
+        "29-29": {
+          "description": "Gigante do gelo"
+        },
+        "30-30": {
+          "description": "Javali"
+        },
+        "31-31": {
+          "description": "Medusa"
+        },
+        "32-32": {
+          "description": "Leshy de folhas"
+        },
+        "33-33": {
+          "description": "Quem ativou o baralho"
+        },
+        "34-34": {
+          "description": "Maior medo de quem ativou o baralho"
+        }
+      }
+    },
+    "Deck of Many Things": {
+      "name": "Baralho das Maravilhas",
+      "description": "Estas 22 cartas de pergaminho espesso, normalmente guardadas em uma caixa ou bolsa, contêm imagens ou glifos que representam símbolos de poder mágico. Olhar uma carta sem ativá-la revela sua face, mas não produz nenhum efeito mágico. Quando o baralho está virado para baixo, as cartas se embaralham sozinhas — se você olhar a carta do topo várias vezes, pode perceber que ela muda. Qualquer carta removida do baralho desaparece após alguns segundos e reaparece no baralho.",
+      "results": {
+        "1-1": {
+          "description": "Equilíbrio. Sua tendência muda para outra radicalmente diferente. Se não seguir essa tendência, você perde um nível e todos os benefícios que recebeu naquele nível. Seu total de XP não muda quando você perde um nível desta forma."
+        },
+        "2-2": {
+          "description": "Cometa. Se você derrotar sozinho o próximo inimigo ou grupo de inimigos hostis que encontrar em um encontro de ameaça baixa ou superior, recebe XP suficiente para alcançar o próximo nível. Caso contrário, não recebe nenhum benefício."
+        },
+        "3-3": {
+          "description": "Masmorra. Você é aprisionado por um ritual @UUID[Compendium.pf2e.spells-srd.Item.2CNqkt2s2IYkVnv6]{Aprisionamento} de 10º ranque. O ritual usa a opção prisão, normalmente isolando você em uma parte distante do mundo. Você também perde todos os seus itens. Pare de sacar cartas."
+        },
+        "4-4": {
+          "description": "Tolo. Reduza imediatamente seu atributo de Inteligência em [[/r {1d4+1} #Dullard Intelligence Decrease]]{1d4+1}. Você pode então sacar uma carta adicional, e a carta Tolo desaparece para sempre."
+        },
+        "5-5": {
+          "description": "Euríale (maldição). A imagem de uma medusa o amaldiçoa com –1 de penalidade de estado permanente em todos os salvamentos. Somente uma divindade ou a carta As Parcas pode remover esta maldição. @UUID[Compendium.pf2e.equipment-effects.Item.8ersuvNJXX00XaIQ]{Efeito: Carta Euríale (Maldição)}"
+        },
+        "6-6": {
+          "description": "As Parcas. As Parcas voltam a tecer a trama da realidade para salvá-lo de qualquer situação que você escolher. Isto pode até reverter um acontecimento passado, e você pode tomar a decisão instantaneamente, mesmo que o acontecimento fosse matá-lo. Esta intervenção salva somente você, sem salvar outras pessoas afetadas pelo acontecimento. Não há limite de tempo para usar este efeito."
+        },
+        "7-7": {
+          "description": "Chamas. Um ínfero passa a desprezá-lo por raiva, ciúme, inveja ou algum outro motivo. O ódio dele por você só termina quando um de vocês morrer. Ele o ataca ou tenta frustrar seus planos de outra forma dentro de [[/r 1d20 #days]]{1d20 dias}. O Mestre determina os detalhes do ínfero."
+        },
+        "8-8": {
+          "description": "Louco. Você perde [[/r 1d10*100 #XP]]{1d10*100 XP}, a menos que escolha sacar mais duas cartas."
+        },
+        "9-9": {
+          "description": "Gema. Receba, à sua escolha, 25 joias no valor de 200 po cada ou 50 gemas no valor de 100 po cada."
+        },
+        "10-10": {
+          "description": "Bufão. Você pode sacar mais duas cartas ou receber [[/r 1d10*100 #XP]]{1d10*100 XP}. A carta então desaparece para sempre."
+        },
+        "11-11": {
+          "description": "Chave. Receba uma arma mágica de 12º nível ou superior. O Mestre determina o item e suas runas, se houver."
+        },
+        "12-12": {
+          "description": "Cavaleiro. Um @UUID[Compendium.pf2e.pathfinder-npc-core.Actor.94fOoBeUT8PgTywH]{Guarda do Palácio} chega e jura lealdade inabalável a você."
+        },
+        "13-13": {
+          "description": "Lua. Jogue [[/r {1d4} #Wishes]]{1d4} para determinar quantos desejos a carta concede a você, o que também afeta a fase da lua representada na carta (1: lua crescente; 2: meia-lua; 3: lua gibosa; 4: lua cheia). Cada desejo exige uma ação para ser proferido e tem o efeito de uma magia @UUID[Compendium.pf2e.spells-srd.Item.6dDtGIUerazSHIOu]{Desejo}."
+        },
+        "14-14": {
+          "description": "Ladino. Um PdM aliado passa a odiá-lo e imediatamente se volta contra você para sempre. O PdM pode manter esse ódio em segredo até um momento oportuno."
+        },
+        "15-15": {
+          "description": "Ruína. Você perde todas as suas posses não mágicas, incluindo quaisquer riquezas e propriedades."
+        },
+        "16-16": {
+          "description": "Crânio. Você deve enfrentar imediatamente uma @UUID[Compendium.pf2e.pathfinder-monster-core.Actor.WoICHri7raCYv1wU]{Morte menor}. Se morrer na batalha, você nunca poderá ser revivido, exceto por uma divindade."
+        },
+        "17-17": {
+          "description": "Estrela. Receba uma melhoria de atributo, que deve usar imediatamente em um atributo à sua escolha."
+        },
+        "18-18": {
+          "description": "Sol. Receba 1,000 XP e um item mágico permanente benéfico de 6º a 11º nível, escolhido pelo Mestre."
+        },
+        "19-19": {
+          "description": "Garras. Todos os seus itens mágicos desaparecem permanentemente, exceto o baralho e quaisquer artefatos de nível superior ao dele."
+        },
+        "20-20": {
+          "description": "Trono. Você recebe +4 de bônus de estado permanente em testes de Diplomacia e passa a ser dono de um pequeno castelo em qualquer área desocupada que desejar. Você deve escolher sua localização dentro de 1 hora. @UUID[Compendium.pf2e.equipment-effects.Item.Zb8RYgmzCI6fQE0o]{Efeito: Carta Trono}"
+        },
+        "21-21": {
+          "description": "Vizir. Quando desejar, você pode descobrir a solução de um problema ou a resposta correta a uma pergunta, a menos que essa informação esteja oculta por uma divindade. Isto não necessariamente lhe fornece os meios para pôr a solução em prática. Você tem 1 ano para seguir o conselho do vizir ou perde seus benefícios."
+        },
+        "22-22": {
+          "description": "O Vazio. Sua mente fica aprisionada para sempre. Esta carta é imprevisível, mas costuma lançar a psique em uma prisão dentro de um objeto em um plano ou planeta distante. @UUID[Compendium.pf2e.spells-srd.Item.6dDtGIUerazSHIOu]{Desejo} ou uma magia de poder semelhante pode revelar a localização de sua psique, mas não a traz de volta. Seu corpo em coma continua a funcionar. Pare de sacar cartas."
+        }
+      }
+    },
+    "Deities, Faiths and Philosophies": {
+      "name": "Divindades, Fés e Filosofias",
+      "description": "Tabela de Divindades, Fés e Filosofias",
+      "results": {
+        "1-1": {
+          "name": "Abadar"
+        },
+        "2-2": {
+          "name": "Asmodeus"
+        },
+        "3-3": {
+          "name": "Calistria"
+        },
+        "4-4": {
+          "name": "Cayden Cailean"
+        },
+        "5-5": {
+          "name": "Desna"
+        },
+        "6-6": {
+          "name": "Erastil"
+        },
+        "7-7": {
+          "name": "Gorum"
+        },
+        "8-8": {
+          "name": "Gozreh"
+        },
+        "9-9": {
+          "name": "Iomedae"
+        },
+        "10-10": {
+          "name": "Irori"
+        },
+        "11-11": {
+          "name": "Lamashtu"
+        },
+        "12-12": {
+          "name": "Nethys"
+        },
+        "13-13": {
+          "name": "Norgorber"
+        },
+        "14-14": {
+          "name": "Pharasma"
+        },
+        "15-15": {
+          "name": "Rovagug"
+        },
+        "16-16": {
+          "name": "Sarenrae"
+        },
+        "17-17": {
+          "name": "Shelyn"
+        },
+        "18-18": {
+          "name": "Torag"
+        },
+        "19-19": {
+          "name": "Urgathoa"
+        },
+        "20-20": {
+          "name": "Zon-Kuthon"
+        },
+        "21-21": {
+          "name": "Fé Verde"
+        },
+        "22-22": {
+          "name": "Profecias de Kalistrade"
+        },
+        "23-23": {
+          "name": "Caminho Sussurrante"
+        }
+      }
+    },
+    "Family Size": {
+      "name": "Tamanho da Família",
+      "description": "Tabela de Tamanho da Família",
+      "results": {
+        "1-4": {
+          "description": "Família pequena: 0. Família média: 0. Família grande: 0"
+        },
+        "5-8": {
+          "description": "Família pequena: 0. Família média: 0. Família grande: 1"
+        },
+        "9-20": {
+          "description": "Família pequena: 0. Família média: 0. Família grande: 2"
+        },
+        "21-34": {
+          "description": "Família pequena: 0. Família média: 1. Família grande: 3"
+        },
+        "35-39": {
+          "description": "Família pequena: 1. Família média: 2. Família grande: 3"
+        },
+        "40-50": {
+          "description": "Família pequena: 1. Família média: 2. Família grande: 4"
+        },
+        "51-60": {
+          "description": "Família pequena: 2. Família média: 3. Família grande: 4"
+        },
+        "61-65": {
+          "description": "Família pequena: 2. Família média: 3. Família grande: 5"
+        },
+        "66-69": {
+          "description": "Família pequena: 2. Família média: 4. Família grande: 5"
+        },
+        "70-78": {
+          "description": "Família pequena: 3. Família média: 4. Família grande: 5"
+        },
+        "79-80": {
+          "description": "Família pequena: 4. Família média: 4. Família grande: 6"
+        },
+        "81-87": {
+          "description": "Família pequena: 4. Família média: 5. Família grande: 6"
+        },
+        "88-90": {
+          "description": "Família pequena: 5. Família média: 5. Família grande: 6"
+        },
+        "91-93": {
+          "description": "Família pequena: 5. Família média: 6. Família grande: 7"
+        },
+        "94-95": {
+          "description": "Família pequena: 6. Família média: 6. Família grande: 7"
+        },
+        "96-97": {
+          "description": "Família pequena: 6. Família média: 7. Família grande: 7"
+        },
+        "98-99": {
+          "description": "Família pequena: 7. Família média: 7. Família grande: 8+"
+        },
+        "100-100": {
+          "description": "Família pequena: 8+. Família média: 8+. Família grande: 8+"
+        }
+      }
+    },
+    "Forest Dangers": {
+      "name": "Perigos da Floresta",
+      "results": {
+        "1-3": {
+          "description": "[[/r 1d4]] @UUID[Compendium.pf2e.pathfinder-npc-core.Actor.sYcMzx8RcgaIxyLu]{Ladrões de Túmulos} (Moderada 1)"
+        },
+        "4-7": {
+          "description": "[[/r 2d4]] @UUID[Compendium.pf2e.pathfinder-monster-core.Actor.Xo4IGzw28hivgMmM]{Zumbis cambaleantes} (Moderada 1)"
+        },
+        "8-10": {
+          "description": "1 @UUID[Compendium.pf2e.pathfinder-bestiary-2.Actor.5FGuXfg6Ub2hCBG7]{Trepadeira de Almíscar Amarelo} e [[/r 1d6]] @UUID[Compendium.pf2e.pathfinder-bestiary-2.Actor.0rhltfBkQtYkCwXd]{Servos} (Moderada 2)"
+        },
+        "11-13": {
+          "description": "[[/r 1d4]] @UUID[Compendium.pf2e.pathfinder-npc-core.Actor.FBq4bqtKUBpJUCMU]{Bandidos} (Moderada 2)"
+        },
+        "14-18": {
+          "description": "[[/r 1d3]] @UUID[Compendium.pf2e.pathfinder-bestiary-2.Actor.DWQzgPL1WjXfu4rV]{Vinhas Assassinas} (Moderada 3)"
+        },
+        "19-22": {
+          "description": "[[/r 1d3]] @UUID[Compendium.pf2e.pathfinder-bestiary-3.Actor.n1GmLT7b5Q579Tcf]{Esquálidos das Trilhas} (Moderada 3)"
+        },
+        "23-26": {
+          "description": "1 @UUID[Compendium.pf2e.pathfinder-bestiary-2.Actor.Aa652cDdKTani3DY]{Árvore Segadeira} (Moderada 4)"
+        },
+        "27-32": {
+          "description": "[[/r 2d4]] @UUID[Compendium.pf2e.pathfinder-npc-core.Actor.FBq4bqtKUBpJUCMU]{Bandidos} (Moderada 4)"
+        },
+        "33-38": {
+          "description": "[[/r 2d4]] @UUID[Compendium.pf2e.pathfinder-monster-core-2.Actor.WQYzPF4cN4msA8lw]{Tropas de Zumbis Cambaleantes} (Moderada 5)"
+        },
+        "39-44": {
+          "description": "[[/r 1d3]] @UUID[Compendium.pf2e.pathfinder-monster-core.Actor.V4rVnbjJbcOIdC4Z]{Brutamontes esqueléticos} (Moderada 5)"
+        },
+        "45-50": {
+          "description": "[[/r 1d4]] @UUID[Compendium.pf2e.pathfinder-monster-core-2.Actor.ekC1VHJtexh3AgVv]{Zumbis de Enxofre} (Moderada 6)"
+        },
+        "51-56": {
+          "description": "[[/r 2d4]] @UUID[Compendium.pf2e.pathfinder-bestiary-3.Actor.SaNOrmVDvQGX5U1D]{Esqueletos de Harpias} (Moderada 6)"
+        },
+        "57-62": {
+          "description": "1 @UUID[Compendium.pf2e.pathfinder-bestiary-2.Actor.6xioRweZ0T4o4X9e]{Fogo de Bruxa} (Moderada 7)"
+        },
+        "63-68": {
+          "description": "1 @UUID[Compendium.pf2e.pathfinder-monster-core-2.Actor.fCsCDQAH23UOtECx]{Dragão Zumbi} (Moderada 7)"
+        },
+        "69-74": {
+          "description": "[[/r 2d4]] @UUID[Compendium.pf2e.pathfinder-bestiary-2.Actor.HNEUSYnInffvGPHK]{Espectros} (Moderada 8)"
+        },
+        "75-80": {
+          "description": "1 @UUID[Compendium.pf2e.pathfinder-monster-core.Actor.jR4E2I2tmQ6sd5DR]{Dezullon} (Moderada 8)"
+        },
+        "81-84": {
+          "description": "[[/r 1d4]] @UUID[Compendium.pf2e.pathfinder-bestiary-3.Actor.an7tww93Y4pQ8HP6]{Baykoks} (Moderada 9)"
+        },
+        "85-88": {
+          "description": "[[/r 1d4]] @UUID[Compendium.pf2e.pathfinder-monster-core.Actor.MCgSMT680ic6kr5k]{Cavaleiros do túmulo} (Moderada 9)"
+        },
+        "89-92": {
+          "description": "[[/r 1d4]] @UUID[Compendium.pf2e.pathfinder-monster-core.Actor.ka7bXO7HIfBxk8Gy]{Dioneias gigantes} (Moderada 10)"
+        },
+        "93-94": {
+          "description": "2 @UUID[Compendium.pf2e.pathfinder-monster-core-2.Actor.dwPrJjsIA0AEk3vl]{Infantarias de Esqueletos} (Moderada 11)"
+        },
+        "95-96": {
+          "description": "[[/r 1d3]] @UUID[Compendium.pf2e.pathfinder-monster-core-2.Actor.rEjKVZqLfEC5jdVV]{Vinhas Víboras} (Moderada 12)"
+        },
+        "97-98": {
+          "description": "1 @UUID[Compendium.pf2e.pathfinder-monster-core-2.Actor.jW55DX3sJU2uTNrM]{Wemmute} (Moderada 13)"
+        },
+        "99-99": {
+          "description": "1 @UUID[Compendium.pf2e.pathfinder-monster-core.Actor.llSpQyOTaylpqgnW]{Jurado-da-guerra} (Moderada 14)"
+        },
+        "100-100": {
+          "description": "2 @UUID[Compendium.pf2e.pathfinder-bestiary-2.Actor.Ge5Q5I7TTksf7QyN]{Zomoks} (Moderada 15)"
+        }
+      }
+    },
+    "Greater Art Object": {
+      "name": "Obra de Arte Maior",
+      "description": "Tabela de Obras de Arte Maiores",
+      "results": {
+        "1-5": {
+          "name": "Armadura cerimonial dourada"
+        },
+        "6-10": {
+          "name": "Crânio de dragão antigo gravado com sigilos místicos"
+        },
+        "11-15": {
+          "name": "Manuscrito original de um autor mundialmente famoso"
+        },
+        "16-20": {
+          "name": "Diadema de ouro e água-marinha"
+        },
+        "21-25": {
+          "name": "Estatueta de dragão dourado"
+        },
+        "26-30": {
+          "name": "Conjunto de Jogo de Azeviche e Ouro Branco"
+        },
+        "31-35": {
+          "name": "Rapieira de ouro com ametistas"
+        },
+        "36-40": {
+          "name": "Urna de ouro com cenas de julgamento"
+        },
+        "41-45": {
+          "name": "Lira esplêndida de lirista mundialmente famoso"
+        },
+        "46-50": {
+          "name": "Monóculo com Armação de Platina"
+        },
+        "51-55": {
+          "name": "Máscara de ouro de um sumo sacerdote"
+        },
+        "56-60": {
+          "name": "Jogo de jantar de cristal, talheres finos"
+        },
+        "61-65": {
+          "name": "Bracelete de ouro e opala"
+        },
+        "66-70": {
+          "name": "Caixa de música intrincada de prata e ouro"
+        },
+        "71-75": {
+          "name": "Orreria Engrinaldada dos Planos"
+        },
+        "76-80": {
+          "name": "Cetro dourado com safira"
+        },
+        "81-85": {
+          "name": "Luneta de ouro fino"
+        },
+        "86-90": {
+          "name": "Cálice de ouro com pérolas negras"
+        },
+        "91-95": {
+          "name": "Escultura imponente de um mestre"
+        },
+        "96-100": {
+          "name": "Retrato famoso feito por um mestre"
+        }
+      }
+    },
+    "Greater Precious Stones": {
+      "name": "Pedras preciosas maiores",
+      "description": "Tabela de pedras preciosas maiores",
+      "results": {
+        "1-25": {
+          "name": "Diamante, grande"
+        },
+        "26-50": {
+          "name": "Esmeralda, verde brilhante"
+        },
+        "51-75": {
+          "name": "Rubi, grande"
+        },
+        "76-100": {
+          "name": "Safira-estrela"
+        }
+      }
+    },
+    "Greater Semiprecious Stones": {
+      "name": "Gemas semipreciosas maiores",
+      "description": "Tabela de gemas semipreciosas maiores",
+      "results": {
+        "1-10": {
+          "name": "Âmbar"
+        },
+        "11-20": {
+          "name": "Ametista"
+        },
+        "21-30": {
+          "name": "Crisoberilo"
+        },
+        "31-40": {
+          "name": "Coral"
+        },
+        "41-50": {
+          "name": "Granada"
+        },
+        "51-60": {
+          "name": "Jade"
+        },
+        "61-70": {
+          "name": "Azeviche"
+        },
+        "71-80": {
+          "name": "Pérola, água salgada"
+        },
+        "81-90": {
+          "name": "Espinélio, azul-escuro"
+        },
+        "91-100": {
+          "name": "Turmalina"
+        }
+      }
+    },
+    "Hero Point Deck": {
+      "name": "Baralho de Pontos de Heroísmo",
+      "description": "<p>Tabela de cartas de Pontos de Heroísmo</p>",
+      "results": {
+        "1-1": {
+          "description": "@UUID[Compendium.pf2e.journals.JournalEntry.BSp4LUSaOmUyjBko.JournalEntryPage.quxPxuMub8k6abzN]{Poder Ancestral}"
+        },
+        "2-2": {
+          "description": "@UUID[Compendium.pf2e.journals.JournalEntry.BSp4LUSaOmUyjBko.JournalEntryPage.7uERHpfJplGtYf8w]{Aura de Proteção}"
+        },
+        "3-3": {
+          "description": "@UUID[Compendium.pf2e.journals.JournalEntry.BSp4LUSaOmUyjBko.JournalEntryPage.cQH9Syl1SQpbAi5A]{Raiva e Fúria}"
+        },
+        "4-4": {
+          "description": "@UUID[Compendium.pf2e.journals.JournalEntry.BSp4LUSaOmUyjBko.JournalEntryPage.OnB94Y7wYE9j0ict]{Espero que Isto Funcione}"
+        },
+        "5-5": {
+          "description": "@UUID[Compendium.pf2e.journals.JournalEntry.BSp4LUSaOmUyjBko.JournalEntryPage.TU21DvdpQG7U2Q9Y]{Resistir à Investida}"
+        },
+        "6-6": {
+          "description": "@UUID[Compendium.pf2e.journals.JournalEntry.BSp4LUSaOmUyjBko.JournalEntryPage.8NHTJ8kK9qCzOVxp]{Brado de Batalha}"
+        },
+        "7-7": {
+          "description": "@UUID[Compendium.pf2e.journals.JournalEntry.BSp4LUSaOmUyjBko.JournalEntryPage.LafJ1PXfnR4Ogyzh]{Recuperar o Fôlego}"
+        },
+        "8-8": {
+          "description": "@UUID[Compendium.pf2e.journals.JournalEntry.BSp4LUSaOmUyjBko.JournalEntryPage.jMhD1Z6aagYAYCnb]{Última Resistência}"
+        },
+        "9-9": {
+          "description": "@UUID[Compendium.pf2e.journals.JournalEntry.BSp4LUSaOmUyjBko.JournalEntryPage.j6hsF2TWFtGMyClW]{Disparo Atravessador}"
+        },
+        "10-10": {
+          "description": "@UUID[Compendium.pf2e.journals.JournalEntry.BSp4LUSaOmUyjBko.JournalEntryPage.E4aI0BTV9ATxfjGd]{Investida Imprudente}"
+        },
+        "11-11": {
+          "description": "@UUID[Compendium.pf2e.journals.JournalEntry.BSp4LUSaOmUyjBko.JournalEntryPage.6xnJaS3qRZGdDHtr]{Rolar para Trás}"
+        },
+        "12-12": {
+          "description": "@UUID[Compendium.pf2e.journals.JournalEntry.BSp4LUSaOmUyjBko.JournalEntryPage.LaNM3BfoZUG2B39v]{Sinal de Proteção}"
+        },
+        "13-13": {
+          "description": "@UUID[Compendium.pf2e.journals.JournalEntry.BSp4LUSaOmUyjBko.JournalEntryPage.spzRl5CS4vnvcrm5]{Inimigo Designado}"
+        },
+        "14-14": {
+          "description": "@UUID[Compendium.pf2e.journals.JournalEntry.BSp4LUSaOmUyjBko.JournalEntryPage.a68Phr1qsqVRPMVp]{Poder de Classe}"
+        },
+        "15-15": {
+          "description": "@UUID[Compendium.pf2e.journals.JournalEntry.BSp4LUSaOmUyjBko.JournalEntryPage.FgA086C40VR9mzNr]{Manter a Linha}"
+        },
+        "16-16": {
+          "description": "@UUID[Compendium.pf2e.journals.JournalEntry.BSp4LUSaOmUyjBko.JournalEntryPage.Gu6CHAPMigpV9awj]{Atravessar acrobaticamente}"
+        },
+        "17-17": {
+          "description": "@UUID[Compendium.pf2e.journals.JournalEntry.BSp4LUSaOmUyjBko.JournalEntryPage.D6hqfmZUksRvqNFR]{Movimento Fluido}"
+        },
+        "18-18": {
+          "description": "@UUID[Compendium.pf2e.journals.JournalEntry.BSp4LUSaOmUyjBko.JournalEntryPage.gmwyfTlk0BGZLdCt]{Reverberação Mágica}"
+        },
+        "19-19": {
+          "description": "@UUID[Compendium.pf2e.journals.JournalEntry.BSp4LUSaOmUyjBko.JournalEntryPage.EZZxz9jeEB0N3FPZ]{Centelha de Coragem}"
+        },
+        "20-20": {
+          "description": "@UUID[Compendium.pf2e.journals.JournalEntry.BSp4LUSaOmUyjBko.JournalEntryPage.lLdAvaOo1rLLg5b4]{Perfurar Resistência}"
+        },
+        "21-21": {
+          "description": "@UUID[Compendium.pf2e.journals.JournalEntry.BSp4LUSaOmUyjBko.JournalEntryPage.zcBCxlvPCpmjt5IS]{Seguir em Frente}"
+        },
+        "22-22": {
+          "description": "@UUID[Compendium.pf2e.journals.JournalEntry.BSp4LUSaOmUyjBko.JournalEntryPage.k0ue81dFKH4OKxed]{Disparo Impossível}"
+        },
+        "23-23": {
+          "description": "@UUID[Compendium.pf2e.journals.JournalEntry.BSp4LUSaOmUyjBko.JournalEntryPage.ftdrUGjW8A4TPkMa]{Proteger os Inocentes}"
+        },
+        "24-24": {
+          "description": "@UUID[Compendium.pf2e.journals.JournalEntry.BSp4LUSaOmUyjBko.JournalEntryPage.Ttn2H0JHJVksChGi]{Prece de Cura}"
+        },
+        "25-25": {
+          "description": "@UUID[Compendium.pf2e.journals.JournalEntry.BSp4LUSaOmUyjBko.JournalEntryPage.jIs5mtRaqG0aGQ8u]{Abram Caminho!}"
+        },
+        "26-26": {
+          "description": "@UUID[Compendium.pf2e.journals.JournalEntry.BSp4LUSaOmUyjBko.JournalEntryPage.XHSXMcRaMOsbjoO1]{Arrebatada Dilacerante}"
+        },
+        "27-27": {
+          "description": "@UUID[Compendium.pf2e.journals.JournalEntry.BSp4LUSaOmUyjBko.JournalEntryPage.QUhXVsUDujUTYz7F]{Continuar na Luta}"
+        },
+        "28-28": {
+          "description": "@UUID[Compendium.pf2e.journals.JournalEntry.BSp4LUSaOmUyjBko.JournalEntryPage.pS87Zh4QJnu0p8ES]{Golpe Certeiro}"
+        },
+        "29-29": {
+          "description": "@UUID[Compendium.pf2e.journals.JournalEntry.BSp4LUSaOmUyjBko.JournalEntryPage.xsdJIpd9NRLpRZT2]{Drenar Poder}"
+        },
+        "30-30": {
+          "description": "@UUID[Compendium.pf2e.journals.JournalEntry.BSp4LUSaOmUyjBko.JournalEntryPage.Y20GMjqVbTvGZ87k]{Livrar-se}"
+        },
+        "31-31": {
+          "description": "@UUID[Compendium.pf2e.journals.JournalEntry.BSp4LUSaOmUyjBko.JournalEntryPage.O2hME2ilgN9BcEA4]{Mergulhar para Longe do Perigo}"
+        },
+        "32-32": {
+          "description": "@UUID[Compendium.pf2e.journals.JournalEntry.BSp4LUSaOmUyjBko.JournalEntryPage.lJe2uRM1wNJw4Mgr]{Superar a Dor}"
+        },
+        "33-33": {
+          "description": "@UUID[Compendium.pf2e.journals.JournalEntry.BSp4LUSaOmUyjBko.JournalEntryPage.g5G4unm9tbEDu3pZ]{Bloqueio Apressado}"
+        },
+        "34-34": {
+          "description": "@UUID[Compendium.pf2e.journals.JournalEntry.BSp4LUSaOmUyjBko.JournalEntryPage.tUu3x2iHtOUqqWUc]{Distrair Inimigo}"
+        },
+        "35-35": {
+          "description": "@UUID[Compendium.pf2e.journals.JournalEntry.BSp4LUSaOmUyjBko.JournalEntryPage.AeGcoQNaZ1BUmWvu]{Passo Lateral no Último Segundo}"
+        },
+        "36-36": {
+          "description": "@UUID[Compendium.pf2e.journals.JournalEntry.BSp4LUSaOmUyjBko.JournalEntryPage.ox9mFGY50NEzRR12]{Golpe Reverso}"
+        },
+        "37-37": {
+          "description": "@UUID[Compendium.pf2e.journals.JournalEntry.BSp4LUSaOmUyjBko.JournalEntryPage.P3mSUWRvCCwEouB0]{Momento Crítico}"
+        },
+        "38-38": {
+          "description": "@UUID[Compendium.pf2e.journals.JournalEntry.BSp4LUSaOmUyjBko.JournalEntryPage.odrMigI38k7lgurE]{Canalizar Força Vital}"
+        },
+        "39-39": {
+          "description": "@UUID[Compendium.pf2e.journals.JournalEntry.BSp4LUSaOmUyjBko.JournalEntryPage.bb4nv44qEdpt0pLq]{Avivar a Chama Mágica}"
+        },
+        "40-40": {
+          "description": "@UUID[Compendium.pf2e.journals.JournalEntry.BSp4LUSaOmUyjBko.JournalEntryPage.d15Zjdqplmj7ZTKK]{Golpe Desesperado}"
+        },
+        "41-41": {
+          "description": "@UUID[Compendium.pf2e.journals.JournalEntry.BSp4LUSaOmUyjBko.JournalEntryPage.eZUSi5q5NnEvCDEk]{Dissipar a Névoa}"
+        },
+        "42-42": {
+          "description": "@UUID[Compendium.pf2e.journals.JournalEntry.BSp4LUSaOmUyjBko.JournalEntryPage.8w220Bvj6W2Ui8Ae]{Surto de Velocidade}"
+        },
+        "43-43": {
+          "description": "@UUID[Compendium.pf2e.journals.JournalEntry.BSp4LUSaOmUyjBko.JournalEntryPage.ksg8D5ssP6WGwGqi]{Distração Oportuna}"
+        },
+        "44-44": {
+          "description": "@UUID[Compendium.pf2e.journals.JournalEntry.BSp4LUSaOmUyjBko.JournalEntryPage.zX28AGU1k5sO2Tpd]{Correr e Disparar}"
+        },
+        "45-45": {
+          "description": "@UUID[Compendium.pf2e.journals.JournalEntry.BSp4LUSaOmUyjBko.JournalEntryPage.EGa7oNFMSLkvkQjL]{Momento de Introspecção}"
+        },
+        "46-46": {
+          "description": "@UUID[Compendium.pf2e.journals.JournalEntry.BSp4LUSaOmUyjBko.JournalEntryPage.VSZGUtcr5NGNPtlB]{Frenesi Destrutivo}"
+        },
+        "47-47": {
+          "description": "@UUID[Compendium.pf2e.journals.JournalEntry.BSp4LUSaOmUyjBko.JournalEntryPage.GqZLaGQDNe41saZ7]{Ataque Desviado}"
+        },
+        "48-48": {
+          "description": "@UUID[Compendium.pf2e.journals.JournalEntry.BSp4LUSaOmUyjBko.JournalEntryPage.MSdKfjoNBj7PjEoo]{Golpe de Raspão}"
+        },
+        "49-49": {
+          "description": "@UUID[Compendium.pf2e.journals.JournalEntry.BSp4LUSaOmUyjBko.JournalEntryPage.Fq1KEUyv0zBp5nMV]{Último Resquício de Força}"
+        },
+        "50-50": {
+          "description": "@UUID[Compendium.pf2e.journals.JournalEntry.BSp4LUSaOmUyjBko.JournalEntryPage.dCd0YXLVx0DQwitm]{Encolher-se e Rolar}"
+        },
+        "51-51": {
+          "description": "@UUID[Compendium.pf2e.journals.JournalEntry.BSp4LUSaOmUyjBko.JournalEntryPage.oa0wVDfT3dbWwNDf]{Surto de Magia}"
+        },
+        "52-52": {
+          "description": "@UUID[Compendium.pf2e.journals.JournalEntry.BSp4LUSaOmUyjBko.JournalEntryPage.jHn1m1r95YgMQSvM]{Tentativa Ousada}"
+        }
+      }
+    },
+    "Hills Dangers": {
+      "name": "Perigos das Colinas",
+      "results": {
+        "1-3": {
+          "description": "[[/r 1d6]] @UUID[Compendium.pf2e.pathfinder-bestiary.Actor.LHHgGSs0ELCR4CYK]{Carniçais} (Moderada 2)"
+        },
+        "4-7": {
+          "description": "1 @UUID[Compendium.pf2e.pathfinder-monster-core.Actor.PLZk6zY5iwccPTPS]{Comandante Orc} e [[/r 1d4]] @UUID[Compendium.pf2e.pathfinder-monster-core.Actor.V90OYOMyyPLPJuod]{Veteranos Orcs} (Moderada 3)"
+        },
+        "8-11": {
+          "description": "3 @UUID[Compendium.pf2e.pathfinder-monster-core.Actor.bveW59P2mTiiFVIt]{Magos Dampiros} (Moderada 3)"
+        },
+        "12-15": {
+          "description": "[[/r 1d8]] @UUID[Compendium.pf2e.pathfinder-monster-core.Actor.WioQ6rOeMRuTOliY]{Zumbis Brutos} (Moderada 4)"
+        },
+        "16-19": {
+          "description": "1 @UUID[Compendium.pf2e.pathfinder-monster-core.Actor.EDYKUdYmilw3rgJg]{Zumbi Descomunal} (Moderada 4)"
+        },
+        "20-24": {
+          "description": "1 @UUID[Compendium.pf2e.pathfinder-bestiary-2.Actor.SY8pvLPqc2EgP9Xj]{Devorador de Almas} (Moderada 5)"
+        },
+        "25-29": {
+          "description": "1 @UUID[Compendium.pf2e.pathfinder-bestiary-2.Actor.HNEUSYnInffvGPHK]{Espectro} (Moderada 5)"
+        },
+        "30-34": {
+          "description": "1 @UUID[Compendium.pf2e.pathfinder-monster-core.Actor.pPQyoQHTxrE2U7px]{Vampiro Conde} e [[/r 1d3]] @UUID[Compendium.pf2e.pathfinder-monster-core.Actor.dFzTXkrpoOOdbzuW]{Servidores Vampiros} (Moderada 6)"
+        },
+        "35-39": {
+          "description": "[[/r 2d4]] @UUID[Compendium.pf2e.pathfinder-monster-core.Actor.DBTbqI9QQRtlJwWh]{Inumanos} (Moderada 6)"
+        },
+        "40-47": {
+          "description": "[[/r 1d3]] @UUID[Compendium.pf2e.pathfinder-monster-core.Actor.V4rVnbjJbcOIdC4Z]{Brutamontes Esqueléticos} (Moderada 7)"
+        },
+        "48-55": {
+          "description": "1 @UUID[Compendium.pf2e.pathfinder-bestiary-3.Actor.QWx9cIVUeP7dMOez]{Encantamento Revolto (Evocação)} (Moderada 7)"
+        },
+        "56-63": {
+          "description": "1 @UUID[Compendium.pf2e.pathfinder-npc-core.Actor.MKwLXGzr48qU0hZR]{Líder de Culto} e [[/r 1d6]] @UUID[Compendium.pf2e.pathfinder-npc-core.Actor.BcSzGmSxCn0uWkxU]{Necromantes} (Moderada 8)"
+        },
+        "64-71": {
+          "description": "1 @UUID[Compendium.pf2e.pathfinder-bestiary-2.Actor.j43O2vBu8eu2wC5z]{Mestre Vrykolakas} (Moderada 8)"
+        },
+        "72-76": {
+          "description": "2 @UUID[Compendium.pf2e.pathfinder-monster-core-2.Actor.fCsCDQAH23UOtECx]{Dragões Zumbis} (Moderada 9)"
+        },
+        "77-81": {
+          "description": "1 @UUID[Compendium.pf2e.pathfinder-monster-core.Actor.smItqlbr0iuDJ8nL]{Lich} (Moderada 10)"
+        },
+        "82-86": {
+          "description": "[[/r 1d6]] @UUID[Compendium.pf2e.pathfinder-monster-core-2.Actor.ZQ7lS9TYOFv07m1a]{Aparições Terríveis} (Moderada 11)"
+        },
+        "87-92": {
+          "description": "[[/r 1d3]] @UUID[Compendium.pf2e.pathfinder-monster-core-2.Actor.XbaIHmvgqjLChTKq]{Gigantes das Tumbas} (Moderada 12)"
+        },
+        "93-96": {
+          "description": "1 @UUID[Compendium.pf2e.pathfinder-monster-core-2.Actor.jW55DX3sJU2uTNrM]{Wemmute} (Moderada 13)"
+        },
+        "97-99": {
+          "description": "1 @UUID[Compendium.pf2e.pathfinder-monster-core.Actor.WoICHri7raCYv1wU]{Morte Menor} (Moderada 14)"
+        },
+        "100-100": {
+          "description": "2 @UUID[Compendium.pf2e.pathfinder-monster-core.Actor.llSpQyOTaylpqgnW]{Jurados-da-guerra} (Moderada 16)"
+        }
+      }
+    },
+    "Lesser Art Object": {
+      "name": "Obra de arte menor",
+      "description": "Tabela de obras de arte menores",
+      "results": {
+        "1-5": {
+          "name": "Armadura cerimonial de seda"
+        },
+        "6-10": {
+          "name": "Crânio de crocodilo inscrito"
+        },
+        "11-15": {
+          "name": "Manuscrito iluminado"
+        },
+        "16-20": {
+          "name": "Diadema Simples de Prata"
+        },
+        "21-25": {
+          "name": "Estatueta de cobre de uma salamandra"
+        },
+        "26-30": {
+          "name": "Conjunto de jogo de alabastro e obsidiana"
+        },
+        "31-35": {
+          "name": "Leque de seda decorado com turquesa"
+        },
+        "36-40": {
+          "name": "Adaga cerimonial com cabo de ônix"
+        },
+        "41-45": {
+          "name": "Anfora com cenas luxuosas"
+        },
+        "46-50": {
+          "name": "Tapeçaria pastoral colorida"
+        },
+        "51-55": {
+          "name": "Símbolo de crisoberilo de um mau-olhado"
+        },
+        "56-60": {
+          "name": "Ídolo de alabastro"
+        },
+        "61-65": {
+          "name": "Máscara de seda decorada com citrinos"
+        },
+        "66-70": {
+          "name": "Conjunto de pratos de porcelana decorados"
+        },
+        "71-75": {
+          "name": "Jarro de Cobre Gravado"
+        },
+        "76-80": {
+          "name": "Cetro de bronze com cabeça de ametista"
+        },
+        "81-85": {
+          "name": "Cálice de bronze com pedras de sangue"
+        },
+        "86-90": {
+          "name": "Braseiro de ferro e cristal de rocha"
+        },
+        "91-95": {
+          "name": "Escultura de qualidade por artista desconhecido"
+        },
+        "96-100": {
+          "name": "Pintura de qualidade por um desconhecido"
+        }
+      }
+    },
+    "Lesser Precious Stones": {
+      "name": "Pedras preciosas menores",
+      "description": "Tabela de pedras preciosas menores",
+      "results": {
+        "1-25": {
+          "name": "Água-marinha"
+        },
+        "26-50": {
+          "name": "Opala"
+        },
+        "51-75": {
+          "name": "Pérola, negra"
+        },
+        "76-100": {
+          "name": "Topázio"
+        }
+      }
+    },
+    "Lesser Semiprecious Stones": {
+      "name": "Gemas semipreciosas menores",
+      "description": "Tabela de gemas semipreciosas menores",
+      "results": {
+        "1-7": {
+          "name": "Ágata"
+        },
+        "8-14": {
+          "name": "Alabastro"
+        },
+        "15-21": {
+          "name": "Azurita"
+        },
+        "22-28": {
+          "name": "Hematita"
+        },
+        "29-35": {
+          "name": "Lápis-lazúli"
+        },
+        "36-42": {
+          "name": "Malaquita"
+        },
+        "43-49": {
+          "name": "Obsidiana"
+        },
+        "50-56": {
+          "name": "Pérola, água doce irregular"
+        },
+        "57-63": {
+          "name": "Pirita"
+        },
+        "64-70": {
+          "name": "Rodocrosita"
+        },
+        "71-77": {
+          "name": "Quartzo, cristal de rocha"
+        },
+        "78-84": {
+          "name": "Concha"
+        },
+        "85-92": {
+          "name": "Olho-de-tigre"
+        },
+        "93-100": {
+          "name": "Turquesa"
+        }
+      }
+    },
+    "Madcap Top Effect": {
+      "name": "Efeito do Pião Maluco",
+      "results": {
+        "1-1": {
+          "description": "Você gira como o pião. Você fica @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{atordoado} por 1 turno de combate e depois @UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{confuso} por 1 turno de combate."
+        },
+        "2-2": {
+          "description": "@UUID[Compendium.pf2e.spells-srd.Item.WsUwpfmhKrKwoIe3]{Lentidão} afeta o alvo."
+        },
+        "3-3": {
+          "description": "@UUID[Compendium.pf2e.spells-srd.Item.PjhUmyKnq6K5uDby]{Encolher} afeta você por 1 dia."
+        },
+        "4-4": {
+          "description": "Um @UUID[Compendium.pf2e.spells-srd.Item.i35dpZFI7jZcRoBo]{Disfarce ilusório} de 3º ranque faz você assumir a aparência do alvo."
+        },
+        "5-5": {
+          "description": "Uma estátua do alvo, feita de chocolate ou doce, aparece adjacente a você."
+        },
+        "6-6": {
+          "description": "A gravidade se inverte, lançando você e o alvo a 9 metros (30 pés) de altura e deixando ambos @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{imobilizados}. Vocês dois caem no início do seu próximo turno."
+        },
+        "7-7": {
+          "description": "@UUID[Compendium.pf2e.spells-srd.Item.KHnhPHL4x1AQHfbC]{Ler Mente} afeta o alvo, e o pião recita em voz alta o que descobre."
+        },
+        "8-8": {
+          "description": "@UUID[Compendium.pf2e.spells-srd.Item.tlSE7Ly8vi1Dgddv]{Acesso de Riso} afeta o alvo."
+        },
+        "9-9": {
+          "description": "Uma fonte irrompe do pião, jorrando vinho por 10 minutos."
+        },
+        "10-10": {
+          "description": "@UUID[Compendium.pf2e.spells-srd.Item.VlNcjmYyu95vOUe8]{Translocar} afeta você, mas sua teleportação passa pelo Inferno."
+        },
+        "11-11": {
+          "description": "@UUID[Compendium.pf2e.spells-srd.Item.XXqE1eY3w3z6xJCB]{Invisibilidade} afeta você."
+        },
+        "12-12": {
+          "description": "Quatro esqueletos cantores aparecem para fazer uma serenata para você e seus aliados por 1 minuto, concedendo +1 de bônus de estado em testes de ataque, testes de Percepção, salvamentos e testes de perícia."
+        },
+        "13-13": {
+          "description": "O pião arremessa 1 pc em você."
+        },
+        "14-14": {
+          "description": "@UUID[Compendium.pf2e.spells-srd.Item.LiGbewa9pO0yjbsY]{Confusão} afeta o alvo."
+        },
+        "15-15": {
+          "description": "Você e o alvo trocam de lugar; este é um efeito de teleportação."
+        },
+        "16-16": {
+          "description": "@UUID[Compendium.pf2e.spells-srd.Item.bay4AfSu2iIozNNW]{Banimento} afeta o alvo, ou @UUID[Compendium.pf2e.spells-srd.Item.DCQHaLrYXMI37dvW]{Paralisar}, se o alvo estiver em seu plano natal."
+        },
+        "17-17": {
+          "description": "Uma explosão de tinta nas cores do arco-íris cobre você por 24 horas."
+        },
+        "18-18": {
+          "description": "O pião cria uma @UUID[Compendium.pf2e.spells-srd.Item.MlpbeZ61Euhl0d60]{Nuvem Tóxica} centrada no alvo."
+        },
+        "19-19": {
+          "description": "Um objeto aleatório que não esteja em posse de ninguém a até 18 metros (60 pés) de você desenvolve pernas de animal e segue você, voltando ao normal quando a ativação do pião recarregar."
+        },
+        "20-20": {
+          "description": "Gire novamente, e o alvo também gira como se tivesse ativado o pião."
+        }
+      }
+    },
+    "Major Art Object": {
+      "name": "Obra de arte superior",
+      "description": "<p>Tabela de obras de arte superiores</p>",
+      "results": {
+        "1-5": {
+          "name": "Altar de ouro cravejado de joias"
+        },
+        "6-10": {
+          "name": "Osso de santo com escrituras perdidas"
+        },
+        "11-15": {
+          "name": "Volume anteriormente perdido de um autor lendário"
+        },
+        "16-20": {
+          "name": "Coroa cravejada de prata-da-aurora"
+        },
+        "21-25": {
+          "name": "Estatueta de dragão de platina"
+        },
+        "26-30": {
+          "name": "Anel de diamante com aro de platina"
+        },
+        "31-35": {
+          "name": "Colar de safira-estrela"
+        },
+        "36-40": {
+          "name": "Violino de crepusculina feito por uma lenda"
+        },
+        "41-45": {
+          "name": "Imagem de platina de um nobre feérico com um pouco de oricalco"
+        },
+        "46-50": {
+          "name": "Caixa quebra-cabeça de ouro cravejada de joias"
+        },
+        "51-55": {
+          "name": "Coração de dragão cristalizado"
+        },
+        "56-60": {
+          "name": "Chama viva moldada como uma fênix"
+        },
+        "61-65": {
+          "name": "Tapeçaria de seda etérea faseante"
+        },
+        "66-70": {
+          "name": "Caneca pertencente a Cayden Cailean"
+        },
+        "71-75": {
+          "name": "Obra de arte divina criada por Shelyn"
+        },
+        "76-80": {
+          "name": "Candelabro criado a partir de sonhos"
+        },
+        "81-85": {
+          "name": "Enorme escultura criselefantina feita por uma lenda"
+        },
+        "86-90": {
+          "description": "Um instante de tempo solidificado"
+        },
+        "91-95": {
+          "description": "Lentes-pensamento de essência astral"
+        },
+        "96-100": {
+          "description": "Grande pintura pintada por uma lenda"
+        }
+      }
+    },
+    "Minor Art Object": {
+      "name": "Obra de arte mínima",
+      "description": "Tabela de obras de arte mínimas",
+      "results": {
+        "1-5": {
+          "name": "Boneca elegante de pano"
+        },
+        "6-10": {
+          "name": "Osso de baleia entalhado"
+        },
+        "11-15": {
+          "name": "Livro ilustrado"
+        },
+        "16-20": {
+          "name": "Estatueta de latão de um touro"
+        },
+        "21-25": {
+          "name": "Conjunto de jogo de madeira entalhada"
+        },
+        "26-30": {
+          "name": "Conjunto de seis dados de marfim"
+        },
+        "31-35": {
+          "name": "Anel de cobre gravado"
+        },
+        "36-40": {
+          "name": "Pingente de lápis-lazúli"
+        },
+        "41-45": {
+          "name": "Espelho de mão com moldura decorada"
+        },
+        "46-50": {
+          "name": "Meia-máscara colorida de veludo"
+        },
+        "51-55": {
+          "name": "Conjunto de pratos de cerâmica decorados"
+        },
+        "56-60": {
+          "name": "Cantimplora de couro com símbolo caydenita"
+        },
+        "61-65": {
+          "name": "Tigela de bronze com imagens de ondas"
+        },
+        "66-70": {
+          "name": "Tornozeleira de latão"
+        },
+        "71-75": {
+          "name": "Caldeirão de ferro com rostos de gárgula"
+        },
+        "76-80": {
+          "name": "Símbolo Religioso (Prata)"
+        },
+        "81-85": {
+          "name": "Braseiro de bronze com arte asmodeana"
+        },
+        "86-90": {
+          "name": "Turíbulo de latão simples"
+        },
+        "91-95": {
+          "name": "Escultura simples"
+        },
+        "96-100": {
+          "name": "Pintura simples"
+        }
+      }
+    },
+    "Moderate Art Object": {
+      "name": "Obra de arte moderada",
+      "description": "Tabela de obras de arte moderadas",
+      "results": {
+        "1-5": {
+          "name": "Boneca de porcelana com olhos de âmbar"
+        },
+        "6-10": {
+          "name": "Altar de mármore"
+        },
+        "11-15": {
+          "name": "Armadura de parada com floreios"
+        },
+        "16-20": {
+          "name": "Coronete de prata com peridotos"
+        },
+        "21-25": {
+          "name": "Conjunto de jogo de pedra-da-lua e ônix"
+        },
+        "26-30": {
+          "name": "Anel de ouro e granada"
+        },
+        "31-35": {
+          "name": "Espada curta cerimonial com espinélios"
+        },
+        "36-40": {
+          "name": "Estatueta de prata de um corvo"
+        },
+        "41-45": {
+          "name": "Vaso de porcelana incrustado com ouro"
+        },
+        "46-50": {
+          "name": "Tapeçaria enorme de uma grande batalha"
+        },
+        "51-55": {
+          "name": "Colar de ouro com peridotos"
+        },
+        "56-60": {
+          "name": "Ídolo de alabastro"
+        },
+        "61-65": {
+          "name": "Ídolo de coral de um lorde elemental"
+        },
+        "66-70": {
+          "name": "Espelho de prata com moldura dourada"
+        },
+        "71-75": {
+          "name": "Caneca de prata inscrita com campos"
+        },
+        "76-80": {
+          "name": "Caixa quebra-cabeça de cobre e espinélio"
+        },
+        "81-85": {
+          "name": "Caldeirão pequeno de ferro frio com ônix"
+        },
+        "86-90": {
+          "name": "Incensário de prata e jade"
+        },
+        "91-95": {
+          "name": "Escultura em tamanho real por um especialista"
+        },
+        "96-100": {
+          "name": "Ampla paisagem feita por um especialista"
+        }
+      }
+    },
+    "Moderate Precious Stones": {
+      "name": "Pedras preciosas moderadas",
+      "description": "Tabela de pedras preciosas moderadas",
+      "results": {
+        "1-25": {
+          "name": "Diamante, pequeno"
+        },
+        "26-50": {
+          "name": "Esmeralda"
+        },
+        "51-75": {
+          "name": "Rubi, pequeno"
+        },
+        "76-100": {
+          "name": "Safira"
+        }
+      }
+    },
+    "Moderate Semiprecious Stones": {
+      "name": "Gemas semipreciosas moderadas",
+      "description": "Tabela de gemas semipreciosas moderadas",
+      "results": {
+        "1-7": {
+          "name": "Heliotrópio"
+        },
+        "8-14": {
+          "name": "Cornalina"
+        },
+        "15-21": {
+          "name": "Crisoprásio"
+        },
+        "22-28": {
+          "name": "Citrino"
+        },
+        "29-35": {
+          "name": "Marfim"
+        },
+        "36-42": {
+          "name": "Jaspe"
+        },
+        "43-49": {
+          "name": "Pedra da Lua"
+        },
+        "50-56": {
+          "name": "Ônix"
+        },
+        "57-63": {
+          "name": "Peridoto"
+        },
+        "64-70": {
+          "name": "Quartzo, leitoso, rosa ou fumê"
+        },
+        "71-77": {
+          "name": "Sardo"
+        },
+        "78-84": {
+          "name": "Sardônica"
+        },
+        "85-92": {
+          "name": "Espinélio, vermelho ou verde"
+        },
+        "93-100": {
+          "name": "Zircão"
+        }
+      }
+    },
+    "Plains Dangers": {
+      "name": "Perigos das planícies",
+      "results": {
+        "1-8": {
+          "description": "[[/r 1d8]] @UUID[Compendium.pf2e.pathfinder-monster-core.Actor.KH1GkazaI59zftst]{Mão rastejante}(Moderada 1)"
+        },
+        "9-11": {
+          "description": "[[/r 1d3+1]] @UUID[Compendium.pf2e.pathfinder-monster-core-2.Actor.NQlPvg8SaIb9jzDl]{Festrogs} (Moderada 2)"
+        },
+        "12-15": {
+          "description": "1 @UUID[Compendium.pf2e.pathfinder-monster-core-2.Actor.WQYzPF4cN4msA8lw]{Tropa de cambaleantes} (Moderada 2)"
+        },
+        "16-19": {
+          "description": "[[/r 1d3]] @UUID[Compendium.pf2e.pathfinder-bestiary-2.Actor.DWQzgPL1WjXfu4rV]{Vinhas assassinas} (Moderada 3)"
+        },
+        "20-23": {
+          "description": "[[/r 2d6]] @UUID[Compendium.pf2e.pathfinder-monster-core.Actor.trchDxbDR2TiPMxT]{Guardas esqueléticos} (Moderada 3)"
+        },
+        "24-27": {
+          "description": "1 @UUID[Compendium.pf2e.feybound-bestiary.Actor.SfPoGbcaQqPlgJ85]{Baobhan Sith} (Moderada 4)"
+        },
+        "28-32": {
+          "description": "1 @UUID[Compendium.pf2e.pathfinder-bestiary-2.Actor.Aa652cDdKTani3DY]{Árvore-segadeira} (Moderada 4)"
+        },
+        "33-37": {
+          "description": "[[/r 1d3]] @UUID[Compendium.pf2e.pathfinder-npc-core.Actor.BcSzGmSxCn0uWkxU]{Necromantes} (Moderada 5)"
+        },
+        "38-42": {
+          "description": "[[/r 2d4]] @UUID[Compendium.pf2e.pathfinder-monster-core.Actor.WioQ6rOeMRuTOliY]{Zumbis brutos} (Moderada 5)"
+        },
+        "43-47": {
+          "description": "1 @UUID[Compendium.pf2e.pathfinder-monster-core.Actor.5meW7DytYnF7Iq2V]{Sombra maior} e 1 @UUID[Compendium.pf2e.pathfinder-monster-core.Actor.VotlWUsFKdOrHWF6]{Sombra} (Moderada 6)"
+        },
+        "48-55": {
+          "description": "[[/r 1d3]] @UUID[Compendium.pf2e.pathfinder-bestiary.Actor.6XlGTt3RveX49YbC]{Tremeluzentes} {Moderada 6}"
+        },
+        "56-63": {
+          "description": "1 @UUID[Compendium.pf2e.pathfinder-monster-core-2.Actor.ZQ7lS9TYOFv07m1a]{Aparição de guerra} (Moderada 7)"
+        },
+        "64-71": {
+          "description": "[[/r 1d3+1]] @UUID[Compendium.pf2e.pathfinder-bestiary-3.Actor.ilGMPBvjT9ovIiXB]{Malhadores gurgist} (Moderada 7)"
+        },
+        "72-76": {
+          "description": "1 @UUID[Compendium.pf2e.pathfinder-bestiary-3.Actor.5WAy9PYWu1PuQKXg]{Enxame de crânios estalantes} (Moderada 8)"
+        },
+        "77-81": {
+          "description": "[[/r 1d3]] @UUID[Compendium.pf2e.pathfinder-bestiary.Actor.CzxQpB3p0d9hwPeR]{Bulettes} (Moderada 8)"
+        },
+        "82-86": {
+          "description": "1 @UUID[Compendium.pf2e.pathfinder-bestiary-2.Actor.WKsogmP2X2F68Zdm]{Devorador} (Moderada 9)"
+        },
+        "87-91": {
+          "description": "3 @UUID[Compendium.pf2e.pathfinder-bestiary-3.Actor.324ZRtmDYulbw0CM]{Brigões suga-vidas} (Moderada 9)"
+        },
+        "92-94": {
+          "description": "[[/r 1d3]] @UUID[Compendium.pf2e.pathfinder-monster-core.Actor.MCgSMT680ic6kr5k]{Cavaleiros do túmulo} (Moderada 10)"
+        },
+        "95-97": {
+          "description": "1 @UUID[Compendium.pf2e.pathfinder-monster-core-2.Actor.rEjKVZqLfEC5jdVV]{Vinha-víbora} (Moderada 11)"
+        },
+        "98-100": {
+          "description": "[[/r 1d4]] @UUID[Compendium.pf2e.pathfinder-monster-core-2.Actor.dwPrJjsIA0AEk3vl]{Infantaria esquelética} (Moderada 12)"
+        }
+      }
+    },
+    "Random Encounter Type": {
+      "name": "Tipo de encontro aleatório",
+      "description": "Tabela de tipos de encontros aleatórios",
+      "results": {
+        "1-5": {
+          "description": "Inofensivo"
+        },
+        "6-7": {
+          "description": "Perigo"
+        },
+        "8-10": {
+          "description": "Criatura"
+        }
+      }
+    },
+    "Random Terrain Feature": {
+      "name": "Característica de terreno aleatória",
+      "description": "Tabela de características de terreno aleatórias",
+      "results": {
+        "1-3": {
+          "description": "[Marco] Uma característica significativa que distingue o hexágono como notável."
+        },
+        "4-6": {
+          "description": "[Secreto] O hexágono contém um segredo que o grupo descobre ao explorar."
+        },
+        "7-9": {
+          "description": "[Recurso] O hexágono contém algum recurso valioso apropriado ao terreno."
+        },
+        "10-20": {
+          "description": "[Padrão] Uma representação padrão do tipo de terreno."
+        }
+      }
+    },
+    "Random Terrain Type": {
+      "name": "Tipo de Terreno Aleatório",
+      "description": "Tabela de Tipos de Terreno Aleatórios",
+      "results": {
+        "1-3": {
+          "description": "Planícies"
+        },
+        "4-5": {
+          "description": "Deserto"
+        },
+        "6-7": {
+          "description": "Aquático (lago, mar ou oceano)"
+        },
+        "8-9": {
+          "description": "Montanha"
+        },
+        "10-11": {
+          "description": "Floresta"
+        },
+        "12-12": {
+          "description": "Pântano"
+        },
+        "13-13": {
+          "description": "Ártico"
+        },
+        "14-20": {
+          "description": "Igual ao hexágono anterior"
+        }
+      }
+    },
+    "Rod of Wonder": {
+      "name": "Bastão das Maravilhas",
+      "description": "<p>Este bastão peculiar é estranho e imprevisível. Cada vez que é ativado, produz aleatoriamente um entre vários efeitos.</p>",
+      "results": {
+        "1-3": {
+          "description": "Folhas brotam do alvo; elas duram 24 horas"
+        },
+        "4-8": {
+          "name": "Escuridão"
+        },
+        "9-9": {
+          "description": "Convoca um @UUID[Compendium.pf2e.pathfinder-monster-core.Actor.MkupNnMKqDBElhhp]{Besouro lucano gigante} (@UUID[Compendium.pf2e.spells-srd.Item.4YnON9JHYqtLzccu]{Convocar animal} de 5º ranque)"
+        },
+        "10-13": {
+          "description": "Uma torrente de 600 borboletas grandes e coloridas jorra do bastão, esvoaçando em uma explosão de 6 metros (20 pés) por 2 turnos de combate; criaturas ficam @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{cegadas} enquanto estiverem na nuvem de borboletas"
+        },
+        "14-15": {
+          "description": "Todas as armas do alvo se animam com os efeitos da runa @UUID[Compendium.pf2e.equipment-srd.Item.DCPsilr8wbPXxTUv]{Dançante}"
+        },
+        "16-25": {
+          "name": "Relâmpago"
+        },
+        "26-29": {
+          "description": "Grama cresce em um cone de 18 metros (60 pés) à frente do bastão, ou a grama existente cresce a 10 × a velocidade normal"
+        },
+        "30-30": {
+          "description": "O alvo fica azul, verde ou roxo por uma duração ilimitada"
+        },
+        "31-31": {
+          "description": "Convoca um @UUID[Compendium.pf2e.pathfinder-monster-core.Actor.1x0BdpVQLX7o3rrA]{Elefante} (@UUID[Compendium.pf2e.spells-srd.Item.4YnON9JHYqtLzccu]{Convocar animal} de 6º ranque)"
+        },
+        "32-34": {
+          "description": "Chuva intensa cai em um raio de 18 metros (60 pés) ao seu redor por 1 turno de combate"
+        },
+        "35-38": {
+          "name": "Nuvem Fétida"
+        },
+        "39-39": {
+          "description": "Convoca um camundongo inofensivo (convocar animal de 1º ranque)"
+        },
+        "40-42": {
+          "description": "@UUID[Compendium.pf2e.spells-srd.Item.RQjSQVZRG497cJhX]{Padrão Vibrante}, com duração de 1 turno de combate"
+        },
+        "43-44": {
+          "description": "O bastão conjura @UUID[Compendium.pf2e.spells-srd.Item.j8vIoIEWElvpwkcI]{Imagem espelhada} em você"
+        },
+        "45-46": {
+          "name": "Lufada de Vento"
+        },
+        "47-48": {
+          "description": "O objeto não vivo mais próximo do alvo que não esteja sendo utilizado por ninguém (com até 0,85 metro cúbico (30 pés cúbicos) de volume) fica etéreo por uma duração ilimitada"
+        },
+        "49-53": {
+          "name": "Lentidão"
+        },
+        "54-54": {
+          "description": "Você fica azul, verde ou roxo por uma duração ilimitada"
+        },
+        "55-59": {
+          "description": "O bastão conjura @UUID[Compendium.pf2e.spells-srd.Item.gfPjmG6Fe6D3MFjl]{Forma de Peste} em você, com duração de [[/gmr 1d4 #rounds]]{1d4 turnos de combate}"
+        },
+        "60-61": {
+          "description": "[[/r 1d4*10 #gems]]{1d4*10 gemas}, cada uma valendo 1 pp, são disparadas pelo bastão, causando @Damage[1[piercing]]{1 de dano perfurante} a cada criatura em um cone de 4,5 metros (15 pés)"
+        },
+        "62-62": {
+          "description": "@UUID[Compendium.pf2e.spells-srd.Item.o4lRVTwSxnOOn5vl]{Sono}, com uma explosão de 30 metros (100 pés)"
+        },
+        "63-72": {
+          "name": "Bola de Fogo"
+        },
+        "73-77": {
+          "name": "Ler Mente"
+        },
+        "78-80": {
+          "description": "Jogue novamente; o alvo acredita que você criou o efeito da segunda jogada"
+        },
+        "81-84": {
+          "name": "Crescer"
+        },
+        "85-87": {
+          "description": "O alvo fica coberto de néctar, ficando @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{desajeitado 1} por 1 turno de combate"
+        },
+        "88-92": {
+          "name": "Fogo Feérico"
+        },
+        "93-97": {
+          "description": "O bastão conjura @UUID[Compendium.pf2e.spells-srd.Item.XXqE1eY3w3z6xJCB]{Invisibilidade} em você"
+        },
+        "98-100": {
+          "description": "O bastão conjura @UUID[Compendium.pf2e.spells-srd.Item.PjhUmyKnq6K5uDby]{Encolher} em você, com duração de 1 dia"
+        }
+      }
+    },
+    "Warpwaves": {
+      "name": "Deformondas",
+      "description": "<p>Muitos proteanos podem submeter seus adversários a alterações desorientadoras na percepção do tempo e do espaço, criando ondulações de realidade instável no ambiente chamadas deformondas.</p>\n<p>Quando uma criatura falhar em seu salvamento e for afetada por uma deformonda, jogue 1d8 e consulte a tabela abaixo para determinar o efeito específico sobre essa criatura.</p>\n<p>Salvo indicação em contrário, um efeito de deformonda dura [[/gmr 1d4 #rounds]]{1d4 turnos de combate}, e um novo efeito de deformonda anula qualquer efeito de deformonda anterior que já esteja afetando uma criatura.</p>",
+      "results": {
+        "1-1": {
+          "description": "@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Desajeitado 2} (@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{desajeitado 3} em uma falha crítica)"
+        },
+        "2-2": {
+          "description": "@UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{Confuso} e recebe [[/r 4d6 #Temporary Hit Points]]{4d6 Pontos de Vida temporários}"
+        },
+        "3-3": {
+          "description": "@UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{Ofuscado} (permanente em uma falha crítica)"
+        },
+        "4-4": {
+          "description": "@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Enfraquecido 2} (@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{enfraquecido 3} em uma falha crítica)"
+        },
+        "5-5": {
+          "description": "@UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{Imobilizado} por filamentos de energia"
+        },
+        "6-6": {
+          "description": "@UUID[Compendium.pf2e.conditionitems.Item.nlCjDvLMf2EkV2dl]{Acelerado} (somente para Andar, Golpear ou Dar um passo)"
+        },
+        "7-7": {
+          "description": "@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Desacelerado 1}"
+        },
+        "8-8": {
+          "description": "@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Estupefato 2} (@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{estupefato 3} em uma falha crítica)"
+        }
+      }
+    },
+    "Waterways Dangers": {
+      "name": "Perigos das Vias Aquáticas",
+      "results": {
+        "1-3": {
+          "description": "[[/r 1d4]] @UUID[Compendium.pf2e.pathfinder-npc-core.Actor.FBq4bqtKUBpJUCMU]{Bandidos} (Moderado 2)"
+        },
+        "4-7": {
+          "description": "[[/r 1d6]] @UUID[Compendium.pf2e.pathfinder-monster-core-2.Actor.lCDygpomjUnutb5b]{Draugr} (Moderado 3)"
+        },
+        "8-11": {
+          "description": "[[/r 1d4]] @UUID[Compendium.pf2e.pathfinder-monster-core.Actor.nMC9d7ORMz3cdaHa]{Dragonetes do rio} (Moderado 3)"
+        },
+        "12-15": {
+          "description": "[[/r 1d4]] @UUID[Compendium.pf2e.pathfinder-monster-core-2.Actor.S1OFq9Ywrr4MHMAg]{Enxame de sanguessugas procriadoras} (Moderado 4)"
+        },
+        "16-19": {
+          "description": "2 @UUID[Compendium.pf2e.pathfinder-bestiary-2.Actor.hIWzgjW2E2K6ImPA]{Múmias do pântano} (Moderado 4)"
+        },
+        "20-24": {
+          "description": "[[/r 1d4]] @UUID[Compendium.pf2e.pathfinder-monster-core.Actor.bsrQp0pLgvjJr6mC]{Revenantes} (Moderado 5)"
+        },
+        "25-29": {
+          "description": "[[/r 1d4]] @UUID[Compendium.pf2e.pathfinder-monster-core.Actor.KgJq51AeYrENo3Db]{Fogo-fátuo} (Moderado 5)"
+        },
+        "30-34": {
+          "description": "[[/r 1d4]] @UUID[Compendium.pf2e.pathfinder-monster-core-2.Actor.mno9JBZ1XgEHo6m4]{Mosquito gigante} (Moderado 6)"
+        },
+        "35-39": {
+          "description": "[[/r 1d4]] @UUID[Compendium.pf2e.pathfinder-bestiary-2.Actor.tIDbOvltrFsgnwgf]{Dragonetes do mar} (Moderado 6)"
+        },
+        "40-47": {
+          "description": "[[/r 1d3]] @UUID[Compendium.pf2e.pathfinder-monster-core.Actor.V4rVnbjJbcOIdC4Z]{Brutamontes esqueléticos} (Moderado 7)"
+        },
+        "48-55": {
+          "description": "1 @UUID[Compendium.pf2e.pathfinder-bestiary-2.Actor.fVvRASaKa6SkQkYG]{Tartaruga mordedora gigante} (Moderado 7)"
+        },
+        "56-63": {
+          "description": "[[/r 1d4]] @UUID[Compendium.pf2e.pathfinder-bestiary-2.Actor.g1htYgARxNKxc7MV]{Lesmas gigantes} (Moderado 8)"
+        },
+        "64-71": {
+          "description": "[[/r 1d4]] @UUID[Compendium.pf2e.pathfinder-monster-core-2.Actor.ZQ7lS9TYOFv07m1a]{Aparições temíveis} (Moderado 8)"
+        },
+        "72-76": {
+          "description": "[[/r 1d3]] @UUID[Compendium.pf2e.pathfinder-monster-core-2.Actor.ZdQfNuQQjytFzuyd]{Orms aquáticos} (Moderado 9)"
+        },
+        "77-81": {
+          "description": "1 @UUID[Compendium.pf2e.pathfinder-monster-core.Actor.PUPnGG406PanzIvL]{Serpente marinha} (Moderado 10)"
+        },
+        "82-86": {
+          "description": "[[/r 1d3]] @UUID[Compendium.pf2e.pathfinder-monster-core-2.Actor.RA2dkQJANNFjgdSt]{Catóblepas} (Moderado 11)"
+        },
+        "87-92": {
+          "description": "1 @UUID[Compendium.pf2e.pathfinder-monster-core-2.Actor.OK7Gl2rBDDBvICvh]{Carcaça de espoliador} (Moderado 12)"
+        },
+        "93-96": {
+          "description": "1 @UUID[Compendium.pf2e.pathfinder-bestiary.Actor.S35DifoycBwkxaGq]{Demilich} (Moderado 13)"
+        },
+        "97-99": {
+          "description": "2 @UUID[Compendium.pf2e.pathfinder-bestiary-2.Actor.WjZCNuHNKfeeHCQS]{Cultistas vermes que andam} (Moderado 14)"
+        },
+        "100-100": {
+          "description": "1 @UUID[Compendium.pf2e.lost-omens-bestiary.Actor.iD32uhsjUGLvC2q6]{Navio de ossos} (Moderado 16)"
+        }
+      }
+    },
+    "Wellspring Surges": {
+      "name": "Surtos de Manancial",
+      "results": {
+        "1-1": {
+          "description": "<p>Energia Desencadeada (evocação) Energia bruta causa @Damage[2d6[untyped]] de dano por ranque de magia do surto (@Check[reflex|basic]) em uma @Template[distance:10|type:burst]{explosão de 3 metros (10 pés)}.</p>"
+        },
+        "2-2": {
+          "description": "<p>Expulsão de Energia Vital (cura, necromancia, vitalidade) Energia vital explode para fora, restaurando @Damage[1d8[healing,vitality]] Pontos de Vida por ranque de magia do surto às criaturas vivas em uma @Template[distance:20|type:burst]{explosão de 6 metros (20 pés)}. Em vez disso, criaturas mortas-vivas sofrem a mesma quantidade de @Damage[1d8[vitality]]{dano vital}, com um @Check[will|basic].</p>"
+        },
+        "3-3": {
+          "description": "<p>Sifão de Massa (transmutação) Criaturas e objetos em uma @Template[distance:20|type:emanation]{emanação de 6 metros (20 pés)} ficam quase sem peso até o final do seu próximo turno. Criaturas quase sem peso podem Escalar com sua Velocidade em terra e Pular verticalmente a mesma distância que normalmente poderiam Pular na horizontal.</p>"
+        },
+        "4-4": {
+          "description": "Nêmesis Mágica (conjuração, teletransporte) Uma criatura aleatória ligada à sua magia (ou contrária a ela) aparece a até 18 metros (60 pés). A criatura deve ter um nível aproximadamente igual ao de um animal convocado por convocar animal do ranque de magia do surto, embora possa ser de qualquer tipo. O Mestre determina a criatura específica. A criatura é inamistosa com você e amistosa com seus inimigos aparentes. Após 1 minuto, a criatura pode escolher retornar ao lugar de onde veio ou permanecer. Ela não é convocada nem um lacaio."
+        },
+        "5-5": {
+          "description": "<p>Transformação Monstruosa (mental, morfia, transmutação) Sua cabeça e seus braços se transformam em uma imitação exagerada de uma criatura ligada à sua magia por 1 minuto. O Mestre determina a criatura. Você recebe um bônus de estado nas jogadas de dano com armas e ataques desarmados igual ao ranque de magia. No início de cada um de seus turnos enquanto estiver transformado, você deve obter sucesso em um @Check[will] ou fica @UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{confuso} até o início do seu próximo turno. Em um sucesso crítico, você pode escolher encerrar o efeito por completo, perdendo também o bônus de estado.</p>"
+        },
+        "6-6": {
+          "description": "<p>Ventania Súbita (ar, evocação) O clima em uma @Template[distance:40|type:emanation]{emanação de 12 metros (40 pés)} é perturbado. Ventos fortes sopram em uma direção aleatória por 1 minuto. Cada criatura que iniciar seu turno na área deve obter sucesso em um @Check[fortitude] ou fica @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{prostrada} (e é empurrada 3 metros (10 pés) em uma falha crítica), e você deve obter sucesso nesse salvamento imediatamente após o surto. Qualquer movimento contra o vento é terreno difícil, ou terreno difícil maior durante o voo.</p>"
+        },
+        "7-7": {
+          "description": "<p>Tremor (terra, evocação) A terra treme em uma @Template[distance:40|type:emanation]{emanação de 12 metros (40 pés)}. Cada criatura sobre uma superfície deve obter sucesso imediatamente em um @Check[fortitude] ou fica @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{prostrada}. A superfície então se torna terreno difícil por 1 minuto.</p>"
+        },
+        "8-8": {
+          "description": "<p>Voz Opressiva (adivinhação, mental, não letal) A voz de sua musa, de sua divindade, de um ancestral ou de outra entidade apropriada subitamente domina sua mente. Você deve tentar um @Check[will|basic]. Você sofre @Damage[1d4[mental]|traits:nonlethal] por ranque de magia, com um salvamento básico de Vontade. Em uma falha, você também fica @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{atordoado 1} (atordoado 2 em uma falha crítica).</p>"
+        },
+        "9-9": {
+          "description": "<p>Chuva de Bugigangas (ilusão) Ilusões visuais de objetos relacionados à sua magia caem como chuva por toda uma @Template[distance:40|type:burst]{explosão de 12 metros (40 pés)} por 1 minuto, concedendo ocultação na área. Criaturas podem tentar desacreditar essa ilusão.</p>"
+        },
+        "10-10": {
+          "description": "<p>Erupção Antimágica (abjuração) O surto tenta neutralizar uma magia aleatória ativa em você e em cada criatura em uma @Template[distance:10|type:burst]{explosão de 3 metros (10 pés)}.</p>"
+        },
+        "11-11": {
+          "description": "Transmissão Mental (detecção, adivinhação, mental) Por 1 minuto, todos a até 9 metros (30 pés) de você podem ouvir seus pensamentos superficiais."
+        },
+        "12-12": {
+          "description": "<p>Aperto Verdejante (conjuração, planta) Plantas e vinhas brotam de todas as superfícies a até 6 metros (20 pés), deixando todas as criaturas na área @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{imobilizadas}, a menos que obtenham sucesso em um @Check[reflex]. A CD para Escapar é igual à CD da magia.</p>"
+        },
+        "13-13": {
+          "description": "<p>Toque de Terror (emoção, encantamento, medo, mental) Todas as criaturas a até 6 metros (20 pés) são afetadas por um medo intenso. Elas tentam um @Check[will], ficando @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{assustadas 1} em uma falha ou assustadas 2 em uma falha crítica.</p>"
+        },
+        "14-14": {
+          "description": "Que Comece a Música (auditivo, ilusão) Por 1 minuto, você é acompanhado por uma trilha sonora orquestral que reflete as emoções das ações que está realizando. Isso lhe concede +2 de bônus de estado em testes de Diplomacia, Intimidação e Performance, impõe –2 de penalidade de estado em testes de Dissimulação e torna certos usos de Furtividade praticamente impossíveis. O efeito pode ter outras consequências, a critério do Mestre."
+        },
+        "15-15": {
+          "description": "<p>Drenagem de Vida (necromancia) O surto drena sua força vital e seu vigor. Você fica @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{drenado 1} e @UUID[Compendium.pf2e.conditionitems.Item.3uh1r86TzbQvosxv]{condenado 1}, e fica @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{enfraquecido 2} por 1 minuto.</p>"
+        },
+        "16-16": {
+          "description": "<p>Barreira Ablativa (abjuração) Energia forma uma barreira protetora que se desgasta lentamente conforme as criaturas na área sofrem dano. Todas as criaturas em uma @Template[distance:40|type:burst]{explosão de 12 metros (40 pés)} recebem resistência a todo dano igual ao dobro do ranque de magia do surto por até 1 minuto. Sempre que uma criatura aplicar essa resistência, a resistência de todas as criaturas afetadas é reduzida em 1. O efeito termina para todas as criaturas quando a resistência é reduzida a 0.</p>"
+        },
+        "17-17": {
+          "description": "<p>Pragas Luminosas (ilusão, visual) Numerosas criaturas voadoras minúsculas feitas de luz forte e colorida, como morcegos ou beija-flores, emergem de você, voando em um @Template[distance:30|type:cone]{cone de 9 metros (30 pés)}. Você e todas as criaturas no cone devem obter sucesso em um @Check[will] ou ficam @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{ofuscados} por 1 minuto, ou @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{cegados} por 1 turno de combate e então ofuscados por 1 minuto em uma falha crítica.</p>"
+        },
+        "18-18": {
+          "description": "Turbilhão Emocional (emoção, encantamento, mental) Uma torrente de emoções conflitantes provocada pelo surto mágico toma conta de você. Por 1 minuto, tente um @Check[flat|dc:11] no início de cada um de seus turnos. Em um sucesso, você recebe +2 de bônus de estado em todos os testes de ataque, salvamentos e testes de perícia; em uma falha, você sofre –2 de penalidade de estado nesses testes."
+        },
+        "19-19": {
+          "description": "<p>Aguaceiro Súbito (evocação, água) Água cai em cascata do alto, apagando fogos não mágicos em uma @Template[distance:10|type:burst]{explosão de 3 metros (10 pés)} e tentando neutralizar fogos mágicos.</p>"
+        },
+        "20-20": {
+          "description": "Surto de Magia Você conjura imediatamente qualquer magia de seu repertório cujo ranque seja igual ou inferior ao ranque de magia do surto (ou de suas magias preparadas ou magias inatas, se não tiver um repertório, mas tiver sido forçado a gerar um surto de manancial). Você deve escolher uma magia cuja conjuração exija 3 ações ou menos."
+        }
+      }
+    }
+  }
+}
