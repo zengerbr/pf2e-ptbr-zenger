@@ -29,7 +29,7 @@ Hooks.on("getHeaderControlsActorSheetV2", (sheet, controls) => {
     controls.push({
         action: ACAO,
         icon: "fas fa-book-open",
-        label: "TB",
+        label: "Tradução do Bestiário",
         onClick: () => traduzirPeloBestiario(sheet.actor),
     });
 });
@@ -39,7 +39,7 @@ Hooks.on("getActorSheetHeaderButtons", (app, buttons) => {
         return;
     }
     buttons.unshift({
-        label: "TB",
+        label: "Tradução do Bestiário",
         class: ACAO,
         icon: "fas fa-book-open",
         onclick: () => traduzirPeloBestiario(app.actor),
