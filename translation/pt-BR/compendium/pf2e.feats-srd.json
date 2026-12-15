@@ -294,7 +294,7 @@
     },
     "Cackle": {
       "name": "Cacarejo",
-      "description": "<p>O poder do seu patrono o enche de confiança, permitindo que você sustente um trabalho mágico mesmo enquanto uma breve risada escapa de seus lábios. Você aprende o sortilégio @UUID[Compendium.pf2e.spells-srd.Item.YVK3JUkPVzHIeGXQ]{Cacarejo}.</p>",
+      "description": "<p>O poder do seu patrono lhe enche de confiança, permitindo que você sustente um efeito mágico com a mesma velocidade que uma risada irrompe de seus lábios. Você recebe o sortilégio @UUID[Compendium.pf2e.spells-srd.Item.YVK3JUkPVzHIeGXQ]{cacarejo}.</p>",
       "source": "Pathfinder Player Core"
     },
     "Moderate Enhance Venom": {
@@ -2234,7 +2234,7 @@
     },
     "Hazard Finder": {
       "name": "Descobridor de Perigos",
-      "description": "<p>Você possui uma habilidade intuitiva para sentir perigos. Você recebe bônus de circunstância de +1 em testes de Percepção para encontrar armadilhas e perigos, à CA contra os ataques deles e em salvamentos contra seus efeitos. Você pode encontrar perigos que normalmente exigiriam que você @UUID[Compendium.pf2e.actionspf2e.Item.TiNDYUGlMmxzxBYU]{Procurasse}, mesmo que não esteja Procurando.</p>",
+      "description": "<p>Você tem uma capacidade intuitiva de pressentir perigos. Você recebe +1 de bônus de circunstância em testes de Percepção para encontrar armadilhas e perigos, na CA contra ataques deles e em testes de salvamento contra seus efeitos. Você pode encontrar perigos que normalmente exigiriam que você @UUID[Compendium.pf2e.actionspf2e.Item.TiNDYUGlMmxzxBYU]{Procurasse}, mesmo se não estiver Procurando.</p>",
       "rules": [
         {
           "key": "FlatModifier",
@@ -2569,7 +2569,7 @@
     },
     "Coven Spell": {
       "name": "Magia de Coven",
-      "description": "<p><strong>Acionamento</strong> Um aliado a até 9 metros (30 pés) Conjura uma Magia.</p><hr /><p>Você rima com as incantações de seu aliado ou ecoa seus movimentos, vinculando sua magia para fortalecer a magia dele de uma destas duas formas:</p><ul><li><p>Se a magia dele causar dano e não tiver duração, você concede a essa magia bônus de estado no dano igual ao ranque dela.</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.JRaFM5Ic4xR8WGgs]{Efeito: Magia de Covil}</p></li><li>Se a magia dele não tiver um efeito de metamagia aplicado, aplique à magia os efeitos de qualquer talento de metamagia que você conheça. O talento de metamagia deve ser um que possa ser aplicado à magia acionadora, e você deve poder usá-lo (por exemplo, se o talento de metamagia só puder ser usado um número limitado de vezes por dia).</li></ul>",
+      "description": "<p><strong>Acionamento</strong> Um aliado a até 9 metros (30 pés) Conjura uma Magia.</p><hr /><p>Você rima com os cânticos do seu aliado ou ecoa os movimentos dele, vinculando suas magias para fortalecer a magia dele de uma das duas formas a seguir:</p><ul><li><p>Se a magia causar dano e não tiver uma duração, você concede à magia um bônus de estado no dano igual ao ranque dela.</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.JRaFM5Ic4xR8WGgs]{Efeito: Magia de Covil}</p></li><li>Se a magia dele não tiver um efeito de metamagia aplicado, aplique à magia os efeitos de qualquer talento de metamagia que você conheça. O talento de metamagia deve ser um que possa ser aplicado à magia acionadora, e você deve poder usá-lo (por exemplo, se o talento de metamagia só puder ser usado um número limitado de vezes por dia).</li></ul>",
       "source": "Pathfinder Player Core"
     },
     "Orc Warmask": {
@@ -5049,7 +5049,7 @@
     },
     "Warden's Focus": {
       "name": "Foco do Protetor",
-      "description": "<p>Sua conexão com os arredores se aprofunda e se expande, permitindo que você absorva mais do poder primal da natureza enquanto se concentra. Quando Refoca, você recupera todos os seus Pontos de Foco em vez de 1.</p>",
+      "description": "<p>Sua conexão com os arredores se aprofunda e expande, lhe permitindo extrair mais do poder primal da natureza conforme você se foca. Quando Refoca, você recupera todos os seus Pontos de Foco em vez de 1.</p>",
       "prerequisites": [
         {
           "value": "magias de guardião"
@@ -5181,7 +5181,7 @@
       "source": "Pathfinder Lost Omens Divine Mysteries"
     },
     "Halfling Weapon Familiarity": {
-      "name": "Familiaridade com Armas de Halfling",
+      "name": "Familiaridade com Armas de Halfling Talento 1",
       "description": "<p>Você prefere as armas tradicionais dos halflings e aprendeu a manejá-las com mais eficácia. Você adquire acesso a todas as armas incomuns com o traço halfling. Você tem familiaridade com armas com o traço halfling, bem como fundas e espadas curtas. Para propósitos de proficiência, você trata estas armas marciais como se fossem armas simples, e as que são armas avançadas como armas marciais.</p>\n<p>No 5º nível, sempre que você obtiver um acerto crítico com uma dessas armas, aplique o efeito de especialização de crítico dela.</p>",
       "rules": [
         {
@@ -5651,7 +5651,7 @@
     },
     "Ultimate Skirmisher": {
       "name": "Escaramuçador Irrevogável",
-      "description": "<p>Você é tão habilidoso em navegar pela natureza selvagem que seu movimento não é afetado por terreno. Você ignora os efeitos de todo terreno difícil, terreno difícil maior e terreno perigoso, e não aciona armadilhas e perigos que sejam acionados ao se mover para uma área (como fios de tropeço e placas de pressão), a menos que queira.</p>",
+      "description": "<p>Você é tão habilidoso em navegar pelos ermos que seus movimentos não são mais afetados por terreno. Você ignora os efeitos de todo terreno difícil, terreno difícil maior e terreno perigoso, além de não acionar armadilhas e perigos acionados por mover-se através de uma área (como fios e placas de pressão), a menos que queira.</p>",
       "prerequisites": [
         {
           "value": "jornada desimpedida"
@@ -7235,7 +7235,7 @@
     },
     "Witch's Broom": {
       "name": "Vassoura de Bruxo",
-      "description": "<p>Uma vassoura é a única montaria de que você precisa para voar pelo céu noturno. Durante suas preparações diárias, você pode ungir uma única vassoura, cajado, arma de haste ou objeto de formato semelhante com um unguento voador feito de ervas e óleos especiais. Até a próxima vez que fizer suas preparações diárias, ele recebe o traço mágico, e você pode cavalgá-lo enquanto o segura com pelo menos 1 mão. Ele se move com Velocidade de voo de 6 metros (20 pés). A vassoura sofre penalidade de -3 metros (-10 pés) em sua Velocidade se carregada com mais de 20 Volumes, e cai no chão se carregar mais de 30 Volumes. A vassoura não pode ser controlada por ninguém além de você. Se ungir uma arma ou outro item empunhado, você não pode cavalgar a vassoura e empunhá-lo ao mesmo tempo.</p>\n<p>Você pode Manufaturar sua vassoura como uma @UUID[Compendium.pf2e.equipment-srd.Item.1erd18HS57aCyC6r]{Vassoura Voadora} como se tivesse a fórmula desse item. Se ungir um item que já seja uma vassoura voadora, a vassoura recebe bônus de estado de +3 metros (+10 pés) em sua Velocidade, e você pode escolher se ela funciona para qualquer pessoa ou apenas para você.</p>",
+      "description": "<p>A única montaria de que você precisa para voar pela noite é uma vassoura. Durante suas preparações diárias, você pode ungir uma única vassoura, cajado, arma de haste ou objeto de formato parecido com um unguento feito a base de óleos e ervas especiais. Até você fazer suas próximas preparações diárias, o objeto recebe o traço mágico e você pode montá-lo enquanto estiver segurando-o com pelo menos 1 mão. O objeto se move com Velocidade de voo de 6 metros (20 pés). A vassoura sofre 3 metros (10 pés) de penalidade na Velocidade se estiver carregando mais de 20 Volumes de item, e cai no chão se carregar mais de 30. A vassoura só pode ser controlada por você. Se ungir uma arma ou outro item segurado, você não pode montar a vassoura e empunhá-la ao mesmo tempo.</p>\n<p>Você pode Manufaturar sua vassoura para torná-la uma @UUID[Compendium.pf2e.equipment-srd.Item.1erd18HS57aCyC6r]{vassoura voadora} (Livro do Mestre) como se tivesse a fórmula para esse item. Se você ungir um item que já for uma vassoura voadora, a vassoura recebe 3 metros (10 pés) de bônus de estado na Velocidade e você pode escolher se ela funciona com qualquer pessoa ou só com você.</p>",
       "source": "Pathfinder Player Core"
     },
     "Fatal Aria": {
@@ -7675,7 +7675,7 @@
       "source": "Pathfinder Wake the Dead #4"
     },
     "Unconventional Weaponry": {
-      "name": "Armamento Não Convencional",
+      "name": "Armamento Não Convencional Talento 1",
       "description": "<p>Você tem familiaridade com uma arma específica, potencialmente de outra ancestralidade ou cultura. Escolha uma arma incomum simples ou marcial com um traço correspondente a uma ancestralidade (como anão, goblin ou orc) ou que seja comum em outra cultura. Você adquire acesso a essa arma e, para propósitos de proficiência, trata-a como uma arma simples.</p>\n<p>Se for treinado em todas as armas marciais, em vez disso, você pode escolher uma arma avançada incomum com um traço de ancestralidade ou que seja comum em outra cultura. Você adquire acesso à arma escolhida e tem familiaridade com ela. Para propósitos de proficiência, você a trata como uma arma marcial.</p>",
       "source": "Pathfinder Player Core"
     },
@@ -7947,7 +7947,7 @@
     },
     "Witch's Communion": {
       "name": "Comunhão do Bruxo",
-      "description": "<p>Você pode vigiar múltiplos protegidos. A cada dia durante suas preparações, você pode designar uma quantidade de protegidos igual ao seu modificador de Inteligência em vez de apenas um.</p>",
+      "description": "<p>Você consegue cuidar de vários protegidos ao mesmo tempo. Durante suas preparações diárias, você pode designar uma quantidade de protegidos igual ao seu modificador de Inteligência, em vez de um só.</p>",
       "prerequisites": [
         {
           "value": "Protegido da Bruxa"
@@ -8519,7 +8519,7 @@
     },
     "Vigorous Anthem": {
       "name": "Antífona do Vigor",
-      "description": "<p>Você imbui seus aliados com um vigor mágico quando os inspira a atacar. Se sua próxima ação for conjurar o truque de composição @UUID[Compendium.pf2e.spells-srd.Item.IAjvwqgiDr3qGYxY]{Antífona da Coragem}, você e todos os aliados afetados recebem PV temporários iguais a 3 + seu modificador de Carisma que duram 1 minuto.</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.7AzGhIOx4Df5Cicr]{Efeito: Hino Vigoroso}</p>",
+      "description": "<p>Você imbui seus aliados com um vigor mágico quando os inspira a atacar. Se a sua próxima ação for conjurar o truque mágico de composição @UUID[Compendium.pf2e.spells-srd.Item.IAjvwqgiDr3qGYxY]{antífona da coragem}, você e todos os aliados afetados recebem uma quantidade de PVs temporários igual a 3 + seu modificador de Carisma, que duram por 1 minuto.</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.7AzGhIOx4Df5Cicr]{Efeito: Hino Vigoroso}</p>",
       "rules": [
         {
           "itemType": "spell",
@@ -9652,7 +9652,7 @@
     },
     "Witch's Charge": {
       "name": "Carga de Bruxo",
-      "description": "<p>Você forja um vínculo mágico com outra criatura, concedendo a você consciência da condição dessa criatura e criando um conduto para conjuração. Durante suas preparações diárias, você pode designar uma criatura disposta como seu encargo. Você está sempre consciente da direção do seu encargo em relação a você, sua distância de você, e quaisquer condições que o afetem. Além disso, você pode conjurar magias com alcance de toque em seu encargo a partir de uma distância de 9 metros (30 pés). Esses efeitos persistem até suas próximas preparações diárias.</p>\n<hr />\n<p><strong>Especial</strong> Este talento tem o traço correspondente à tradição das magias que você conjura (arcana, divina, ocultista, ou primal).</p>",
+      "description": "<p>Você forja um elo mágico com outra criatura, tornando-se ciente da condição dela, e cria um conduíte para conjuração. Durante suas preparações diárias, você pode designar uma criatura voluntária como seu protegido. Você sempre está ciente da direção e distância de seu protegido, e de quaisquer condições que o estejam afetando. Além disso, você pode conjurar magias com distância de toque em seu protegido com uma distância de 9 metros (30 pés). Esses efeitos duram até você fazer suas próximas preparações diárias.</p>\n<hr />\n<p><strong>Especial</strong> Este talento tem o traço correspondente à tradição das magias que você conjura (arcana, divina, primal ou ocultista).</p>",
       "rules": [
         {
           "itemId": "{item|id}",
@@ -10327,7 +10327,7 @@
     },
     "Hex Master": {
       "name": "Mestre dos Sortilégios",
-      "description": "<p>Você incorpora tão completamente o vínculo com seu patrono que consegue conjurar suas maldições em rápida sucessão. Você não está mais limitado a conjurar apenas uma única maldição por turno. Além disso, quando conjura @UUID[Compendium.pf2e.spells-srd.Item.YVK3JUkPVzHIeGXQ]{Cacarejo} para sustentar uma maldição, você recebe os efeitos de Sustentar para todas as suas maldições ativas que tenham duração sustentada.</p>",
+      "description": "<p>Você encarna o vínculo com seu patrono de forma tão completa que consegue conjurar sortilégios em rápida sucessão. Você não é mais limitado a conjurar somente um único sortilégio por turno. Além disso, quando conjurar @UUID[Compendium.pf2e.spells-srd.Item.YVK3JUkPVzHIeGXQ]{cacarejo} para sustentar um sortilégio, você recebe os efeitos de Sustentar para todos os seus sortilégios ativos que tiverem duração sustentada.</p>",
       "source": "Pathfinder Player Core"
     },
     "Even the Odds": {
@@ -10844,7 +10844,7 @@
     },
     "Master Monster Hunter": {
       "name": "Caçador de Monstros Magistral",
-      "description": "<p>Você possui um conhecimento quase enciclopédico de todas as criaturas do mundo. Você pode usar [[/act recall-knowledge skill=nature]]{Natureza} para @UUID[Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo]{Recordar Conhecimento} para identificar qualquer criatura. Além disso, você recebe os benefícios de @UUID[Compendium.pf2e.feats-srd.Item.YTTJqRKH8QZl6al2]{Caçador de Monstros} (e de @UUID[Compendium.pf2e.feats-srd.Item.2yq3l8e2Vzz34yRV]{Rechaçar Monstros}, se o tiver) em um sucesso, bem como em um sucesso crítico.</p>",
+      "description": "<p>Você tem um conhecimento quase enciclopédico sobre todas as criaturas do mundo. Você pode usar [[/act recall-knowledge skill=nature]]{Natureza} para @UUID[Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo]{Recordar Conhecimento} para identificar qualquer criatura. Além disso, você recebe os benefícios de um sucesso crítico de @UUID[Compendium.pf2e.feats-srd.Item.YTTJqRKH8QZl6al2]{Caçador de Monstros} (e @UUID[Compendium.pf2e.feats-srd.Item.2yq3l8e2Vzz34yRV]{Rechaçar Monstros}, se o tiver) quando obtiver um sucesso.</p>",
       "prerequisites": [
         {
           "value": "mestre em Natureza"
@@ -12933,7 +12933,7 @@
     },
     "Warden's Guidance": {
       "name": "Orientação do Caçador",
-      "description": "<p>Você transmite a localização de sua presa aos seus aliados com uma série de palavras ou gestos cuidadosos. Enquanto sua presa caçada estiver sendo observada por você, todos os seus aliados que jogarem falhas e falhas críticas ao @UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{Procurar} por ela obtêm um sucesso em vez disso. Seus aliados precisam ser capazes de ver ou ouvir você para obter esse benefício. Você precisa ser capaz de gritar ou fazer gestos visíveis para que seus aliados obtenham esse benefício.</p>",
+      "description": "<p>Você informa a localização da sua presa a seus aliados através de uma série de gestos e palavras cuidadosas. Enquanto sua presa caçada estiver sendo observada por você, todos os seus aliados que jogarem falhas e falhas críticas ao @UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{Procurar} por ela obtêm um sucesso em vez disso. Seus aliados precisam poder ver ou ouvir você para receberem este benefício. Você precisa poder falar com eles ou fazer gestos visíveis para que eles recebam este benefício.</p>",
       "source": "Pathfinder Player Core"
     },
     "Align Qi": {
@@ -16027,7 +16027,7 @@
     },
     "Courageous Onslaught": {
       "name": "Encorajar Devastação",
-      "description": "<p>Você usa sua performance para orquestrar uma investida contra seus inimigos. Se sua próxima ação for conjurar o cantrip de composição @UUID[Compendium.pf2e.spells-srd.Item.IAjvwqgiDr3qGYxY]{Antífona da Coragem}, um aliado à sua escolha que receba um bônus de status pela magia pode imediatamente usar sua reação para Avançar e então realizar um Ataque corpo a corpo.</p>",
+      "description": "<p>Você usa sua performance para orquestrar uma investida contra seus inimigos. Se a sua próxima ação for conjurar o truque mágico de composição @UUID[Compendium.pf2e.spells-srd.Item.IAjvwqgiDr3qGYxY]{antífona da coragem}, um aliado à sua escolha que receber o bônus de estado da magia pode imediatamente usar a reação dele para Andar e então fazer um Golpe corpo a corpo.</p>",
       "prerequisites": [
         {
           "value": "Avanço Corajoso"
@@ -16071,7 +16071,7 @@
     },
     "Murksight": {
       "name": "Visão na Cerração",
-      "description": "<p>Sua visão atravessa névoa, bruma, chuva e neve não mágicas. Você não sofre penalidades de circunstância em ataques à distância ou testes de Percepção causadas por precipitação não mágica, e seus ataques direcionados não exigem uma verificação simples para acertar um alvo @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Ocultado} apenas por tais efeitos.</p>",
+      "description": "<p>Sua visão atravessa qualquer névoa, neblina, neve ou chuva não mágica. Em ataques à distância ou testes de Percepção, você não sofre penalidades de circunstância causadas por precipitação não mágica, e seus ataques com alvo não exigem um teste simples para serem bem-sucedidos contra alvos @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{ocultados} por esses efeitos.</p>",
       "source": "Pathfinder Player Core"
     },
     "Nephilim Resistance": {
@@ -16256,7 +16256,7 @@
     },
     "Discordant Voice": {
       "name": "Voz Dissonante",
-      "description": "<p>Sua @UUID[Compendium.pf2e.spells-srd.Item.IAjvwqgiDr3qGYxY]{Antífona da Coragem} solta um grito discordante que impregna os ataques de seus aliados com poderosas reverberações sônicas. Enquanto seus aliados estiverem sob efeito do sua <em>antífona da coragem</em>, seus Ataques com arma e ataques desarmados causam 1d6 de dano sônico adicional.</p>",
+      "description": "<p>Sua @UUID[Compendium.pf2e.spells-srd.Item.IAjvwqgiDr3qGYxY]{antífona da coragem} emite um ruído dissonante que imbui os ataques de seus aliados com poderosas reverberações sônicas. Enquanto seus aliados estiverem sob efeito da <em>antífona da coragem</em>, os Golpes desarmados e com arma deles causam 1d6 de dano sônico adicional.</p>",
       "prerequisites": [
         {
           "value": "antífona da coragem"
@@ -18280,7 +18280,7 @@
       "source": "Pathfinder Player Core 2"
     },
     "Dwarven Lore": {
-      "name": "Saber Enânico",
+      "name": "Saber Enânico\b",
       "description": "<p>Você absorveu avidamente as velhas histórias e tradições dos seus ancestrais, das suas divindades e do seu povo, estudando assuntos e técnicas transmitidas de geração em geração. Você ganha o grau de proficiência treinado em Ofícios e Religião. Se você se tornaria automaticamente treinado em uma dessas perícias (de sua antecedência ou classe, por exemplo), você em vez disso se torna treinado em uma perícia à sua escolha.</p>\n<p>Você também ganha o talento geral @UUID[Compendium.pf2e.feats-srd.Item.BocFD2KV0qgUC76x]{Conhecimento Adicional} para Conhecimento dos Anões.</p>",
       "rules": [
         {
@@ -22293,7 +22293,7 @@
     },
     "Courageous Assault": {
       "name": "Encorajar Ataque",
-      "description": "<p>Com um urro grandioso, você incita um aliado a atacar. Se sua próxima ação for conjurar o truque de composição @UUID[Compendium.pf2e.spells-srd.Item.IAjvwqgiDr3qGYxY]{Antífona da Coragem}, um aliado à sua escolha que recebe um bônus de status da magia pode imediatamente usar sua reação para fazer um Ataque corpo a corpo.</p>",
+      "description": "<p>Com um urro grandioso, você incita um aliado a atacar. Se a sua próxima ação for conjurar o truque mágico de composição @UUID[Compendium.pf2e.spells-srd.Item.IAjvwqgiDr3qGYxY]{antífona da coragem}, um aliado à sua escolha que receber o bônus de estado da magia pode imediatamente usar a reação dele para fazer um Golpe corpo a corpo.</p>",
       "prerequisites": [
         {
           "value": "musa guerreira"
@@ -22555,7 +22555,7 @@
     },
     "Legendary Shot": {
       "name": "Tiro Lendário",
-      "description": "<p>Você se concentra em sua presa caçada, percebendo ângulos, resistência do ar e cada variável que afetaria seu teste de ataque à distância. Se você tiver proficiência de mestre com sua arma à distância, pode ignorar a penalidade por atacar até cinco incrementos de alcance de distância quando atacar sua presa caçada.</p>",
+      "description": "<p>Você se foca na presa caçada, analisando os ângulos, a resistência do ar e cada variável que poderia afetar seu ataque à distância. Se você tiver proficiência de mestre com sua arma à distância, pode ignorar a penalidade por atacar até cinco incrementos de alcance de distância quando atacar sua presa caçada.</p>",
       "prerequisites": [
         {
           "value": "caçador magistral"
@@ -22880,7 +22880,7 @@
     },
     "Masterful Warden": {
       "name": "Protetor Magistral",
-      "description": "<p>Seu domínio da magia de guardião aumenta. Você ganha à sua escolha uma das magias de guardião mestre.</p>\n<p>@UUID[Compendium.pf2e.spells-srd.Item.QpjHqxwTGdILLvjD]{Rastreio Efêmero}</p>\n<p>@UUID[Compendium.pf2e.spells-srd.Item.KktHf7zIAWOr499h]{Sarças do Patrulheiro}</p>\n<hr />\n<p><strong>Especial</strong> Você pode pegar este talento várias vezes, escolhendo uma magia de guardião mestre diferente a cada vez.</p>",
+      "description": "<p>Seu domínio sobre a magia dos protetores aumenta. Você ganha à sua escolha uma das magias de guardião mestre.</p>\n<p>@UUID[Compendium.pf2e.spells-srd.Item.QpjHqxwTGdILLvjD]{Rastreio Efêmero}</p>\n<p>@UUID[Compendium.pf2e.spells-srd.Item.KktHf7zIAWOr499h]{Sarças do Patrulheiro}</p>\n<hr />\n<p><strong>Especial</strong> Você pode selecionar este talento várias vezes, sempre escolhendo uma magia de protetor mestre diferente.</p>",
       "prerequisites": [
         {
           "value": "Guardião Iniciante"
@@ -23342,7 +23342,7 @@
     },
     "Distracting Shot": {
       "name": "Tiro de Distração",
-      "description": "<p>O simples poder de seus ataques, ou a quantidade avassaladora deles, deixa um inimigo desconcertado. Se você acertar criticamente sua presa caçada com uma arma à distância, ou a acertar pelo menos duas vezes no mesmo turno com uma arma à distância, ela fica @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Desprevenida} até o início do seu próximo turno.</p>",
+      "description": "<p>O poder bruto dos seus ataques, ou a quantidade avassaladora deles, deixa seu inimigo abalado. Se você obtiver um acerto crítico contra a presa caçada usando uma arma à distância, ou acertá-la duas vezes ou mais no mesmo turno com uma arma à distância, ela fica @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenida} até o início do seu próximo turno.</p>",
       "source": "Pathfinder Player Core"
     },
     "Endemic Herbs": {
@@ -23658,7 +23658,7 @@
     },
     "Reach Spell": {
       "name": "Estender Magia",
-      "description": "<p>Você pode estender o alcance de suas magias. Se a próxima ação que você usar for Conjurar uma Magia que tenha alcance, aumente o alcance dessa magia em 9 metros (30 pés). Como é padrão para aumentar os alcances de magia, se a magia normalmente tem alcance de toque, você estende seu alcance para 9 metros (30 pés).</p>",
+      "description": "<p>Você pode estender a distância das suas magias. Se a sua próxima ação for Conjurar uma Magia que tem uma distância, aumente o valor dela em 9 metros (30 pés). Como o normal ao aumentar a distância de magias, se a magia normalmente tiver uma distância de toque, você aumenta para 9 metros (30 pés).</p>",
       "rules": [
         {
           "itemType": "spell",
@@ -25114,7 +25114,7 @@
     },
     "Anthemic Performance": {
       "name": "Performance Antêmica",
-      "description": "<p>Sua música, voz ou outro tipo de performance inspira seus aliados a entrar no combate. Você ganha o truque de composição @UUID[Compendium.pf2e.spells-srd.Item.IAjvwqgiDr3qGYxY]{Antífona da Coragem}.</p>",
+      "description": "<p>Sua música, voz ou outro tipo de performance inspira seus aliados a entrar no combate. Você recebe o truque mágico de composição @UUID[Compendium.pf2e.spells-srd.Item.IAjvwqgiDr3qGYxY]{antífona da coragem}.</p>",
       "prerequisites": [
         {
           "value": "Dedicação de Bardo"
@@ -25902,7 +25902,7 @@
     },
     "Improved Twin Riposte (Ranger)": {
       "name": "Riposta Dupla Aprimorada (Patrulheiro)",
-      "description": "<p>No início de cada um de seus turnos, você obtém uma reação adicional que pode usar apenas para realizar um @UUID[Compendium.pf2e.feats-srd.Item.GJIAecRq1bD2r8O0]{Contra-ataque Gêmeo}. Você pode usar @UUID[Compendium.pf2e.feats-srd.Item.GJIAecRq1bD2r8O0]{Contra-ataque Gêmeo} mesmo que não esteja se beneficiando de @UUID[Compendium.pf2e.feats-srd.Item.Y8LHfkzGyOhPlUou]{Aparar Gêmeo} (embora você deva estar empunhando duas armas corpo a corpo, uma em cada mão).</p>",
+      "description": "<p>No início de cada turno seu, você recebe uma reação adicional que só pode ser usada para fazer uma @UUID[Compendium.pf2e.feats-srd.Item.GJIAecRq1bD2r8O0]{Riposta Dupla}. Você pode usar @UUID[Compendium.pf2e.feats-srd.Item.GJIAecRq1bD2r8O0]{Contra-ataque Gêmeo} mesmo que não esteja se beneficiando de @UUID[Compendium.pf2e.feats-srd.Item.Y8LHfkzGyOhPlUou]{Aparar Gêmeo} (embora você deva estar empunhando duas armas corpo a corpo, uma em cada mão).</p>",
       "prerequisites": [
         {
           "value": "Contra-ataque Gêmeo"
@@ -26284,7 +26284,7 @@
     },
     "Crossbow Ace": {
       "name": "Ás com Besta",
-      "description": "<p><strong>Requerimentos</strong> Você está empunhando uma besta com recarga 1 ou maior.</p>\n<hr />\n<p>Sua profunda compreensão da besta permite que você recarregue eficientemente enquanto se move para fora da linha de fogo de retorno. Ou @UUID[Compendium.pf2e.actionspf2e.Item.GkmbTGfg8KcgynOA]{Criar Distração} ou @UUID[Compendium.pf2e.actionspf2e.Item.ust1jJSCZQUhBZIz]{Tomar Cobertura}, depois Interagir para recarregar. Como normal, você deve atender aos requisitos para Tomar Cobertura; você deve estar @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Caído}, se beneficiando de cobertura, ou próximo a uma característica que lhe permita Tomar Cobertura.</p>",
+      "description": "<p><strong>Requerimentos</strong> Você está empunhando uma besta com recarga 1 ou maior.</p>\n<hr />\n<p>Sua profunda compreensão sobre bestas lhe permite recarregá-las com eficiência enquanto evita linhas de tiro inimigas. Crie uma. @UUID[Compendium.pf2e.actionspf2e.Item.GkmbTGfg8KcgynOA]{Distração} ou Obtenha @UUID[Compendium.pf2e.actionspf2e.Item.ust1jJSCZQUhBZIz]{Cobertura} e então Interaja para recarregar. Como o normal, você precisa atender aos requerimentos para Obter Cobertura — deve estar @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{prostrado}, sob efeito de cobertura ou próximo a algo que lhe permita Obter Cobertura.</p>",
       "source": "Pathfinder Player Core"
     },
     "Flexible Spellcaster Dedication": {
@@ -27176,7 +27176,7 @@
     },
     "Sense the Unseen": {
       "name": "Sentir o Que Não É Visto",
-      "description": "<p><strong>Acionamento</strong> Você falha em um teste para @UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{Procurar}.</p><hr /><p>Quando você procura por inimigos, consegue captar até os menores indícios, como seus movimentos mínimos ou a mudança das correntes de ar na sua pele. Mesmo tendo falhado no teste ativador, você automaticamente detecta quaisquer criaturas @UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{Não Detectadas} na área onde estava Procurando, tornando-as meramente @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{Escondidas} para você.</p>",
+      "description": "<p><strong>Acionamento</strong> Você falha em um teste de @UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{Buscar}.</p><hr /><p>Quando está procurando por adversários, você percebe até mesmo os menores indícios, como movimentos discretos ou mudanças na corrente de ar contra sua pele. Mesmo tendo falhado no teste acionador, você automaticamente sente todas as criaturas @UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{indetectadas} na área em que está Buscando, tornando-as apenas @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{escondidas} para você.</p>",
       "source": "Pathfinder Player Core"
     },
     "Emblazon Divinity": {
@@ -27689,7 +27689,7 @@
     },
     "Manifold Edge": {
       "name": "Excelência Múltipla",
-      "description": "<p>Você aprendeu a aproveitar toda vantagem possível. Quando você usa @UUID[Compendium.pf2e.actionspf2e.Item.JYi4MnsdFu618hPm]{Caçar Presa}, você pode ganhar um benefício de borda de caçador diferente em vez do que selecionou no 1º nível. Se fizer isso, você não ganha o benefício adicional de @UUID[Compendium.pf2e.classfeatures.Item.RVZC4wVy5B5W2OeS]{Caçador Magistral}.</p>",
+      "description": "<p>Você aprendeu a tirar proveito de cada trunfo possível. Quando usar @UUID[Compendium.pf2e.actionspf2e.Item.JYi4MnsdFu618hPm]{Caçar Presa}, você pode receber um benefício de excelência de caçador diferente, em vez do que selecionou no 1º nível. Se fizer isso, você não recebe o benefício adicional de @UUID[Compendium.pf2e.classfeatures.Item.RVZC4wVy5B5W2OeS]{caçador magistral}.</p>",
       "prerequisites": [
         {
           "value": "borda de caçador"
@@ -28065,7 +28065,7 @@
     },
     "Resurrectionist": {
       "name": "Ressuscitador",
-      "description": "<p>Você pode fazer com que uma criatura que você traz de volta da beira da morte prospere e continue se curando. Quando você restaura Pontos de Vida a uma criatura agonizante ou traz uma criatura morta de volta à vida e restaura Pontos de Vida a ela, você concede a essa criatura cura rápida 5 por 1 minuto. Esta cura rápida termina se a criatura for derrubada a @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Inconsciente}.</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.YaSxccYfE5ShFdFd]{Efeito: Ressurricionista}</p>",
+      "description": "<p>Quando trouxer uma criatura de volta dos braços da morte, você garante que ela prospere e se revigore. Quando restaurar PVs de uma criatura que está morrendo ou trouxer uma criatura morta de volta à vida e restaurar PVs dela, você concede a ela cura acelerada 5 por 1 minuto. A cura acelerada se encerra se a criatura ficar @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{inconsciente}. Exemplo de clérigo.</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.YaSxccYfE5ShFdFd]{Efeito: Ressurricionista}</p>",
       "source": "Pathfinder Player Core"
     },
     "Tempest Cloud's Speed": {
@@ -30630,7 +30630,7 @@
     },
     "Rapid Mantel": {
       "name": "Erguer-Se Rápido",
-      "description": "<p>Você se puxa facilmente para beiradas. Quando @UUID[Compendium.pf2e.actionspf2e.Item.3yoajuKjwHZ9ApUY]{Agarra uma Beirada}, pode se puxar para essa superfície e ficar de pé. Você pode usar Atletismo em vez de um salvamento de Reflexos para Agarrar uma Beirada. Se Escalar ou @UUID[Compendium.pf2e.actionspf2e.Item.d5I6018Mci2SWokk]{Pular} até ficar a até 1,5 metro (5 pés) abaixo do topo de uma beirada, pode se puxar para a superfície e ficar de pé como parte dessa ação.</p>",
+      "description": "<p>Você consegue se erguer de beiradas com facilidade. Ao @UUID[Compendium.pf2e.actionspf2e.Item.3yoajuKjwHZ9ApUY]{Segurar numa Beirada}, você pode puxar-se para cima dessa superfície e ficar de pé. Você pode usar Atletismo, em vez de um salvamento de Reflexos, para Segurar uma Beirada. Se você Escalar ou @UUID[Compendium.pf2e.actionspf2e.Item.d5I6018Mci2SWokk]{Pular} até 1,5 metro (5 pés) abaixo do topo de uma beirada, você pode subir até a superfície dela e ficar de pé como parte da mesma ação.</p>",
       "prerequisites": [
         {
           "value": "especialista em Atletismo"
@@ -33176,7 +33176,7 @@
     },
     "Twin Takedown": {
       "name": "Abate Duplo",
-      "description": "<p><strong>Requerimentos</strong> Você está empunhando duas armas corpo a corpo, uma em cada mão.</p>\n<hr />\n<p>Você ataca rapidamente sua presa caçada com cada uma de suas armas, potencialmente combinando seus danos em um único ataque devastador. Faça dois Golpes contra sua presa caçada, um com cada uma das armas exigidas. Se ambos acertarem a mesma presa caçada, combine seus danos para o propósito das resistências e fraquezas dela. Aplique sua penalidade por ataques múltiplos a cada Golpe normalmente.</p>",
+      "description": "<p><strong>Requerimentos</strong> Você está empunhando duas armas corpo a corpo, uma em cada mão.</p>\n<hr />\n<p>Você ataca a presa caçada rapidamente com ambas as armas, potencialmente unindo o dano delas em um único ataque devastador. Faça dois Golpes contra sua presa, um com cada arma requerida. Se ambos atingirem a mesma presa, some seus danos para o propósito de resistências e fraquezas dela. Aplique sua penalidade por ataques múltiplos a cada Golpe, como o normal.</p>",
       "source": "Pathfinder Player Core"
     },
     "Relinquish Control": {
@@ -35389,7 +35389,7 @@
     },
     "Plant Shape": {
       "name": "Aspecto de Planta",
-      "description": "<p>Você pode assumir a forma de uma criatura planta. Se você não tiver forma indomada, pode conjurar @UUID[Compendium.pf2e.spells-srd.Item.zCcfPS4y5SrZzU2x]{Forma de Planta} uma vez por dia, elevada ao mesmo ranque que seu espaço de magia de druida de maior ranque.</p>\n<p>Se você tiver @UUID[Compendium.pf2e.feats-srd.Item.VaIHQzOE5ibmbtqU]{Forma Indomada}, adicione as formas listadas em @UUID[Compendium.pf2e.spells-srd.Item.zCcfPS4y5SrZzU2x]{Forma de Planta} à sua lista de @UUID[Compendium.pf2e.spells-srd.Item.8RWfKConLYFZpQ9X]{Forma Indomável}; sempre que estiver polimorfado em outra forma usando forma indomada, você recebe resistência 5 a veneno.</p>",
+      "description": "<p>Você consegue assumir o aspecto de uma criatura planta. Se você não tiver forma indomável, você pode conjurar @UUID[Compendium.pf2e.spells-srd.Item.zCcfPS4y5SrZzU2x]{forma de planta} uma vez por dia, elevada ao mesmo ranque que o seu maior espaço de magia de druida.</p>\n<p>Se você tiver @UUID[Compendium.pf2e.feats-srd.Item.VaIHQzOE5ibmbtqU]{Forma Indomada}, adicione as formas listadas em @UUID[Compendium.pf2e.spells-srd.Item.zCcfPS4y5SrZzU2x]{Forma de Planta} à sua lista de @UUID[Compendium.pf2e.spells-srd.Item.8RWfKConLYFZpQ9X]{Forma Indomável}; sempre que estiver polimorfado em outra forma usando forma indomada, você recebe resistência 5 a veneno.</p>",
       "prerequisites": [
         {
           "value": "ordem da folha ou Forma Indomada"
@@ -37785,7 +37785,7 @@
     },
     "Basic Muse's Whispers": {
       "name": "Sussurros da Musa Básicos",
-      "description": "<p>Você recebe um talento de bardo de 1º ou 2º nível.</p>",
+      "description": "<p>Você adquire um talento de bardo de 1º ou 2º nível.</p>",
       "prerequisites": [
         {
           "value": "Dedicação de Bardo"
@@ -41129,7 +41129,7 @@
     },
     "Split Hex": {
       "name": "Dividir Sortilégio",
-      "description": "<p>Você sifona parte do poder de uma maldição ofensiva que conjura para direcioná-la também a um segundo alvo. Se a próxima ação que você usar for Conjurar uma Magia para conjurar uma maldição prejudicial com um único alvo, reduza o ranque dela em 2 (tornando-a 2 ranques menor que o ranque máximo de magia que você pode conjurar). Se fizer isso, pode selecionar um segundo alvo para ser afetado por essa maldição.</p>",
+      "description": "<p>Você canaliza parte do poder de um sortilégio ofensivo que conjurar para direcioná-lo contra um alvo adicional. Se a sua próxima ação for Conjurar uma Magia para conjurar um sortilégio ofensivo contra um único alvo, reduza o ranque dele em 2 (tornando-o 2 ranques menor que o maior ranque de magia que você pode conjurar). Se fizer isso, você pode selecionar um segundo alvo para o sortilégio.</p>",
       "rules": [
         {
           "itemType": "spell",
@@ -45027,7 +45027,7 @@
     },
     "Rock Runner": {
       "name": "Correr nas Rochas",
-      "description": "<p> Sua conexão inata com as rochas faz com que você se mova com aptidão por superfícies desniveladas. Você ignora terreno difícil causado por pedras (como detritos ou cascalho) e solo irregular feito de pedra ou terra. Além disso, quando utilizar a perícia Acrobatismo para @UUID[Compendium.pf2e.actionspf2e.Item.M76ycLAqHoAgbcej]{Equilibrar-se} em superfícies estreitas ou solo irregular feito de pedra ou terra, você não fica @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenido}, e quando jogar um sucesso em um desses testes de Acrobatismo, trate como um sucesso crítico.</p>",
+      "description": "<p>\b Sua conexão inata com as rochas faz com que você se mova com aptidão por superfícies desniveladas. Você ignora terreno difícil causado por pedras (como detritos ou cascalho) e solo irregular feito de pedra ou terra. Além disso, quando utilizar a perícia Acrobatismo para @UUID[Compendium.pf2e.actionspf2e.Item.M76ycLAqHoAgbcej]{Equilibrar-se} em superfícies estreitas ou solo irregular feito de pedra ou terra, você não fica @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenido}, e quando jogar um sucesso em um desses testes de Acrobatismo, trate como um sucesso crítico.</p>",
       "rules": [
         {
           "adjustment": {
@@ -46612,7 +46612,7 @@
     },
     "Insect Shape": {
       "name": "Aspecto de Inseto",
-      "description": "<p>Sua compreensão da vida se expande, permitindo imitar uma gama maior de criaturas. Adicione as formas em @UUID[Compendium.pf2e.spells-srd.Item.XI6Lzd2B5pernkPd]{Forma de Inseto} à sua lista de @UUID[Compendium.pf2e.spells-srd.Item.8RWfKConLYFZpQ9X]{Forma Indomável}. Sempre que usa <em>forma indomada</em> para se polimorfizar nas formas de inseto não voadoras listadas em forma de praga, a duração é 24 horas em vez de 10 minutos.</p>",
+      "description": "<p>Sua compreensão sobre a vida se expande, permitindo-lhe assumir os aspectos de mais criaturas. Adicione as formas listadas em @UUID[Compendium.pf2e.spells-srd.Item.XI6Lzd2B5pernkPd]{forma de inseto} à sua lista de @UUID[Compendium.pf2e.spells-srd.Item.8RWfKConLYFZpQ9X]{forma indomável}. Sempre que usa <em>forma indomada</em> para se polimorfizar nas formas de inseto não voadoras listadas em forma de praga, a duração é 24 horas em vez de 10 minutos.</p>",
       "prerequisites": [
         {
           "value": "Forma Indomada"
@@ -47347,7 +47347,7 @@
     },
     "Impossible Flurry": {
       "name": "Rajada Impossível",
-      "description": "<p><strong>Requerimentos</strong> Você está empunhando duas armas corpo a corpo, cada uma em uma mão diferente.</p>\n<hr />\n<p>Você abre mão da precisão para atacar em velocidade impossível. Faça três Golpes corpo a corpo com cada uma das armas exigidas. Seu primeiro ataque com cada arma sofre a penalidade por ataques múltiplos como se você já tivesse feito um ataque neste turno. Todos os Golpes restantes sofrem a penalidade máxima por ataques múltiplos.</p>",
+      "description": "<p><strong>Requerimentos</strong> Você está empunhando duas armas corpo a corpo, uma em cada mão.</p>\n<hr />\n<p>Você deixa de lado a precisão para atacar com uma velocidade impossível. Faça três Golpes corpo a corpo com cada uma das armas requeridas. O primeiro ataque com cada arma sofre a penalidade por ataques múltiplos como se você já tivesse feito um ataque neste turno. Todos os Golpes restantes sofrem a penalidade por ataques múltiplos máxima.</p>",
       "source": "Pathfinder Player Core"
     },
     "Scroll Esoterica": {
@@ -51686,7 +51686,7 @@
     },
     "Unhampered Passage": {
       "name": "Passagem Desimpedida",
-      "description": "<p>Você não permite que os outros o contenham. Uma vez por dia, você pode conjurar @UUID[Compendium.pf2e.spells-srd.Item.aqRYNoSvxsVfqglH]{movimento} irrestrito como uma magia primal inata.</p>",
+      "description": "<p>Você não permite que os outros o contenham. Uma vez por dia, você pode conjurar @UUID[Compendium.pf2e.spells-srd.Item.aqRYNoSvxsVfqglH]{movimento irrestrito} como uma magia primal inata.</p>",
       "rules": [
         {
           "itemType": "spell",
@@ -53112,7 +53112,7 @@
     },
     "Warden's Reload": {
       "name": "Recarga do Protetor",
-      "description": "<p><strong>Frequência</strong> uma vez por rodada</p>\n<p><strong>Requerimentos</strong> Sua última ação ou atividade neste turno foi conjurar uma magia de guardião.</p>\n<hr />\n<p>Seu domínio de magia e armas como a besta permite empunhar ambas com igual facilidade. Interaja para recarregar uma arma que você esteja empunhando atualmente.</p>",
+      "description": "<p><strong>Frequência</strong> uma vez por rodada</p>\n<p><strong>Requerimentos</strong> Sua última ação ou atividade neste turno foi conjurar uma magia de protetor.</p>\n<hr />\n<p>Seu domínio sobre a magia e sobre armas como a besta lhe permite usar ambas com a mesma facilidade. Interaja para recarregar a arma que você estiver empunhando.</p>",
       "source": "Pathfinder Player Core"
     },
     "War Conditioning": {
@@ -54443,7 +54443,7 @@
     },
     "Witch's Hut": {
       "name": "Cabana do Bruxo",
-      "description": "<p>Seu lar é uma estrutura animada que obedece a seus comandos. Ao realizar um rito que leva 1 dia, você cria um objeto animado a partir de uma cabana, casa pequena, carroça coberta, tenda ou construção semelhante de até tamanho Enorme.</p>\n<p>A cabana usa sua CA, seus modificadores de salvamento e seu modificador de Percepção, e possui 150 PV e Dureza 10. Ela possui a habilidade armadura de construto, o que significa que, quando é reduzida a menos da metade de seus Pontos de Vida ou imediatamente ao sofrer dano de um acerto crítico, sua CA é reduzida em 4 até ser reparada.</p>\n<p>A cabana não pode atacar nem tentar testes de perícia. Você pode dar um comando à cabana como uma ação única, que possui os traços auditivo e concentração; depois de 1 rodada se reconfigurando, a cabana então segue esse comando até você lhe dar um comando diferente.</p>\n<ul>\n<li><strong>Guardar</strong> A cabana vigia invasores a até 36 metros (120 pés) usando seu modificador de Percepção e grita se avistar algum.</li>\n<li><strong>Esconder-se</strong> A cabana parece ser um objeto normal e mundano de seu tipo. Este é um efeito de ilusão de 10º ranque.</li>\n<li><strong>Pular</strong> A cabana gira ou salta no ar, então conjura @UUID[Compendium.pf2e.spells-srd.Item.69L70wKfGDY66Mk9]{Teleporte} de 10º ranque, transportando a si mesma e todas as criaturas dentro dela.</li>\n<li><strong>Trancar</strong> Com uma pancada, cada entrada da cabana fica selada com uma magia trancar. Você pode dar este comando novamente para destrancar suas entradas.</li>\n<li><strong>Mover</strong> A cabana recebe Velocidade de 18 metros (60 pés), criando pernas gigantes de ave ou osso, se necessário, e segue um comando de movimento extremamente básico que você lhe der, como \"siga-me\" ou \"mova-se naquela direção\". Embora seja perfeitamente adequada para viagens por terra, os movimentos amplos da cabana e seu atraso de 1 rodada no tempo de resposta são imprecisos demais para dirigi-la de forma previsível em um encontro de combate ou outra situação em que segundos e locais precisos importem.</li>\n</ul>\n<p>Você pode ter apenas uma cabana de bruxo por vez. Se animar uma nova cabana, sua cabana anterior imediatamente reverte para sua forma original e mundana. Se você morrer, a cabana continua seguindo indefinidamente a última ordem que recebeu de você.</p>",
+      "description": "<p>Seu lar é uma estrutura animada que obedece aos seus comandos. Ao realizar um rito que dura 1 dia, você cria um objeto animado a partir de uma cabana, casebre, carroça coberta, barraca, ou outra construção semelhante de tamanho Enorme ou menor.</p>\n<p>A cabana usa a sua CA e modificadores de salvamento e de Percepção, além de ter 150 PVs e Dureza 10. Ela possui a habilidade armadura de construto, o que significa que, quando é reduzida a menos da metade de seus Pontos de Vida ou imediatamente ao sofrer dano de um acerto crítico, sua CA é reduzida em 4 até ser reparada.</p>\n<p>A cabana não pode atacar ou fazer testes de perícia. Você pode dar uma ordem à cabana como uma ação única com os traços auditivo e concentração. Depois de 1 rodada se reconfigurando, a cabana segue a ordem até que você emita uma ordem diferente.</p>\n<ul>\n<li><strong>Guardar</strong> A cabana vigia invasores a até 36 metros (120 pés) usando seu modificador de Percepção e grita se avistar algum.</li>\n<li><strong>Esconder-se</strong> A cabana parece ser um objeto normal e mundano de seu tipo. Este é um efeito de ilusão de 10º ranque.</li>\n<li><strong>Pular</strong> A cabana gira ou salta no ar, então conjura @UUID[Compendium.pf2e.spells-srd.Item.69L70wKfGDY66Mk9]{Teleporte} de 10º ranque, transportando a si mesma e todas as criaturas dentro dela.</li>\n<li><strong>Trancar</strong> Com uma pancada, cada entrada da cabana fica selada com uma magia trancar. Você pode dar este comando novamente para destrancar suas entradas.</li>\n<li><strong>Mover</strong> A cabana recebe Velocidade de 18 metros (60 pés), criando pernas gigantes de ave ou osso, se necessário, e segue um comando de movimento extremamente básico que você lhe der, como \"siga-me\" ou \"mova-se naquela direção\". Embora seja perfeitamente adequada para viagens por terra, os movimentos amplos da cabana e seu atraso de 1 rodada no tempo de resposta são imprecisos demais para dirigi-la de forma previsível em um encontro de combate ou outra situação em que segundos e locais precisos importem.</li>\n</ul>\n<p>Você só pode ter uma cabana de bruxo por vez. Se animar uma nova cabana, a anterior reverte imediatamente à sua forma mundana original. Se você morrer, a cabana continua seguindo indefinidamente a última ordem que você emitiu.</p>",
       "source": "Pathfinder Player Core"
     },
     "Armor Break": {
@@ -55415,7 +55415,7 @@
     },
     "Thorned Seedpod": {
       "name": "Disparar Sementes Espinhosas",
-      "description": "<p>Quando suas vagens causam um golpe derrubador, elas explodem em vinhas cruelmente espinhosas. Quando obtém sucesso crítico em um Golpe de vagem, vinhas se torcem e perfuram seu inimigo, causando 1d4 de dano persistente perfurante.</p>",
+      "description": "<p>Quando um ataque com suas sementes acerta em cheio, elas irrompem em ferozes vinhas farpadas. Quando obtiver um sucesso crítico ao Golpear com suas sementes, vinhas se retorcem e perfuram o inimigo, causando 1d4 de dano perfurante persistente.</p>",
       "prerequisites": [
         {
           "value": "Vagem"
@@ -57890,7 +57890,7 @@
       "source": "Pathfinder Player Core"
     },
     "Dwarven Doughtiness": {
-      "name": "Valentia Enânica",
+      "name": "Valentia Enânica\b",
       "description": "<p>Você permanece calmo e centrado diante do perigo iminente. No fim do seu turno, reduza sua condição @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{assustado} em 2, em vez de 1.</p>",
       "source": "Pathfinder Player Core"
     },
@@ -58028,7 +58028,7 @@
     },
     "Fiendish Magic": {
       "name": "Magia Inferal",
-      "description": "<p>Você possui magia ínfera. Escolha duas das magias a seguir: @UUID[Compendium.pf2e.spells-srd.Item.PRrZ7anETWPm90YY]{Disfarçar Magia}, @UUID[Compendium.pf2e.spells-srd.Item.8ViwItUgwT4lOvvb]{Vitalidade Falsa}, @UUID[Compendium.pf2e.spells-srd.Item.XXqE1eY3w3z6xJCB]{Invisibilidade}, @UUID[Compendium.pf2e.spells-srd.Item.jwK43yKsHTkJQvQ9]{Ver o Invisível}, @UUID[Compendium.pf2e.spells-srd.Item.1xbFBQDRs0hT5xZ9]{Despedaçar} ou @UUID[Compendium.pf2e.spells-srd.Item.Mkbq9xlAUxHUHyR2]{Paranoia}. Você pode usar cada magia escolhida uma vez por dia como magia inata divina de 2º ranque.</p>\n<p>Cria-sombria normalmente escolhem <em>vitalidade falsa</em> e <em>ver o invisível</em>, nascidos-do-abismo normalmente escolhem <em>paranoia</em> e <em>despedaçar</em>, e cria-infernal normalmente escolhem <em>invisibilidade</em> e <em>disfarçar magia</em>.</p>",
+      "description": "<p>Você possui magia inferal. Escolha duas das magias a seguir: @UUID[Compendium.pf2e.spells-srd.Item.PRrZ7anETWPm90YY]{Disfarçar Magia}, @UUID[Compendium.pf2e.spells-srd.Item.8ViwItUgwT4lOvvb]{Vitalidade Falsa}, @UUID[Compendium.pf2e.spells-srd.Item.XXqE1eY3w3z6xJCB]{Invisibilidade}, @UUID[Compendium.pf2e.spells-srd.Item.jwK43yKsHTkJQvQ9]{Ver o Invisível}, @UUID[Compendium.pf2e.spells-srd.Item.1xbFBQDRs0hT5xZ9]{Despedaçar} ou @UUID[Compendium.pf2e.spells-srd.Item.Mkbq9xlAUxHUHyR2]{Paranoia}. Você pode conjurar cada uma das magias escolhidas uma vez por dia como magias divinas inatas de 2º ranque.</p>\n<p>Cria-sombria normalmente escolhem <em>vitalidade falsa</em> e <em>ver o invisível</em>, nascidos-do-abismo normalmente escolhem <em>paranoia</em> e <em>despedaçar</em>, e cria-infernal normalmente escolhem <em>invisibilidade</em> e <em>disfarçar magia</em>.</p>",
       "prerequisites": [
         {
           "value": "Cria-sombria, Nascido-do-Abismo, Cria-Infernal ou outro talento de linhagem associado a ínferos"
@@ -58147,7 +58147,7 @@
     },
     "Pied Piping": {
       "name": "Flauteio Fascinante",
-      "description": "<p>Você aprende a magia de composição @UUID[Compendium.pf2e.spells-srd.Item.Um0aaJotqMKGmAlR]{Flauteio Fascinante}, que permite controlar as ações de indivíduos de mente fraca.</p>",
+      "description": "<p>Você adquire a magia de composição @UUID[Compendium.pf2e.spells-srd.Item.Um0aaJotqMKGmAlR]{flauteio fascinante}, que lhe permite controlar as ações de indivíduos de mente fraca.</p>",
       "source": "Pathfinder Player Core"
     },
     "Sapping Symbol": {
@@ -59698,7 +59698,7 @@
     },
     "Terrain Master": {
       "name": "Mestre em Terreno",
-      "description": "<p>Você é capaz de se adaptar a seus arredores em qualquer terreno natural. Você pode passar 1 hora praticando em seu terreno atual para torná-lo seu terreno favorecido, substituindo temporariamente seu terreno favorecido atual. Se passar um dia inteiro fora do novo terreno favorecido, seu terreno favorecido reverte à sua escolha original feita quando você adquiriu o talento @UUID[Compendium.pf2e.feats-srd.Item.sgo7J9BVofBqwlsF]{Terreno Favorecido}.</p>",
+      "description": "<p>Você consegue se adaptar aos arredores em qualquer terreno natural. Você pode passar 1 hora praticando no terreno em que está para torná-lo seu terreno predileto, substituindo o atual temporariamente. Se passar um dia inteiro fora do novo terreno favorecido, seu terreno favorecido reverte à sua escolha original feita quando você adquiriu o talento @UUID[Compendium.pf2e.feats-srd.Item.sgo7J9BVofBqwlsF]{Terreno Favorecido}.</p>",
       "prerequisites": [
         {
           "value": "mestre em Sobrevivência"
@@ -59802,7 +59802,7 @@
     },
     "Sympathetic Strike": {
       "name": "Golpe Empático",
-      "description": "<p><strong>Frequência</strong> uma vez por rodada</p><hr /><p>Você reúne a magia de seu patrono em um de seus armamentos de bruxo, fazendo-o brilhar com runas, luz ou outro sinal distintivo de seu patrono.</p>\n<p>Faça um Golpe desarmado com um de seus armamentos de bruxo. Se acertar, você estabelece um vínculo simpático com o alvo, tornando mais fácil para seu patrono afetá-lo. Até o início do seu próximo turno, o alvo sofre –1 de penalidade de circunstância nos salvamentos contra seus hexágonos, ou –2 de penalidade se o Golpe acionador foi um acerto crítico.</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.qBTJYpopY3AwFFUJ]{Efeito: Golpe Simpático}</p>",
+      "description": "<p><strong>Frequência</strong> uma vez por rodada</p><hr /><p>Você reúne a magia do seu patrono em um dos seus armamentos de bruxo, fazendo-o brilhar com runas, luz ou outra coisa que represente seu patrono.</p>\n<p>Faça um Golpe desarmado com um dos seus armamentos de bruxo. Se acertar, você estabelece um elo empático com o alvo, tornando-o mais suscetível à magia do seu patrono. Até o início do seu próximo turno, o alvo sofre –1 de penalidade de circunstância em salvamentos contra os seus sortilégios (ou –2 de penalidade, se o Golpe acionador for um acerto crítico).</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.qBTJYpopY3AwFFUJ]{Efeito: Golpe Simpático}</p>",
       "prerequisites": [
         {
           "value": "Armamentos da Bruxa"
@@ -60751,7 +60751,7 @@
     },
     "Legendary Monster Hunter": {
       "name": "Caçador de Monstros Lendário",
-      "description": "<p>Seu conhecimento sobre monstros é tão impressionante que revela fraquezas gritantes em sua presa. Seu bônus de @UUID[Compendium.pf2e.feats-srd.Item.YTTJqRKH8QZl6al2]{Caçador de Monstros} (e o bônus de @UUID[Compendium.pf2e.feats-srd.Item.2yq3l8e2Vzz34yRV]{Rechaçar Monstros}, se você o tiver) aumenta de +1 para +2 para você e quaisquer aliados que se beneficiem.</p>",
+      "description": "<p>Seu conhecimento sobre monstros é tão impressionante que revela fraquezas gritantes em sua presa. Seu bônus de @UUID[Compendium.pf2e.feats-srd.Item.YTTJqRKH8QZl6al2]{Caçador de Monstros} (e o bônus de @UUID[Compendium.pf2e.feats-srd.Item.2yq3l8e2Vzz34yRV]{Rechaçar Monstros}, se houver) aumenta de +1 para +2 para você e para aliados que se beneficiarem dele.</p>",
       "prerequisites": [
         {
           "value": "lendário em Natureza"
@@ -61256,7 +61256,7 @@
     },
     "Peerless Warden": {
       "name": "Protetor Supremo",
-      "description": "<p>Seu domínio da magia primal lhe deu acesso aos maiores segredos da magia de guardião. Você recebe uma magia de guardião à sua escolha dentre as magias de guardião incomparável.</p>\n<p>@UUID[Compendium.pf2e.spells-srd.Item.tj86Rnq3QuQnDtG3]{Visão do Caçador}</p>\n<p>@UUID[Compendium.pf2e.spells-srd.Item.rtA3HRGoy7PQTOhq]{Transposição de Terreno}</p>\n<hr />\n<p><strong>Especial</strong> Você pode adquirir este talento várias vezes, escolhendo uma magia de guardião incomparável diferente a cada vez.</p>",
+      "description": "<p>Seu domínio sobre a magia primal lhe concedeu acesso aos maiores segredos da magia dos protetores. Você recebe uma magia de guardião à sua escolha dentre as magias de guardião incomparável.</p>\n<p>@UUID[Compendium.pf2e.spells-srd.Item.tj86Rnq3QuQnDtG3]{Visão do Caçador}</p>\n<p>@UUID[Compendium.pf2e.spells-srd.Item.rtA3HRGoy7PQTOhq]{Transposição de Terreno}</p>\n<hr />\n<p><strong>Especial</strong> Você pode selecionar este talento várias vezes, sempre escolhendo uma magia de protetor supremo diferente.</p>",
       "prerequisites": [
         {
           "value": "Guardião Iniciado"
@@ -62845,7 +62845,7 @@
       "source": "Pathfinder Lost Omens Tian Xia Character Guide"
     },
     "Adapted Cantrip": {
-      "name": "Truque Mágico Adaptado",
+      "name": "Truque Mágico Adaptado\b",
       "description": "<p>Através do estudo de diversas tradições mágicas, você alterou uma magia para adequá-la ao seu estilo de conjuração. Escolha um truque mágico de uma tradição mágica que não seja a sua. Se você prepara magias, pode escolher essa magia quando preparar seus truques mágicos, além das outras opções. Se tiver um repertório de magias, substitua um dos seus truques mágicos conhecidos pela magia escolhida. Você pode conjurar esse truque mágico como uma magia da tradição da sua classe.</p>\n<p>Se trocar ou retreinar esse truque mais tarde, você pode escolher o substituto a partir da mesma tradição alternativa ou de uma diferente.</p>",
       "prerequisites": [
         {
@@ -63010,7 +63010,7 @@
     },
     "Witch's Armaments": {
       "name": "Armamentos de Bruxo",
-      "description": "<p>O poder de seu patrono muda seu corpo para garantir que você nunca fique indefeso. Você recebe um dos ataques desarmados a seguir.</p>\n<ul>\n<li><strong>Unhas Sobrenaturais</strong> Suas unhas são sobrenaturalmente longas e afiadas. Você recebe um ataque desarmado de unhas que causa 1d6 de dano cortante, pertence ao grupo pugilato e possui os traços ágil e desarmado.</li>\n<li><strong>Dentes de Ferro</strong> Com um estalo da mandíbula, seus dentes se transformam em longas pontas metálicas. Você recebe um ataque desarmado de mandíbulas que causa 1d8 de dano perfurante e pertence ao grupo pugilato.</li>\n<li><strong>Cabelo Vivo</strong> Você pode instantaneamente fazer crescer ou encolher seu cabelo, sobrancelhas, barba ou bigode em até vários pés e manipular seu cabelo para usá-lo como arma, embora seu controle não seja refinado o suficiente para tarefas mais dextras. Você recebe um ataque desarmado de cabelo que causa 1d4 de dano contundente; pertence ao grupo pugilato; e possui os traços ágil, desarmar, acuidade, derrubar e desarmado.</li>\n</ul>\n<hr />\n<p><strong>Especial</strong> Você pode adquirir este talento mais de uma vez, recebendo um ataque desarmado diferente a cada vez.</p>",
+      "description": "<p>O poder do seu patrono altera o seu corpo para garantir que você nunca esteja indefeso. Você adquire um dos seguintes ataques desarmados, à sua escolha.</p>\n<ul>\n<li><strong>Unhas Sobrenaturais</strong> Suas unhas são sobrenaturalmente longas e afiadas. Você recebe um ataque desarmado de unhas que causa 1d6 de dano cortante, pertence ao grupo pugilato e possui os traços ágil e desarmado.</li>\n<li><strong>Dentes de Ferro</strong> Com um estalo da mandíbula, seus dentes se transformam em longas pontas metálicas. Você recebe um ataque desarmado de mandíbulas que causa 1d8 de dano perfurante e pertence ao grupo pugilato.</li>\n<li><strong>Cabelo Vivo</strong> Você pode instantaneamente fazer crescer ou encolher seu cabelo, sobrancelhas, barba ou bigode em até vários pés e manipular seu cabelo para usá-lo como arma, embora seu controle não seja refinado o suficiente para tarefas mais dextras. Você recebe um ataque desarmado de cabelo que causa 1d4 de dano contundente; pertence ao grupo pugilato; e possui os traços ágil, desarmar, acuidade, derrubar e desarmado.</li>\n</ul>\n<hr />\n<p><strong>Especial</strong> Você pode selecionar este talento mais de uma vez, sempre adquirindo um ataque desarmado diferente.</p>",
       "rules": [
         {
           "choices": [
@@ -66830,7 +66830,7 @@
     },
     "Major Lesson": {
       "name": "Lição Superior",
-      "description": "<p>Seu patrono concede a você segredos ainda maiores. Escolha uma lição maior, superior ou básica. Você recebe o sortilégio associado a ela, e seu familiar aprende a magia associada.</p>\n<hr />\n<p><strong>Especial</strong> Você pode selecionar este talento uma segunda vez se for de 14º nível ou maior, e uma terceira vez se for de 18º nível ou maior. Escolha uma lição diferente a cada vez.</p>",
+      "description": "<p>Seu patrono lhe concede segredos ainda mais profundos. Escolha uma lição básica, maior ou superior da lista na página 115. Você recebe o sortilégio associado, e seu familiar aprende a magia associada.</p>\n<hr />\n<p><strong>Especial</strong> Você pode selecionar este talento uma segunda vez a partir do 14º nível, e uma terceira vez a partir do 18º nível. Escolha uma lição diferente a cada vez.</p>",
       "rules": [
         {
           "adjustName": false,
@@ -71819,7 +71819,7 @@
     },
     "Hunted Shot": {
       "name": "Tiro à Caça",
-      "description": "<p><strong>Requerimentos</strong> Você está empunhando uma arma à distância com recarga 0.</p><hr /><p>Você faz dois disparos rápidos contra aquele que caça. Faça dois Golpes contra sua presa caçada com a arma exigida. Se ambos atingirem a mesma criatura, combine seus danos para o propósito de resistências e fraquezas. Aplique sua penalidade por ataques múltiplos a cada Golpe normalmente.</p>",
+      "description": "<p><strong>Requerimentos</strong> Você está empunhando uma arma à distância com recarga 0.</p><hr /><p>Você faz dois disparos rápidos contra sua presa. Faça dois Golpes contra sua presa com a arma requerida. Se ambos atingirem a mesma criatura, some seus danos para propósito de resistências e fraquezas. Aplique sua penalidade por ataques múltiplos a cada Golpe, como o normal.</p>",
       "source": "Pathfinder Player Core"
     },
     "Usurp the Lunar Reins": {
@@ -71881,7 +71881,7 @@
     },
     "Swift Tracker": {
       "name": "Rastreador Rápido",
-      "description": "<p>Seus olhos aguçados captam sinais de passagem mesmo enquanto você se move. Você pode se mover com sua Velocidade total enquanto @UUID[Compendium.pf2e.actionspf2e.Item.EA5vuSgJfiHH7plD]{Rastreia}. Se tiver proficiência mestre em Sobrevivência, não precisa tentar um novo teste de Sobrevivência a cada hora enquanto Rastreia. Se tiver proficiência lendária em Sobrevivência, pode usar outra atividade de exploração enquanto Rastreia.</p>\n<p>Se jogar Sobrevivência para iniciativa enquanto rastreia sua presa caçada, quando começar seu primeiro turno do encontro, você pode Andar em direção à sua presa caçada como uma ação livre.</p>",
+      "description": "<p>Seus olhos afiados notam rastros mesmo enquanto você se move. Você pode se mover à sua Velocidade total enquanto @UUID[Compendium.pf2e.actionspf2e.Item.EA5vuSgJfiHH7plD]{Rastreia}. Se você for mestre em Sobrevivência, não precisa fazer um novo teste de Sobrevivência a cada hora enquanto Rastrear. Se for lendário em Sobrevivência, também pode usar outra atividade de exploração enquanto Rastreia.</p>\n<p>Se jogar Sobrevivência para a iniciativa enquanto estiver rastreando a presa caçada, no início do seu primeiro turno do encontro, você pode Andar em direção à presa como uma ação livre.</p>",
       "prerequisites": [
         {
           "value": "especialista em Sobrevivência"
@@ -72815,7 +72815,7 @@
     },
     "Animal Empathy": {
       "name": "Empatia com Animais",
-      "description": "<p>Você tem uma conexão com as criaturas do mundo natural que permite se comunicar com elas em um nível rudimentar. Você pode fazer perguntas a animais, receber respostas deles e usar a perícia Diplomacia com animais. Na maioria dos casos, animais selvagens lhe darão tempo para expor seu caso.</p>",
+      "description": "<p>Você tem uma conexão com as criaturas do mundo natural que lhe permite se comunicar com elas a um nível rudimentar. Você pode fazer perguntas, receber respostas e usar a perícia Diplomacia com animais. Na maioria dos casos, animais selvagens vão ao menos dar atenção ao que você tem a dizer.</p>",
       "source": "Pathfinder Player Core"
     },
     "Guardian Lion Roar": {
@@ -76687,7 +76687,7 @@
     },
     "Advanced Muse's Whispers": {
       "name": "Sussurros da Musa Avançados",
-      "description": "<p>Você recebe um talento de bardo. Para o propósito de cumprir seus pré-requisitos, seu nível de bardo é igual à metade do seu nível de personagem.</p>\n<hr />\n<p><strong>Especial</strong> Você pode selecionar este talento mais de uma vez. A cada vez que o seleciona, recebe outro talento de bardo.</p>",
+      "description": "<p>Você adquire um talento de bardo. Para o propósito de atender aos pré-requisitos do talento, seu nível de bardo é igual a metade do seu nível de personagem.</p>\n<hr />\n<p><strong>Especial</strong> Você pode selecionar este talento outras vezes. Sempre que fizer isso, você adquire outro talento de bardo.</p>",
       "prerequisites": [
         {
           "value": "Sussurros Básicos da Musa"
@@ -76697,7 +76697,7 @@
     },
     "Uplifting Overture": {
       "name": "Abertura Edificante",
-      "description": "<p>Você aprende o truque de composição @UUID[Compendium.pf2e.spells-srd.Item.f0Z5mqGA6Yu79B8x]{Abertura Edificante}, que auxilia as perícias de seus aliados com a natureza inspiradora de sua performance.</p>",
+      "description": "<p>Você adquire o truque mágico de composição @UUID[Compendium.pf2e.spells-srd.Item.f0Z5mqGA6Yu79B8x]{abertura edificante}, que auxilia as perícias de seus aliados com a essência inspiradora da sua performance.</p>",
       "prerequisites": [
         {
           "value": "musa maestro"
@@ -77372,7 +77372,7 @@
     },
     "Deadly Aim": {
       "name": "Mira Letal",
-      "description": "<p>Você mira nos pontos fracos de sua presa, tornando seu disparo mais difícil, mas causando mais dano se acertar. Faça um Golpe à distância contra sua presa caçada com -2 de penalidade. Você recebe +4 de bônus de circunstância no dano desse Golpe. Este bônus aumenta para +6 no 11º nível e +8 no 15º nível.</p>",
+      "description": "<p>Você mira nos pontos fracos de sua presa, tornando seu disparo mais difícil, mas causando mais dano se acertar. Faça um Golpe à distância contra sua presa caçada com –2 de penalidade. Você recebe +4 de bônus de circunstância no dano desse Golpe. Esse bônus aumenta para +6 no 11º nível e +8 no 15º nível.</p>",
       "prerequisites": [
         {
           "value": "especialização em armas"
@@ -80180,7 +80180,7 @@
     },
     "Familiar's Language": {
       "name": "Idioma de Familiar",
-      "description": "<p>Você aprendeu a falar com seu familiar e outras criaturas semelhantes a ele. Você pode fazer perguntas, receber respostas e usar a perícia Diplomacia com criaturas da mesma família de animais que seu familiar. Por exemplo, se seu familiar fosse um gato, você poderia receber os efeitos de @UUID[Compendium.pf2e.spells-srd.Item.BBvV7qoXGdw09q1C]{Falar com Animais} para quaisquer felinos (incluindo leopardos, leões, tigres, entre outros). Esta habilidade não os torna mais amigáveis que o normal. Se seu familiar algum dia mudar para uma criatura diferente, você não pode usar esta habilidade por 1 semana enquanto absorve o idioma de seu novo familiar.</p>\n<hr />\n<p><strong>Especial</strong> Este talento tem o traço correspondente à tradição de magias que você conjura (arcana, divina, ocultista ou primal).</p>",
+      "description": "<p>Você aprendeu a se comunicar com seu familiar e outras criaturas como ele. Você pode fazer perguntas, receber respostas e usar a perícia Diplomacia com criaturas da mesma família de animais do seu familiar. Por exemplo, se seu familiar for um gato, você poderia receber os efeitos de @UUID[Compendium.pf2e.spells-srd.Item.BBvV7qoXGdw09q1C]{falar com animais} com quaisquer felinos (incluindo leopardos, leões, tigres etc.). Esta habilidade não faz com que eles sejam mais amigáveis que o normal. Se o seu familiar mudar para uma criatura diferente, você não pode usar esta habilidade por 1 semana, enquanto aprende o idioma do seu novo familiar.</p>\n<hr />\n<p><strong>Especial</strong> Este talento tem o traço correspondente à tradição das magias que você conjura (arcana, divina, primal ou ocultista).</p>",
       "prerequisites": [
         {
           "value": "um familiar"
@@ -82224,7 +82224,7 @@
     },
     "Certain Strike": {
       "name": "Golpe Infalível",
-      "description": "<p>Mesmo quando não acerta em cheio, você ainda consegue desferir um golpe de raspão. Faça um Golpe corpo a corpo. Ele recebe o seguinte efeito de falha.</p>\n<p><strong>Falha</strong> Seu ataque causa qualquer dano que teria causado em um acerto, excluindo todos os dados de dano. (Isto remove dados de dano de runas de arma, magias e habilidades especiais, além dos dados de dano da arma.)</p>",
+      "description": "<p>Mesmo quando não acerta em cheio, você ainda atinge de raspão. Faça um Golpe corpo a corpo. Esse Golpe tem o efeito de falha a seguir.</p>\n<p><strong>Falha</strong> O ataque causa o dano de um acerto, mas usando apenas modificadores numéricos. (Isso remove os dados de dano da arma, bem como de runas, magias e habilidades especiais.)</p>",
       "source": "Pathfinder Player Core"
     },
     "Infinite Blades Celestial Arrow": {
@@ -85061,7 +85061,7 @@
     },
     "Initiate Warden": {
       "name": "Protetor Iniciado",
-      "description": "<p>Você treinou com uma das seitas de patrulheiros conhecidas como guardiões, que praticam um tipo especializado de magia primal. Você recebe à sua escolha uma magia de guardião dentre estas magias iniciais de guardião (ou outra à qual tenha acesso).</p>\n<p>@UUID[Compendium.pf2e.spells-srd.Item.IWUe32Y5k2QFd7YQ]{Arma Gravitacional}</p>\n<p>@UUID[Compendium.pf2e.spells-srd.Item.KIV2LqzS5KtqOItV]{Curar Companheiro}</p>\n<p>@UUID[Compendium.pf2e.spells-srd.Item.u2uSeH6YSbK1ajTy]{Couro Mágico}</p>\n<hr />\n<p><strong>Especial</strong> Você pode escolher este talento várias vezes, escolhendo uma magia inicial de guardião diferente a cada vez.</p>",
+      "description": "<p>Você treinou com um dos círculos de patrulheiros conhecido como os protetores, que praticam um tipo especializado de magia primal. Você recebe uma magia de protetor à sua escolha dentre as magias de protetor iniciado listadas na página 387 (ou outra à qual você tenha acesso).</p>\n<p>@UUID[Compendium.pf2e.spells-srd.Item.IWUe32Y5k2QFd7YQ]{Arma Gravitacional}</p>\n<p>@UUID[Compendium.pf2e.spells-srd.Item.KIV2LqzS5KtqOItV]{Curar Companheiro}</p>\n<p>@UUID[Compendium.pf2e.spells-srd.Item.u2uSeH6YSbK1ajTy]{Couro Mágico}</p>\n<hr />\n<p><strong>Especial</strong> Você pode selecionar este talento várias vezes, sempre escolhendo uma magia de protetor iniciado diferente.</p>",
       "source": "Pathfinder Player Core"
     },
     "Nimble Reprisal": {
@@ -85779,7 +85779,7 @@
     },
     "Advanced Warden": {
       "name": "Protetor Avançado",
-      "description": "<p>Você desbloqueia magias primais mais poderosas. Você recebe à sua escolha uma magia de guardião dentre as magias avançadas de guardião.</p>\n<p>@UUID[Compendium.pf2e.spells-srd.Item.vGEgI8e7AW6FQ3tP]{Característica Animalesca}</p>\n<p>@UUID[Compendium.pf2e.spells-srd.Item.8rj45fKzCFcB0fxs]{Aumentar Companheiro}</p>\n<p>@UUID[Compendium.pf2e.spells-srd.Item.GfrKNJ9pNeATiKCc]{Sorte do Caçador}</p>\n<p>@UUID[Compendium.pf2e.spells-srd.Item.RGBZrVRIEDb2G48h]{Bruma Abrandadora}</p>\n<hr />\n<p><strong>Especial</strong> Você pode escolher este talento várias vezes, escolhendo uma magia avançada de guardião diferente a cada vez.</p>",
+      "description": "<p>Você aprende magias primais mais poderosas. Você recebe à sua escolha uma magia de guardião dentre as magias avançadas de guardião.</p>\n<p>@UUID[Compendium.pf2e.spells-srd.Item.vGEgI8e7AW6FQ3tP]{Característica Animalesca}</p>\n<p>@UUID[Compendium.pf2e.spells-srd.Item.8rj45fKzCFcB0fxs]{Aumentar Companheiro}</p>\n<p>@UUID[Compendium.pf2e.spells-srd.Item.GfrKNJ9pNeATiKCc]{Sorte do Caçador}</p>\n<p>@UUID[Compendium.pf2e.spells-srd.Item.RGBZrVRIEDb2G48h]{Bruma Abrandadora}</p>\n<hr />\n<p><strong>Especial</strong> Você pode selecionar este talento várias vezes, sempre escolhendo uma magia de protetor avançado diferente.</p>",
       "prerequisites": [
         {
           "value": "Guardião Iniciado"
@@ -89788,7 +89788,7 @@
     },
     "Cast Down": {
       "name": "Subjugar",
-      "description": "<p>A força bruta da sua fé pode derrubar um inimigo. Se a próxima ação que você usar for conjurar @UUID[Compendium.pf2e.spells-srd.Item.wdA52JJnsuQWeyqz]{Ferir} ou @UUID[Compendium.pf2e.spells-srd.Item.rfZpqmj0AIIdkVIs]{Curar} para causar dano a uma criatura, o alvo é derrubado @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Caído} se sofrer qualquer dano da magia. Se o alvo falhar criticamente em seu salvamento contra a magia, ele também sofre uma penalidade de condição de –3 metros à sua Velocidade por 1 minuto.</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.Ve1CRFI8ikL6dqcL]{Efeito: Derrubar}</p>",
+      "description": "<p>A força da sua fé é capaz de derrubar um alvo ao chão. Se a sua próxima ação for conjurar @UUID[Compendium.pf2e.spells-srd.Item.rfZpqmj0AIIdkVIs]{curar} ou @UUID[Compendium.pf2e.spells-srd.Item.wdA52JJnsuQWeyqz]{ferir} para causar dano a uma criatura, o alvo cai @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{prostrado} se sofrer o dano da magia. Se o alvo obtiver uma falha crítica no teste de salvamento contra a magia, ele também sofre 3 metros (10 pés) de penalidade de estado na Velocidade por 1 minuto.</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.Ve1CRFI8ikL6dqcL]{Efeito: Derrubar}</p>",
       "prerequisites": [
         {
           "value": "fonte prejudicial ou fonte de cura"
@@ -93693,7 +93693,7 @@
     },
     "Reflexive Courage": {
       "name": "Coragem Reflexiva",
-      "description": "<p><strong>Acionamento</strong> Uma criatura ao seu alcance usa um efeito auditivo, ação de manuseio ou ação de movimento; faz um ataque à distância; ou sai de um quadrado durante uma ação de movimento dela.</p>\n<p><strong>Requerimentos</strong> Você está afetado por @UUID[Compendium.pf2e.spells-srd.Item.IAjvwqgiDr3qGYxY]{Antífona da Coragem}.</p>\n<hr />\n<p>Você brada um feroz chamado às armas, inspirando a si mesmo para atacar um inimigo. Faça um Golpe corpo a corpo contra a criatura acionadora. Se o ataque for um acerto crítico e o acionamento tiver sido uma ação de manuseio, você interrompe essa ação.</p>",
+      "description": "<p><strong>Acionamento</strong> Uma criatura ao seu alcance usa um efeito auditivo, ação de manuseio ou ação de movimento; faz um ataque à distância; ou sai de um quadrado durante uma ação de movimento dela.</p>\n<p><strong>Requerimentos</strong> Você está sob efeito de @UUID[Compendium.pf2e.spells-srd.Item.IAjvwqgiDr3qGYxY]{antífona da coragem}.</p>\n<hr />\n<p>Você brada um feroz chamado às armas, inspirando a si mesmo para atacar um inimigo. Faça um Golpe corpo a corpo contra a criatura acionadora. Se o ataque for um acerto crítico e o acionamento tiver sido uma ação de manuseio, você interrompe essa ação.</p>",
       "prerequisites": [
         {
           "value": "musa guerreira"
@@ -94052,7 +94052,7 @@
     },
     "Basic Witch Spellcasting": {
       "name": "Conjuração Básica de Bruxo",
-      "description": "<p>Você recebe os benefícios de @UUID[Compendium.pf2e.journals.JournalEntry.vx5FGEG34AxI2dow.JournalEntryPage.DOc3Pf8wmVxanTIv#basic-spellcasting-feat]{Talento de Conjuração Básica}. Cada vez que receber um espaço de magia de um novo ranque do arquétipo bruxa, adicione duas magias comuns desse ranque ao seu familiar.</p>",
+      "description": "<p>Você adquire os benefícios @UUID[Compendium.pf2e.journals.JournalEntry.vx5FGEG34AxI2dow.JournalEntryPage.DOc3Pf8wmVxanTIv#basic-spellcasting-feat]{de conjuração básica}. Sempre que adquirir um espaço de magia de um novo ranque através do arquétipo de bruxo, adicione duas magias comuns desse ranque ao seu familiar.</p>",
       "prerequisites": [
         {
           "value": "Dedicação de Bruxa"
@@ -95340,7 +95340,7 @@
     },
     "Warden's Step": {
       "name": "Passo do Guia",
-      "description": "<p>Você pode guiar seus aliados para se moverem silenciosamente pela natureza selvagem. Quando você @UUID[Compendium.pf2e.actionspf2e.Item.IE2nThCmoyhQA0Jn]{Evita Ser Notado} durante a exploração em terreno natural, você pode designar qualquer número dos seus aliados para ganharem os benefícios como se eles estivessem usando aquela atividade durante aquela exploração. Isso não exige ação da parte deles.</p>",
+      "description": "<p>Você consegue guiar seus aliados a se moverem silenciosamente pelos ermos. Quando @UUID[Compendium.pf2e.actionspf2e.Item.IE2nThCmoyhQA0Jn]{Evitar Detecção} durante uma exploração em terreno natural, você pode designar qualquer quantidade de aliados para receberem os benefícios como se estivessem usando essa atividade durante a exploração. Isso não exige ações da parte deles.</p>",
       "prerequisites": [
         {
           "value": "mestre em Furtividade"
@@ -95390,7 +95390,7 @@
     },
     "Witch's Bottle": {
       "name": "Frasco de Bruxo",
-      "description": "<p>Você gasta 10 minutos e 1 Ponto de Foco preparando uma poção especial contendo o poder de uma das suas bruxarias que visa uma criatura. Uma criatura que consome esta poção é visada pela bruxaria. Se a bruxaria tem uma duração sustentada e você tem @UUID[Compendium.pf2e.spells-srd.Item.YVK3JUkPVzHIeGXQ]{Gargalhar}, você pode conjurar <em>gargalhar</em> na garrafa logo antes de selá-la. Se você o fizer, a duração da bruxaria é estendida como se você tivesse conjurado gargalhar na rodada seguinte à conjuração da bruxaria (tipicamente isso estende a duração em 1 rodada). Sua gargalhada soa quando a poção é dessellada.</p>\n<p>Qualquer poção que você criar dessa forma perde seu poder na próxima vez que você fizer seus preparativos diários. Enquanto a poção está em sua posse, você pode torná-la inerte usando uma ação única que tem o traço concentração. Você não pode recuperar o Ponto de Foco que gastou para criar a poção (ou o Ponto de Foco que gastou para conjurar gargalhar) até que a poção seja consumida ou perca sua magia.</p>",
+      "description": "<p>Você gasta 1 Ponto de Foco e passa 10 minutos preparando uma poção especial que contém o poder de um dos seus sortilégios que tem uma criatura como alvo. A criatura que consumir essa poção torna-se alvo do sortilégio. Se a bruxaria tem uma duração sustentada e você tem @UUID[Compendium.pf2e.spells-srd.Item.YVK3JUkPVzHIeGXQ]{Gargalhar}, você pode conjurar <em>gargalhar</em> na garrafa logo antes de selá-la. Se fizer isso, a duração do sortilégio é estendida como se você tivesse conjurado cacarejo na rodada após ele ser conjurado (geralmente estendendo a duração em 1 rodada). Seu cacarejo ressoa quando a poção é aberta.</p>\n<p>Poções criadas dessa forma perdem o poder quando você fizer suas próximas preparações diárias. Enquanto a poção estiver em sua posse, você pode deixá-la inerte usando uma ação única com o traço concentração. Você não pode recuperar o Ponto de Foco gasto para criar a poção (ou o Ponto de Foco gasto para conjurar cacarejo) até que a poção seja consumida ou perca sua magia.</p>",
       "prerequisites": [
         {
           "value": "Caldeirão"
@@ -95498,7 +95498,7 @@
     },
     "Favored Prey": {
       "name": "Presa Predileta",
-      "description": "<p>Você estudou um tipo específico de criatura selvagem e pode caçá-la mais facilmente. Quando você adquire este talento, escolha animais, bestas, dragões, ou tanto fungos quanto plantas como sua presa favorita. Quando você joga iniciativa e pode ver um inimigo que pertence à categoria escolhida, você pode Caçar Presa como uma ação livre, designando aquele inimigo.</p>\n<p>Você pode usar esta ação livre mesmo que você ainda não tenha identificado a criatura com Recordar Conhecimento. O benefício não se aplica contra inimigos favoritos disfarçados de outras criaturas, e o Mestre determina se ele se aplica contra uma criatura disfarçada de presa favorita.</p>",
+      "description": "<p>Você estudou um tipo específico de criatura selvagem e consegue caçá-lo com mais facilidade. Quando adquirir este talento, escolha entre: animais, bestas, dragões ou fungos e plantas (ambos) como sua Presa Predileta. Quando jogar a iniciativa e puder ver pelo menos um inimigo que pertença à categoria escolhida, você pode Caçar Presa como uma ação livre, designando esse inimigo.</p>\n<p>Você pode usar essa ação livre mesmo se ainda não tiver identificado a criatura com Recordar Conhecimento. Esse benefício não se aplica a presas favoritas disfarçadas como outras criaturas, e o Mestre determina se ele se aplica a criaturas disfarçadas como sua Presa Predileta.</p>",
       "source": "Pathfinder Player Core"
     },
     "Feral Mending": {
@@ -95526,7 +95526,7 @@
     },
     "Warden's Boon": {
       "name": "Dádiva do Protetor",
-      "description": "<p>Você aponta vulnerabilidades presentes na sua presa caçada, concedendo os benefícios listados em @UUID[Compendium.pf2e.actionspf2e.Item.JYi4MnsdFu618hPm]{Caçar Presa} e o seu talento de caçador a um aliado até o final do próximo turno dele. Dependendo de você gritar ou usar gestos, esta ação ganha o traço auditivo ou visual.</p>",
+      "description": "<p>Você aponta as vulnerabilidades de sua presa caçada, concedendo os benefícios listados em @UUID[Compendium.pf2e.actionspf2e.Item.JYi4MnsdFu618hPm]{Caçar Presa} e na sua excelência. Dependendo de você gritar ou usar gestos, esta ação ganha o traço auditivo ou visual.</p>",
       "source": "Pathfinder Player Core"
     },
     "Powerful Shove": {
@@ -98118,7 +98118,7 @@
     },
     "Penetrating Shot": {
       "name": "Tiro Penetrante",
-      "description": "<p><strong>Requerimentos</strong> Você está empunhando uma arma à distância.</p>\n<hr />\n<p>Você dispara através de uma criatura interposta para acertar sua presa. Escolha um alvo que esteja dando cobertura menor à sua presa caçada. Faça um único Ataque à distância com a arma necessária contra o alvo escolhido e sua presa caçada. Este ataque ignora qualquer cobertura menor que o alvo escolhido fornece à sua presa caçada. Jogue o dano apenas uma vez, e aplique-o a cada criatura que você acertar. Um Disparo Penetrante conta como dois ataques para sua penalidade de ataque múltiplo.</p>",
+      "description": "<p><strong>Requerimentos</strong> Você está empunhando uma arma à distância.</p>\n<hr />\n<p>Seu tiro atravessa uma criatura que esteja no caminho entre você e sua presa. Escolha um alvo que esteja fornecendo cobertura menor à sua presa caçada. Faça um único Golpe à distância com a arma requerida contra ambos o alvo escolhido e sua presa caçada. Esse ataque ignora qualquer cobertura menor que o alvo escolhido esteja fornecendo à presa caçada. Jogue o dano apenas uma vez e aplique-o a cada criatura que você atingir. Um Tiro Penetrante conta como dois ataques para sua penalidade por ataques múltiplos.</p>",
       "source": "Pathfinder Player Core"
     },
     "One Among the Masses": {
@@ -98254,7 +98254,7 @@
     },
     "Dragon Shape": {
       "name": "Aspecto de Dragão",
-      "description": "<p>Você pode tomar a forma de algumas das criaturas mais temíveis do mundo. Adicione as formas listadas em @UUID[Compendium.pf2e.spells-srd.Item.5c692cCcTDXjSEzk]{Forma de Dragão} à sua lista de @UUID[Compendium.pf2e.spells-srd.Item.8RWfKConLYFZpQ9X]{Forma Indômita}. Sempre que você estiver polimorfizado em outra forma usando <em>forma indômita</em>, você ganha resistência 5 a contundente ou veneno, à sua escolha.</p>",
+      "description": "<p>Você consegue assumir o aspecto de uma das criaturas mais temíveis do mundo. Adicione os aspectos listados em @UUID[Compendium.pf2e.spells-srd.Item.5c692cCcTDXjSEzk]{forma de dragão} à sua lista de @UUID[Compendium.pf2e.spells-srd.Item.8RWfKConLYFZpQ9X]{forma indomável}. Sempre que você estiver polimorfizado em outra forma usando <em>forma indômita</em>, você ganha resistência 5 a contundente ou veneno, à sua escolha.</p>",
       "prerequisites": [
         {
           "value": "Forma Planadora"
@@ -99554,7 +99554,7 @@
       "source": "Pathfinder Dark Archive (Remastered)"
     },
     "Inspire Imitation": {
-      "name": "Inspirar Imitação",
+      "name": "Inspirar Imitação Talento 5",
       "description": "<p>Suas ações inspiram seus aliados a grandes conquistas. Sempre que obtiver sucesso critico em um teste de pericia, voce se qualifica automaticamente para usar a reacao @UUID[Compendium.pf2e.actionspf2e.Item.HCl3pzVefiv9ZKQW]{Auxiliar} ao tentar ajudar um aliado usando a mesma pericia, mesmo sem gastar uma acao para se preparar para isso.</p>",
       "source": "Pathfinder Player Core"
     },
@@ -100201,7 +100201,7 @@
     },
     "Greater Lesson": {
       "name": "Lição Maior",
-      "description": "<p>Seu patrono concede a você maior conhecimento. Escolha uma lição superior ou básica. Você ganha sua bruxaria associada, e seu familiar aprende a magia associada.</p>",
+      "description": "<p>Seu patrono lhe concede conhecimentos mais elevados. Escolha uma lição básica ou maior da lista na página 115. Você adquire o sortilégio associado, e seu familiar aprende a magia associada.</p>",
       "rules": [
         {
           "adjustName": false,
@@ -101916,7 +101916,7 @@
     },
     "Far Shot": {
       "name": "Tiro Longo",
-      "description": "<p>Sua experiência em campo lhe ensinou a focar sua pontaria à distância, aumentando sua precisão. Dobre os incrementos de alcance das suas armas.</p>",
+      "description": "<p>Sua experiência em campo lhe ensinou como focar sua mira à distância, aumentando sua precisão. Dobre os incrementos de distância da sua arma.</p>",
       "rules": [
         {
           "definition": [
@@ -105584,7 +105584,7 @@
     },
     "Agent of all Holds": {
       "name": "Agente de Todas as Fortalezas",
-      "description": "<p><strong>Acionamento</strong> Você falha criticamente em um teste de Diplomacia, Intimidação ou Performance.</p><hr /><p>Orcs por toda Belkzen reconhecem você como um guardião de saber honrado. Você é adepto em alavancar esse status e exibir suas tatuagens para resolver conflitos, mudar opiniões ou distrair outros de uma gafe. Você obtém uma falha no teste, em vez de uma falha crítica. Se o teste acionador foi feito contra uma criatura com o traço orc, você pode em vez disso adicionar o traço fortuna a esta habilidade e rejogar o teste, tratando qualquer falha crítica como uma falha.</p>",
+      "description": "<p><strong>Acionamento</strong> Você falha criticamente em um teste de Diplomacia, Intimidação ou Performance.</p><hr /><p>Orcs por toda Belkzen reconhecem você como um guardião de saber honrado. Você é adepto em alavancar esse status e exibir suas tatuagens para resolver conflitos, mudar opiniões ou distrair outros de uma gafe. Você obtém uma falha no teste, em vez de uma falha crítica. Se o teste acionador foi feito contra uma criatura com o traço orc, você pode em vez disso adicionar o traço fortúnio a esta habilidade e rejogar o teste, tratando qualquer falha crítica como uma falha.</p>",
       "prerequisites": [
         {
           "value": "Dedicação de Historiador Tatuado"
@@ -105968,7 +105968,7 @@
     },
     "Barreling Charge": {
       "name": "Investida Abalroante",
-      "description": "<p>Você avança em disparada, afastando os inimigos para alcançar seu adversário. Você Avança, tentando se mover pelos espaços dos seus inimigos. Jogue um teste de @Check[athletics|defense:fortitude] e compare o resultado à CD de Fortitude de cada criatura por cujo espaço você tenta se mover durante seu Avanço, movendo-se pelo espaço dela em um sucesso mas terminando seu movimento antes de entrar no espaço dela em uma falha. Você pode então Atacar, independentemente de como seu Avanço terminou. Você pode usar Investida Avassaladora para Escavar, Escalar, Voar ou Nadar em vez de Avançar se você tiver o tipo de movimento correspondente.</p>",
+      "description": "<p>Você avança, afastando os inimigos para alcançar seu alvo. Você Anda, tentando mover-se pelos espaços dos inimigos. Faça um teste de @Check[athletics|defense:fortitude] e compare o resultado com a CD de Fortitude de cada criatura cujo espaço você tentar atravessar enquanto Anda, movendo-se pelo espaço delas se for bem-sucedido, mas encerrando seu movimento antes de entrar no espaço dos inimigos, se falhar. Você então pode Golpear, independente de onde a ação de Andar encerrou. Você pode usar Investida Abalroante ao Escalar, Escavar, Nadar ou Voar, em vez de Andar, se tiver o tipo de movimento correspondente.</p>",
       "prerequisites": [
         {
           "value": "treinado em Atletismo"
@@ -108443,7 +108443,7 @@
     },
     "Greater Distracting Shot": {
       "name": "Tiro de Distração Maior",
-      "description": "<p>Até um único projétil pode desequilibrar seu inimigo, e ataques mais poderosos o deixam atordoado por mais tempo. Se você acertar sua presa caçada com uma arma à distância, ela fica @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Desprevenida} até o início do seu próximo turno. Se acertar criticamente sua presa ou acertá-la duas vezes no mesmo turno com uma arma à distância, ela fica desprevenida até o fim do seu próximo turno em vez disso.</p>",
+      "description": "<p>Você pode desequilibrar o inimigo com um único projétil, e ataques mais poderosos deixam o adversário abalado por mais tempo. Se você atingir a presa caçada com uma arma à distância, ela fica @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenida} até o início do seu próximo turno. Se você obtiver um acerto crítico contra sua presa usando uma arma à distância, ou acertá-la duas vezes no mesmo turno com uma arma à distância, em vez disso, ela fica desprevenida até o fim do seu próximo turno.</p>",
       "prerequisites": [
         {
           "value": "Disparo Distrativo"
@@ -111270,7 +111270,7 @@
     },
     "Double, Double": {
       "name": "Mais Fogo para a Panela",
-      "description": "<p>Para cada óleo ou poção temporário que você prepara durante seus preparativos diários, você prepara duas cópias dele. Isso permite que você prepare dois óleos ou poções temporários a cada dia, quatro se você tiver proficiência mestre em CD de magia, ou seis se você tiver proficiência lendária.</p>",
+      "description": "<p>Para cada óleo ou poção que preparar durante suas preparações diárias, duas unidades são preparadas. Isso lhe permite preparar dois óleos ou poções temporários por dia, quatro se você for mestre em CD de magia, ou seis se for lendário.</p>",
       "prerequisites": [
         {
           "value": "Caldeirão"
@@ -116312,7 +116312,7 @@
     },
     "Perfect Shot": {
       "name": "Tiro Perfeito",
-      "description": "<p><strong>Requerimentos</strong> Você está empunhando uma arma à distância carregada com recarga 1 ou maior, e não recarregou sua arma desde seu último turno.</p>\n<hr />\n<p>Depois de observar os movimentos do combate com intensidade e precisão incríveis, você dispara em sua presa no momento perfeito para causar dor máxima. Faça um Golpe à distância com a arma exigida contra sua presa caçada. Se acertar, o Golpe causa dano máximo. Após o Golpe, seu turno termina.</p>",
+      "description": "<p><strong>Requerimentos</strong> Você está empunhando uma arma à distância carregada com recarga 1 ou maior, e você não recarregou sua arma desde o seu turno anterior.</p>\n<hr />\n<p>Após observar os movimentos do combate com intensidade e precisão incríveis, você dispara contra sua presa no momento perfeito para causar o máximo de dor possível. Faça um Golpe à distância com a arma requerida contra sua presa caçada. Se acertar, o Golpe causa dano máximo. Após o Golpe, seu turno se encerra.</p>",
       "source": "Pathfinder Player Core"
     },
     "Blood Rising": {
@@ -116416,7 +116416,7 @@
     },
     "Vicious Debilitations": {
       "name": "Debilitações Ferozes",
-      "description": "<p>As debilitações que você distribui prejudicam seriamente seus adversários. Adicione as seguintes debilitações à lista que você pode escolher quando usa Golpe Debilitante.</p>\n<ul>\n<li><strong>Debilitação</strong> O alvo recebe fraqueza 5 a dano contundente, perfurante ou cortante, à sua escolha. @UUID[Compendium.pf2e.feat-effects.Item.Rgt9hH3W1oh9dvku]{Efeito: Debilitações Cruéis}</li>\n<li><strong>Debilitação</strong> O alvo fica @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Desajeitado 1}.</li>\n</ul>",
+      "description": "<p>Suas debilitações prejudicam gravemente seus inimigos. Adicione as seguintes debilitações à lista de opções disponíveis para o seu Golpe Debilitante.</p>\n<ul>\n<li><strong>Debilitação</strong> O alvo recebe fraqueza 5 a dano contundente, perfurante ou cortante, à sua escolha. @UUID[Compendium.pf2e.feat-effects.Item.Rgt9hH3W1oh9dvku]{Efeito: Debilitações Cruéis}</li>\n<li><strong>Debilitação</strong> O alvo fica @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Desajeitado 1}.</li>\n</ul>",
       "prerequisites": [
         {
           "value": "esquema de rufião"
@@ -118947,7 +118947,7 @@
     },
     "Ocular Flesh": {
       "name": "Carne Ocular",
-      "description": "<p>Você cria um globo ocular de carne do tamanho de uma bola de gude. Você pode usar uma ação única, que possui o traço concentração, para enxergar através de qualquer um de seus globos oculares até o início de seu próximo turno. Um globo ocular pode ser manuseado como uma bola de gude, podendo ser rolado ou arremessado, por exemplo. Ele também pode ser fixado a uma superfície, como uma parede, com 1 minuto de trabalho. Um globo ocular dura 24 horas, e você pode manter um total de três globos oculares a qualquer momento. Criar um quarto destrói o globo ocular mais antigo.</p>\n<p>Os globos oculares são muito pequenos, mas fáceis de perceber. Uma criatura que esteja ativamente usando @UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{Buscar} ou @UUID[Compendium.pf2e.actionspf2e.Item.TiNDYUGlMmxzxBYU]{Procurar} encontra um globo ocular automaticamente. Eles também são pouco resistentes e podem ser destruídos com uma ação Interagir.</p>"
+      "description": "<p>Você cria um globo ocular de carne do tamanho de uma bola de gude. Você pode usar uma ação única, que possui o traço concentração, para enxergar através de qualquer um de seus globos oculares até o início de seu próximo turno. Um globo ocular pode ser manuseado como uma bola de gude, podendo ser jogado ou arremessado, por exemplo. Ele também pode ser fixado a uma superfície, como uma parede, com 1 minuto de trabalho. Um globo ocular dura 24 horas, e você pode manter um total de três globos oculares a qualquer momento. Criar um quarto destrói o globo ocular mais antigo.</p>\n<p>Os globos oculares são muito pequenos, mas fáceis de perceber. Uma criatura que esteja ativamente usando @UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{Buscar} ou @UUID[Compendium.pf2e.actionspf2e.Item.TiNDYUGlMmxzxBYU]{Procurar} encontra um globo ocular automaticamente. Eles também são pouco resistentes e podem ser destruídos com uma ação Interagir.</p>"
     },
     "One With the Earth": {
       "name": "Uno com a Terra",
@@ -119909,7 +119909,7 @@
     },
     "Swiping Trace": {
       "name": "Traçado em Varredura",
-      "description": "<p>Você prepara uma runa na ponta de sua arma para transferi-la a seus inimigos. Faça um Golpe corpo a corpo e compare o teste de ataque à CA de até dois inimigos em seu alcance corpo a corpo. Role o dano apenas uma vez e aplique-o a cada criatura que acertar. Você pode @UUID[Compendium.pf2e.actionspf2e.Item.WcpJPssJB98lsdI5]{Traçar uma Runa} em cada criatura que acertar e à qual causar dano, mas a runa deve ser a mesma. Um Traçado em Varredura conta como dois ataques para sua penalidade por ataques múltiplos.</p>\n<p>Se estiver usando uma arma com o traço amplitude, o bônus dela se aplica ao seu ataque de Traçado em Varredura.</p>"
+      "description": "<p>Você prepara uma runa na ponta de sua arma para transferi-la a seus inimigos. Faça um Golpe corpo a corpo e compare o teste de ataque à CA de até dois inimigos em seu alcance corpo a corpo. Jogue o dano apenas uma vez e aplique-o a cada criatura que acertar. Você pode @UUID[Compendium.pf2e.actionspf2e.Item.WcpJPssJB98lsdI5]{Traçar uma Runa} em cada criatura que acertar e à qual causar dano, mas a runa deve ser a mesma. Um Traçado em Varredura conta como dois ataques para sua penalidade por ataques múltiplos.</p>\n<p>Se estiver usando uma arma com o traço amplitude, o bônus dela se aplica ao seu ataque de Traçado em Varredura.</p>"
     },
     "Symphony of Agony": {
       "name": "Sinfonia de Agonia",

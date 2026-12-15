@@ -203,7 +203,7 @@
         },
         "action->Steady Balance": {
           "name": "Equilíbrio Estável",
-          "description": "<p>Quando o acrobata obtém um sucesso em um teste de Acrobatismo, ele obtém um sucesso crítico em vez disso.</p>\n<p>Ele não fica @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenido} ao tentar @UUID[Compendium.pf2e.actionspf2e.Item.M76ycLAqHoAgbcej]{Equilibrar} e pode tentar um teste de Acrobatismo em vez de um salvamento de Reflexos para @UUID[Compendium.pf2e.actionspf2e.Item.3yoajuKjwHZ9ApUY]{Segurar Beirada}.</p>"
+          "description": "<p>Quando o acrobata obtém um sucesso em um teste de Acrobatismo, ele obtém um sucesso crítico em vez disso.</p>\n<p>Ele não fica @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenido} ao tentar @UUID[Compendium.pf2e.actionspf2e.Item.M76ycLAqHoAgbcej]{Equilibrar-se} e pode tentar um teste de Acrobatismo em vez de um salvamento de Reflexos para @UUID[Compendium.pf2e.actionspf2e.Item.3yoajuKjwHZ9ApUY]{Segurar Beirada}.</p>"
         },
         "action->Cat Fall": {
           "name": "Queda do Gato",
@@ -689,7 +689,7 @@
         },
         "action->Bandit's Ambush": {
           "name": "Emboscada do Bandido",
-          "description": "<p>Quando o bandido rola iniciativa usando Dissimulação ou Furtividade, ele pode tentar [[/act demoralize]] uma criatura como uma ação livre.</p>"
+          "description": "<p>Quando o bandido joga iniciativa usando Dissimulação ou Furtividade, ele pode tentar [[/act demoralize]] uma criatura como uma ação livre.</p>"
         },
         "action->Dread Striker": {
           "name": "Golpeador Pavoroso",
@@ -716,7 +716,7 @@
         },
         "action->Sudden Ambush": {
           "name": "Emboscada Súbita",
-          "description": "<p>Quando a tropa rola iniciativa usando Dissimulação ou Furtividade, ela pode usar Parados e Passem Tudo! como uma ação livre.</p>"
+          "description": "<p>Quando a tropa joga iniciativa usando Dissimulação ou Furtividade, ela pode usar Parados e Passem Tudo! como uma ação livre.</p>"
         },
         "action->Troop Defenses": {
           "name": "Defesas de Tropa",
@@ -3089,7 +3089,7 @@
         },
         "action->Vigilant Vantage": {
           "name": "Posição Vigilante",
-          "description": "<p>O oficial montado [[/act seek]]{Busca} ou @UUID[Compendium.pf2e.actionspf2e.Item.sn2hIy1iIJX9Vpgj]{Aponta} um alvo. Ele pode Interagir para sacar um item ou @UUID[Compendium.pf2e.actionspf2e.Item.q9nbyIF0PEBqMtYe]{Comandar um Animal} para se aproximar do alvo ou atacá-lo.</p>"
+          "description": "<p>O oficial montado [[/act seek]]{Busca} ou @UUID[Compendium.pf2e.actionspf2e.Item.sn2hIy1iIJX9Vpgj]{Aponta} um alvo. Ele pode Interagir para sacar um item ou @UUID[Compendium.pf2e.actionspf2e.Item.q9nbyIF0PEBqMtYe]{Comandar Animal} para se aproximar do alvo ou atacá-lo.</p>"
         },
         "lore->Settlement Lore": {
           "name": "Saber de Assentamentos"
@@ -3309,7 +3309,7 @@
         },
         "action->Deceiver's Surprise": {
           "name": "Surpresa do Enganador",
-          "description": "<p>No primeiro turno de combate, se o falso sacerdote rolar Dissimulação ou Performance para iniciativa, criaturas que ainda não agiram ficam @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Desprevenidas} contra o falso sacerdote.</p>"
+          "description": "<p>No primeiro turno de combate, se o falso sacerdote jogar Dissimulação ou Performance para iniciativa, criaturas que ainda não agiram ficam @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Desprevenidas} contra o falso sacerdote.</p>"
         },
         "action->Fickle Prophecy": {
           "name": "Profecia Inconstante",
@@ -3509,7 +3509,7 @@
         },
         "action->Dramatic Entrance": {
           "name": "Entrada Dramática",
-          "description": "<p><strong>Acionamento</strong> O ladrão extravagante rola iniciativa</p>\n<hr />\n<p><strong>Efeito</strong> O ladrão extravagante atrai todos os olhares para si. Ele tenta um teste de @Check[performance|defense:will], comparando o resultado à CD de Vontade de qualquer quantidade de criaturas a até 36 metros (120 pés). Cada criatura contra a qual o ladrão obtiver sucesso fica @UUID[Compendium.pf2e.conditionitems.Item.AdPVz7rbaVSRxHFg]{Fascinada} por ele até o final do próximo turno do ladrão.</p>"
+          "description": "<p><strong>Acionamento</strong> O ladrão extravagante joga iniciativa</p>\n<hr />\n<p><strong>Efeito</strong> O ladrão extravagante atrai todos os olhares para si. Ele tenta um teste de @Check[performance|defense:will], comparando o resultado à CD de Vontade de qualquer quantidade de criaturas a até 36 metros (120 pés). Cada criatura contra a qual o ladrão obtiver sucesso fica @UUID[Compendium.pf2e.conditionitems.Item.AdPVz7rbaVSRxHFg]{Fascinada} por ele até o final do próximo turno do ladrão.</p>"
         },
         "action->I Say When I'm Here": {
           "name": "Eu Decido Quando Apareço",
@@ -3564,7 +3564,7 @@
         },
         "action->Flesh Mutation": {
           "name": "Mutação da Carne",
-          "description": "<p>Uma criatura feita de carne atingida por um Golpe de preparado de mutação da carne sofre uma mutação aleatória, determinada rolando 1d4 e consultando a lista abaixo. A criatura tenta um salvamento de @Check[fortitude|dc:25] ao final de cada um de seus turnos, encerrando a mutação em um sucesso. Uma criatura que sofrer uma mutação fica temporariamente imune a mutação da carne por 1 dia.</p>\n<p><strong>1 Carne Esponjosa</strong> A criatura tem fraqueza 5 a dano físico.</p>\n<p><strong>2 Sangue Cáustico</strong> A criatura sofre 2d4 de dano persistente de ácido que não pode ser removido normalmente, mas termina quando a mutação termina.</p>\n<p><strong>3 Olhos Brotando</strong> A criatura fica @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{Ofuscada}, mas também fica imune a flanqueamento.</p>\n<p><strong>4 Mente Mutante</strong> A criatura fica @UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{Confusa}. Ela ainda pode se recuperar conforme indicado na condição, mas, se o fizer, permanece @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Desprevenida} até a mutação terminar.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.5w675gmnZqbND0mt]{Efeito: Mutação da Carne}</p>"
+          "description": "<p>Uma criatura feita de carne atingida por um Golpe de preparado de mutação da carne sofre uma mutação aleatória, determinada jogando 1d4 e consultando a lista abaixo. A criatura tenta um salvamento de @Check[fortitude|dc:25] ao final de cada um de seus turnos, encerrando a mutação em um sucesso. Uma criatura que sofrer uma mutação fica temporariamente imune a mutação da carne por 1 dia.</p>\n<p><strong>1 Carne Esponjosa</strong> A criatura tem fraqueza 5 a dano físico.</p>\n<p><strong>2 Sangue Cáustico</strong> A criatura sofre 2d4 de dano persistente de ácido que não pode ser removido normalmente, mas termina quando a mutação termina.</p>\n<p><strong>3 Olhos Brotando</strong> A criatura fica @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{Ofuscada}, mas também fica imune a flanqueamento.</p>\n<p><strong>4 Mente Mutante</strong> A criatura fica @UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{Confusa}. Ela ainda pode se recuperar conforme indicado na condição, mas, se o fizer, permanece @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Desprevenida} até a mutação terminar.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.5w675gmnZqbND0mt]{Efeito: Mutação da Carne}</p>"
         },
         "action->Restore My Masterpiece": {
           "name": "Restaurar Minha Obra-Prima",
@@ -4596,7 +4596,7 @@
         },
         "action->Distracting Escape": {
           "name": "Fuga com Distração",
-          "description": "<p><strong>Frequência</strong> uma vez por turno de combate</p>\n<hr />\n<p><strong>Efeito</strong> Contrabandistas são bem-sucedidos porque só agem depois de desviar a atenção dos outros. O contrabandista [[/act create-a-diversion]]{Cria uma Distração}. Se ficar @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{escondido} para pelo menos uma criatura, ele pode então @UUID[Compendium.pf2e.actionspf2e.Item.VMozDqMMuK5kpoX4]{Esgueirar}.</p>"
+          "description": "<p><strong>Frequência</strong> uma vez por turno de combate</p>\n<hr />\n<p><strong>Efeito</strong> Contrabandistas são bem-sucedidos porque só agem depois de desviar a atenção dos outros. O contrabandista [[/act create-a-diversion]]{Cria uma Distração}. Se ficar @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{escondido} para pelo menos uma criatura, ele pode então @UUID[Compendium.pf2e.actionspf2e.Item.VMozDqMMuK5kpoX4]{Esgueirar-se}.</p>"
         },
         "action->Hidden Pockets": {
           "name": "Bolsos Escondidos",
@@ -6617,7 +6617,7 @@
       "publicNotes": "<p>Montanhistas costumam viajar sozinhos, mas alguns guiam expedições por terrenos perigosos.</p>\n<hr />\n<p>Exploradores costumam ser bem equipados e bem treinados para enfrentar qualquer tipo de perigo e estão ansiosos para guiar outras pessoas por regiões selvagens.</p>",
       "skillSpecialAcrobatics": {
         "0": {
-          "label": "para Equilibrar em gelo escorregadio"
+          "label": "para Equilibrar-se em gelo escorregadio"
         }
       },
       "speed": "passagem ártica",
@@ -6650,11 +6650,11 @@
         },
         "action->Experienced Steps": {
           "name": "Passos Experientes",
-          "description": "<p>Um montanhista não é impedido por terreno difícil causado por neve ou gelo. Ele recebe +2 de bônus de circunstância em testes de Acrobatismo para @UUID[Compendium.pf2e.actionspf2e.Item.M76ycLAqHoAgbcej]{Equilibrar} em gelo escorregadio.</p>"
+          "description": "<p>Um montanhista não é impedido por terreno difícil causado por neve ou gelo. Ele recebe +2 de bônus de circunstância em testes de Acrobatismo para @UUID[Compendium.pf2e.actionspf2e.Item.M76ycLAqHoAgbcej]{Equilibrar-se} em gelo escorregadio.</p>"
         },
         "action->Lost My Footing": {
           "name": "Perdi o Equilíbrio",
-          "description": "<p><strong>Frequência</strong> uma vez por dia</p>\n<p><strong>Acionamento</strong> O montanhista sofre uma falha crítica em um teste para @UUID[Compendium.pf2e.actionspf2e.Item.M76ycLAqHoAgbcej]{Equilibrar} ou Escalar</p>\n<hr />\n<p><strong>Efeito</strong> Graças ao treinamento, o montanhista consegue se segurar, melhorando o resultado do teste de uma falha crítica para uma falha.</p>"
+          "description": "<p><strong>Frequência</strong> uma vez por dia</p>\n<p><strong>Acionamento</strong> O montanhista sofre uma falha crítica em um teste para @UUID[Compendium.pf2e.actionspf2e.Item.M76ycLAqHoAgbcej]{Equilibrar-se} ou Escalar</p>\n<hr />\n<p><strong>Efeito</strong> Graças ao treinamento, o montanhista consegue se segurar, melhorando o resultado do teste de uma falha crítica para uma falha.</p>"
         },
         "action->Professional Climber": {
           "name": "Escalador Profissional",
@@ -6665,7 +6665,7 @@
           "description": "<p><strong>Requerimentos</strong> Uma criatura está indetectada por um ou mais aliados do montanhista, mas é observada por ele</p>\n<hr />\n<p><strong>Efeito</strong> O montanhista Aponta um inimigo e faz um Golpe contra ele.</p>"
         },
         "action->Tuck and Roll": {
-          "name": "Encolher e Rolar",
+          "name": "Encolher e Jogar",
           "description": "<p>Durante uma avalanche, o montanhista recebe +2 de bônus de circunstância em seu salvamento de Reflexos contra dano contundente e desastres naturais.</p>"
         },
         "action->Arctic Passage": {
@@ -7115,7 +7115,7 @@
         },
         "action->Guard's Parry": {
           "name": "Aparagem do Guarda",
-          "description": "<p><strong>Acionamento</strong> Uma criatura ataca o soberano do guarda do palácio, e o soberano está ao alcance corpo a corpo do guarda</p>\n<hr />\n<p><strong>Efeito</strong> O soberano recebe +2 de bônus de circunstância na CA contra o ataque acionador, e o guarda do palácio recebe +2 de bônus de circunstância em testes de ataque e rolagens de dano até o final do próximo turno dele.</p>\n<hr />\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.vGW3GPd2HO2ecgJX]{Efeito: Aparagem do Guarda (Guarda)}</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.57gVKu4lxbGhBpQf]{Efeito: Aparagem do Guarda (Soberano)}</p>"
+          "description": "<p><strong>Acionamento</strong> Uma criatura ataca o soberano do guarda do palácio, e o soberano está ao alcance corpo a corpo do guarda</p>\n<hr />\n<p><strong>Efeito</strong> O soberano recebe +2 de bônus de circunstância na CA contra o ataque acionador, e o guarda do palácio recebe +2 de bônus de circunstância em testes de ataque e jogadas de dano até o final do próximo turno dele.</p>\n<hr />\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.vGW3GPd2HO2ecgJX]{Efeito: Aparagem do Guarda (Guarda)}</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.57gVKu4lxbGhBpQf]{Efeito: Aparagem do Guarda (Soberano)}</p>"
         },
         "action->Crowd Control": {
           "name": "Controle de Multidões",
@@ -7204,7 +7204,7 @@
         },
         "action->Healing Hands": {
           "name": "Mãos Curandeiras",
-          "description": "<p>Quando o curandeiro inigualável conjura @UUID[Compendium.pf2e.spells-srd.Item.rfZpqmj0AIIdkVIs]{Curar}, ele rola d10 em vez de d8.</p>"
+          "description": "<p>Quando o curandeiro inigualável conjura @UUID[Compendium.pf2e.spells-srd.Item.rfZpqmj0AIIdkVIs]{Curar}, ele joga d10 em vez de d8.</p>"
         }
       }
     },
@@ -7229,7 +7229,7 @@
         },
         "action->Agonizing Drive": {
           "name": "Ímpeto Agonizante",
-          "description": "<p>O penitente ignora a penalidade em testes de ataque por estar @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Assustado} e recebe um bônus de estado em rolagens de dano igual ao seu valor de assustado.</p>"
+          "description": "<p>O penitente ignora a penalidade em testes de ataque por estar @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Assustado} e recebe um bônus de estado em jogadas de dano igual ao seu valor de assustado.</p>"
         },
         "action->Repentant Defiance": {
           "name": "Desafio Penitente",
@@ -8434,7 +8434,7 @@
         },
         "action->Signal the Advance!": {
           "name": "Sinalizar o Avanço!",
-          "description": "<p>O porta-estandarte ergue sua bandeira para o céu, sinalizando para seus aliados avançarem. Cada aliado afetado pela aura inspiradora pode usar uma reação para Levantar, Dar um Passo ou Andar.</p>"
+          "description": "<p>O porta-estandarte ergue sua bandeira para o céu, sinalizando para seus aliados avançarem. Cada aliado afetado pela aura inspiradora pode usar uma reação para Levantar-se, Dar um Passo ou Andar.</p>"
         },
         "action->Stay in the Fight!": {
           "name": "Continuem Lutando!",
@@ -8498,7 +8498,7 @@
         },
         "action->Depth Charge": {
           "name": "Carga de Profundidade",
-          "description": "<p>O saqueador aciona uma válvula de escape em seu traje, liberando uma onda de pressão que causa @Damage[3d6[sonic],3d6[bludgeoning]|options:area-damage] de dano (salvamento básico de @Check[fortitude|dc:22|basic|options:area-effect]) a todas as criaturas em uma @Template[type:emanation|distance:10]{emanação de 3 metros (10 pés)}. Criaturas que falharem no salvamento sofrem –2 de penalidade de circunstância em testes de Acrobatismo para @UUID[Compendium.pf2e.actionspf2e.Item.M76ycLAqHoAgbcej]{Equilibrar} e de Atletismo para @UUID[Compendium.pf2e.actionspf2e.Item.c8TGiZ48ygoSPofx]{Nadar} por 1 minuto, pois seu ouvido interno é afetado. Criaturas que obtiverem uma falha crítica no salvamento também ficam @UUID[Compendium.pf2e.conditionitems.Item.9PR9y0bi4JPKnHPR]{ensurdecidas} por 1 minuto. O saqueador não pode usar Carga de Profundidade novamente por [[/gmr 1d4 #Recharge Depth Charge]]{1d4 turnos de combate}.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.cs9UyOf4D3hh7cDG]{Efeito: Carga de Profundidade}</p>"
+          "description": "<p>O saqueador aciona uma válvula de escape em seu traje, liberando uma onda de pressão que causa @Damage[3d6[sonic],3d6[bludgeoning]|options:area-damage] de dano (salvamento básico de @Check[fortitude|dc:22|basic|options:area-effect]) a todas as criaturas em uma @Template[type:emanation|distance:10]{emanação de 3 metros (10 pés)}. Criaturas que falharem no salvamento sofrem –2 de penalidade de circunstância em testes de Acrobatismo para @UUID[Compendium.pf2e.actionspf2e.Item.M76ycLAqHoAgbcej]{Equilibrar-se} e de Atletismo para @UUID[Compendium.pf2e.actionspf2e.Item.c8TGiZ48ygoSPofx]{Nadar} por 1 minuto, pois seu ouvido interno é afetado. Criaturas que obtiverem uma falha crítica no salvamento também ficam @UUID[Compendium.pf2e.conditionitems.Item.9PR9y0bi4JPKnHPR]{ensurdecidas} por 1 minuto. O saqueador não pode usar Carga de Profundidade novamente por [[/gmr 1d4 #Recharge Depth Charge]]{1d4 turnos de combate}.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.cs9UyOf4D3hh7cDG]{Efeito: Carga de Profundidade}</p>"
         },
         "action->Retract": {
           "name": "Recolher",

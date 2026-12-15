@@ -126,24 +126,24 @@
       }
     },
     "Adamant Sentinel": {
-      "name": "Sentinela de Adamante",
+      "name": "Sentinela de Adamantino",
       "hpDetails": "modo de reparo",
-      "publicNotes": "<p>Feitos de um metal quase indestrutível e extremamente raro, sentinelas de adamante só podem ser destruídos pelos adversários mais poderosos. Manufaturar um sentinela de adamante exige uma quantidade tão grande de adamante que reuni-la geralmente requer organizar uma expedição de mineração a um planeta distante, ao Plano da Terra ou a um Plano Externo.</p>",
+      "publicNotes": "<p>Feitos de um metal quase indestrutível e extremamente raro, sentinelas de adamantino só podem ser destruídos pelos adversários mais poderosos. Manufaturar um sentinela de adamantino exige uma quantidade tão grande de adamantino que reuni-la geralmente requer organizar uma expedição de mineração a um planeta distante, ao Plano da Terra ou a um Plano Externo.</p>",
       "items": {
         "strike-melee->Fist": {
           "name": "Punho"
         },
         "action->Repair Mode": {
           "name": "Modo de Reparo",
-          "description": "<p>Quando o sentinela de adamante chega a 0 PV, ele não é destruído. Em vez disso, entra em modo de reparo, durante o qual fica @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{desacelerado 1}, não pode usar reações e pode executar somente a ação Autorreparo. Quando tiver mais de 30 PV, ele pode usar qualquer tipo de ação e pode usar reações, embora permaneça desacelerado 1 e não possa usar nenhuma reação até o início de seu próximo turno. Se um acerto crítico com uma arma de adamante @UUID[Compendium.pf2e.equipment-srd.Item.6xaxxKfvXED6LfIY]{Vorpal} reduzir o sentinela a 0 PV, ou se uma arma dessas o acertar quando ele já estiver com 0 PV, o sentinela é destruído.</p>"
+          "description": "<p>Quando o sentinela de adamantino chega a 0 PV, ele não é destruído. Em vez disso, entra em modo de reparo, durante o qual fica @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{desacelerado 1}, não pode usar reações e pode executar somente a ação Autorreparo. Quando tiver mais de 30 PV, ele pode usar qualquer tipo de ação e pode usar reações, embora permaneça desacelerado 1 e não possa usar nenhuma reação até o início de seu próximo turno. Se um acerto crítico com uma arma de adamantino @UUID[Compendium.pf2e.equipment-srd.Item.6xaxxKfvXED6LfIY]{Vorpal} reduzir o sentinela a 0 PV, ou se uma arma dessas o acertar quando ele já estiver com 0 PV, o sentinela é destruído.</p>"
         },
         "action->Destructive Strike": {
           "name": "Golpe Destrutivo",
-          "description": "<p>Em um acerto crítico, o Golpe de punho do sentinela de adamante quebra a armadura do alvo, se houver, além de causar dano ao alvo. Se o alvo estiver com um escudo erguido, o sentinela quebra o escudo em vez disso.</p>"
+          "description": "<p>Em um acerto crítico, o Golpe de punho do sentinela de adamantino quebra a armadura do alvo, se houver, além de causar dano ao alvo. Se o alvo estiver com um escudo erguido, o sentinela quebra o escudo em vez disso.</p>"
         },
         "action->Inexorable March": {
           "name": "Marcha Inexorável",
-          "description": "<p>O sentinela de adamante Anda até seu Deslocamento, empurrando para trás cada criatura em cujo espaço entrar e causando dano a elas se tentarem impedir seu movimento. Uma criatura pode tentar barrar sua passagem tentando um salvamento de @Check[fortitude|dc:45|options:damaging-effect].</p>\n<hr />\n<p><strong>Sucesso Crítico</strong> O sentinela interrompe seu movimento e não pode entrar no quadrado da criatura.</p>\n<p><strong>Sucesso</strong> Como sucesso crítico, mas a criatura que resiste sofre @Damage[(3d10+17)[bludgeoning]] de dano.</p>\n<p><strong>Falha</strong> A criatura que resiste sofre @Damage[(3d10+17)[bludgeoning]] de dano e sua armadura, se houver, fica quebrada. Se a criatura que resiste estiver com um escudo erguido, o sentinela quebra o escudo em vez disso.</p>"
+          "description": "<p>O sentinela de adamantino Anda até seu Deslocamento, empurrando para trás cada criatura em cujo espaço entrar e causando dano a elas se tentarem impedir seu movimento. Uma criatura pode tentar barrar sua passagem tentando um salvamento de @Check[fortitude|dc:45|options:damaging-effect].</p>\n<hr />\n<p><strong>Sucesso Crítico</strong> O sentinela interrompe seu movimento e não pode entrar no quadrado da criatura.</p>\n<p><strong>Sucesso</strong> Como sucesso crítico, mas a criatura que resiste sofre @Damage[(3d10+17)[bludgeoning]] de dano.</p>\n<p><strong>Falha</strong> A criatura que resiste sofre @Damage[(3d10+17)[bludgeoning]] de dano e sua armadura, se houver, fica quebrada. Se a criatura que resiste estiver com um escudo erguido, o sentinela quebra o escudo em vez disso.</p>"
         },
         "action->Self-Repair": {
           "name": "Autorreparo",
@@ -578,7 +578,7 @@
     },
     "Animated Colossus": {
       "name": "Colosso Animado",
-      "acDetails": "(35 quando quebrado); armadura de constructo",
+      "acDetails": "(35 quando quebrado); armadura de construto",
       "publicNotes": "<p>Animar uma estátua de 30 metros (100 pés) de altura vale o custo para conjuradores que protegem masmorras imensas.</p>\n<hr />\n<p>Muitos objetos animados têm funções úteis, mas se tornam perigosos quando ficam sem controle.</p>",
       "items": {
         "strike-melee->Fist": {
@@ -588,8 +588,8 @@
           "name": "Pé"
         },
         "action->Construct Armor (Hardness 15)": {
-          "name": "Armadura de Constructo (Dureza 15)",
-          "description": "<p>Como objetos normais, um colosso animado possui Dureza. Esta Dureza reduz qualquer dano sofrido pelo colosso em um valor igual à Dureza. Quando um colosso animado é reduzido a menos da metade de seus Pontos de Vida, ou imediatamente ao sofrer dano de um acerto crítico, sua armadura de constructo quebra, removendo a Dureza e reduzindo sua Classe de Armadura para 35.</p>"
+          "name": "Armadura de Construto (Dureza 15)",
+          "description": "<p>Como objetos normais, um colosso animado possui Dureza. Esta Dureza reduz qualquer dano sofrido pelo colosso em um valor igual à Dureza. Quando um colosso animado é reduzido a menos da metade de seus Pontos de Vida, ou imediatamente ao sofrer dano de um acerto crítico, sua armadura de construto quebra, removendo a Dureza e reduzindo sua Classe de Armadura para 35.</p>"
         },
         "action->Enormous": {
           "name": "Descomunal",
@@ -611,15 +611,15 @@
     },
     "Animated Furnace": {
       "name": "Fornalha Animada",
-      "acDetails": "(26 quando quebrada); armadura de constructo",
+      "acDetails": "(26 quando quebrada); armadura de construto",
       "publicNotes": "<p>Esta forja ou forno enorme é animado para proteger uma oficina ou cozinha, viajar ao lado de seu proprietário, ou ambos.</p>\n<hr />\n<p>Muitos objetos animados têm funções úteis, mas se tornam perigosos quando ficam sem controle.</p>",
       "items": {
         "strike-melee->Door": {
           "name": "Porta"
         },
         "action->Construct Armor (Hardness 10)": {
-          "name": "Armadura de Constructo (Dureza 10)",
-          "description": "<p>Como objetos normais, uma fornalha animada possui Dureza. Esta Dureza reduz qualquer dano sofrido pela fornalha em um valor igual à Dureza. Quando uma fornalha animada é reduzida a menos da metade de seus Pontos de Vida, ou imediatamente ao sofrer dano de um acerto crítico, sua armadura de constructo quebra, removendo a Dureza e reduzindo sua Classe de Armadura para 26.</p>"
+          "name": "Armadura de Construto (Dureza 10)",
+          "description": "<p>Como objetos normais, uma fornalha animada possui Dureza. Esta Dureza reduz qualquer dano sofrido pela fornalha em um valor igual à Dureza. Quando uma fornalha animada é reduzida a menos da metade de seus Pontos de Vida, ou imediatamente ao sofrer dano de um acerto crítico, sua armadura de construto quebra, removendo a Dureza e reduzindo sua Classe de Armadura para 26.</p>"
         },
         "action->Fan the Flames": {
           "name": "Avivar as Chamas",
@@ -633,12 +633,12 @@
     },
     "Animated Silverware Swarm": {
       "name": "Enxame de Talheres Animados",
-      "acDetails": "(12 quando quebrado); armadura de constructo",
+      "acDetails": "(12 quando quebrado); armadura de construto",
       "publicNotes": "<p>É comum que nobres paguem grandes quantias para animar seus talheres, tanto para facilitar a limpeza quanto para entreter convidados durante jantares.</p>\n<hr />\n<p>Muitos objetos animados têm funções úteis, mas se tornam perigosos quando ficam sem controle.</p>",
       "items": {
         "action->Construct Armor (Hardness 3)": {
-          "name": "Armadura de Constructo (Dureza 3)",
-          "description": "<p>Como objetos normais, um enxame de talheres animados possui Dureza. Esta Dureza reduz qualquer dano sofrido pelo enxame em um valor igual à Dureza. Quando um enxame de talheres animados é reduzido a menos da metade de seus Pontos de Vida, ou imediatamente ao sofrer dano de um acerto crítico, sua armadura de constructo quebra, removendo a Dureza e reduzindo sua Classe de Armadura para 12.</p>"
+          "name": "Armadura de Construto (Dureza 3)",
+          "description": "<p>Como objetos normais, um enxame de talheres animados possui Dureza. Esta Dureza reduz qualquer dano sofrido pelo enxame em um valor igual à Dureza. Quando um enxame de talheres animados é reduzido a menos da metade de seus Pontos de Vida, ou imediatamente ao sofrer dano de um acerto crítico, sua armadura de construto quebra, removendo a Dureza e reduzindo sua Classe de Armadura para 12.</p>"
         },
         "action->Slice and Dice": {
           "name": "Fatiar e Picar",
@@ -652,7 +652,7 @@
     },
     "Animated Trebuchet": {
       "name": "Trabuquete Animado",
-      "acDetails": "(32 quando quebrado); armadura de constructo",
+      "acDetails": "(32 quando quebrado); armadura de construto",
       "publicNotes": "<p>Grandes exércitos às vezes pagam quantias exorbitantes para animar suas armas de cerco.</p>\n<hr />\n<p>Muitos objetos animados têm funções úteis, mas se tornam perigosos quando ficam sem controle.</p>",
       "items": {
         "strike-melee->Arm": {
@@ -662,8 +662,8 @@
           "name": "Rocha"
         },
         "action->Construct Armor (Hardness 14)": {
-          "name": "Armadura de Constructo (Dureza 14)",
-          "description": "<p>Como objetos normais, um trabuquete animado possui Dureza. Esta Dureza reduz qualquer dano sofrido pelo trabuquete em um valor igual à Dureza. Quando um trabuquete animado é reduzido a menos da metade de seus Pontos de Vida, ou imediatamente ao sofrer dano de um acerto crítico, sua armadura de constructo quebra, removendo a Dureza e reduzindo sua Classe de Armadura para 32.</p>"
+          "name": "Armadura de Construto (Dureza 14)",
+          "description": "<p>Como objetos normais, um trabuquete animado possui Dureza. Esta Dureza reduz qualquer dano sofrido pelo trabuquete em um valor igual à Dureza. Quando um trabuquete animado é reduzido a menos da metade de seus Pontos de Vida, ou imediatamente ao sofrer dano de um acerto crítico, sua armadura de construto quebra, removendo a Dureza e reduzindo sua Classe de Armadura para 32.</p>"
         },
         "action->Launch": {
           "name": "Lançar",
@@ -693,7 +693,7 @@
         },
         "action->Crystalline Dust": {
           "name": "Poeira Cristalina",
-          "description": "<p><strong>Frequência</strong> uma vez por dia</p>\n<hr />\n<p><strong>Efeito</strong> O atirador de elite fica @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{ocultado} por 4 turnos de combate, embora não possa usar essa ocultação para Esconder-se ou @UUID[Compendium.pf2e.actionspf2e.Item.VMozDqMMuK5kpoX4]{Esgueirar}, como é normal para uma ocultação em que sua posição é óbvia.</p>"
+          "description": "<p><strong>Frequência</strong> uma vez por dia</p>\n<hr />\n<p><strong>Efeito</strong> O atirador de elite fica @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{ocultado} por 4 turnos de combate, embora não possa usar essa ocultação para Esconder-se ou @UUID[Compendium.pf2e.actionspf2e.Item.VMozDqMMuK5kpoX4]{Esgueirar-se}, como é normal para uma ocultação em que sua posição é óbvia.</p>"
         },
         "action->Calculated Reload": {
           "name": "Recarga Calculada",
@@ -1524,7 +1524,7 @@
         },
         "action->Paint": {
           "name": "Pintar",
-          "description": "<p><strong>Requerimentos</strong> O pintor de sangue tem sangue fresco aplicado a uma garra usando Colher Pigmento</p>\n<hr />\n<p><strong>Efeito</strong> O pintor de sangue gasta o sangue em uma garra para pintar uma ilusão com os efeitos de uma das seguintes magias: @UUID[Compendium.pf2e.spells-srd.Item.f8SBoXiXQjlCKqly]{Criatura ilusória}, @UUID[Compendium.pf2e.spells-srd.Item.i35dpZFI7jZcRoBo]{Disfarce ilusório} ou @UUID[Compendium.pf2e.spells-srd.Item.2oH5IufzdESuYxat]{Objeto Ilusório}. A ação Pintar recebe os traços da magia que reproduz, e o pintor de sangue pode Sustentar esses efeitos. Ele usa um modificador de ataque de magia de @Check[blood-painter-paint|against:ac]{+20} e CD 28 para esses efeitos, que são elevados ao 5º ranque.</p>\n<p>Se tiver sangue fresco aplicado a duas ou mais garras, o pintor de sangue pode gastar o sangue em todas elas para, em vez disso, produzir os efeitos de @UUID[Compendium.pf2e.spells-srd.Item.TCk2MDwf5L5OYjFC]{Manto de Cores} ou @UUID[Compendium.pf2e.spells-srd.Item.RQjSQVZRG497cJhX]{Padrão Vibrante}.</p>\n<p>Quaisquer efeitos produzidos por esta habilidade recebem +2 de bônus de estado em testes de ataque, rolagens de dano, salvamentos, testes de perícia e CA contra a criatura cujo sangue foi usado para Pintar. Essa criatura também sofre –2 de penalidade de estado em testes de Percepção e salvamentos contra eles.</p>",
+          "description": "<p><strong>Requerimentos</strong> O pintor de sangue tem sangue fresco aplicado a uma garra usando Colher Pigmento</p>\n<hr />\n<p><strong>Efeito</strong> O pintor de sangue gasta o sangue em uma garra para pintar uma ilusão com os efeitos de uma das seguintes magias: @UUID[Compendium.pf2e.spells-srd.Item.f8SBoXiXQjlCKqly]{Criatura ilusória}, @UUID[Compendium.pf2e.spells-srd.Item.i35dpZFI7jZcRoBo]{Disfarce ilusório} ou @UUID[Compendium.pf2e.spells-srd.Item.2oH5IufzdESuYxat]{Objeto Ilusório}. A ação Pintar recebe os traços da magia que reproduz, e o pintor de sangue pode Sustentar esses efeitos. Ele usa um modificador de ataque de magia de @Check[blood-painter-paint|against:ac]{+20} e CD 28 para esses efeitos, que são elevados ao 5º ranque.</p>\n<p>Se tiver sangue fresco aplicado a duas ou mais garras, o pintor de sangue pode gastar o sangue em todas elas para, em vez disso, produzir os efeitos de @UUID[Compendium.pf2e.spells-srd.Item.TCk2MDwf5L5OYjFC]{Manto de Cores} ou @UUID[Compendium.pf2e.spells-srd.Item.RQjSQVZRG497cJhX]{Padrão Vibrante}.</p>\n<p>Quaisquer efeitos produzidos por esta habilidade recebem +2 de bônus de estado em testes de ataque, jogadas de dano, salvamentos, testes de perícia e CA contra a criatura cujo sangue foi usado para Pintar. Essa criatura também sofre –2 de penalidade de estado em testes de Percepção e salvamentos contra eles.</p>",
           "rules": {
             "0": {
               "label": "Blood Painter Paint Spell"
@@ -1551,11 +1551,11 @@
         },
         "action->Gray Aura": {
           "name": "Aura Cinzenta",
-          "description": "<p>4,5 metros (15 pés). O bodach está sempre envolto por um manto cinzento e sombrio, como o ar antes da chuva. Uma criatura que não seja uma fada ou estriga e que entre na aura ou comece seu turno nela deve obter sucesso em um salvamento de @Check[will|dc:21|options:area-effect,inflicts:slowed] ou fica @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Lenta 1} por 1 turno de combate (@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Lenta 2} em uma falha crítica). Uma criatura que obtiver sucesso fica temporariamente imune à aura por 1 minuto.</p>"
+          "description": "<p>4,5 metros (15 pés). O bodach está sempre envolto por um manto cinzento e sombrio, como o ar antes da chuva. Uma criatura que não seja uma fada ou estriga e que entre na aura ou comece seu turno nela deve obter sucesso em um salvamento de @Check[will|dc:21|options:area-effect,inflicts:slowed] ou fica @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Desacelerada 1} por 1 turno de combate (@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Desacelerada 2} em uma falha crítica). Uma criatura que obtiver sucesso fica temporariamente imune à aura por 1 minuto.</p>"
         },
         "action->Implacable Curse": {
           "name": "Maldição Implacável",
-          "description": "<p>O bodach desfere um Golpe de bordão. Se acertar, causa 2d8 de dano de espírito adicional, e o alvo deve tentar um salvamento contra Língua Enrolada ou Pés Trôpegos (à escolha do bodach).</p>"
+          "description": "<p>O bodach desfere um Golpe de bordão. Se acertar, causa 2d8 de dano espiritual adicional, e o alvo deve tentar um salvamento contra Língua Enrolada ou Pés Trôpegos (à escolha do bodach).</p>"
         },
         "action->Mumbletongue": {
           "name": "Língua Enrolada",
@@ -4058,7 +4058,7 @@
         },
         "action->Dragon's Wisdom": {
           "name": "Sabedoria do Dragão",
-          "description": "<p>Draconais personificam o valor fundamental da sabedoria, e toda sabedoria é obtida por meio da compreensão. Se um draconal obtiver sucesso ao @UUID[Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo]{Recordar Conhecimento} sobre uma criatura, ele descobre a maior fraqueza dela, além de qualquer outro conhecimento obtido, e qualquer dano de espírito que causar a essa criatura se torna, em vez disso, dano do tipo ao qual ela possui a maior fraqueza conhecida pelo draconal.</p>"
+          "description": "<p>Draconais personificam o valor fundamental da sabedoria, e toda sabedoria é obtida por meio da compreensão. Se um draconal obtiver sucesso ao @UUID[Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo]{Recordar Conhecimento} sobre uma criatura, ele descobre a maior fraqueza dela, além de qualquer outro conhecimento obtido, e qualquer dano espiritual que causar a essa criatura se torna, em vez disso, dano do tipo ao qual ela possui a maior fraqueza conhecida pelo draconal.</p>"
         },
         "lore->Nirvana Lore": {
           "name": "Saber de Nirvana"
@@ -4146,7 +4146,7 @@
         },
         "action->Swipe": {
           "name": "Varredura",
-          "description": "<p>O draugr canaliza seu ódio para atacar o maior número possível de adversários. O draugr desfere um Golpe corpo a corpo e compara o resultado do teste de ataque à CA de até dois adversários, que devem estar dentro de seu alcance corpo a corpo e adjacentes um ao outro. Role o dano apenas uma vez e aplique-o a cada criatura atingida. Uma Varredura conta como dois ataques para a penalidade por ataques múltiplos do draugr.</p>"
+          "description": "<p>O draugr canaliza seu ódio para atacar o maior número possível de adversários. O draugr desfere um Golpe corpo a corpo e compara o resultado do teste de ataque à CA de até dois adversários, que devem estar dentro de seu alcance corpo a corpo e adjacentes um ao outro. Jogue o dano apenas uma vez e aplique-o a cada criatura atingida. Uma Varredura conta como dois ataques para a penalidade por ataques múltiplos do draugr.</p>"
         }
       }
     },
@@ -7918,7 +7918,7 @@
         },
         "action->Distracting Gaze": {
           "name": "Olhar Distrativo",
-          "description": "<p>9 metros (30 pés). Quando uma criatura encerra seu turno na aura, ela deve tentar um salvamento de @Check[will|dc:21|options:area-effect,inflicts:fascinated,inflicts:slowed]. O kodama pode ativar ou desativar esta aura usando uma ação única, que possui o traço concentração.</p>\n<p><strong>Sucesso</strong> A criatura não é afetada.</p>\n<p><strong>Falha</strong> A criatura fica @UUID[Compendium.pf2e.conditionitems.Item.AdPVz7rbaVSRxHFg]{Fascinada} pelo kodama. Esta condição termina se a criatura encerrar seu turno fora da aura.</p>\n<p><strong>Falha Crítica</strong> Como falha, e a criatura também fica @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Lenta 1} enquanto permanecer fascinada.</p>"
+          "description": "<p>9 metros (30 pés). Quando uma criatura encerra seu turno na aura, ela deve tentar um salvamento de @Check[will|dc:21|options:area-effect,inflicts:fascinated,inflicts:slowed]. O kodama pode ativar ou desativar esta aura usando uma ação única, que possui o traço concentração.</p>\n<p><strong>Sucesso</strong> A criatura não é afetada.</p>\n<p><strong>Falha</strong> A criatura fica @UUID[Compendium.pf2e.conditionitems.Item.AdPVz7rbaVSRxHFg]{Fascinada} pelo kodama. Esta condição termina se a criatura encerrar seu turno fora da aura.</p>\n<p><strong>Falha Crítica</strong> Como falha, e a criatura também fica @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Desacelerada 1} enquanto permanecer fascinada.</p>"
         },
         "action->Spiritual Rope": {
           "name": "Corda Espiritual",
@@ -8013,7 +8013,7 @@
         },
         "action->Weep": {
           "name": "Prantear",
-          "description": "<p><strong>Frequência</strong> uma vez por turno de combate</p>\n<hr />\n<p><strong>Efeito</strong> A lâmpade começa uma crise de choro comovente, levando criaturas próximas a soluçar por compaixão. Cada criatura que não seja uma lâmpade a até @Template[emanation|distance:30]{9 metros (30 pés)} e que ouça seu pranto deve obter sucesso em um salvamento de @Check[will|dc:20] ou fica incapaz de usar reações por 1 turno de combate e @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Lenta 1} em seu próximo turno, enquanto soluça incontrolavelmente.</p>"
+          "description": "<p><strong>Frequência</strong> uma vez por turno de combate</p>\n<hr />\n<p><strong>Efeito</strong> A lâmpade começa uma crise de choro comovente, levando criaturas próximas a soluçar por compaixão. Cada criatura que não seja uma lâmpade a até @Template[emanation|distance:30]{9 metros (30 pés)} e que ouça seu pranto deve obter sucesso em um salvamento de @Check[will|dc:20] ou fica incapaz de usar reações por 1 turno de combate e @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Desacelerada 1} em seu próximo turno, enquanto soluça incontrolavelmente.</p>"
         }
       }
     },
@@ -8104,7 +8104,7 @@
         },
         "action->Rainbow Flight": {
           "name": "Voo Arco-Íris",
-          "description": "<p>O larabay Voa até sua Velocidade de voo, criando um deslumbrante arco-íris por onde passa. Este movimento não provoca reações. Qualquer criatura adjacente ao larabay em qualquer momento durante este movimento deve tentar um salvamento de @Check[will|dc:30] para resistir a contemplar o magnífico arco-íris. O larabay não pode usar Voo Arco-Íris novamente por [[/gmr 1d4 #Recharge Rainbow Flight]]{1d4 turnos de combate}.</p>\n<hr />\n<p><strong>Sucesso Crítico</strong> O alvo não é afetado.</p>\n<p><strong>Sucesso</strong> O alvo fica @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{Ofuscado} por 1 turno de combate.</p>\n<p><strong>Falha</strong> O alvo fica ofuscado por 1 turno de combate e @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Lento 1}.</p>\n<p><strong>Falha Crítica</strong> O alvo fica ofuscado por 1 minuto e @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Lento 2}.</p>"
+          "description": "<p>O larabay Voa até sua Velocidade de voo, criando um deslumbrante arco-íris por onde passa. Este movimento não provoca reações. Qualquer criatura adjacente ao larabay em qualquer momento durante este movimento deve tentar um salvamento de @Check[will|dc:30] para resistir a contemplar o magnífico arco-íris. O larabay não pode usar Voo Arco-Íris novamente por [[/gmr 1d4 #Recharge Rainbow Flight]]{1d4 turnos de combate}.</p>\n<hr />\n<p><strong>Sucesso Crítico</strong> O alvo não é afetado.</p>\n<p><strong>Sucesso</strong> O alvo fica @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{Ofuscado} por 1 turno de combate.</p>\n<p><strong>Falha</strong> O alvo fica ofuscado por 1 turno de combate e @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Desacelerado 1}.</p>\n<p><strong>Falha Crítica</strong> O alvo fica ofuscado por 1 minuto e @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Desacelerado 2}.</p>"
         }
       }
     },
@@ -8183,7 +8183,7 @@
     },
     "Living Boulder": {
       "name": "Rochedo Vivo",
-      "publicNotes": "<p>Rochedos vivos rolam e deslizam pelo Plano da Terra, acumulando gemas e fragmentos de metal até que suas superfícies se assemelhem ao casco de um navio coberto de cracas. Pouco mais inteligentes que muitos animais, os rochedos vivos desempenham no Plano da Terra um papel semelhante ao dos grandes animais de manada encontrados nos mundos do Universo.</p>\n<hr />\n<p>Certos elementais da terra se manifestam como tipos específicos de materiais, sejam rochedos, areia ou cristais.</p>",
+      "publicNotes": "<p>Rochedos vivos jogam e deslizam pelo Plano da Terra, acumulando gemas e fragmentos de metal até que suas superfícies se assemelhem ao casco de um navio coberto de cracas. Pouco mais inteligentes que muitos animais, os rochedos vivos desempenham no Plano da Terra um papel semelhante ao dos grandes animais de manada encontrados nos mundos do Universo.</p>\n<hr />\n<p>Certos elementais da terra se manifestam como tipos específicos de materiais, sejam rochedos, areia ou cristais.</p>",
       "skillSpecialStealth": {
         "0": {
           "label": "em áreas rochosas"
@@ -13600,7 +13600,7 @@
         },
         "action->Top-Heavy": {
           "name": "Peso no Alto",
-          "description": "<p>O formato de pião de um centurião espiral o torna suscetível a efeitos que o deixariam @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{prostrado}. A CD de qualquer tentativa de deixar o centurião espiral prostrado é reduzida em 5. Se o centurião espiral tentar um teste ou salvamento para resistir a ficar prostrado, ele sofre –5 de penalidade de estado. Um centurião espiral que tenha ficado prostrado não pode usar nenhuma ação além de tentar se Levantar, mas precisa obter sucesso em um teste de @Check[acrobatics|dc:30] para fazê-lo.</p>"
+          "description": "<p>O formato de pião de um centurião espiral o torna suscetível a efeitos que o deixariam @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{prostrado}. A CD de qualquer tentativa de deixar o centurião espiral prostrado é reduzida em 5. Se o centurião espiral tentar um teste ou salvamento para resistir a ficar prostrado, ele sofre –5 de penalidade de estado. Um centurião espiral que tenha ficado prostrado não pode usar nenhuma ação além de tentar Levantar-se, mas precisa obter sucesso em um teste de @Check[acrobatics|dc:30] para fazê-lo.</p>"
         },
         "action->Hurl Blade": {
           "name": "Arremessar Lâmina",
@@ -14309,7 +14309,7 @@
           "name": "Passo Firme (À Vontade)"
         },
         "equipment->Flawless Celestial Shawl": {
-          "description": "<Compendium>\n<p>Cada <em>xale celestial impecável</em> funciona apenas para um tennin específico e é a culminação de seu aperfeiçoamento imortal. A faixa é feita de fios de seda celestial mais fortes que adamantino, mas mais leves que teias de aranha. O tennin pode extrair fios do <em>xale celestial impecável</em> para usá-los como um @UUID[Compendium.pf2e.equipment-srd.Item.0QgniSjpzksm5riV]{kit de ferramentas de artesão de qualidade superior} e uma oficina para @UUID[Compendium.pf2e.actionspf2e.Item.rmwa3OyhTZ2i2AHl]{Manufaturar}. A faixa pode ser usada para trabalhar com materiais preciosos de qualquer categoria. Em qualquer teste de Manufatura que o tennin tentar usando o xale, ele usa o resultado um grau de sucesso melhor que o resultado de sua rolagem.</p>\n<hr />\n<p><strong>Ativação—Retecer</strong> <span class=\"action-glyph\">3</span> O tennin usa a faixa para @UUID[Compendium.pf2e.actionspf2e.Item.bT3skovyLUtP22ME]{Reparar} um item. Essa atividade Reparar perde o traço exploração.</p>"
+          "description": "<Compendium>\n<p>Cada <em>xale celestial impecável</em> funciona apenas para um tennin específico e é a culminação de seu aperfeiçoamento imortal. A faixa é feita de fios de seda celestial mais fortes que adamantino, mas mais leves que teias de aranha. O tennin pode extrair fios do <em>xale celestial impecável</em> para usá-los como um @UUID[Compendium.pf2e.equipment-srd.Item.0QgniSjpzksm5riV]{kit de ferramentas de artesão de qualidade superior} e uma oficina para @UUID[Compendium.pf2e.actionspf2e.Item.rmwa3OyhTZ2i2AHl]{Manufaturar}. A faixa pode ser usada para trabalhar com materiais preciosos de qualquer categoria. Em qualquer teste de Manufatura que o tennin tentar usando o xale, ele usa o resultado um grau de sucesso melhor que o resultado de sua jogada.</p>\n<hr />\n<p><strong>Ativação—Retecer</strong> <span class=\"action-glyph\">3</span> O tennin usa a faixa para @UUID[Compendium.pf2e.actionspf2e.Item.bT3skovyLUtP22ME]{Reparar} um item. Essa atividade Reparar perde o traço exploração.</p>"
         },
         "effect->Spell Effect: Unfettered Movement": {
           "name": "Efeito de Magia: Movimento Livre",
@@ -14353,7 +14353,7 @@
         },
         "action->Earthbound": {
           "name": "Ligação com a Terra",
-          "description": "<p>Quando não está tocando solo firme, o entalhador da terra fica @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Lento 1} e não pode usar reações.</p>"
+          "description": "<p>Quando não está tocando solo firme, o entalhador da terra fica @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Desacelerado 1} e não pode usar reações.</p>"
         },
         "action->Crashing Fall": {
           "name": "Queda Estrondosa",
@@ -15028,8 +15028,8 @@
           "name": "Mandíbulas"
         },
         "action->Construct Armor (Hardness 8)": {
-          "name": "Armadura de Constructo (Dureza 8)",
-          "description": "<p>Assim como objetos normais, um tupilaq possui Dureza. Essa Dureza reduz qualquer dano que ele sofre em um valor igual à Dureza.</p>\n<p>Quando os Pontos de Vida de um tupilaq são reduzidos a menos da metade, ou imediatamente após ele sofrer dano de um acerto crítico, sua armadura de constructo quebra, ele perde sua Dureza e sua Classe de Armadura é reduzida para 22.</p>"
+          "name": "Armadura de Construto (Dureza 8)",
+          "description": "<p>Assim como objetos normais, um tupilaq possui Dureza. Essa Dureza reduz qualquer dano que ele sofre em um valor igual à Dureza.</p>\n<p>Quando os Pontos de Vida de um tupilaq são reduzidos a menos da metade, ou imediatamente após ele sofrer dano de um acerto crítico, sua armadura de construto quebra, ele perde sua Dureza e sua Classe de Armadura é reduzida para 22.</p>"
         },
         "action->Carver's Curse": {
           "name": "Maldição do Escultor",
@@ -15259,7 +15259,7 @@
         },
         "action->Stoke the Fervent": {
           "name": "Incitar os Fervorosos",
-          "description": "<p><strong>Frequência</strong> uma vez por dia</p>\n<hr />\n<p><strong>Efeito</strong> O urdefhan solta um brado de batalha, levando a si mesmo e seus aliados a um frenesi fanático. O atormentador e cada aliado que ouvir o brado recebem +1 de bônus de estado em testes de ataque, rolagens de dano e salvamentos, e sofrem –1 de penalidade de estado na CA. As criaturas afetadas devem usar pelo menos uma de suas ações para Golpear a cada turno de combate, se forem capazes (mesmo que isso signifique atacar um aliado, um objeto ou o ar). Isso dura [[/gmr 2d4 #rounds]]{2d4 turnos de combate}.</p>"
+          "description": "<p><strong>Frequência</strong> uma vez por dia</p>\n<hr />\n<p><strong>Efeito</strong> O urdefhan solta um brado de batalha, levando a si mesmo e seus aliados a um frenesi fanático. O atormentador e cada aliado que ouvir o brado recebem +1 de bônus de estado em testes de ataque, jogadas de dano e salvamentos, e sofrem –1 de penalidade de estado na CA. As criaturas afetadas devem usar pelo menos uma de suas ações para Golpear a cada turno de combate, se forem capazes (mesmo que isso signifique atacar um aliado, um objeto ou o ar). Isso dura [[/gmr 2d4 #rounds]]{2d4 turnos de combate}.</p>"
         },
         "action->Wicked Bite": {
           "name": "Mordida Perversa",
@@ -15432,7 +15432,7 @@
         },
         "action->Urveth Venom": {
           "name": "Peçonha de Urveth",
-          "description": "<p><strong>Salvamento</strong> @Check[fortitude|dc:37]</p>\n<hr />\n<p><strong>Duração Máxima</strong> 6 turnos de combate</p>\n<p><strong>Estágio 1</strong> @Damage[3d6[void],2d6[poison]]{3d6 de dano de vazio e 2d6 de dano de veneno} (1 turno de combate)</p>\n<p><strong>Estágio 2</strong> @Damage[3d6[void],2d6[poison]]{3d6 de dano de vazio e 2d6 de dano de veneno}, e @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Enfraquecido 2} (1 turno de combate)</p>\n<p><strong>Estágio 3</strong> @Damage[3d6[void],2d6[poison]]{3d6 de dano de vazio e 2d6 de dano de veneno}, e @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Enfraquecido 4} (1 turno de combate)</p>"
+          "description": "<p><strong>Salvamento</strong> @Check[fortitude|dc:37]</p>\n<hr />\n<p><strong>Duração Máxima</strong> 6 turnos de combate</p>\n<p><strong>Estágio 1</strong> @Damage[3d6[void],2d6[poison]]{3d6 de dano eversivo e 2d6 de dano de veneno} (1 turno de combate)</p>\n<p><strong>Estágio 2</strong> @Damage[3d6[void],2d6[poison]]{3d6 de dano eversivo e 2d6 de dano de veneno}, e @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Enfraquecido 2} (1 turno de combate)</p>\n<p><strong>Estágio 3</strong> @Damage[3d6[void],2d6[poison]]{3d6 de dano eversivo e 2d6 de dano de veneno}, e @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Enfraquecido 4} (1 turno de combate)</p>"
         },
         "lore->Netherworld Lore": {
           "name": "Saber do Mundo Inferior"
@@ -15479,7 +15479,7 @@
         },
         "action->Recall the Fallen": {
           "name": "Trazer de Volta os Tombados",
-          "description": "<p><strong>Frequência</strong> uma vez por dia</p>\n<p><strong>Acionamento</strong> Uma criatura aliada a até 18 metros (60 pés), que não seja um constructo ou morto-vivo, é reduzida a 0 Pontos de Vida e seu valor de @UUID[Compendium.pf2e.conditionitems.Item.yZRUzMqrMmfLu0V1]{Morrendo} é 2 ou menos</p>\n<hr />\n<p><strong>Efeito</strong> A valquíria restaura @Damage[5d10[healing]] Pontos de Vida do alvo.</p>"
+          "description": "<p><strong>Frequência</strong> uma vez por dia</p>\n<p><strong>Acionamento</strong> Uma criatura aliada a até 18 metros (60 pés), que não seja um construto ou morto-vivo, é reduzida a 0 Pontos de Vida e seu valor de @UUID[Compendium.pf2e.conditionitems.Item.yZRUzMqrMmfLu0V1]{Morrendo} é 2 ou menos</p>\n<hr />\n<p><strong>Efeito</strong> A valquíria restaura @Damage[5d10[healing]] Pontos de Vida do alvo.</p>"
         },
         "action->Storm of Battle": {
           "name": "Tempestade de Batalha",
@@ -15516,7 +15516,7 @@
         },
         "action->Spring Up": {
           "name": "Erguer-se de um Salto",
-          "description": "<p><strong>Requerimentos</strong> O discípulo vanara está @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Prostrado}</p>\n<hr />\n<p><strong>Efeito</strong> O vanara se Levanta e então pode imediatamente Dar um Passo duas vezes. A ação Levantar não aciona reações.</p>"
+          "description": "<p><strong>Requerimentos</strong> O discípulo vanara está @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Prostrado}</p>\n<hr />\n<p><strong>Efeito</strong> O vanara se Levanta e então pode imediatamente Dar um Passo duas vezes. A ação Levantar-se não aciona reações.</p>"
         }
       }
     },
@@ -16161,8 +16161,8 @@
           "name": "Cauda"
         },
         "action->Slow Metabolism": {
-          "name": "Metabolismo Lento",
-          "description": "<p>Um orm aquático pode passar 10 anos sem se alimentar. Após esse limite, a fome faz com que fique @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Lento 1}, mas não afeta de outra forma sua longevidade. Um orm aquático que esteja lento por inanição pode remover essa condição usando Engolir Inteiro para devorar uma refeição.</p>"
+          "name": "Metabolismo Desacelerado",
+          "description": "<p>Um orm aquático pode passar 10 anos sem se alimentar. Após esse limite, a fome faz com que fique @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Desacelerado 1}, mas não afeta de outra forma sua longevidade. Um orm aquático que esteja desacelerado por inanição pode remover essa condição usando Engolir Inteiro para devorar uma refeição.</p>"
         },
         "action->Undetectable": {
           "name": "Indetectável",
@@ -16199,7 +16199,7 @@
         },
         "action->Resonance": {
           "name": "Ressonância",
-          "description": "<p>9 metros (30 pés). Todas as fagulhas vibram em uma frequência sintonizada com seu elemento, ressoando com todas as criaturas e efeitos que compartilham esse traço e fortalecendo-os.</p>\n<p>Uma criatura na área recebe +1 de bônus de estado em testes de ataque e rolagens de dano de efeitos com o traço água; uma criatura com os traços elemental e água recebe esse bônus em todos os testes de ataque e rolagens de dano.</p>"
+          "description": "<p>9 metros (30 pés). Todas as fagulhas vibram em uma frequência sintonizada com seu elemento, ressoando com todas as criaturas e efeitos que compartilham esse traço e fortalecendo-os.</p>\n<p>Uma criatura na área recebe +1 de bônus de estado em testes de ataque e jogadas de dano de efeitos com o traço água; uma criatura com os traços elemental e água recebe esse bônus em todos os testes de ataque e jogadas de dano.</p>"
         },
         "action->Drench": {
           "name": "Encharcar",
@@ -16683,7 +16683,7 @@
         },
         "action->Diplomatic Solution": {
           "name": "Solução Diplomática",
-          "description": "<p><strong>Acionamento</strong> O dragão rola iniciativa</p>\n<hr />\n<p><strong>Efeito</strong> O dragão afeta todos os inimigos que puder ver em uma @Template[emanation|distance:60]{emanação de 18 metros (60 pés)} com @UUID[Compendium.pf2e.spells-srd.Item.b515AZlB0sridKSq]{Calmar}, elevada a um ranque igual à metade do nível do dragão, arredondada para cima (salvamento de @Check[will|dc:23]). O dragão não precisa Sustentar este efeito, mas, se realizar qualquer ação hostil contra os afetados, encerra o efeito para todas as criaturas.</p>"
+          "description": "<p><strong>Acionamento</strong> O dragão joga iniciativa</p>\n<hr />\n<p><strong>Efeito</strong> O dragão afeta todos os inimigos que puder ver em uma @Template[emanation|distance:60]{emanação de 18 metros (60 pés)} com @UUID[Compendium.pf2e.spells-srd.Item.b515AZlB0sridKSq]{Calmar}, elevada a um ranque igual à metade do nível do dragão, arredondada para cima (salvamento de @Check[will|dc:23]). O dragão não precisa Sustentar este efeito, mas, se realizar qualquer ação hostil contra os afetados, encerra o efeito para todas as criaturas.</p>"
         },
         "action->Distracting Whisper": {
           "name": "Sussurro Distrativo",
@@ -16778,7 +16778,7 @@
         },
         "action->Thaw the Heart": {
           "name": "Degelar o Coração",
-          "description": "<p>Se a estriga observar uma criatura obter sucesso em um teste de @Check[performance] com resultado igual ou superior a 26, a estriga fica @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Lenta 1} e perde sua imunidade a efeitos de emoção por 1 hora.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.GdkIUl4w8yAJxqdO]{Efeito: Degelar o Coração}</p>"
+          "description": "<p>Se a estriga observar uma criatura obter sucesso em um teste de @Check[performance] com resultado igual ou superior a 26, a estriga fica @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Desacelerada 1} e perde sua imunidade a efeitos de emoção por 1 hora.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.GdkIUl4w8yAJxqdO]{Efeito: Degelar o Coração}</p>"
         },
         "action->Change Shape": {
           "name": "Trocar Forma",
@@ -16886,7 +16886,7 @@
         },
         "action->A Thousand Mouths In Prayer": {
           "name": "Mil Bocas em Oração",
-          "description": "<p>As criaturas que compõem o profeta de vermes sussurram incontáveis hinos de louvor a seus deuses. O profeta de vermes tenta neutralizar (modificador de neutralização [[/gmr 1d20+24 #Counteract]]{+24}, ranque de neutralização 6) um efeito em uma criatura a até 9 metros (30 pés) que esteja impondo uma das seguintes condições: @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{Cegado}, @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Desajeitado}, @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{Ofuscado}, @UUID[Compendium.pf2e.conditionitems.Item.9PR9y0bi4JPKnHPR]{Ensurdecido}, @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Enfraquecido}, @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Assustado}, dano persistente, @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Enjoado}, @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Lento} ou @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Estupefato}. Após neutralizar um efeito dessa maneira, o profeta de vermes não pode fazê-lo novamente por [[/gmr 1d4 #Recharge A Thousand Mouths In Prayer]]{1d4 turnos de combate}.</p>"
+          "description": "<p>As criaturas que compõem o profeta de vermes sussurram incontáveis hinos de louvor a seus deuses. O profeta de vermes tenta neutralizar (modificador de neutralização [[/gmr 1d20+24 #Counteract]]{+24}, ranque de neutralização 6) um efeito em uma criatura a até 9 metros (30 pés) que esteja impondo uma das seguintes condições: @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{Cegado}, @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Desajeitado}, @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{Ofuscado}, @UUID[Compendium.pf2e.conditionitems.Item.9PR9y0bi4JPKnHPR]{Ensurdecido}, @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Enfraquecido}, @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Assustado}, dano persistente, @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Enjoado}, @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Desacelerado} ou @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Estupefato}. Após neutralizar um efeito dessa maneira, o profeta de vermes não pode fazê-lo novamente por [[/gmr 1d4 #Recharge A Thousand Mouths In Prayer]]{1d4 turnos de combate}.</p>"
         },
         "action->Clinging Remnants": {
           "name": "Resquícios Aderentes",
@@ -17185,7 +17185,7 @@
           "name": "Cauda"
         },
         "action->Slow": {
-          "name": "Lento",
+          "name": "Desacelerado",
           "description": "<p>O dragão zumbi está permanentemente @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{desacelerado 1} e não pode usar reações.</p>"
         },
         "action->Viscera Breath": {

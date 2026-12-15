@@ -154,7 +154,7 @@
     },
     "Besmara - Moderate Boon": {
       "name": "Besmara - Dádiva Moderada",
-      "description": "<p>Você se sente em casa nos mares e está sempre pronto para saquear uma embarcação inimiga ou defender a sua. Quando estiver a bordo de uma embarcação, você recebe +2 de bônus de estado em todas as jogadas de iniciativa, testes de Acrobatismo para @UUID[Compendium.pf2e.actionspf2e.Item.M76ycLAqHoAgbcej]{Equilibrar} e testes de Atletismo para @UUID[Compendium.pf2e.actionspf2e.Item.pprgrYQ1QnIDGZiy]{Escalar}. Além disso, você nunca enjoa no mar.</p>"
+      "description": "<p>Você se sente em casa nos mares e está sempre pronto para saquear uma embarcação inimiga ou defender a sua. Quando estiver a bordo de uma embarcação, você recebe +2 de bônus de estado em todas as jogadas de iniciativa, testes de Acrobatismo para @UUID[Compendium.pf2e.actionspf2e.Item.M76ycLAqHoAgbcej]{Equilibrar-se} e testes de Atletismo para @UUID[Compendium.pf2e.actionspf2e.Item.pprgrYQ1QnIDGZiy]{Escalar}. Além disso, você nunca enjoa no mar.</p>"
     },
     "Besmara - Moderate Curse": {
       "name": "Besmara - Maldição Moderada",
@@ -562,7 +562,7 @@
     },
     "Irori - Minor Curse": {
       "name": "Irori - Maldição Menor",
-      "description": "<p>Irori desafia você a buscar outro caminho, em vez de tratar todo problema como um prego só porque você tem um martelo. Se escolher um teste no qual possui um bônus maior quando outro método seria mais apropriado para a situação, como usar Dissimulação para @UUID[Compendium.pf2e.actionspf2e.Item.ewwCglB7XOPLUz72]{Mentir} em todas as situações porque esse é seu maior modificador, mesmo quando seria melhor chegar a um acordo por meio de Diplomacia, você deve rolar duas vezes e usar o menor resultado.</p>"
+      "description": "<p>Irori desafia você a buscar outro caminho, em vez de tratar todo problema como um prego só porque você tem um martelo. Se escolher um teste no qual possui um bônus maior quando outro método seria mais apropriado para a situação, como usar Dissimulação para @UUID[Compendium.pf2e.actionspf2e.Item.ewwCglB7XOPLUz72]{Mentir} em todas as situações porque esse é seu maior modificador, mesmo quando seria melhor chegar a um acordo por meio de Diplomacia, você deve jogar duas vezes e usar o menor resultado.</p>"
     },
     "Irori - Moderate Boon": {
       "name": "Irori - Bênção Moderada",
@@ -574,7 +574,7 @@
     },
     "Kazutal - Major Boon": {
       "name": "Kazutal - Bênção Maior",
-      "description": "<p>Kazutal sorri para aqueles que procuram oferecer ajuda, por mais tímidos ou indefesos que sejam.</p>\n<p>Sempre que criaturas tentarem um teste para @UUID[Compendium.pf2e.actionspf2e.Item.HCl3pzVefiv9ZKQW]{Auxiliar} você, elas podem escolher obter um sucesso automaticamente. Se uma criatura escolher rolar o teste e obtiver um sucesso, ela obtém um sucesso crítico em vez disso, concedendo +4 de bônus de circunstância mesmo que não possua proficiência lendária nessa perícia. Você recebe os mesmos benefícios ao tentar Auxiliar outras criaturas.</p>"
+      "description": "<p>Kazutal sorri para aqueles que procuram oferecer ajuda, por mais tímidos ou indefesos que sejam.</p>\n<p>Sempre que criaturas tentarem um teste para @UUID[Compendium.pf2e.actionspf2e.Item.HCl3pzVefiv9ZKQW]{Auxiliar} você, elas podem escolher obter um sucesso automaticamente. Se uma criatura escolher jogar o teste e obtiver um sucesso, ela obtém um sucesso crítico em vez disso, concedendo +4 de bônus de circunstância mesmo que não possua proficiência lendária nessa perícia. Você recebe os mesmos benefícios ao tentar Auxiliar outras criaturas.</p>"
     },
     "Kazutal - Major Curse": {
       "name": "Kazutal - Maldição Maior",

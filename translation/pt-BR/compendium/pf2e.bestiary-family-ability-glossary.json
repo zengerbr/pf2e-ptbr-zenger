@@ -706,7 +706,7 @@
     },
     "(Lich) Cold Beyond Cold": {
       "name": "(Lich) Frio Além do Frio",
-      "description": "<p>O Golpe de mão do lich causa dano de frio em vez de vazio, e o alvo fica @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Lento 2}.</p>\n<p>Um salvamento de @Check[fortitude|name:Cold Beyond Cold|traits:arcane,curse,necromancy] bem-sucedido reduz essa condição para @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Lento 1} (ou a anula em um sucesso crítico).</p>"
+      "description": "<p>O Golpe de mão do lich causa dano de frio em vez de vazio, e o alvo fica @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Desacelerado 2}.</p>\n<p>Um salvamento de @Check[fortitude|name:Cold Beyond Cold|traits:arcane,curse,necromancy] bem-sucedido reduz essa condição para @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Desacelerado 1} (ou a anula em um sucesso crítico).</p>"
     },
     "(Lich) Dark Deliverance": {
       "name": "(Lich) Libertação Sombria",
@@ -750,7 +750,7 @@
     },
     "(Lich) Unholy Touch": {
       "name": "(Lich) Toque Profano",
-      "description": "<p>O toque do lich é imbuído de maldade, causando dano de espírito em vez de vazio. Em um acerto crítico, o alvo também sofre dano persistente de espírito igual à metade do nível do lich.</p>"
+      "description": "<p>O toque do lich é imbuído de maldade, causando dano espiritual em vez de vazio. Em um acerto crítico, o alvo também sofre dano persistente espiritual igual à metade do nível do lich.</p>"
     },
     "(Lich) Void Shroud": {
       "name": "(Lich) Mortalha do Vazio",
@@ -1353,7 +1353,7 @@
     },
     "(Skeleton) Screaming Skull": {
       "name": "(Esqueleto) Crânio Estridente",
-      "description": "<p>O esqueleto remove seu crânio e o arremessa, fazendo um ataque de mandíbulas com alcance de 6 metros (20 pés). Em seguida, ele tenta @UUID[Compendium.pf2e.actionspf2e.Item.2u915NdUyQan6uKF]{Desmoralizar} cada adversário a até 3 metros (10 pés) do alvo.</p>\n<p>A cabeça quica, rola ou até mesmo voa de volta, retornando ao esqueleto no início do próximo turno dele. Até lá, o esqueleto fica @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{cegado}.</p>"
+      "description": "<p>O esqueleto remove seu crânio e o arremessa, fazendo um ataque de mandíbulas com alcance de 6 metros (20 pés). Em seguida, ele tenta @UUID[Compendium.pf2e.actionspf2e.Item.2u915NdUyQan6uKF]{Desmoralizar} cada adversário a até 3 metros (10 pés) do alvo.</p>\n<p>A cabeça quica, joga ou até mesmo voa de volta, retornando ao esqueleto no início do próximo turno dele. Até lá, o esqueleto fica @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{cegado}.</p>"
     },
     "(Skeleton) Skeleton of Roses": {
       "name": "(Esqueleto) Esqueleto de Rosas",

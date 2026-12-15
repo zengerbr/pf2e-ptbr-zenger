@@ -335,7 +335,7 @@
           "name": "Varinha da Continuação (Magia de 4º Ranque)"
         },
         "88-90": {
-          "description": "Arma de adamante (Qualidade padrão)"
+          "description": "Arma de adamantino (Qualidade padrão)"
         },
         "91-93": {
           "description": "Arma de raiaprata (Qualidade padrão)"
@@ -476,7 +476,7 @@
       "description": "<p>Tabela de itens permanentes de 12º nível</p>",
       "results": {
         "1-3": {
-          "description": "Armadura de adamante, qualidade padrão"
+          "description": "Armadura de adamantino, qualidade padrão"
         },
         "4-6": {
           "description": "Armadura de raiaprata, qualidade padrão"
@@ -968,10 +968,10 @@
           "name": "Escorregadia (Superior)"
         },
         "23-25": {
-          "description": "Broquel de adamante (Qualidade alta)"
+          "description": "Broquel de adamantino (Qualidade alta)"
         },
         "26-28": {
-          "description": "Escudo de adamante (Qualidade alta)"
+          "description": "Escudo de adamantino (Qualidade alta)"
         },
         "29-31": {
           "description": "Broquel de raiaprata (Qualidade alta)"
@@ -1169,7 +1169,7 @@
           "name": "Varinha da Tempestade de Estilhaços (Magia de 7º Ranque)"
         },
         "76-78": {
-          "description": "Arma de adamante (Qualidade alta)"
+          "description": "Arma de adamantino (Qualidade alta)"
         },
         "79-81": {
           "description": "Arma de raiaprata (Qualidade alta)"
@@ -1376,7 +1376,7 @@
       "description": "<p>Tabela de itens permanentes de 19º nível</p>",
       "results": {
         "1-3": {
-          "description": "Armadura de adamante, qualidade alta"
+          "description": "Armadura de adamantino, qualidade alta"
         },
         "4-6": {
           "description": "Armadura de raiaprata, qualidade alta"
@@ -2681,10 +2681,10 @@
           "name": "Trovejante"
         },
         "80-82": {
-          "description": "Broquel de Adamante (Qualidade Padrão)"
+          "description": "Broquel de Adamantino (Qualidade Padrão)"
         },
         "83-85": {
-          "description": "Escudo de Adamante (Qualidade Padrão)"
+          "description": "Escudo de Adamantino (Qualidade Padrão)"
         },
         "86-88": {
           "description": "Broquel de Raiaprata (Qualidade Padrão)"

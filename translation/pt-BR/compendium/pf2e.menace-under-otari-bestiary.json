@@ -63,7 +63,7 @@
   "entries": {
     "Animated Armor (BB)": {
       "name": "Armadura Animada (BB)",
-      "acDetails": "(13 após a armadura de constructo quebrar), armadura de constructo",
+      "acDetails": "(13 após a armadura de construto quebrar), armadura de construto",
       "publicNotes": "<p>Objetos podem receber uma aparência de vida por meio de rituais ou outras magias estranhas, tornando-se objetos animados. Esses objetos se movem, trabalham e lutam conforme os comandos de seus criadores, que normalmente os encarregam de tarefas de guarda ou trabalhos braçais.</p>\n<p>Armaduras animadas podem servir como guardiãs, mas algumas academias marciais de prestígio as utilizam como parceiras de treinamento. Elas são encontradas com mais frequência em laboratórios de magos e masmorras antigas.</p>",
       "tokenName": "Armadura Animada",
       "items": {
@@ -74,8 +74,8 @@
           "name": "Punho Blindado"
         },
         "action->Construct Armor": {
-          "name": "Armadura de Constructo",
-          "description": "<p>A armadura animada reduz todo o dano que sofre em 9. Entretanto, após sofrer um acerto crítico que cause dano ou após seus PV ficarem abaixo de 10, sua armadura de constructo quebra. Sua CA diminui para 13 e ela deixa de reduzir o dano em 9.</p>"
+          "name": "Armadura de Construto",
+          "description": "<p>A armadura animada reduz todo o dano que sofre em 9. Entretanto, após sofrer um acerto crítico que cause dano ou após seus PV ficarem abaixo de 10, sua armadura de construto quebra. Sua CA diminui para 13 e ela deixa de reduzir o dano em 9.</p>"
         }
       }
     },

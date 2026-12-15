@@ -177,7 +177,7 @@
     },
     "Spell Effect: Anointed Ground": {
       "name": "Efeito de Magia: Solo Ungido",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.y3jlOfgsQH1JjkJE]{Solo Ungido}</p>\n<p>Escolha aberrações, celestiais, dragões, ínferos, monitores ou mortos-vivos. Você recebe +1 de bônus de estado na CA, em testes de ataque, rolagens de dano e salvamentos contra as criaturas escolhidas.</p>"
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.y3jlOfgsQH1JjkJE]{Solo Ungido}</p>\n<p>Escolha aberrações, celestiais, dragões, ínferos, monitores ou mortos-vivos. Você recebe +1 de bônus de estado na CA, em testes de ataque, jogadas de dano e salvamentos contra as criaturas escolhidas.</p>"
     },
     "Spell Effect: Ant Haul": {
       "name": "Efeito de Magia: Carga de Formiga",
@@ -975,11 +975,11 @@
     },
     "Spell Effect: Frenzied Revelry": {
       "name": "Efeito de Magia: Folia Frenética",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.fxRaWoeOGyi6THYH]{Folia Frenética}</p>\n<p>Você recebe +1 de bônus de estado em salvamentos contra efeitos mentais enquanto estiver na área. Sempre que alguém que se beneficie deste bônus obtiver um sucesso crítico em um salvamento contra um efeito mental de um inimigo, sua folia aumenta, concedendo-lhe +1 de bônus de estado em testes de ataque e rolagens de dano.</p>"
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.fxRaWoeOGyi6THYH]{Folia Frenética}</p>\n<p>Você recebe +1 de bônus de estado em salvamentos contra efeitos mentais enquanto estiver na área. Sempre que alguém que se beneficie deste bônus obtiver um sucesso crítico em um salvamento contra um efeito mental de um inimigo, sua folia aumenta, concedendo-lhe +1 de bônus de estado em testes de ataque e jogadas de dano.</p>"
     },
     "Spell Effect: Frenzied Revelry (Critical)": {
       "name": "Efeito de Magia: Folia Frenética (Crítico)",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.fxRaWoeOGyi6THYH]{Folia Frenética}</p>\n<p>Você recebe +1 de bônus de estado em testes de ataque e rolagens de dano.</p>"
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.fxRaWoeOGyi6THYH]{Folia Frenética}</p>\n<p>Você recebe +1 de bônus de estado em testes de ataque e jogadas de dano.</p>"
     },
     "Spell Effect: Frostbite": {
       "name": "Efeito de Magia: Geladura",
@@ -1470,7 +1470,7 @@
     },
     "Spell Effect: Mountain Resilience": {
       "name": "Efeito de Magia: Resiliência da Montanha",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.2BV2yYPfVJ5zirZt]{Resiliência da Montanha}</p>\n<p>Você adquire resistência a dano físico, exceto adamante.</p>"
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.2BV2yYPfVJ5zirZt]{Resiliência da Montanha}</p>\n<p>Você adquire resistência a dano físico, exceto adamantino.</p>"
     },
     "Spell Effect: Murmuration": {
       "name": "Efeito de Magia: Revoada",
@@ -1486,7 +1486,7 @@
     },
     "Spell Effect: Musical Shift": {
       "name": "Efeito de Magia: Mudança Musical",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.3ZxaIw1FOOocJboH]{Mudança Musical}</p>\n<p><strong>Bemol</strong> (armadura de clave) Sempre que um inimigo obtiver uma falha crítica em um Golpe, salvamento ou teste de perícia, ele fica @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{prostrado}, além dos outros efeitos da falha crítica.</p>\n<p><strong>Bequadro</strong> (armadura de clave) Inimigos sofrem –2 de penalidade de estado em testes de ataque.</p>\n<p><strong>Sustenido</strong> (armadura de clave) Sempre que um inimigo sofrer dano perfurante ou cortante, ele também sofre 2d6 de dano persistente de sangramento.</p>\n<p><strong>Binário</strong> (fórmula de compasso) Você e seus aliados ficam @UUID[Compendium.pf2e.conditionitems.Item.nlCjDvLMf2EkV2dl]{acelerados} e podem usar a ação adicional a cada turno de combate somente para as ações @UUID[Compendium.pf2e.actionspf2e.Item.d5I6018Mci2SWokk]{Pular}, Levantar, Dar um passo ou Andar.</p>\n<p><strong>Quaternário</strong> (fórmula de compasso) Você e seus aliados recebem +2 de bônus de estado em testes de ataque.</p>\n<p><strong>Ternário</strong> (fórmula de compasso) Você e seus aliados recebem +2 de bônus de estado na Classe de Armadura e em salvamentos de Reflexos.</p>"
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.3ZxaIw1FOOocJboH]{Mudança Musical}</p>\n<p><strong>Bemol</strong> (armadura de clave) Sempre que um inimigo obtiver uma falha crítica em um Golpe, salvamento ou teste de perícia, ele fica @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{prostrado}, além dos outros efeitos da falha crítica.</p>\n<p><strong>Bequadro</strong> (armadura de clave) Inimigos sofrem –2 de penalidade de estado em testes de ataque.</p>\n<p><strong>Sustenido</strong> (armadura de clave) Sempre que um inimigo sofrer dano perfurante ou cortante, ele também sofre 2d6 de dano persistente de sangramento.</p>\n<p><strong>Binário</strong> (fórmula de compasso) Você e seus aliados ficam @UUID[Compendium.pf2e.conditionitems.Item.nlCjDvLMf2EkV2dl]{acelerados} e podem usar a ação adicional a cada turno de combate somente para as ações @UUID[Compendium.pf2e.actionspf2e.Item.d5I6018Mci2SWokk]{Pular}, Levantar-se, Dar um passo ou Andar.</p>\n<p><strong>Quaternário</strong> (fórmula de compasso) Você e seus aliados recebem +2 de bônus de estado em testes de ataque.</p>\n<p><strong>Ternário</strong> (fórmula de compasso) Você e seus aliados recebem +2 de bônus de estado na Classe de Armadura e em salvamentos de Reflexos.</p>"
     },
     "Spell Effect: Mystic Armor": {
       "name": "Efeito de Magia: Armadura Mística",
@@ -1562,7 +1562,7 @@
     },
     "Spell Effect: Pact Broker": {
       "name": "Efeito de Magia: Mediador de Pactos",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.YNAthsgsJjQIXbc8]{Mediador de Pactos}</p>\n<p>Você sofre uma penalidade em testes de ataque e rolagens de dano contra a origem e seus aliados.</p>"
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.YNAthsgsJjQIXbc8]{Mediador de Pactos}</p>\n<p>Você sofre uma penalidade em testes de ataque e jogadas de dano contra a origem e seus aliados.</p>"
     },
     "Spell Effect: Palm-Held Sun": {
       "name": "Efeito de Magia: Sol na Palma da Mão",
@@ -1670,7 +1670,7 @@
     },
     "Spell Effect: Rapid Adaptation": {
       "name": "Efeito de Magia: Adaptação Rápida",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.fTK6ysisGhy3hRvz]{Adaptação Rápida}</p>\n<p>Você recebe uma das adaptações naturais a seguir.</p>\n<ul>\n<li><strong>Aquática</strong> Você recebe uma Velocidade de natação igual à sua Velocidade em terra. Se já possuía uma Velocidade de natação, você recebe um bônus de estado de +3 metros (+10 pés) em sua Velocidade de natação.</li>\n<li><strong>Ártica</strong> Quando obtiver um sucesso em um teste de Acrobatismo para Equilibrar em gelo e neve, você obtém um sucesso crítico em vez disso.</li>\n<li><strong>Deserto</strong> Quando obtiver um sucesso em um teste de Acrobatismo para Equilibrar em areia, você obtém um sucesso crítico em vez disso.</li>\n<li><strong>Floresta</strong> Você recebe faro como um sentido impreciso com distância de 9 metros (30 pés).</li>\n<li><strong>Montanha</strong> Quando obtiver um sucesso em um teste de Acrobatismo para Equilibrar em detritos, você obtém um sucesso crítico em vez disso.</li>\n<li><strong>Planícies</strong> Você recebe um bônus de estado de +3 metros (+10 pés) em sua Velocidade em terra.</li>\n<li><strong>Subterrâneo</strong> Você recebe visão no escuro.</li>\n</ul>"
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.fTK6ysisGhy3hRvz]{Adaptação Rápida}</p>\n<p>Você recebe uma das adaptações naturais a seguir.</p>\n<ul>\n<li><strong>Aquática</strong> Você recebe uma Velocidade de natação igual à sua Velocidade em terra. Se já possuía uma Velocidade de natação, você recebe um bônus de estado de +3 metros (+10 pés) em sua Velocidade de natação.</li>\n<li><strong>Ártica</strong> Quando obtiver um sucesso em um teste de Acrobatismo para Equilibrar-se em gelo e neve, você obtém um sucesso crítico em vez disso.</li>\n<li><strong>Deserto</strong> Quando obtiver um sucesso em um teste de Acrobatismo para Equilibrar-se em areia, você obtém um sucesso crítico em vez disso.</li>\n<li><strong>Floresta</strong> Você recebe faro como um sentido impreciso com distância de 9 metros (30 pés).</li>\n<li><strong>Montanha</strong> Quando obtiver um sucesso em um teste de Acrobatismo para Equilibrar-se em detritos, você obtém um sucesso crítico em vez disso.</li>\n<li><strong>Planícies</strong> Você recebe um bônus de estado de +3 metros (+10 pés) em sua Velocidade em terra.</li>\n<li><strong>Subterrâneo</strong> Você recebe visão no escuro.</li>\n</ul>"
     },
     "Spell Effect: Rapid Retreat": {
       "name": "Efeito de Magia: Retirada Rápida",
@@ -1939,7 +1939,7 @@
     },
     "Spell Effect: Spirit Ward": {
       "name": "Efeito de Magia: Proteção Espiritual",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.MFtXn7t5vApQXqlq]{Proteção Espiritual}</p>\n<p>Você recebe um bônus de estado em salvamentos contra magias e efeitos causados por criaturas com o traço espírito e por assombrações.</p>"
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.spells-srd.Item.MFtXn7t5vApQXqlq]{Proteção Espiritual}</p>\n<p>Você recebe um bônus de estado em salvamentos contra magias e efeitos causados por criaturas com o traço espiritual e por assombrações.</p>"
     },
     "Spell Effect: Spirit of the Beast": {
       "name": "Efeito de Magia: Espírito da Fera",

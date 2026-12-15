@@ -881,7 +881,7 @@
     },
     "Effect: Do No Harm": {
       "name": "Efeito: Não Causar Mal",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.ihIRWisdnhFUsm0I]{Braçadeira do Médico}, @UUID[Compendium.pf2e.equipment-srd.Item.IwDKK7t6yz0Q8I62]{Braçadeira do Médico (Maior)}</p>\n<p>Você sofre uma penalidade de estado nas rolagens de dano.</p>"
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.ihIRWisdnhFUsm0I]{Braçadeira do Médico}, @UUID[Compendium.pf2e.equipment-srd.Item.IwDKK7t6yz0Q8I62]{Braçadeira do Médico (Maior)}</p>\n<p>Você sofre uma penalidade de estado nas jogadas de dano.</p>"
     },
     "Effect: Draft of Stellar Radiance": {
       "name": "Efeito: Gole de Radiância Estelar",
@@ -993,7 +993,7 @@
     },
     "Effect: Egg Cream Fizz": {
       "name": "Efeito: Fizz de Creme de Ovo",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.5a6pudUj6WG8RITy]{Refresco Espumante de Leite}</p>\n<p>Você recebe um bônus de item de +1,5 metros (+5 pés) em sua Velocidade. Você também recebe outro efeito determinado pelo xarope da bebida:</p>\n<ul>\n<li><strong>Chocolate</strong> Você recebe um bônus de item de +1 em testes de Acrobatismo para Equilibrar, Manobrar em Voo e Espremer-se.</li>\n<li><strong>Morango</strong> Você recebe um bônus de item de +1 em testes de Atletismo para Escalar, Pular e Nadar.</li>\n<li><strong>Baunilha</strong> Você pode Dar um Passo para entrar em terreno difícil.</li>\n</ul>"
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.5a6pudUj6WG8RITy]{Refresco Espumante de Leite}</p>\n<p>Você recebe um bônus de item de +1,5 metros (+5 pés) em sua Velocidade. Você também recebe outro efeito determinado pelo xarope da bebida:</p>\n<ul>\n<li><strong>Chocolate</strong> Você recebe um bônus de item de +1 em testes de Acrobatismo para Equilibrar-se, Manobrar em Voo e Espremer-se.</li>\n<li><strong>Morango</strong> Você recebe um bônus de item de +1 em testes de Atletismo para Escalar, Pular e Nadar.</li>\n<li><strong>Baunilha</strong> Você pode Dar um Passo para entrar em terreno difícil.</li>\n</ul>"
     },
     "Effect: Electromuscular Stimulator": {
       "name": "Efeito: Estimulador Eletromuscular",
@@ -2001,7 +2001,7 @@
     },
     "Effect: Oil of Skating": {
       "name": "Efeito: Óleo de Patinação",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.yUPRtHCpAPx3EBUq]{Óleo de Patinação}</p>\n<p>Você recebe +3 metros (+10 pés) de bônus de estado em sua Velocidade, que dobra se você se mover por uma superfície em declive. Você perde esse bônus se estiver se movendo por terreno difícil, terreno difícil maior ou solo irregular. Além disso, você trata os resultados de quaisquer testes de Acrobatismo para Equilibrar como um grau de sucesso pior.</p>"
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.yUPRtHCpAPx3EBUq]{Óleo de Patinação}</p>\n<p>Você recebe +3 metros (+10 pés) de bônus de estado em sua Velocidade, que dobra se você se mover por uma superfície em declive. Você perde esse bônus se estiver se movendo por terreno difícil, terreno difícil maior ou solo irregular. Além disso, você trata os resultados de quaisquer testes de Acrobatismo para Equilibrar-se como um grau de sucesso pior.</p>"
     },
     "Effect: Ommatophoric Mutagen": {
       "name": "Efeito: Mutagênico Omatofórico",
@@ -2627,7 +2627,7 @@
     },
     "Effect: Slayer's Stone": {
       "name": "Efeito: Pedra do Matador",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.uBWC2YHCeAz0WejP]{Pedra do Matador}</p>\n<p>Escolha aberração, animal, besta, celestial, constructo, dragão, elemental, fada, ínfero, gigante, monitor, limo ou ambos os traços fungo e planta. A arma selecionada causa 1d6 de dano de precisão adicional a criaturas com o traço ou traços escolhidos.</p>"
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.uBWC2YHCeAz0WejP]{Pedra do Matador}</p>\n<p>Escolha aberração, animal, besta, celestial, construto, dragão, elemental, fada, ínfero, gigante, monitor, limo ou ambos os traços fungo e planta. A arma selecionada causa 1d6 de dano de precisão adicional a criaturas com o traço ou traços escolhidos.</p>"
     },
     "Effect: Slime Whip": {
       "name": "Efeito: Chicote de Limo",
@@ -2866,7 +2866,7 @@
     },
     "Effect: Sure-Step Potion": {
       "name": "Efeito: Poção do Passo Firme",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.pufVrJqj63H7kvAZ]{Poção de Passo Firme}</p>\n<p>Você recebe +1 de bônus de item em testes de Acrobatismo para Equilibrar.</p>"
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.pufVrJqj63H7kvAZ]{Poção de Passo Firme}</p>\n<p>Você recebe +1 de bônus de item em testes de Acrobatismo para Equilibrar-se.</p>"
     },
     "Effect: Swagger": {
       "name": "Efeito: Fanfarronice",
@@ -2922,7 +2922,7 @@
     },
     "Effect: The Hammer of Hooves": {
       "name": "Efeito: O Martelo dos Cascos",
-      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.c2Uo8HZng1Ne5yV2]{Guangu da Estepe}</p>\n<p>Você recebe +1 de bônus de estado em testes de Natureza para Comandar um Animal.</p>"
+      "description": "<p>Concedido por @UUID[Compendium.pf2e.equipment-srd.Item.c2Uo8HZng1Ne5yV2]{Guangu da Estepe}</p>\n<p>Você recebe +1 de bônus de estado em testes de Natureza para Comandar Animal.</p>"
     },
     "Effect: The Hammer of Hooves (Mount Speed)": {
       "name": "Efeito: O Martelo dos Cascos (Velocidade da Montaria)",
