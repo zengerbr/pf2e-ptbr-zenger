@@ -1283,7 +1283,7 @@
           "description": "<p>O berberoka bebe uma quantidade imensa de água de uma fonte adjacente. Se o volume da fonte de água for igual ou superior ao do próprio berberoka, ele consome até 5.678 litros (1,500 galões) de água por minuto e fica repleto de água. Ele pode liberar água na mesma vazão. Enquanto estiver repleto de água, o berberoka pode usar Jato de Água, seu tamanho aumenta para Imenso e sua Velocidade é reduzida para 4,5 metros (15 pés).</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.UxNq9uo1GpDYTi5Z]{Efeito: Repleto de Água}</p>"
         },
         "action->Greater Constrict": {
-          "description": "<Compendium>\n<p>@Damage[(2d12+12)[bludgeoning]], @Check[fortitude|dc:33|basic|options:inflicts:unconscious]</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.GreaterConstrict]</p>"
+          "description": "<p>@Damage[(2d12+12)[bludgeoning]], @Check[fortitude|dc:33|basic|options:inflicts:unconscious]</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.GreaterConstrict]</p>"
         },
         "action->Spray Water": {
           "name": "Jato de Água",
@@ -1733,7 +1733,7 @@
       "items": {
         "armor->Full Plate (see Death Blaze)": {
           "name": "Armadura Completa (veja Labareda da Morte)",
-          "description": "<Compendium>\n<p>Uma armadura completa consiste em placas interligadas que envolvem quase todo o corpo em uma carapaça de aço. Ela é cara e pesada, e o usuário frequentemente precisa de ajuda para vesti-la corretamente, mas oferece uma das melhores defesas que uma armadura pode proporcionar. Esta armadura inclui uma armadura acolchoada para usar por baixo e um par de manoplas.</p>"
+          "description": "<p>Uma armadura completa consiste em placas interligadas que envolvem quase todo o corpo em uma carapaça de aço. Ela é cara e pesada, e o usuário frequentemente precisa de ajuda para vesti-la corretamente, mas oferece uma das melhores defesas que uma armadura pode proporcionar. Esta armadura inclui uma armadura acolchoada para usar por baixo e um par de manoplas.</p>"
         },
         "strike-melee->Greatsword": {
           "name": "Montante"
@@ -1777,7 +1777,7 @@
           "name": "Arma Rúnica (À Vontade)"
         },
         "weapon->Longsword": {
-          "description": "<Compendium>\n<p>Espadas longas podem ter um ou dois gumes. Suas lâminas são pesadas e medem entre 0,9 e 1,2 metro (3 e 4 pés) de comprimento.</p>"
+          "description": "<p>Espadas longas podem ter um ou dois gumes. Suas lâminas são pesadas e medem entre 0,9 e 1,2 metro (3 e 4 pés) de comprimento.</p>"
         },
         "strike-melee->Longsword": {
           "name": "Espada Longa"
@@ -1906,7 +1906,7 @@
           "description": "<p>@Damage[2d12[bludgeoning],2d6[acid]], @Check[fortitude|dc:33|basic]</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.Constrict]</p>"
         },
         "action->Engulf": {
-          "description": "<Compendium>\n<p>@Check[reflex|dc:33|options:damaging-effect,inflicts:grabbed,inflicts:slowed], @Damage[4d10[acid]] de dano, [[/act escape dc=33]], Ruptura 20</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.Engulf]</p>"
+          "description": "<p>@Check[reflex|dc:33|options:damaging-effect,inflicts:grabbed,inflicts:slowed], @Damage[4d10[acid]] de dano, [[/act escape dc=33]], Ruptura 20</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.Engulf]</p>"
         }
       }
     },
@@ -2456,7 +2456,7 @@
         },
         "action->Wind-Up": {
           "name": "Dar Corda",
-          "description": "<Compendium>\n<p>1 semana, [[/act disable-device dc=35]], modo de espera</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.WindUp]</p>"
+          "description": "<p>1 semana, [[/act disable-device dc=35]], modo de espera</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.WindUp]</p>"
         },
         "action->Self-Destruct": {
           "name": "Autodestruição",
@@ -2492,7 +2492,7 @@
         },
         "action->Wind-Up": {
           "name": "Dar Corda",
-          "description": "<Compendium>\n<p>24 horas, [[/act disable-device dc=26]], modo de espera</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.WindUp]</p>"
+          "description": "<p>24 horas, [[/act disable-device dc=26]], modo de espera</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.WindUp]</p>"
         },
         "action->Clockwork Wand": {
           "name": "Varinha Mecânica",
@@ -2525,7 +2525,7 @@
         },
         "action->Wind-Up": {
           "name": "Dar Corda",
-          "description": "<Compendium>\n<p>24 horas, [[/act disable-device dc=22]], modo de espera</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.WindUp]</p>"
+          "description": "<p>24 horas, [[/act disable-device dc=22]], modo de espera</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.WindUp]</p>"
         },
         "action->Reactive Strike": {
           "name": "Golpe Reativo"
@@ -2549,7 +2549,7 @@
         },
         "action->Wind-Up": {
           "name": "Dar Corda",
-          "description": "<Compendium>\n<p>24 horas, [[/act disable-device dc=14]], modo de espera</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.WindUp]</p>"
+          "description": "<p>24 horas, [[/act disable-device dc=14]], modo de espera</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.WindUp]</p>"
         },
         "action->Self-Destruct": {
           "name": "Autodestruição",
@@ -3831,7 +3831,7 @@
         },
         "action->Divine Destruction": {
           "name": "Destruição Divina",
-          "description": "<Compendium>\n<p>Quando o guardião divino é reduzido a 0 PV, ele libera uma explosão de energia divina em uma @Template[emanation|distance:30]{emanação de 9 metros (30 pés)}, causando @Damage[7d6[spirit]|options:area-damage] de dano por nível. Cada criatura na área deve tentar um salvamento de @Check[will|dc:21|options:area-effect,damaging-effect,inflicts:enfeebled,inflicts:stupefied] com os resultados a seguir.</p>\n<hr />\n<p><strong>Sucesso Crítico</strong> A criatura sofre metade do dano.</p>\n<p><strong>Sucesso</strong> A criatura sofre o dano inteiro.</p>\n<p><strong>Falha</strong> A criatura sofre o dano inteiro e é temporariamente amaldiçoada pela divindade patrona. A criatura fica @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{enfraquecida 1} e @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{estupefata 1} por 1 dia; este é um efeito de maldição que usa a CD do salvamento de Vontade como CD de neutralização.</p>\n<p><strong>Falha Crítica</strong> Como falha, mas a criatura fica @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{enfraquecida 2} e @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{estupefata 2}.</p>"
+          "description": "<p>Quando o guardião divino é reduzido a 0 PV, ele libera uma explosão de energia divina em uma @Template[emanation|distance:30]{emanação de 9 metros (30 pés)}, causando @Damage[7d6[spirit]|options:area-damage] de dano por nível. Cada criatura na área deve tentar um salvamento de @Check[will|dc:21|options:area-effect,damaging-effect,inflicts:enfeebled,inflicts:stupefied] com os resultados a seguir.</p>\n<hr />\n<p><strong>Sucesso Crítico</strong> A criatura sofre metade do dano.</p>\n<p><strong>Sucesso</strong> A criatura sofre o dano inteiro.</p>\n<p><strong>Falha</strong> A criatura sofre o dano inteiro e é temporariamente amaldiçoada pela divindade patrona. A criatura fica @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{enfraquecida 1} e @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{estupefata 1} por 1 dia; este é um efeito de maldição que usa a CD do salvamento de Vontade como CD de neutralização.</p>\n<p><strong>Falha Crítica</strong> Como falha, mas a criatura fica @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{enfraquecida 2} e @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{estupefata 2}.</p>"
         },
         "action->Faith Bound": {
           "name": "Vinculado à Fé"
@@ -7391,7 +7391,7 @@
           "consumableSpellName": "Elo Mental",
           "consumableSpellDescription": "<p>Você conecta sua mente à do alvo e transmite mentalmente a ele, em um instante, uma quantidade de informações que normalmente levaria 10 minutos para comunicar.</p>",
           "consumableSpellTarget": "1 criatura voluntária",
-          "description": "<Compendium>\n<p>@UUID[Compendium.pf2e.spells-srd.Item.D442XMADp01qJ7Cs]{Elo Mental}</p>\n<hr />\n<p>Conjurar uma Magia de um pergaminho requer segurá-lo em uma mão e ativá-lo com uma atividade Conjurar uma Magia, usando o número normal de ações dessa magia.</p>\n<p>A magia deve constar em sua lista de magias. Como é você quem está Conjurando a Magia, use seu modificador de ataque de magia e sua CD de magia. A magia também recebe o traço apropriado à sua tradição (arcana, divina, ocultista ou primal).</p>\n<p>Quaisquer custos físicos são fornecidos quando um pergaminho é criado, portanto, você não precisa fornecê-los ao conjurar de um pergaminho. Se a magia exigir um locus, você deve possuir esse locus para Conjurar a Magia de um pergaminho.</p>\n<hr />\n<p><em>Nota: Para criar um pergaminho ou uma varinha de uma magia específica, arraste a magia do compêndio ou do navegador de compêndios para o inventário de um ator de PJ, PdM ou saque.</em></p>"
+          "description": "<p>@UUID[Compendium.pf2e.spells-srd.Item.D442XMADp01qJ7Cs]{Elo Mental}</p>\n<hr />\n<p>Conjurar uma Magia de um pergaminho requer segurá-lo em uma mão e ativá-lo com uma atividade Conjurar uma Magia, usando o número normal de ações dessa magia.</p>\n<p>A magia deve constar em sua lista de magias. Como é você quem está Conjurando a Magia, use seu modificador de ataque de magia e sua CD de magia. A magia também recebe o traço apropriado à sua tradição (arcana, divina, ocultista ou primal).</p>\n<p>Quaisquer custos físicos são fornecidos quando um pergaminho é criado, portanto, você não precisa fornecê-los ao conjurar de um pergaminho. Se a magia exigir um locus, você deve possuir esse locus para Conjurar a Magia de um pergaminho.</p>\n<hr />\n<p><em>Nota: Para criar um pergaminho ou uma varinha de uma magia específica, arraste a magia do compêndio ou do navegador de compêndios para o inventário de um ator de PJ, PdM ou saque.</em></p>"
         },
         "strike-melee->Dagger": {
           "name": "Adaga"
@@ -8885,10 +8885,10 @@
           "name": "Magias Ocultistas Espontâneas"
         },
         "weapon->Bastard Sword": {
-          "description": "<Compendium>\n<p>Estas espadas de lâmina larga, às vezes chamadas de espadas de mão e meia, têm um cabo mais longo para que possam ser seguradas com uma mão ou usadas com as duas, para fornecer poder de corte adicional.</p>"
+          "description": "<p>Estas espadas de lâmina larga, às vezes chamadas de espadas de mão e meia, têm um cabo mais longo para que possam ser seguradas com uma mão ou usadas com as duas, para fornecer poder de corte adicional.</p>"
         },
         "armor->Breastplate": {
-          "description": "<Compendium>\n<p>Embora seja chamada de placa peitoral, este tipo de armadura consiste em várias peças de armadura de placas ou meia armadura que protegem o tronco, peito, pescoço e, às vezes, os quadris e a parte inferior das pernas. Ela concede estrategicamente parte da proteção das armaduras de placas, ao mesmo tempo que permite maior flexibilidade e rapidez.</p>"
+          "description": "<p>Embora seja chamada de placa peitoral, este tipo de armadura consiste em várias peças de armadura de placas ou meia armadura que protegem o tronco, peito, pescoço e, às vezes, os quadris e a parte inferior das pernas. Ela concede estrategicamente parte da proteção das armaduras de placas, ao mesmo tempo que permite maior flexibilidade e rapidez.</p>"
         },
         "strike-melee->Bastard Sword": {
           "name": "Espada Bastarda"
@@ -8977,7 +8977,7 @@
         },
         "consumable->Lesser Elixir of Life": {
           "name": "Elixir da Vida Menor",
-          "description": "<Compendium>\n<p><strong>Ativar</strong> <span class=\"action-glyph\">A</span> Interagir</p>\n<p>Os elixires de vida aceleram os processos naturais de cura e o sistema imunológico de criaturas vivas. Ao beber deste elixir, você recupera @Damage[(3d6+6)[healing]] Pontos de Vida e recebe +1 de bônus de item em salvamentos contra doenças e venenos por 10 minutos.</p>\n<p>@UUID[Compendium.pf2e.equipment-effects.Item.lPRuIRbu0rHBkoKY]{Efeito: Elixir da Vida Menor}</p>"
+          "description": "<p><strong>Ativar</strong> <span class=\"action-glyph\">A</span> Interagir</p>\n<p>Os elixires de vida aceleram os processos naturais de cura e o sistema imunológico de criaturas vivas. Ao beber deste elixir, você recupera @Damage[(3d6+6)[healing]] Pontos de Vida e recebe +1 de bônus de item em salvamentos contra doenças e venenos por 10 minutos.</p>\n<p>@UUID[Compendium.pf2e.equipment-effects.Item.lPRuIRbu0rHBkoKY]{Efeito: Elixir da Vida Menor}</p>"
         },
         "strike-melee->Dagger": {
           "name": "Adaga"
@@ -12786,7 +12786,7 @@
           "description": "<p>Uma criatura que iniciar seu turno dentro do shoggoth sofre @Damage[9d6[acid]] de dano.</p>"
         },
         "action->Engulf": {
-          "description": "<Compendium>\n<p>@Check[reflex|dc:40|options:damaging-effect,inflicts:grabbed,inflicts:slowed], @Damage[6d6[acid]] de dano, [[/act escape dc=40]], Ruptura 40</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.Engulf]</p>"
+          "description": "<p>@Check[reflex|dc:40|options:damaging-effect,inflicts:grabbed,inflicts:slowed], @Damage[6d6[acid]] de dano, [[/act escape dc=40]], Ruptura 40</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.Engulf]</p>"
         }
       }
     },
@@ -12843,7 +12843,7 @@
         },
         "equipment->Countless Religious Symbols": {
           "name": "Incontáveis Símbolos Religiosos",
-          "description": "<Compendium>\n<p>Esta peça de madeira ou prata ostenta uma imagem que representa uma divindade. Alguns conjuradores divinos, como clérigos, podem usar um símbolo religioso de sua divindade como foco divino para usar determinadas habilidades e conjurar algumas magias. Um símbolo religioso deve ser segurado em uma mão para ser usado.</p>"
+          "description": "<p>Esta peça de madeira ou prata ostenta uma imagem que representa uma divindade. Alguns conjuradores divinos, como clérigos, podem usar um símbolo religioso de sua divindade como foco divino para usar determinadas habilidades e conjurar algumas magias. Um símbolo religioso deve ser segurado em uma mão para ser usado.</p>"
         },
         "strike-melee->Staff": {
           "name": "Cajado"
@@ -13083,7 +13083,7 @@
         },
         "action->Clinging Remnants": {
           "name": "Restos Aderentes",
-          "description": "<Compendium>\n<p>Os Golpes corpo a corpo de um caminhante de enxame e seus Golpes à distância contra alvos no primeiro incremento de distância da arma depositam vermes mordedores no alvo, causando 2d4 de dano persistente perfurante.</p>"
+          "description": "<p>Os Golpes corpo a corpo de um caminhante de enxame e seus Golpes à distância contra alvos no primeiro incremento de distância da arma depositam vermes mordedores no alvo, causando 2d4 de dano persistente perfurante.</p>"
         },
         "action->Draw Bugs": {
           "name": "Atrair Insetos",
@@ -14309,7 +14309,7 @@
           "name": "Passo Firme (À Vontade)"
         },
         "equipment->Flawless Celestial Shawl": {
-          "description": "<Compendium>\n<p>Cada <em>xale celestial impecável</em> funciona apenas para um tennin específico e é a culminação de seu aperfeiçoamento imortal. A faixa é feita de fios de seda celestial mais fortes que adamantino, mas mais leves que teias de aranha. O tennin pode extrair fios do <em>xale celestial impecável</em> para usá-los como um @UUID[Compendium.pf2e.equipment-srd.Item.0QgniSjpzksm5riV]{kit de ferramentas de artesão de qualidade superior} e uma oficina para @UUID[Compendium.pf2e.actionspf2e.Item.rmwa3OyhTZ2i2AHl]{Manufaturar}. A faixa pode ser usada para trabalhar com materiais preciosos de qualquer categoria. Em qualquer teste de Manufatura que o tennin tentar usando o xale, ele usa o resultado um grau de sucesso melhor que o resultado de sua jogada.</p>\n<hr />\n<p><strong>Ativação—Retecer</strong> <span class=\"action-glyph\">3</span> O tennin usa a faixa para @UUID[Compendium.pf2e.actionspf2e.Item.bT3skovyLUtP22ME]{Reparar} um item. Essa atividade Reparar perde o traço exploração.</p>"
+          "description": "<p>Cada <em>xale celestial impecável</em> funciona apenas para um tennin específico e é a culminação de seu aperfeiçoamento imortal. A faixa é feita de fios de seda celestial mais fortes que adamantino, mas mais leves que teias de aranha. O tennin pode extrair fios do <em>xale celestial impecável</em> para usá-los como um @UUID[Compendium.pf2e.equipment-srd.Item.0QgniSjpzksm5riV]{kit de ferramentas de artesão de qualidade superior} e uma oficina para @UUID[Compendium.pf2e.actionspf2e.Item.rmwa3OyhTZ2i2AHl]{Manufaturar}. A faixa pode ser usada para trabalhar com materiais preciosos de qualquer categoria. Em qualquer teste de Manufatura que o tennin tentar usando o xale, ele usa o resultado um grau de sucesso melhor que o resultado de sua jogada.</p>\n<hr />\n<p><strong>Ativação—Retecer</strong> <span class=\"action-glyph\">3</span> O tennin usa a faixa para @UUID[Compendium.pf2e.actionspf2e.Item.bT3skovyLUtP22ME]{Reparar} um item. Essa atividade Reparar perde o traço exploração.</p>"
         },
         "effect->Spell Effect: Unfettered Movement": {
           "name": "Efeito de Magia: Movimento Livre",
@@ -14627,7 +14627,7 @@
         },
         "action->Clinging Remnants": {
           "name": "Resquícios Aderentes",
-          "description": "<Compendium>\n<p>Os Golpes corpo a corpo de um caminhante de enxame e seus Golpes à distância contra alvos no primeiro incremento de distância da arma depositam vermes mordedores no alvo, causando 4d4 de dano persistente perfurante.</p>"
+          "description": "<p>Os Golpes corpo a corpo de um caminhante de enxame e seus Golpes à distância contra alvos no primeiro incremento de distância da arma depositam vermes mordedores no alvo, causando 4d4 de dano persistente perfurante.</p>"
         },
         "action->Draw Bugs": {
           "name": "Atrair Insetos",
@@ -16261,7 +16261,7 @@
           "description": "<p>@Damage[(2d12+10)[bludgeoning]] de dano, salvamento básico de @Check[fortitude|dc:36|basic]</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.Constrict]</p>"
         },
         "action->Engulf": {
-          "description": "<Compendium>\n<p>@Check[reflex|dc:36|options:damaging-effect,inflicts:grabbed,inflicts:slowed], @Damage[4d8[bludgeoning]] de dano, [[/act escape dc=33]], Ruptura 36</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.Engulf]</p>"
+          "description": "<p>@Check[reflex|dc:36|options:damaging-effect,inflicts:grabbed,inflicts:slowed], @Damage[4d8[bludgeoning]] de dano, [[/act escape dc=33]], Ruptura 36</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.Engulf]</p>"
         },
         "action->Thorny Mass": {
           "name": "Massa Espinhosa",
@@ -16890,7 +16890,7 @@
         },
         "action->Clinging Remnants": {
           "name": "Resquícios Aderentes",
-          "description": "<Compendium>\n<p>Os Golpes corpo a corpo de um caminhante de enxame e seus Golpes à distância contra alvos no primeiro incremento de distância de sua arma depositam pragas mordedoras no alvo, causando 3d4 de dano perfurante persistente.</p>"
+          "description": "<p>Os Golpes corpo a corpo de um caminhante de enxame e seus Golpes à distância contra alvos no primeiro incremento de distância de sua arma depositam pragas mordedoras no alvo, causando 3d4 de dano perfurante persistente.</p>"
         },
         "action->Draw Bugs": {
           "name": "Atrair Insetos",
@@ -17011,7 +17011,7 @@
           "name": "+1 de Estado em Todos os Salvamentos Contra Magia"
         },
         "action->Greater Constrict": {
-          "description": "<Compendium>\n<p>@Damage[(1d10+10)[bludgeoning],1d8[electricity]], @Check[fortitude|dc:32|basic|options:inflicts:unconscious]</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.GreaterConstrict]</p>"
+          "description": "<p>@Damage[(1d10+10)[bludgeoning],1d8[electricity]], @Check[fortitude|dc:32|basic|options:inflicts:unconscious]</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.GreaterConstrict]</p>"
         },
         "action->Instrument of Retribution": {
           "name": "Instrumento de Retribuição",

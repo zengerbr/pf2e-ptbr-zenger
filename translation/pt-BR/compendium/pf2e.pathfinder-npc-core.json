@@ -150,7 +150,7 @@
         },
         "action->Debilitating Sneak Attack": {
           "name": "Ataque Furtivo Debilitante",
-          "description": "<Compendium>\n<p>Os Golpes do agente acusador causam 3d6 de dano de precisão adicional a criaturas @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenidas}. Um alvo que sofra esse dano de precisão adicional também fica @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{enfraquecido 1} ou sofre –3 metros (–10 pés) de penalidade de estado nas suas Velocidades até o final do próximo turno do agente.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.MIznUE9YmCI01ZMr]{Efeito: Ataque Furtivo Debilitante}</p>"
+          "description": "<p>Os Golpes do agente acusador causam 3d6 de dano de precisão adicional a criaturas @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenidas}. Um alvo que sofra esse dano de precisão adicional também fica @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{enfraquecido 1} ou sofre –3 metros (–10 pés) de penalidade de estado nas suas Velocidades até o final do próximo turno do agente.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.MIznUE9YmCI01ZMr]{Efeito: Ataque Furtivo Debilitante}</p>"
         },
         "lore->Legal Lore": {
           "name": "Saber Jurídico"
@@ -214,7 +214,7 @@
           "description": "<p><strong>Acionamento</strong> O acrobata é alvo de um ataque corpo a corpo ou à distância de um atacante que ele possa ver</p>\n<hr />\n<p><strong>Efeito</strong> O acrobata recebe +2 de bônus de circunstância na CA contra o ataque acionador.</p>"
         },
         "action->Sneak Attack": {
-          "description": "<Compendium>\n<p>O acrobata causa 1d6 de dano de precisão adicional a criaturas @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenidas}.</p>"
+          "description": "<p>O acrobata causa 1d6 de dano de precisão adicional a criaturas @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenidas}.</p>"
         },
         "action->Swinging Strike": {
           "name": "Golpe no Balanço",
@@ -469,10 +469,10 @@
       "speed": "movimento de tropa",
       "items": {
         "action->Troop Defenses": {
-          "description": "<Compendium>\n<p><strong>Limiares</strong> 90 (3 segmentos), 45 (2 segmentos)</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.TroopDefenses]</p>"
+          "description": "<p><strong>Limiares</strong> 90 (3 segmentos), 45 (2 segmentos)</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.TroopDefenses]</p>"
         },
         "action->Troop Movement": {
-          "description": "<Compendium>\n<p>Sempre que uma tropa se mover, você move um de seus segmentos, e os demais o seguem. Ao final do movimento, você pode agrupar os outros segmentos adjacentes ao que moveu como preferir, desde que nenhum deles percorra uma distância maior que a do segmento movido. Se optar por não deslocar a tropa, você pode reorganizar a posição de todos os segmentos, desde que um deles permaneça no lugar.</p>"
+          "description": "<p>Sempre que uma tropa se mover, você move um de seus segmentos, e os demais o seguem. Ao final do movimento, você pode agrupar os outros segmentos adjacentes ao que moveu como preferir, desde que nenhum deles percorra uma distância maior que a do segmento movido. Se optar por não deslocar a tropa, você pode reorganizar a posição de todos os segmentos, desde que um deles permaneça no lugar.</p>"
         },
         "action->Coordinated Step": {
           "name": "Passo Coordenado",
@@ -550,10 +550,10 @@
       "speed": "esgueirar veloz",
       "items": {
         "consumable->Giant Centipede Venom": {
-          "description": "<Compendium>\n<p>Veneno de centopeia gigante causa rigidez muscular severa.</p>\n<hr />\n<p><strong>Ativar</strong> <span class=\"action-glyph\">2</span> (manuseio)</p>\n<p><strong>Salvamento</strong> @Check[fortitude|dc:17]</p>\n<p><strong>Duração Máxima</strong> 6 turnos de combate</p>\n<p><strong>Estágio 1</strong> @Damage[1d4[poison]] de dano (1 turno de combate)</p>\n<p><strong>Estágio 2</strong> @Damage[1d4[poison]] de dano e @UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{Fatigado} (1 turno de combate)</p>\n<p><strong>Estágio 3</strong> @Damage[1d4[poison]] de dano, @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Desajeitado 1} e @UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{Fatigado} (1 turno de combate)</p>"
+          "description": "<p>Veneno de centopeia gigante causa rigidez muscular severa.</p>\n<hr />\n<p><strong>Ativar</strong> <span class=\"action-glyph\">2</span> (manuseio)</p>\n<p><strong>Salvamento</strong> @Check[fortitude|dc:17]</p>\n<p><strong>Duração Máxima</strong> 6 turnos de combate</p>\n<p><strong>Estágio 1</strong> @Damage[1d4[poison]] de dano (1 turno de combate)</p>\n<p><strong>Estágio 2</strong> @Damage[1d4[poison]] de dano e @UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{Fatigado} (1 turno de combate)</p>\n<p><strong>Estágio 3</strong> @Damage[1d4[poison]] de dano, @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Desajeitado 1} e @UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{Fatigado} (1 turno de combate)</p>"
         },
         "consumable->Lethargy Poison": {
-          "description": "<Compendium>\n<p>Veneno de letargia é comumente usado em táticas de atacar e fugir por atacantes que querem suas vítimas vivas; o emboscador recua até que o veneno faça efeito e a vítima fique inconsciente. Novas exposições ao veneno de letargia não exigem que o alvo tente salvamentos adicionais; somente uma falha em um salvamento contra uma exposição em andamento pode avançar seu estágio.</p>\n<hr />\n<p><strong>Ativar</strong> <span class=\"action-glyph\">2</span> (manuseio)</p>\n<p><strong>Salvamento</strong> @Check[fortitude|dc:18]</p>\n<p><strong>Duração Máxima</strong> 4 horas</p>\n<p><strong>Estágio 1</strong> @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Desacelerado 1} (1 turno de combate)</p>\n<p><strong>Estágio 2</strong> @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Desacelerado 1} (1 minuto)</p>\n<p><strong>Estágio 3</strong> @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Inconsciente}, sem teste de Percepção para acordar (1 turno de combate)</p>\n<p><strong>Estágio 4</strong> @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Inconsciente}, sem teste de Percepção para acordar ([[/gmr 1d4 #hours]]{1d4 horas}).</p>"
+          "description": "<p>Veneno de letargia é comumente usado em táticas de atacar e fugir por atacantes que querem suas vítimas vivas; o emboscador recua até que o veneno faça efeito e a vítima fique inconsciente. Novas exposições ao veneno de letargia não exigem que o alvo tente salvamentos adicionais; somente uma falha em um salvamento contra uma exposição em andamento pode avançar seu estágio.</p>\n<hr />\n<p><strong>Ativar</strong> <span class=\"action-glyph\">2</span> (manuseio)</p>\n<p><strong>Salvamento</strong> @Check[fortitude|dc:18]</p>\n<p><strong>Duração Máxima</strong> 4 horas</p>\n<p><strong>Estágio 1</strong> @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Desacelerado 1} (1 turno de combate)</p>\n<p><strong>Estágio 2</strong> @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Desacelerado 1} (1 minuto)</p>\n<p><strong>Estágio 3</strong> @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Inconsciente}, sem teste de Percepção para acordar (1 turno de combate)</p>\n<p><strong>Estágio 4</strong> @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Inconsciente}, sem teste de Percepção para acordar ([[/gmr 1d4 #hours]]{1d4 horas}).</p>"
         },
         "strike-melee->Rapier": {
           "name": "Rapieira"
@@ -585,7 +585,7 @@
           "description": "<p>O assassino @UUID[Compendium.pf2e.actionspf2e.Item.pvQ5rY2zrtPI614F]{Interage} para sacar uma arma e então @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Golpeia} com essa arma.</p>"
         },
         "action->Sneak Attack": {
-          "description": "<Compendium>\n<p>O assassino causa 2d6 de dano de precisão extra a criaturas @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Desprevenidas}.</p>"
+          "description": "<p>O assassino causa 2d6 de dano de precisão extra a criaturas @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Desprevenidas}.</p>"
         },
         "action->Surprise Attack": {
           "name": "Ataque Surpresa",
@@ -670,7 +670,7 @@
       "speed": "passagem pela floresta",
       "items": {
         "weapon->Machete": {
-          "description": "<Compendium>\n<p>Esta espada de comprimento médio tem uma lâmina larga e uma empunhadura longa. Embora seja normalmente usado para abrir caminho pela vegetação densa, o facão também pode ser usado como uma arma mortal.</p>"
+          "description": "<p>Esta espada de comprimento médio tem uma lâmina larga e uma empunhadura longa. Embora seja normalmente usado para abrir caminho pela vegetação densa, o facão também pode ser usado como uma arma mortal.</p>"
         },
         "strike-melee->Machete": {
           "name": "Facão"
@@ -793,7 +793,7 @@
           "description": "<p>O eidolon tenta [[/act demoralize]] cada inimigo em uma @Template[emanation|distance:30]{emanação de 9 metros (30 pés)}; essas tentativas de Desmoralizar não sofrem penalidade por não compartilhar um idioma.</p>"
         },
         "action->Rend": {
-          "description": "<Compendium>\n<p>Garra</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.Rend]</p>"
+          "description": "<p>Garra</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.Rend]</p>"
         },
         "action->Scent of Blood": {
           "name": "Cheiro de Sangue",
@@ -899,10 +899,10 @@
           "name": "+3 de Estado contra Testes de Intimidação"
         },
         "action->Troop Defenses": {
-          "description": "<Compendium>\n<p><strong>Limiares</strong> 60 (3 segmentos), 30 (2 segmentos)</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.TroopDefenses]</p>"
+          "description": "<p><strong>Limiares</strong> 60 (3 segmentos), 30 (2 segmentos)</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.TroopDefenses]</p>"
         },
         "action->Troop Movement": {
-          "description": "<Compendium>\n<p>Sempre que uma tropa se move, você move um de seus segmentos e os demais o seguem. Ao final do movimento, você pode agrupar os outros segmentos adjacentes ao que moveu como achar melhor, desde que nenhum deles se mova mais longe do que o segmento movido. Se optar por não deslocar a tropa, você pode, em vez disso, reorganizar a posição de todos os segmentos, desde que um deles permaneça no lugar.</p>"
+          "description": "<p>Sempre que uma tropa se move, você move um de seus segmentos e os demais o seguem. Ao final do movimento, você pode agrupar os outros segmentos adjacentes ao que moveu como achar melhor, desde que nenhum deles se mova mais longe do que o segmento movido. Se optar por não deslocar a tropa, você pode, em vez disso, reorganizar a posição de todos os segmentos, desde que um deles permaneça no lugar.</p>"
         },
         "action->Down to Our Level": {
           "name": "Ao Nosso Nível",
@@ -936,7 +936,7 @@
           "name": "Bandagens das pancadas poderosas +1 impactantes"
         },
         "equipment->Bands of Force": {
-          "description": "<Compendium>\n<p>Decoradas com gemas transparentes, essas grossas faixas de metal espalham uma camada inflexível de força mística sobre seu corpo. Essa força mística concede +1 de bônus de item na CA e em salvamentos, além de um máximo de modificador de Destreza de +5, como uma armadura. Você pode afixar talismãs nas faixas como se fossem uma armadura leve.</p>\n<p><strong>Ativação — Força de Retorno</strong> <span class=\"action-glyph\">R</span> (força, manuseio)</p>\n<p><strong>Acionamento</strong> Uma criatura errou você criticamente com um Golpe corpo a corpo</p>\n<hr />\n<p><strong>Efeito</strong> Você Empurra a criatura usando o modificador de Atletismo de [[/r d20+14]]{+14} das faixas.</p>"
+          "description": "<p>Decoradas com gemas transparentes, essas grossas faixas de metal espalham uma camada inflexível de força mística sobre seu corpo. Essa força mística concede +1 de bônus de item na CA e em salvamentos, além de um máximo de modificador de Destreza de +5, como uma armadura. Você pode afixar talismãs nas faixas como se fossem uma armadura leve.</p>\n<p><strong>Ativação — Força de Retorno</strong> <span class=\"action-glyph\">R</span> (força, manuseio)</p>\n<p><strong>Acionamento</strong> Uma criatura errou você criticamente com um Golpe corpo a corpo</p>\n<hr />\n<p><strong>Efeito</strong> Você Empurra a criatura usando o modificador de Atletismo de [[/r d20+14]]{+14} das faixas.</p>"
         },
         "strike-melee->Bo Staff": {
           "name": "Bō"
@@ -1016,7 +1016,7 @@
           "description": "<p><strong>Acionamento</strong> Um inimigo se move para um espaço adjacente</p>\n<hr />\n<p><strong>Efeito</strong> O descolorido sobrevivente Dá um passo de até 3 metros (10 pés). Ele deve encerrar este movimento em um espaço que não seja adjacente a um inimigo.</p>"
         },
         "action->Sneak Attack": {
-          "description": "<Compendium>\n<p>O descolorido sobrevivente causa 1d6 de dano de precisão adicional a criaturas @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenidas}.</p>"
+          "description": "<p>O descolorido sobrevivente causa 1d6 de dano de precisão adicional a criaturas @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenidas}.</p>"
         }
       }
     },
@@ -1199,7 +1199,7 @@
           "description": "<p>Quando o arrombador Anda até metade de sua Velocidade, esse movimento não aciona reações.</p>"
         },
         "action->Sneak Attack": {
-          "description": "<Compendium>\n<p>O arrombador causa 1d6 de dano de precisão adicional a criaturas @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenidas}.</p>"
+          "description": "<p>O arrombador causa 1d6 de dano de precisão adicional a criaturas @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenidas}.</p>"
         },
         "action->Surprise Attack": {
           "name": "Ataque Surpresa",
@@ -1274,7 +1274,7 @@
           "description": "<p><strong>Frequência</strong> cinco vezes por dia</p>\n<hr />\n<p><strong>Efeito</strong> Reunindo materiais encontrados no local, o náufrago constrói uma armadilha simples, mas eficaz, que derruba um peso sobre a vítima, sem gastar recursos. Trate-a como uma arapuca que exige um teste de @Check[perception|dc:19] para ser notada e um teste de @Check[thievery|dc:23] para ser desativada. Ela ocupa um único quadrado de 1,5 metro (5 pés) e dura 24 horas antes de se desfazer. A primeira criatura que entrar no espaço sofre @Damage[6d6[bludgeoning]] de dano (salvamento básico de @Check[reflex|dc:22|basic]).</p>"
         },
         "action->Sneak Attack": {
-          "description": "<Compendium>\n<p>O náufrago causa 1d6 de dano de precisão adicional a criaturas @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenidas}.</p>"
+          "description": "<p>O náufrago causa 1d6 de dano de precisão adicional a criaturas @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenidas}.</p>"
         }
       }
     },
@@ -1290,14 +1290,14 @@
           "consumableSpellName": "Comando",
           "consumableSpellDescription": "<p>Você emite um comando que é difícil de ignorar. Você pode ordenar que o alvo se aproxime de você, fuja (como se ele estivesse com a condição @UUID[Compendium.pf2e.conditionitems.Item.sDPxOjQ9kx2RZE8D]{fugindo}), solte o que está segurando, caia @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{prostrado} ou fique parado. Ele não pode @UUID[Compendium.pf2e.actionspf2e.Item.A72nHGUtNXgY5Ey9]{Adiar} ou usar quaisquer reações até que tenha obedecido ao seu comando. Os efeitos dependem do salvamento de Vontade do alvo.</p>\n<hr />\n<p><strong>Sucesso</strong> A criatura não é afetada.</p>\n<p><strong>Falha</strong> A criatura precisa gastar a primeira ação do próximo turno dela para obedecer ao seu comando.</p>\n<p><strong>Falha Crítica</strong> A criatura precisa gastar todas as ações do próximo turno dela para obedecer ao seu comando.</p>\n<hr />\n<p><strong>Elevada (5º)</strong> Você pode visar até 10 criaturas.</p>",
           "consumableSpellTarget": "1 criatura",
-          "description": "<Compendium>\n<p>@UUID[Compendium.pf2e.spells-srd.Item.aIHY2DArKFweIrpf]{Comando}</p>\n<hr />\n<p>Conjurar uma Magia de um pergaminho exige segurá-lo em uma mão e ativá-lo com a atividade Conjurar uma Magia, usando o número normal de ações daquela magia.</p>\n<p>A magia deve constar em sua lista de magias. Como é você quem está Conjurando a Magia, use seu modificador de ataque com magia e sua CD de magia. A magia também adquire o traço apropriado à sua tradição (arcana, divina, ocultista ou primal).</p>\n<p>Quaisquer custos materiais são fornecidos quando um pergaminho é criado, portanto, você não precisa fornecê-los ao conjurar a partir dele. Se a magia exigir um locus, você deve possuir esse locus para Conjurar a Magia do pergaminho.</p>\n<hr />\n<p><em>Nota: Para criar um pergaminho ou uma varinha de uma magia específica, arraste a magia do compêndio ou do navegador de compêndios para o inventário de um ator de PJ, PdM ou espólio.</em></p>"
+          "description": "<p>@UUID[Compendium.pf2e.spells-srd.Item.aIHY2DArKFweIrpf]{Comando}</p>\n<hr />\n<p>Conjurar uma Magia de um pergaminho exige segurá-lo em uma mão e ativá-lo com a atividade Conjurar uma Magia, usando o número normal de ações daquela magia.</p>\n<p>A magia deve constar em sua lista de magias. Como é você quem está Conjurando a Magia, use seu modificador de ataque com magia e sua CD de magia. A magia também adquire o traço apropriado à sua tradição (arcana, divina, ocultista ou primal).</p>\n<p>Quaisquer custos materiais são fornecidos quando um pergaminho é criado, portanto, você não precisa fornecê-los ao conjurar a partir dele. Se a magia exigir um locus, você deve possuir esse locus para Conjurar a Magia do pergaminho.</p>\n<hr />\n<p><em>Nota: Para criar um pergaminho ou uma varinha de uma magia específica, arraste a magia do compêndio ou do navegador de compêndios para o inventário de um ator de PJ, PdM ou espólio.</em></p>"
         },
         "consumable->Scroll of Protection (Rank 1)": {
           "name": "Pergaminho de Proteção (1º Ranque)",
           "consumableSpellName": "Proteção",
           "consumableSpellDescription": "<p>Você protege uma criatura contra o perigo. O alvo recebe +1 de bônus de estado na CA e em testes de salvamento.</p>\n<hr />\n<p><strong>Elevada (3º)</strong> Você pode optar por fazer com que os benefícios também afetem todos os seus aliados em uma @Template[emanation|distance:10]{emanação de 3 metros (10 pés)} ao redor do alvo.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.RawLEPwyT5CtCZ4D]{Efeito de Magia: Proteção}</p>",
           "consumableSpellTarget": "1 criatura voluntária",
-          "description": "<Compendium>\n<p>@UUID[Compendium.pf2e.spells-srd.Item.gMODOGamz88rgHuf]{Proteção}</p>\n<hr />\n<p>Conjurar uma Magia de um pergaminho exige segurá-lo em uma mão e ativá-lo com a atividade Conjurar uma Magia, usando o número normal de ações daquela magia.</p>\n<p>A magia deve constar em sua lista de magias. Como é você quem está Conjurando a Magia, use seu modificador de ataque com magia e sua CD de magia. A magia também adquire o traço apropriado à sua tradição (arcana, divina, ocultista ou primal).</p>\n<p>Quaisquer custos materiais são fornecidos quando um pergaminho é criado, portanto, você não precisa fornecê-los ao conjurar a partir dele. Se a magia exigir um locus, você deve possuir esse locus para Conjurar a Magia do pergaminho.</p>\n<hr />\n<p><em>Nota: Para criar um pergaminho ou uma varinha de uma magia específica, arraste a magia do compêndio ou do navegador de compêndios para o inventário de um ator de PJ, PdM ou espólio.</em></p>"
+          "description": "<p>@UUID[Compendium.pf2e.spells-srd.Item.gMODOGamz88rgHuf]{Proteção}</p>\n<hr />\n<p>Conjurar uma Magia de um pergaminho exige segurá-lo em uma mão e ativá-lo com a atividade Conjurar uma Magia, usando o número normal de ações daquela magia.</p>\n<p>A magia deve constar em sua lista de magias. Como é você quem está Conjurando a Magia, use seu modificador de ataque com magia e sua CD de magia. A magia também adquire o traço apropriado à sua tradição (arcana, divina, ocultista ou primal).</p>\n<p>Quaisquer custos materiais são fornecidos quando um pergaminho é criado, portanto, você não precisa fornecê-los ao conjurar a partir dele. Se a magia exigir um locus, você deve possuir esse locus para Conjurar a Magia do pergaminho.</p>\n<hr />\n<p><em>Nota: Para criar um pergaminho ou uma varinha de uma magia específica, arraste a magia do compêndio ou do navegador de compêndios para o inventário de um ator de PJ, PdM ou espólio.</em></p>"
         },
         "strike-melee->Sickle": {
           "name": "Foice"
@@ -1420,7 +1420,7 @@
           "description": "<p>O charlatão pode usar sua perícia Performance para [[/act make-an-impression skill=performance]] e [[/act demoralize skill=performance]], e pode usar uma Performance de atuação para [[/act impersonate skill=performance]].</p>"
         },
         "action->Sneak Attack": {
-          "description": "<Compendium>\n<p>O charlatão causa 1d6 de dano de precisão extra a criaturas @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenidas}.</p>"
+          "description": "<p>O charlatão causa 1d6 de dano de precisão extra a criaturas @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenidas}.</p>"
         },
         "lore->Underworld Lore": {
           "name": "Saber do Submundo"
@@ -1436,7 +1436,7 @@
         },
         "equipment->Journal": {
           "name": "Diário",
-          "description": "<Compendium>\n<p>Este diário é comumente usado por estudiosos aventureiros e navegadores de navios para registrar suas jornadas.</p>"
+          "description": "<p>Este diário é comumente usado por estudiosos aventureiros e navegadores de navios para registrar suas jornadas.</p>"
         },
         "equipment->Maps": {
           "name": "Mapas",
@@ -1454,14 +1454,14 @@
           "consumableSpellName": "Garra Ácida",
           "consumableSpellDescription": "<p>Uma mão efêmera com garras agarra o alvo, queimando-o com ácido mágico. O alvo sofre 2d8 de dano de ácido mais @Damage[floor(@item.level/2)d6[persistent,acid]] de dano, dependendo de seu salvamento de Reflexos. Uma criatura sofrendo dano persistente desta magia sofre –3 metros (–10 pés) de penalidade de estado em suas Velocidades. @UUID[Compendium.pf2e.spell-effects.Item.6TGcfVyzzVHEo7ke]{Efeito de Magia: Garra Ácida}</p>\n<hr />\n<p><strong>Sucesso Crítico</strong> A criatura não é afetada.</p>\n<p><strong>Sucesso</strong> A criatura sofre metade do dano e nenhum dano persistente, e a garra a move até 1,5 metro (5 pés) em uma direção à sua escolha.</p>\n<p><strong>Falha</strong> A criatura sofre o dano integral e o dano persistente, e a garra a move até 3 metros (10 pés) em uma direção à sua escolha.</p>\n<p><strong>Falha Crítica</strong> A criatura sofre o dobro do dano e o dano persistente integral, e a garra a move até 6 metros (20 pés) em uma direção à sua escolha.</p>\n<hr />\n<p><strong>Elevada (+2)</strong> O dano inicial aumenta em 2d8, e o dano persistente de ácido aumenta em 1d6.</p>",
           "consumableSpellTarget": "1 criatura",
-          "description": "<Compendium>\n<p>@UUID[Compendium.pf2e.spells-srd.Item.9h9YCncqah6VNsKf]{Garra Ácida}</p>\n<hr />\n<p>Conjurar uma Magia de um pergaminho requer segurar o pergaminho em uma mão e ativá-lo com a atividade Conjurar uma Magia usando a quantidade normal de ações para essa magia.</p>\n<p>A magia precisa estar em sua lista de magias. Como você está Conjurando a Magia, utilize seu modificador de ataque de magia e CD de magia. A magia também adquire o traço apropriado para sua tradição (arcano, divino, ocultista, primal).</p>\n<p>Quaisquer custos físicos são fornecidos na criação do pergaminho, você não precisa fornecê-los ao conjurar a magia de um pergaminho. Se a magia precisar de um locus, você deve possuir o locus para Conjurar a Magia do pergaminho.</p>\n<hr />\n<p><em>Nota: Para criar um pergaminho ou uma varinha de uma magia específica, arraste a magia do compêndio ou do navegador de compêndios para o inventário de um ator de PdJ, PdM ou tesouro.</em></p>"
+          "description": "<p>@UUID[Compendium.pf2e.spells-srd.Item.9h9YCncqah6VNsKf]{Garra Ácida}</p>\n<hr />\n<p>Conjurar uma Magia de um pergaminho requer segurar o pergaminho em uma mão e ativá-lo com a atividade Conjurar uma Magia usando a quantidade normal de ações para essa magia.</p>\n<p>A magia precisa estar em sua lista de magias. Como você está Conjurando a Magia, utilize seu modificador de ataque de magia e CD de magia. A magia também adquire o traço apropriado para sua tradição (arcano, divino, ocultista, primal).</p>\n<p>Quaisquer custos físicos são fornecidos na criação do pergaminho, você não precisa fornecê-los ao conjurar a magia de um pergaminho. Se a magia precisar de um locus, você deve possuir o locus para Conjurar a Magia do pergaminho.</p>\n<hr />\n<p><em>Nota: Para criar um pergaminho ou uma varinha de uma magia específica, arraste a magia do compêndio ou do navegador de compêndios para o inventário de um ator de PdJ, PdM ou tesouro.</em></p>"
         },
         "consumable->Scroll of Heal (Rank 1)": {
           "name": "Pergaminho de Curar (1º Ranque)",
           "consumableSpellName": "Curar",
           "consumableSpellDescription": "<p>Você canaliza a energia vital para curar os vivos ou ferir os mortos-vivos. Se o alvo for uma criatura viva voluntária, você recupera 1d8 PVs dela. Se o alvo for um morto-vivo, você causa 1d8 de dano vital, com direito a um teste básico de Fortitude. A quantidade de ações que você gastar ao Conjurar esta Magia determina alvos, distância, área e outros parâmetros.</p>\n<p><span class=\"action-glyph\">1</span> Esta magia tem distância de toque.</p>\n<p><span class=\"action-glyph\">2</span> (concentração) Esta magia tem 9 metros (30 pés) de distância. Se você estiver curando uma criatura viva, aumente os PVs restaurados em 8.</p>\n<p><span class=\"action-glyph\">3</span> (concentração) Você dispersa energia vital em uma @Template[emanation|distance:30]{emanação de 9 metros (30 pés)}. Isso tem como alvo todas as criaturas vivas e mortas-vivas que estiverem na área.</p>\n<hr />\n<p><strong>Elevada (+1)</strong> A quantidade de cura ou dano aumenta em 1d8, e a cura extra para a versão de 2 ações aumenta em 8.</p>",
           "consumableSpellTarget": "1 criatura viva voluntária ou 1 criatura morta-viva",
-          "description": "<Compendium>\n<p>@UUID[Compendium.pf2e.spells-srd.Item.rfZpqmj0AIIdkVIs]{Curar}</p>\n<hr />\n<p>Conjurar uma Magia de um pergaminho requer segurar o pergaminho em uma mão e ativá-lo com a atividade Conjurar uma Magia usando a quantidade normal de ações para essa magia.</p>\n<p>A magia precisa estar em sua lista de magias. Como você está Conjurando a Magia, utilize seu modificador de ataque de magia e CD de magia. A magia também adquire o traço apropriado para sua tradição (arcano, divino, ocultista, primal).</p>\n<p>Quaisquer custos físicos são fornecidos na criação do pergaminho, você não precisa fornecê-los ao conjurar a magia de um pergaminho. Se a magia precisar de um locus, você deve possuir o locus para Conjurar a Magia do pergaminho.</p>\n<hr />\n<p><em>Nota: Para criar um pergaminho ou uma varinha de uma magia específica, arraste a magia do compêndio ou do navegador de compêndios para o inventário de um ator de PdJ, PdM ou tesouro.</em></p>"
+          "description": "<p>@UUID[Compendium.pf2e.spells-srd.Item.rfZpqmj0AIIdkVIs]{Curar}</p>\n<hr />\n<p>Conjurar uma Magia de um pergaminho requer segurar o pergaminho em uma mão e ativá-lo com a atividade Conjurar uma Magia usando a quantidade normal de ações para essa magia.</p>\n<p>A magia precisa estar em sua lista de magias. Como você está Conjurando a Magia, utilize seu modificador de ataque de magia e CD de magia. A magia também adquire o traço apropriado para sua tradição (arcano, divino, ocultista, primal).</p>\n<p>Quaisquer custos físicos são fornecidos na criação do pergaminho, você não precisa fornecê-los ao conjurar a magia de um pergaminho. Se a magia precisar de um locus, você deve possuir o locus para Conjurar a Magia do pergaminho.</p>\n<hr />\n<p><em>Nota: Para criar um pergaminho ou uma varinha de uma magia específica, arraste a magia do compêndio ou do navegador de compêndios para o inventário de um ator de PdJ, PdM ou tesouro.</em></p>"
         },
         "strike-melee->Staff": {
           "name": "Cajado"
@@ -1505,10 +1505,10 @@
           "description": "<p>Os guardas da cidade podem gastar 1 minuto para designar como sua presa uma única criatura da qual tenham uma descrição física. Eles recebem +2 de bônus de circunstância em testes de Percepção contra sua presa.</p>"
         },
         "action->Troop Defenses": {
-          "description": "<Compendium>\n<p><strong>Limiares</strong> 50 (3 segmentos), 25 (2 segmentos)</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.TroopDefenses]</p>"
+          "description": "<p><strong>Limiares</strong> 50 (3 segmentos), 25 (2 segmentos)</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.TroopDefenses]</p>"
         },
         "action->Troop Movement": {
-          "description": "<Compendium>\n<p>Sempre que uma tropa se mover, você move um de seus segmentos, e os demais o seguem. Ao final do movimento, você pode agrupar os outros segmentos adjacentes àquele que moveu como preferir, desde que nenhum deles se mova mais longe do que o segmento movido. Se optar por não deslocar a tropa, você pode reorganizar a posição de todos os segmentos, desde que um deles permaneça no lugar.</p>"
+          "description": "<p>Sempre que uma tropa se mover, você move um de seus segmentos, e os demais o seguem. Ao final do movimento, você pode agrupar os outros segmentos adjacentes àquele que moveu como preferir, desde que nenhum deles se mova mais longe do que o segmento movido. Se optar por não deslocar a tropa, você pode reorganizar a posição de todos os segmentos, desde que um deles permaneça no lugar.</p>"
         },
         "action->City Passage": {
           "name": "Passagem Urbana",
@@ -1599,10 +1599,10 @@
           "description": "<p>No início de cada um de seus turnos, o esquadrão de recrutas deve obter sucesso em um salvamento de @Check[will|dc:10] ou fica @UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{confuso} durante esse turno.</p>"
         },
         "action->Troop Defenses": {
-          "description": "<Compendium>\n<p><strong>Limiares</strong> 36 (3 segmentos), 18 (2 segmentos)</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.TroopDefenses]</p>"
+          "description": "<p><strong>Limiares</strong> 36 (3 segmentos), 18 (2 segmentos)</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.TroopDefenses]</p>"
         },
         "action->Troop Movement": {
-          "description": "<Compendium>\n<p>Sempre que uma tropa se move, você move um de seus segmentos e os demais o seguem. Ao final do movimento, você pode agrupar os outros segmentos adjacentes ao que moveu como preferir, desde que nenhum deles percorra uma distância maior que a percorrida pelo segmento movido. Se optar por não deslocar a tropa, você pode reorganizar a posição de todos os segmentos, desde que um deles permaneça no lugar.</p>"
+          "description": "<p>Sempre que uma tropa se move, você move um de seus segmentos e os demais o seguem. Ao final do movimento, você pode agrupar os outros segmentos adjacentes ao que moveu como preferir, desde que nenhum deles percorra uma distância maior que a percorrida pelo segmento movido. Se optar por não deslocar a tropa, você pode reorganizar a posição de todos os segmentos, desde que um deles permaneça no lugar.</p>"
         },
         "action->Indiscriminate Assault": {
           "name": "Assalto Indiscriminado",
@@ -1689,10 +1689,10 @@
           "description": "<p>Uma multidão de leshys de milho se organiza em fileiras de talos para envolver os adversários, estendendo-se para cima para bloquear a visão deles. Ela pode entrar nos espaços de outras criaturas, e outras criaturas podem entrar em seus quadrados.</p>\n<p>Quando uma criatura Média ou menor tenta entrar em qualquer um dos espaços da multidão de leshys de milho, ela deve tentar um teste de @Check[survival|dc:20]. Se falhar, a criatura perde a orientação — todos os quadrados da multidão são terreno difícil maior para ela até o final deste turno. Uma criatura precisa tentar esse teste somente na primeira vez em um turno de combate que tentar entrar em um dos quadrados da multidão.</p>"
         },
         "action->Troop Defenses": {
-          "description": "<Compendium>\n<p><strong>Limiares</strong> 36 (3 segmentos), 18 (2 segmentos)</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.TroopDefenses]</p>"
+          "description": "<p><strong>Limiares</strong> 36 (3 segmentos), 18 (2 segmentos)</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.TroopDefenses]</p>"
         },
         "action->Troop Movement": {
-          "description": "<Compendium>\n<p>Sempre que uma tropa se move, você move um de seus segmentos e os demais o seguem. Ao final do movimento, você pode agrupar os outros segmentos adjacentes ao que moveu como preferir, desde que nenhum deles percorra uma distância maior que a percorrida pelo segmento movido. Se optar por não deslocar a tropa, você pode reorganizar a posição de todos os segmentos, desde que um deles permaneça no lugar.</p>"
+          "description": "<p>Sempre que uma tropa se move, você move um de seus segmentos e os demais o seguem. Ao final do movimento, você pode agrupar os outros segmentos adjacentes ao que moveu como preferir, desde que nenhum deles percorra uma distância maior que a percorrida pelo segmento movido. Se optar por não deslocar a tropa, você pode reorganizar a posição de todos os segmentos, desde que um deles permaneça no lugar.</p>"
         },
         "action->Verdant Burst": {
           "name": "Explosão Verdejante",
@@ -1899,7 +1899,7 @@
           "description": "<p>O chefão do crime grita uma ordem para um aliado à sua escolha. Esse aliado pode gastar uma reação para Andar e Golpear. O aliado fica imune a Comando do Chefão por 24 horas.</p>"
         },
         "action->Sneak Attack": {
-          "description": "<Compendium>\n<p>O chefão do crime causa 3d6 de dano de precisão adicional a criaturas @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenidas}.</p>"
+          "description": "<p>O chefão do crime causa 3d6 de dano de precisão adicional a criaturas @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenidas}.</p>"
         },
         "lore->Underworld Lore": {
           "name": "Saber do Submundo"
@@ -1915,7 +1915,7 @@
         },
         "armor->Ceremonial Robes": {
           "name": "Robes Cerimoniais",
-          "description": "<Compendium>\n<p>Uma roupa de explorador é resistente o suficiente para ser reforçada e protegê-lo, embora não seja uma armadura. Ela existe em muitas formas, mas as mais comuns se parecem com vestimentas clericais, trajes de monge ou robes de mago, pois membros dessas três classes costumam evitar o uso de armaduras.</p>"
+          "description": "<p>Uma roupa de explorador é resistente o suficiente para ser reforçada e protegê-lo, embora não seja uma armadura. Ela existe em muitas formas, mas as mais comuns se parecem com vestimentas clericais, trajes de monge ou robes de mago, pois membros dessas três classes costumam evitar o uso de armaduras.</p>"
         },
         "equipment->Indecipherable Book of Sigils (Spellbook)": {
           "name": "Livro Indecifrável de Sigilos (Grimório)"
@@ -1988,7 +1988,7 @@
           "consumableSpellName": "Voo",
           "consumableSpellDescription": "<p>O alvo pode voar pelo ar, recebendo uma Velocidade de voo igual à sua Velocidade ou 6 metros (20 pés), o que for maior.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.MuRBCiZn5IKeaoxi]{Efeito de Magia: Voo}</p>\n<hr />\n<p><strong>Elevada (7º)</strong> A duração aumenta para 1 hora.</p>",
           "consumableSpellTarget": "1 criatura",
-          "description": "<Compendium>\n<p>@UUID[Compendium.pf2e.spells-srd.Item.A2JfEKe6BZcTG1S8]{Voo}</p>\n<hr />\n<p>Conjurar uma Magia a partir de um pergaminho requer segurá-lo em uma mão e ativá-lo com a atividade Conjurar uma Magia, usando o número normal de ações da magia.</p>\n<p>A magia deve constar em sua lista de magias. Como você está Conjurando a Magia, use seu modificador de ataque com magia e sua CD de magia. A magia também recebe o traço apropriado à sua tradição (arcana, divina, ocultista ou primal).</p>\n<p>Quaisquer custos físicos são fornecidos quando um pergaminho é criado, portanto você não precisa fornecê-los ao conjurar a partir de um pergaminho. Se a magia requer um locus, você deve possuir esse locus para Conjurar a Magia a partir de um pergaminho.</p>\n<hr />\n<p><em>Nota: Para criar um pergaminho ou uma varinha de uma magia específica, arraste a magia do compêndio ou do navegador de compêndios para o inventário de um ator de PJ, PdM ou espólio.</em></p>"
+          "description": "<p>@UUID[Compendium.pf2e.spells-srd.Item.A2JfEKe6BZcTG1S8]{Voo}</p>\n<hr />\n<p>Conjurar uma Magia a partir de um pergaminho requer segurá-lo em uma mão e ativá-lo com a atividade Conjurar uma Magia, usando o número normal de ações da magia.</p>\n<p>A magia deve constar em sua lista de magias. Como você está Conjurando a Magia, use seu modificador de ataque com magia e sua CD de magia. A magia também recebe o traço apropriado à sua tradição (arcana, divina, ocultista ou primal).</p>\n<p>Quaisquer custos físicos são fornecidos quando um pergaminho é criado, portanto você não precisa fornecê-los ao conjurar a partir de um pergaminho. Se a magia requer um locus, você deve possuir esse locus para Conjurar a Magia a partir de um pergaminho.</p>\n<hr />\n<p><em>Nota: Para criar um pergaminho ou uma varinha de uma magia específica, arraste a magia do compêndio ou do navegador de compêndios para o inventário de um ator de PJ, PdM ou espólio.</em></p>"
         },
         "strike-melee->Sickle": {
           "name": "Foice"
@@ -2061,7 +2061,7 @@
           "name": "Pergaminho de Luz Reveladora (2º Ranque)",
           "consumableSpellName": "Luz Reveladora",
           "consumableSpellDescription": "<p>Uma onda de luz mágica se espalha pela área. Você escolhe a aparência da luz, como chamas coloridas sem calor ou partículas cintilantes. Uma criatura afetada por <em>luz reveladora</em> fica @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{ofuscada}. Se a criatura estava @UUID[Compendium.pf2e.conditionitems.Item.zJxUflt9np0q4yML]{invisível}, ela fica @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{ocultada} em vez disso. Se a criatura já estava ocultada por qualquer outro motivo, ela deixa de estar ocultada.</p>\n<hr />\n<p><strong>Sucesso Crítico</strong> O alvo não é afetado.</p>\n<p><strong>Sucesso</strong> A luz afeta a criatura por 2 turnos de combate.</p>\n<p><strong>Falha</strong> A luz afeta a criatura por 1 minuto.</p>\n<p><strong>Falha Crítica</strong> A luz afeta a criatura por 10 minutos.</p>",
-          "description": "<Compendium>\n<p>@UUID[Compendium.pf2e.spells-srd.Item.0qaqksrGGDj74HXE]{Luz Reveladora}</p>\n<hr />\n<p>Conjurar uma Magia a partir de um pergaminho requer segurá-lo em uma mão e ativá-lo com a atividade Conjurar uma Magia, usando o número normal de ações da magia.</p>\n<p>A magia deve constar em sua lista de magias. Como você está Conjurando a Magia, use seu modificador de ataque com magia e sua CD de magia. A magia também recebe o traço apropriado à sua tradição (arcana, divina, ocultista ou primal).</p>\n<p>Quaisquer custos físicos são fornecidos quando um pergaminho é criado, portanto você não precisa fornecê-los ao conjurar a partir de um pergaminho. Se a magia requer um locus, você deve possuir esse locus para Conjurar a Magia a partir de um pergaminho.</p>\n<hr />\n<p><em>Nota: Para criar um pergaminho ou uma varinha de uma magia específica, arraste a magia do compêndio ou do navegador de compêndios para o inventário de um ator de PJ, PdM ou espólio.</em></p>"
+          "description": "<p>@UUID[Compendium.pf2e.spells-srd.Item.0qaqksrGGDj74HXE]{Luz Reveladora}</p>\n<hr />\n<p>Conjurar uma Magia a partir de um pergaminho requer segurá-lo em uma mão e ativá-lo com a atividade Conjurar uma Magia, usando o número normal de ações da magia.</p>\n<p>A magia deve constar em sua lista de magias. Como você está Conjurando a Magia, use seu modificador de ataque com magia e sua CD de magia. A magia também recebe o traço apropriado à sua tradição (arcana, divina, ocultista ou primal).</p>\n<p>Quaisquer custos físicos são fornecidos quando um pergaminho é criado, portanto você não precisa fornecê-los ao conjurar a partir de um pergaminho. Se a magia requer um locus, você deve possuir esse locus para Conjurar a Magia a partir de um pergaminho.</p>\n<hr />\n<p><em>Nota: Para criar um pergaminho ou uma varinha de uma magia específica, arraste a magia do compêndio ou do navegador de compêndios para o inventário de um ator de PJ, PdM ou espólio.</em></p>"
         },
         "strike-melee->Spear": {
           "name": "Lança"
@@ -2194,10 +2194,10 @@
           "description": "<p>A turba iludida está profundamente desconectada da realidade. Testes de Diplomacia para @UUID[Compendium.pf2e.actionspf2e.Item.OX4fy22hQgUHDr0q]{Impressionar} ou influenciar sua visão de mundo de outra forma falham automaticamente.</p>"
         },
         "action->Troop Defenses": {
-          "description": "<Compendium>\n<p><strong>Limiares</strong> 50 (3 segmentos), 25 (2 segmentos)</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.TroopDefenses]</p>"
+          "description": "<p><strong>Limiares</strong> 50 (3 segmentos), 25 (2 segmentos)</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.TroopDefenses]</p>"
         },
         "action->Troop Movement": {
-          "description": "<Compendium>\n<p>Sempre que uma tropa se mover, você move um de seus segmentos e os outros o seguem. Ao final do movimento, você pode agrupar os outros segmentos adjacentes àquele que moveu como preferir, desde que nenhum deles percorra uma distância maior que a do segmento movido. Se escolher não deslocar a tropa, você pode reorganizar a posição de todos os segmentos, desde que um permaneça no lugar.</p>"
+          "description": "<p>Sempre que uma tropa se mover, você move um de seus segmentos e os outros o seguem. Ao final do movimento, você pode agrupar os outros segmentos adjacentes àquele que moveu como preferir, desde que nenhum deles percorra uma distância maior que a do segmento movido. Se escolher não deslocar a tropa, você pode reorganizar a posição de todos os segmentos, desde que um permaneça no lugar.</p>"
         },
         "action->Victim Complex": {
           "name": "Complexo de Vítima",
@@ -2312,7 +2312,7 @@
         },
         "armor->Robes": {
           "name": "Túnicas",
-          "description": "<Compendium>\n<p>Roupas de explorador são resistentes o suficiente para serem reforçadas para protegê-lo, mesmo que não sejam uma armadura. Elas têm muitas formas, embora as mais comuns se assemelhem a vestimentas clericais, roupas de monge ou túnicas de mago, já que os membros dessas classes costumam evitar usar armaduras.</p>"
+          "description": "<p>Roupas de explorador são resistentes o suficiente para serem reforçadas para protegê-lo, mesmo que não sejam uma armadura. Elas têm muitas formas, embora as mais comuns se assemelhem a vestimentas clericais, roupas de monge ou túnicas de mago, já que os membros dessas classes costumam evitar usar armaduras.</p>"
         },
         "equipment->Fiendish Hypotheses and Protections from Same (Spellbook)": {
           "name": "Hipóteses sobre Ínferos e Proteções contra os Mesmos (Grimório)"
@@ -2716,10 +2716,10 @@
           "description": "<p>Anões costumam manter a calma e o autocontrole diante do perigo iminente. No final do turno do batalhão, reduza o valor da condição @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{assustado} dele em 2 em vez de 1.</p>"
         },
         "action->Troop Defenses": {
-          "description": "<Compendium>\n<p><strong>Limiares</strong> 70 (3 segmentos), 35 (2 segmentos)</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.TroopDefenses]</p>"
+          "description": "<p><strong>Limiares</strong> 70 (3 segmentos), 35 (2 segmentos)</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.TroopDefenses]</p>"
         },
         "action->Troop Movement": {
-          "description": "<Compendium>\n<p>Sempre que uma tropa se mover, você move um dos segmentos dela e os outros segmentos o seguem. No final do movimento, você pode agrupar os outros segmentos adjacentes ao segmento que moveu como achar melhor, desde que nenhum deles se mova mais longe que o segmento movido. Se optar por não deslocar a tropa, você pode, em vez disso, reorganizar a posição de todos os segmentos, desde que um deles permaneça no lugar.</p>"
+          "description": "<p>Sempre que uma tropa se mover, você move um dos segmentos dela e os outros segmentos o seguem. No final do movimento, você pode agrupar os outros segmentos adjacentes ao segmento que moveu como achar melhor, desde que nenhum deles se mova mais longe que o segmento movido. Se optar por não deslocar a tropa, você pode, em vez disso, reorganizar a posição de todos os segmentos, desde que um deles permaneça no lugar.</p>"
         },
         "action->Bombing Barrage": {
           "name": "Bombardeio",
@@ -2768,7 +2768,7 @@
           "description": "<p>Anões costumam manter a calma e o autocontrole diante do perigo iminente. No final do turno do general, reduza o valor da condição @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{assustado} dele em 2 em vez de 1.</p>"
         },
         "action->Reactive Strike": {
-          "description": "<Compendium>\n<p>O general anão recebe uma reação adicional no início de cada um dos turnos dele, que pode usar somente para um Golpe Reativo.</p>\n<p>@Localize[PF2E.NPC.Abilities.Glossary.ReactiveStrike]</p>"
+          "description": "<p>O general anão recebe uma reação adicional no início de cada um dos turnos dele, que pode usar somente para um Golpe Reativo.</p>\n<p>@Localize[PF2E.NPC.Abilities.Glossary.ReactiveStrike]</p>"
         },
         "action->Advancing Orders": {
           "name": "Ordens de Avanço",
@@ -2834,7 +2834,7 @@
       "items": {
         "shield->Steel Shield (Modular Prostheses Only)": {
           "name": "Escudo de Aço (Somente Próteses Modulares)",
-          "description": "<Compendium>\n<p>Como alternativa, o dínamo pode transformar uma mão em um escudo de aço com Dureza 8, PV 72 e LQ 36.</p>"
+          "description": "<p>Como alternativa, o dínamo pode transformar uma mão em um escudo de aço com Dureza 8, PV 72 e LQ 36.</p>"
         },
         "armor->Steel Plating (Functions as Half Plate)": {
           "name": "Placas de Aço (Funcionam como Meia Armadura)"
@@ -2968,7 +2968,7 @@
           "requirements": "chave planar do plano de destino usada como um locus"
         },
         "equipment->Bands of Force (Greater)": {
-          "description": "<Compendium>\n<p>Decoradas com gemas transparentes, essas grossas faixas de metal espalham uma camada inflexível de força mística sobre seu corpo. Essa força mística concede +2 de bônus de item na CA e em salvamentos, além de um máximo de modificador de Destreza de +5, como uma armadura. Você pode afixar talismãs nas faixas como se fossem uma armadura leve.</p>\n<p><strong>Ativação — Força de Retorno</strong> <span class=\"action-glyph\">R</span> (força, manuseio)</p>\n<p><strong>Acionamento</strong> Uma criatura errou você criticamente com um Golpe corpo a corpo</p>\n<hr />\n<p><strong>Efeito</strong> Você Empurra a criatura usando o modificador de Atletismo de [[/r d20+21]]{+21} das faixas.</p>"
+          "description": "<p>Decoradas com gemas transparentes, essas grossas faixas de metal espalham uma camada inflexível de força mística sobre seu corpo. Essa força mística concede +2 de bônus de item na CA e em salvamentos, além de um máximo de modificador de Destreza de +5, como uma armadura. Você pode afixar talismãs nas faixas como se fossem uma armadura leve.</p>\n<p><strong>Ativação — Força de Retorno</strong> <span class=\"action-glyph\">R</span> (força, manuseio)</p>\n<p><strong>Acionamento</strong> Uma criatura errou você criticamente com um Golpe corpo a corpo</p>\n<hr />\n<p><strong>Efeito</strong> Você Empurra a criatura usando o modificador de Atletismo de [[/r d20+21]]{+21} das faixas.</p>"
         },
         "equipment->Ornate Ritual Book": {
           "name": "Livro de Rituais Ornamentado"
@@ -3130,7 +3130,7 @@
       "senses": "(+20 para Sentir Motivação)",
       "items": {
         "consumable->Wyvern Poison": {
-          "description": "<Compendium>\n<p>Quando extraído e preservado adequadamente, o veneno do ferrão de um wyvern é eficaz e de ação direta.</p>\n<hr />\n<p><strong>Ativar</strong> <span class=\"action-glyph\">2</span> (manuseio)</p>\n<p><strong>Salvamento</strong> @Check[fortitude|dc:26]</p>\n<p><strong>Duração Máxima</strong> 6 turnos de combate</p>\n<p><strong>Estágio 1</strong> @Damage[3d6[poison]] de dano (1 turno de combate)</p>\n<p><strong>Estágio 2</strong> @Damage[3d8[poison]] de dano (1 turno de combate)</p>\n<p><strong>Estágio 3</strong> @Damage[3d10[poison]] de dano (1 turno de combate)</p>"
+          "description": "<p>Quando extraído e preservado adequadamente, o veneno do ferrão de um wyvern é eficaz e de ação direta.</p>\n<hr />\n<p><strong>Ativar</strong> <span class=\"action-glyph\">2</span> (manuseio)</p>\n<p><strong>Salvamento</strong> @Check[fortitude|dc:26]</p>\n<p><strong>Duração Máxima</strong> 6 turnos de combate</p>\n<p><strong>Estágio 1</strong> @Damage[3d6[poison]] de dano (1 turno de combate)</p>\n<p><strong>Estágio 2</strong> @Damage[3d8[poison]] de dano (1 turno de combate)</p>\n<p><strong>Estágio 3</strong> @Damage[3d10[poison]] de dano (1 turno de combate)</p>"
         },
         "treasure->Signet Ring": {
           "name": "Anel de Sinete"
@@ -3177,7 +3177,7 @@
       "publicNotes": "<p>Expedições de grande porte precisam de alguém que assuma a liderança. Líderes de expedição costumam manter a cabeça fria em situações perigosas e tomar decisões rápidas quando cada instante conta.</p>\n<hr />\n<p>Exploradores costumam estar bem equipados e treinados para enfrentar qualquer tipo de perigo e anseiam por conduzir outros a regiões selvagens.</p>",
       "items": {
         "weapon->Machete": {
-          "description": "<Compendium>\n<p>Esta espada de comprimento médio possui uma lâmina larga e um cabo longo. Embora normalmente seja usado para abrir caminho pela vegetação densa, o facão também pode ser usado como uma arma mortal.</p>"
+          "description": "<p>Esta espada de comprimento médio possui uma lâmina larga e um cabo longo. Embora normalmente seja usado para abrir caminho pela vegetação densa, o facão também pode ser usado como uma arma mortal.</p>"
         },
         "equipment->Sun Goggles": {
           "rules": {
@@ -3316,7 +3316,7 @@
           "description": "<p>O falso sacerdote convence alguém de sua onipotência ao tentar um teste de @Check[deception|against:will] contra a CD de Vontade da criatura.</p>\n<p>Em um sucesso, o alvo recebe 1d8+4 Pontos de Vida temporários que duram 1 hora ou até o falso sacerdote removê-los ao repreender o alvo, o que ocorrer primeiro.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.GXQg0rAJGgk7Kfx9]{Efeito: Profecia Inconstante}</p>"
         },
         "action->Sneak Attack": {
-          "description": "<Compendium>\n<p>O falso sacerdote causa 1d6 de dano de precisão adicional a criaturas @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Desprevenidas}. Esse dano aumenta para 2d6 de dano de precisão contra criaturas desprevenidas devido à ação [[/act feint]] ou à habilidade surpresa do enganador do falso sacerdote.</p>"
+          "description": "<p>O falso sacerdote causa 1d6 de dano de precisão adicional a criaturas @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Desprevenidas}. Esse dano aumenta para 2d6 de dano de precisão contra criaturas desprevenidas devido à ação [[/act feint]] ou à habilidade surpresa do enganador do falso sacerdote.</p>"
         },
         "action->The Jig Is Up": {
           "name": "A Farsa Acabou",
@@ -3384,7 +3384,7 @@
           "description": "<p>O receptador sempre tem alguns itens à mão. Ele Interage para sacar uma arma ou um item cuja ativação exige uma ação única e depois Golpeia com a arma ou Ativa o Item.</p>"
         },
         "action->Sneak Attack": {
-          "description": "<Compendium>\n<p>O receptador causa 2d6 de dano de precisão extra a criaturas @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Desprevenidas}.</p>"
+          "description": "<p>O receptador causa 2d6 de dano de precisão extra a criaturas @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Desprevenidas}.</p>"
         },
         "lore->Accounting Lore": {
           "name": "Saber de Contabilidade"
@@ -3683,7 +3683,7 @@
       "items": {
         "weapon->Heavy Wrench": {
           "name": "Chave Inglesa Pesada",
-          "description": "<Compendium>\n<p>Funciona como uma maça.</p>"
+          "description": "<p>Funciona como uma maça.</p>"
         },
         "strike-melee->Fist": {
           "name": "Punho"
@@ -3826,7 +3826,7 @@
           "description": "<p>O líder de gangue Interage para sacar uma arma e então faz um Golpe com essa arma.</p>"
         },
         "action->Sneak Attack": {
-          "description": "<Compendium>\n<p>O líder de gangue causa 2d6 de dano de precisão adicional a criaturas @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenidas}.</p>"
+          "description": "<p>O líder de gangue causa 2d6 de dano de precisão adicional a criaturas @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenidas}.</p>"
         },
         "lore->Underworld Lore": {
           "name": "Saber (Submundo)"
@@ -3852,7 +3852,7 @@
           "description": "<p>Quando o gendarme obtém um sucesso contra um efeito de medo, ele obtém um sucesso crítico em vez disso.</p>"
         },
         "action->Reactive Strike": {
-          "description": "<Compendium>\n<p>O gendarme pode [[/act disarm]] em vez de Golpear.</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.ReactiveStrike]</p>"
+          "description": "<p>O gendarme pode [[/act disarm]] em vez de Golpear.</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.ReactiveStrike]</p>"
         },
         "action->Shoot Down": {
           "name": "Abater",
@@ -4032,10 +4032,10 @@
           "description": "<p>9 metros (30 pés). O coro desafinado da gangue saqueadora goblin, com suas letras perturbadoras, dificulta a concentração. Qualquer criatura que realizar uma ação de concentração na área deve obter sucesso em um salvamento de @Check[will|dc:19], ou a ação é perdida. Em um sucesso crítico, a criatura fica temporariamente imune por 1 minuto.</p>"
         },
         "action->Troop Defenses": {
-          "description": "<Compendium>\n<p><strong>Limiares</strong> 60 (3 segmentos), 30 (2 segmentos)</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.TroopDefenses]</p>"
+          "description": "<p><strong>Limiares</strong> 60 (3 segmentos), 30 (2 segmentos)</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.TroopDefenses]</p>"
         },
         "action->Troop Movement": {
-          "description": "<Compendium>\n<p>Sempre que uma tropa se mover, você move um de seus segmentos, e os demais o seguem. Ao final do movimento, você pode agrupar os outros segmentos adjacentes àquele que moveu como preferir, desde que nenhum deles percorra uma distância maior do que a percorrida por esse segmento. Se optar por não deslocar a tropa, você pode reorganizar a posição de todos os segmentos, desde que um deles permaneça no lugar.</p>"
+          "description": "<p>Sempre que uma tropa se mover, você move um de seus segmentos, e os demais o seguem. Ao final do movimento, você pode agrupar os outros segmentos adjacentes àquele que moveu como preferir, desde que nenhum deles percorra uma distância maior do que a percorrida por esse segmento. Se optar por não deslocar a tropa, você pode reorganizar a posição de todos os segmentos, desde que um deles permaneça no lugar.</p>"
         },
         "action->Goblins Bound and Goblins Swing!": {
           "name": "Goblins Saltam e Goblins Balançam!",
@@ -4098,7 +4098,7 @@
           "consumableSpellName": "Resistência Ambiental",
           "consumableSpellDescription": "<p>Você protege o alvo contra temperaturas perigosas. Escolha calor ou frio severo. O alvo fica protegido da temperatura que você escolheu (mas não do frio ou calor extremo).</p>\n<hr />\n<p><strong>Elevada (3º)</strong> O alvo fica protegido de frio e calor severo.</p>\n<p><strong>Elevada (5º)</strong> O alvo fica protegido de frio e calor severo e extremo.</p>",
           "consumableSpellTarget": "1 criatura voluntária",
-          "description": "<Compendium>\n<p>@UUID[Compendium.pf2e.spells-srd.Item.5esP2GVzvxWsMgaX]{Resistência Ambiental}</p>\n<hr />\n<p>Este bastão tem cerca de 30 centímetros (1 pé) de comprimento e contém uma única magia. Sua aparência costuma remeter à magia contida nele.</p>\n<p><strong>Ativar</strong> Conjurar uma Magia</p>\n<p><strong>Frequência</strong> uma vez por dia, mais sobrecarga</p>\n<hr />\n<p><strong>Efeito</strong> Você Conjura a Magia no ranque indicado.</p>\n<p><strong>Requerimentos de Manufatura</strong> Fornecer uma conjuração da magia no ranque indicado.</p>\n<hr />\n<p><em>Nota: Para criar um pergaminho ou uma varinha de uma magia específica, arraste a magia do compêndio ou do navegador de compêndios para o inventário de um ator de PJ, PdM ou espólio.</em></p>"
+          "description": "<p>@UUID[Compendium.pf2e.spells-srd.Item.5esP2GVzvxWsMgaX]{Resistência Ambiental}</p>\n<hr />\n<p>Este bastão tem cerca de 30 centímetros (1 pé) de comprimento e contém uma única magia. Sua aparência costuma remeter à magia contida nele.</p>\n<p><strong>Ativar</strong> Conjurar uma Magia</p>\n<p><strong>Frequência</strong> uma vez por dia, mais sobrecarga</p>\n<hr />\n<p><strong>Efeito</strong> Você Conjura a Magia no ranque indicado.</p>\n<p><strong>Requerimentos de Manufatura</strong> Fornecer uma conjuração da magia no ranque indicado.</p>\n<hr />\n<p><em>Nota: Para criar um pergaminho ou uma varinha de uma magia específica, arraste a magia do compêndio ou do navegador de compêndios para o inventário de um ator de PJ, PdM ou espólio.</em></p>"
         },
         "strike-melee->Fist": {
           "name": "Punho"
@@ -4162,7 +4162,7 @@
           "description": "<p>Quando a bruxa leshy de cabaças morre, uma explosão de energia primal irrompe de seu corpo, restaurando @Damage[4d8[healing,vitality]|shortLabel] Pontos de Vida a cada criatura planta em uma @Template[type:emanation|distance:30]{emanação de 9 metros (30 pés)}. Essa área se enche imediatamente de cabaças, tornando-se terreno difícil. Se o terreno não for um ambiente viável para essas plantas, elas murcham após 24 horas.</p>"
         },
         "action->Change Shape": {
-          "description": "<Compendium>\n<p>A bruxa leshy de cabaças se transforma em uma cabaça Pequena. Nos demais aspectos, esta habilidade usa os efeitos de @UUID[Compendium.pf2e.spells-srd.Item.dileJ0Yxqg76LMvu]{Uno com as Plantas}.</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.ChangeShape]</p>"
+          "description": "<p>A bruxa leshy de cabaças se transforma em uma cabaça Pequena. Nos demais aspectos, esta habilidade usa os efeitos de @UUID[Compendium.pf2e.spells-srd.Item.dileJ0Yxqg76LMvu]{Uno com as Plantas}.</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.ChangeShape]</p>"
         },
         "action->Short Flight": {
           "name": "Voo Curto",
@@ -4199,7 +4199,7 @@
           "name": "+3 de Reflexos contra Efeitos que Causam Dano"
         },
         "action->Reactive Strike": {
-          "description": "<Compendium>\n<p>Se o ataque do grande inquisidor acertar e esta reação tiver sido acionada por uma criatura @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{assustada}, a ação acionadora é interrompida.</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.ReactiveStrike]</p>"
+          "description": "<p>Se o ataque do grande inquisidor acertar e esta reação tiver sido acionada por uma criatura @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{assustada}, a ação acionadora é interrompida.</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.ReactiveStrike]</p>"
         },
         "action->Searching Gaze": {
           "name": "Olhar Perscrutador",
@@ -4219,7 +4219,7 @@
         },
         "action->Twisting Fear": {
           "name": "Medo Retorcido",
-          "description": "<Compendium>\n<p>Os Golpes do grande inquisidor causam 3d6 de dano de precisão adicional a criaturas @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{assustadas}.</p>"
+          "description": "<p>Os Golpes do grande inquisidor causam 3d6 de dano de precisão adicional a criaturas @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{assustadas}.</p>"
         }
       }
     },
@@ -4234,7 +4234,7 @@
           "name": "Bandagens das pancadas poderosas +2 impactantes maior"
         },
         "equipment->Bands of Force": {
-          "description": "<Compendium>\n<p>Decoradas com gemas transparentes, essas grossas faixas de metal espalham uma camada inflexível de força mística sobre seu corpo. Essa força mística concede +1 de bônus de item na CA e em salvamentos, além de um máximo de modificador de Destreza de +5, como uma armadura. Você pode afixar talismãs nas faixas como se fossem uma armadura leve.</p>\n<p><strong>Ativação — Força de Retorno</strong> <span class=\"action-glyph\">R</span> (força, manuseio)</p>\n<p><strong>Acionamento</strong> Uma criatura errou você criticamente com um Golpe corpo a corpo</p>\n<hr />\n<p><strong>Efeito</strong> Você Empurra a criatura usando o modificador de Atletismo de [[/r d20+14]]{+14} das faixas.</p>"
+          "description": "<p>Decoradas com gemas transparentes, essas grossas faixas de metal espalham uma camada inflexível de força mística sobre seu corpo. Essa força mística concede +1 de bônus de item na CA e em salvamentos, além de um máximo de modificador de Destreza de +5, como uma armadura. Você pode afixar talismãs nas faixas como se fossem uma armadura leve.</p>\n<p><strong>Ativação — Força de Retorno</strong> <span class=\"action-glyph\">R</span> (força, manuseio)</p>\n<p><strong>Acionamento</strong> Uma criatura errou você criticamente com um Golpe corpo a corpo</p>\n<hr />\n<p><strong>Efeito</strong> Você Empurra a criatura usando o modificador de Atletismo de [[/r d20+14]]{+14} das faixas.</p>"
         },
         "strike-melee->Temple Sword": {
           "name": "Espada de Templo"
@@ -4276,7 +4276,7 @@
       "items": {
         "weapon->Shovel": {
           "name": "Pá",
-          "description": "<Compendium>\n<p>Esta pá possui um cabo de madeira ou metal com uma lâmina de metal na ponta.</p>"
+          "description": "<p>Esta pá possui um cabo de madeira ou metal com uma lâmina de metal na ponta.</p>"
         },
         "weapon->Embalming Flask": {
           "name": "Frasco de Embalsamamento"
@@ -4305,17 +4305,17 @@
       "items": {
         "weapon->Shovel": {
           "name": "Pá",
-          "description": "<Compendium>\n<p>Esta pá possui um cabo de madeira ou metal com uma lâmina de metal na extremidade.</p>"
+          "description": "<p>Esta pá possui um cabo de madeira ou metal com uma lâmina de metal na extremidade.</p>"
         },
         "armor->Gravedigger's Garb (Functions as Leather Armor)": {
           "name": "Traje de Coveiro (Funciona como Armadura de Couro)"
         },
         "equipment->Religious Symbol (Wooden) of Pharasma": {
           "name": "Símbolo Religioso (Madeira) de Pharasma",
-          "description": "<Compendium>\n<p>Este pedaço de madeira ou prata é ornamentado com uma imagem representando uma divindade. Alguns conjuradores divinos, como clérigos, podem usar um símbolo religioso de sua divindade como foco divino para usar certas habilidades e conjurar algumas magias. Um símbolo religioso precisa ser segurado com uma mão para ser usado.</p>"
+          "description": "<p>Este pedaço de madeira ou prata é ornamentado com uma imagem representando uma divindade. Alguns conjuradores divinos, como clérigos, podem usar um símbolo religioso de sua divindade como foco divino para usar certas habilidades e conjurar algumas magias. Um símbolo religioso precisa ser segurado com uma mão para ser usado.</p>"
         },
         "consumable->Oil (1 pint)": {
-          "description": "<Compendium>\n<p>Você pode usar óleo para abastecer lanternas, mas também pode atear meio litro (1 pinta) de óleo em chamas e arremessar. Primeiro é necessário usar uma ação de Interagir preparando o óleo e depois jogá-lo com outra ação, como um ataque à distância. Se você acertar, ele respingará na criatura ou em um único quadrado de 1,5 metro (5 pés) que você visar. Você precisa ser bem-sucedido em um @Check[flat|dc:10] para o óleo pegar fogo quando atingir o alvo. Se isso acontecer, o alvo sofre 1d6 de dano de fogo.</p>"
+          "description": "<p>Você pode usar óleo para abastecer lanternas, mas também pode atear meio litro (1 pinta) de óleo em chamas e arremessar. Primeiro é necessário usar uma ação de Interagir preparando o óleo e depois jogá-lo com outra ação, como um ataque à distância. Se você acertar, ele respingará na criatura ou em um único quadrado de 1,5 metro (5 pés) que você visar. Você precisa ser bem-sucedido em um @Check[flat|dc:10] para o óleo pegar fogo quando atingir o alvo. Se isso acontecer, o alvo sofre 1d6 de dano de fogo.</p>"
         },
         "strike-melee->Shovel": {
           "name": "Pá"
@@ -4489,7 +4489,7 @@
         },
         "action->Acrobatic Dodge": {
           "name": "Esquiva Acrobática",
-          "description": "<Compendium>\n<p><strong>Acionamento</strong> Um atacante que a bruxa pistoleira pode observar a escolhe como alvo de um ataque</p>\n<hr />\n<p><strong>Efeito</strong> A bruxa pistoleira recebe +2 de bônus de circunstância na CA contra o ataque acionador e, após o ataque, ela @UUID[Compendium.pf2e.actionspf2e.Item.d5I6018Mci2SWokk]{Pula}.</p>"
+          "description": "<p><strong>Acionamento</strong> Um atacante que a bruxa pistoleira pode observar a escolhe como alvo de um ataque</p>\n<hr />\n<p><strong>Efeito</strong> A bruxa pistoleira recebe +2 de bônus de circunstância na CA contra o ataque acionador e, após o ataque, ela @UUID[Compendium.pf2e.actionspf2e.Item.d5I6018Mci2SWokk]{Pula}.</p>"
         },
         "action->Betwitched Shot": {
           "name": "Disparo Enfeitiçado",
@@ -4572,7 +4572,7 @@
       "senses": "olhos aguçados",
       "items": {
         "consumable->Arsenic": {
-          "description": "<Compendium>\n<p>Esta toxina é um composto de arsênico e outras substâncias. Você não pode reduzir sua condição enjoado enquanto estiver afetado.</p>\n<hr />\n<p><strong>Ativar</strong> <span class=\"action-glyph\">A</span> (manuseio)</p>\n<p><strong>Salvamento</strong> @Check[fortitude|dc:18]</p>\n<p><strong>Latência</strong> 10 minutos</p>\n<p><strong>Duração Máxima</strong> 5 minutos</p>\n<p><strong>Estágio 1</strong> @Damage[1d4[poison]] de dano e @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{enjoado 1} (1 minuto)</p>\n<p><strong>Estágio 2</strong> @Damage[1d6[poison]] de dano e @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{enjoado 2} (1 minuto)</p>\n<p><strong>Estágio 3</strong> @Damage[1d8[poison]] de dano e @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{enjoado 3} (1 minuto)</p>"
+          "description": "<p>Esta toxina é um composto de arsênico e outras substâncias. Você não pode reduzir sua condição enjoado enquanto estiver afetado.</p>\n<hr />\n<p><strong>Ativar</strong> <span class=\"action-glyph\">A</span> (manuseio)</p>\n<p><strong>Salvamento</strong> @Check[fortitude|dc:18]</p>\n<p><strong>Latência</strong> 10 minutos</p>\n<p><strong>Duração Máxima</strong> 5 minutos</p>\n<p><strong>Estágio 1</strong> @Damage[1d4[poison]] de dano e @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{enjoado 1} (1 minuto)</p>\n<p><strong>Estágio 2</strong> @Damage[1d6[poison]] de dano e @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{enjoado 2} (1 minuto)</p>\n<p><strong>Estágio 3</strong> @Damage[1d8[poison]] de dano e @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{enjoado 3} (1 minuto)</p>"
         },
         "strike-melee->Filcher's Fork": {
           "name": "Forcado do Furtador"
@@ -4736,10 +4736,10 @@
           "description": "<p>Efeitos que tenham como alvo apenas animais ou apenas humanoides podem não funcionar contra a brigada de cavalaria, a critério do Mestre.</p>"
         },
         "action->Troop Defenses": {
-          "description": "<Compendium>\n<p><strong>Limiares</strong> 70 (3 segmentos), 35 (2 segmentos)</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.TroopDefenses]</p>"
+          "description": "<p><strong>Limiares</strong> 70 (3 segmentos), 35 (2 segmentos)</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.TroopDefenses]</p>"
         },
         "action->Troop Movement": {
-          "description": "<Compendium>\n<p>Sempre que uma tropa se mover, você move um de seus segmentos e os outros o seguem. Ao final do movimento, você pode agrupar os outros segmentos adjacentes àquele que moveu como preferir, desde que nenhum deles percorra uma distância maior que a do segmento movido. Se optar por não deslocar a tropa, você pode reorganizar a posição de todos os segmentos, desde que um deles permaneça no lugar.</p>"
+          "description": "<p>Sempre que uma tropa se mover, você move um de seus segmentos e os outros o seguem. Ao final do movimento, você pode agrupar os outros segmentos adjacentes àquele que moveu como preferir, desde que nenhum deles percorra uma distância maior que a do segmento movido. Se optar por não deslocar a tropa, você pode reorganizar a posição de todos os segmentos, desde que um deles permaneça no lugar.</p>"
         },
         "action->Join the Fray": {
           "name": "Entrar na Peleja",
@@ -4750,7 +4750,7 @@
           "description": "<p><strong>Frequência</strong> uma vez por turno de combate</p>\n<hr />\n<p><strong>Efeito</strong> A cavalaria pesada Anda. Ao final de seu movimento, ela pode tentar um teste de Atletismo para [[/act trip]] cada inimigo adjacente ou um teste de Intimidação para [[/act demoralize]] cada inimigo a até 9 metros (30 pés). Faça apenas um teste e compare o resultado à CD de Reflexos (para Derrubar) ou à CD de Vontade (para Desmoralizar) de cada inimigo.</p>"
         },
         "action->Trample": {
-          "description": "<Compendium>\n<p>Médio ou menor, @Damage[(2d8+7)[bludgeoning]], @Check[reflex|dc:22|basic]; criaturas que falharem no salvamento também ficam @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{prostradas}</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.Trample]</p>"
+          "description": "<p>Médio ou menor, @Damage[(2d8+7)[bludgeoning]], @Check[reflex|dc:22|basic]; criaturas que falharem no salvamento também ficam @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{prostradas}</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.Trample]</p>"
         },
         "lore->Warfare Lore": {
           "name": "Saber de Guerra"
@@ -4768,10 +4768,10 @@
           "description": "<p>Efeitos que afetam apenas animais ou apenas humanoides podem não funcionar contra a brigada de cavalaria dos Cavaleiros Infernais, a critério do Mestre.</p>"
         },
         "action->Troop Defenses": {
-          "description": "<Compendium>\n<p><strong>Limiares</strong> 90 (3 segmentos), 45 (2 segmentos)</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.TroopDefenses]</p>"
+          "description": "<p><strong>Limiares</strong> 90 (3 segmentos), 45 (2 segmentos)</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.TroopDefenses]</p>"
         },
         "action->Troop Movement": {
-          "description": "<Compendium>\n<p>Sempre que uma tropa se move, você move um de seus segmentos e os outros segmentos o seguem. Ao final do movimento, você pode agrupar os outros segmentos adjacentes àquele que moveu como achar melhor, desde que nenhum deles se mova além da distância percorrida pelo segmento movido. Se optar por não deslocar a tropa, você pode, em vez disso, reorganizar a posição de todos os segmentos, desde que um permaneça no lugar.</p>"
+          "description": "<p>Sempre que uma tropa se move, você move um de seus segmentos e os outros segmentos o seguem. Ao final do movimento, você pode agrupar os outros segmentos adjacentes àquele que moveu como achar melhor, desde que nenhum deles se mova além da distância percorrida pelo segmento movido. Se optar por não deslocar a tropa, você pode, em vez disso, reorganizar a posição de todos os segmentos, desde que um permaneça no lugar.</p>"
         },
         "action->Arrow Volley": {
           "name": "Saraivada de Flechas",
@@ -4856,7 +4856,7 @@
           "consumableSpellName": "Purificar Aflição",
           "consumableSpellDescription": "<p>Uma magia restauradora suave afasta os efeitos de toxinas e doenças mais complexas. Escolha uma aflição que esteja afetando o alvo, como uma doença, maldição ou veneno. Se ela tiver passado do estágio um, reduza o estágio em um. Essa redução pode ser aplicada apenas uma vez a cada caso de aflição, que se encerra quando estiver completamente curado. Embora a redução não possa ocorrer outra vez, versões elevadas desta magia tentam neutralizar a cada conjuração.</p>\n<hr />\n<p><strong>Elevada (3º)</strong> Tente neutralizar (p. 431) a aflição se ela for uma doença ou veneno.</p>\n<p><strong>Elevada (4º)</strong> Tente neutralizar (p. 431) a aflição se ela for uma doença, maldição ou veneno.</p>",
           "consumableSpellTarget": "1 criatura voluntária",
-          "description": "<Compendium>\n<p>@UUID[Compendium.pf2e.spells-srd.Item.SUKaxVZW2TlM8lu0]{Purificar Aflição}</p>\n<hr />\n<p>Conjurar uma Magia a partir de um pergaminho exige segurá-lo em uma mão e ativá-lo com a atividade Conjurar uma Magia, usando o número normal de ações daquela magia.</p>\n<p>A magia deve constar em sua lista de magias. Como você é quem está Conjurando a Magia, use seu modificador de ataque com magia e sua CD de magia. A magia também recebe o traço apropriado à sua tradição (arcana, divina, ocultista ou primal).</p>\n<p>Quaisquer custos físicos são fornecidos quando o pergaminho é criado, portanto, você não precisa fornecê-los ao conjurar a partir de um pergaminho. Se a magia exigir um locus, você deve possuir esse locus para Conjurar a Magia a partir de um pergaminho.</p>\n<hr />\n<p><em>Nota: Para criar um pergaminho ou uma varinha de uma magia específica, arraste a magia do compêndio ou do navegador de compêndios para o inventário de um ator de PJ, PdM ou espólio.</em></p>"
+          "description": "<p>@UUID[Compendium.pf2e.spells-srd.Item.SUKaxVZW2TlM8lu0]{Purificar Aflição}</p>\n<hr />\n<p>Conjurar uma Magia a partir de um pergaminho exige segurá-lo em uma mão e ativá-lo com a atividade Conjurar uma Magia, usando o número normal de ações daquela magia.</p>\n<p>A magia deve constar em sua lista de magias. Como você é quem está Conjurando a Magia, use seu modificador de ataque com magia e sua CD de magia. A magia também recebe o traço apropriado à sua tradição (arcana, divina, ocultista ou primal).</p>\n<p>Quaisquer custos físicos são fornecidos quando o pergaminho é criado, portanto, você não precisa fornecê-los ao conjurar a partir de um pergaminho. Se a magia exigir um locus, você deve possuir esse locus para Conjurar a Magia a partir de um pergaminho.</p>\n<hr />\n<p><em>Nota: Para criar um pergaminho ou uma varinha de uma magia específica, arraste a magia do compêndio ou do navegador de compêndios para o inventário de um ator de PJ, PdM ou espólio.</em></p>"
         },
         "strike-melee->Dagger": {
           "name": "Adaga"
@@ -4947,10 +4947,10 @@
       "speed": "movimento de tropa",
       "items": {
         "action->Troop Defenses": {
-          "description": "<Compendium>\n<p><strong>Limiares</strong> 60 (3 segmentos), 30 (2 segmentos)</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.TroopDefenses]</p>"
+          "description": "<p><strong>Limiares</strong> 60 (3 segmentos), 30 (2 segmentos)</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.TroopDefenses]</p>"
         },
         "action->Troop Movement": {
-          "description": "<Compendium>\n<p>Sempre que uma tropa se move, você move um de seus segmentos e os outros segmentos o seguem. Ao final do movimento, você pode agrupar os outros segmentos adjacentes àquele que moveu como achar melhor, desde que nenhum deles se mova além da distância percorrida pelo segmento movido. Se optar por não deslocar a tropa, você pode, em vez disso, reorganizar a posição de todos os segmentos, desde que um permaneça no lugar.</p>"
+          "description": "<p>Sempre que uma tropa se move, você move um de seus segmentos e os outros segmentos o seguem. Ao final do movimento, você pode agrupar os outros segmentos adjacentes àquele que moveu como achar melhor, desde que nenhum deles se mova além da distância percorrida pelo segmento movido. Se optar por não deslocar a tropa, você pode, em vez disso, reorganizar a posição de todos os segmentos, desde que um permaneça no lugar.</p>"
         },
         "action->Coordinated Strikes": {
           "name": "Golpes Coordenados",
@@ -4976,7 +4976,7 @@
       "senses": "sentido mágico arcano (impreciso) 18 metros (60 pés)",
       "items": {
         "weapon->Breaching Pike": {
-          "description": "<Compendium>\n<p>Forjadas com uma pesada cunha de metal eficaz para danificar escudos inimigos, piques de ruptura costumam ser usadas pela infantaria hobgoblin em conjunto com um escudo de corpo.</p>"
+          "description": "<p>Forjadas com uma pesada cunha de metal eficaz para danificar escudos inimigos, piques de ruptura costumam ser usadas pela infantaria hobgoblin em conjunto com um escudo de corpo.</p>"
         },
         "strike-melee->Breaching Pike": {
           "name": "Pique de Ruptura"
@@ -5489,7 +5489,7 @@
           "description": "<p>O juggernaut recebe uma Velocidade de voo de 4,5 metros (15 pés) até o final de seu turno atual. Se não estiver em solo firme quando perder sua Velocidade de voo, ele cai. Após o efeito terminar, o juggernaut não pode usar Propulsores de Salto novamente por 1 turno de combate.</p>"
         },
         "action->Trample": {
-          "description": "<Compendium>\n<p>Médio ou menor, punho blindado, @Check[reflex|dc:33|basic]</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.Trample]</p>"
+          "description": "<p>Médio ou menor, punho blindado, @Check[reflex|dc:33|basic]</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.Trample]</p>"
         },
         "lore->Engineering Lore": {
           "name": "Saber (Engenharia)"
@@ -5631,7 +5631,7 @@
           "description": "<p>Sempre que o cavaleiro fica @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{assustado}, ele reduz o valor dessa condição em 1.</p>"
         },
         "action->Shield Block": {
-          "description": "<Compendium>\n<p>O cavaleiro pode usar Bloqueio com Escudo em favor de um aliado adjacente, impedindo que esse aliado sofra dano em vez de si próprio.</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.ShieldBlock]</p>"
+          "description": "<p>O cavaleiro pode usar Bloqueio com Escudo em favor de um aliado adjacente, impedindo que esse aliado sofra dano em vez de si próprio.</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.ShieldBlock]</p>"
         },
         "action->Intimidating Strike": {
           "name": "Golpe Intimidante",
@@ -5754,7 +5754,7 @@
           "description": "<p>O ladrão saltador @UUID[Compendium.pf2e.actionspf2e.Item.d5I6018Mci2SWokk]{Pula} até 3 metros (10 pés) na vertical ou 9 metros (30 pés) na horizontal.</p>"
         },
         "action->Sneak Attack": {
-          "description": "<Compendium>\n<p>O ladrão saltador causa 1d6 de dano de precisão adicional a criaturas @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenidas}.</p>"
+          "description": "<p>O ladrão saltador causa 1d6 de dano de precisão adicional a criaturas @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenidas}.</p>"
         },
         "action->Stealthy Pad": {
           "name": "Passo Furtivo",
@@ -5838,10 +5838,10 @@
           "description": "<p>Esses soldados receberam treinamento intenso para manter sua posição em qualquer situação. Se algum efeito forçar a infantaria de linha a se mover, reduza a distância em 1,5 metro (5 pés). Sempre que seria afetada pela condição @UUID[Compendium.pf2e.conditionitems.Item.sDPxOjQ9kx2RZE8D]{fugindo}, a infantaria de linha fica @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{desacelerada 2} pela mesma duração.</p>"
         },
         "action->Troop Defenses": {
-          "description": "<Compendium>\n<p><strong>Limiares</strong> 64 (3 segmentos), 32 (2 segmentos)</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.TroopDefenses]</p>"
+          "description": "<p><strong>Limiares</strong> 64 (3 segmentos), 32 (2 segmentos)</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.TroopDefenses]</p>"
         },
         "action->Troop Movement": {
-          "description": "<Compendium>\n<p>Sempre que uma tropa se move, você move um de seus segmentos, e os demais o seguem. Ao final do movimento, você pode agrupar os outros segmentos adjacentes ao segmento movido como preferir, desde que nenhum deles se mova além da distância percorrida por ele. Se optar por não deslocar a tropa, você pode reorganizar a posição de todos os segmentos, desde que um deles permaneça no lugar.</p>"
+          "description": "<p>Sempre que uma tropa se move, você move um de seus segmentos, e os demais o seguem. Ao final do movimento, você pode agrupar os outros segmentos adjacentes ao segmento movido como preferir, desde que nenhum deles se mova além da distância percorrida por ele. Se optar por não deslocar a tropa, você pode reorganizar a posição de todos os segmentos, desde que um deles permaneça no lugar.</p>"
         },
         "action->Bolt Salvo": {
           "name": "Salva de Virotes",
@@ -6196,7 +6196,7 @@
           "description": "<p>O mestre dos disfarces remove seu disfarce com um gesto dramático. Todas as criaturas que anteriormente falharam em perceber o disfarce ficam @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Desprevenidas} contra o mestre dos disfarces até o final do turno.</p>"
         },
         "action->Sneak Attack": {
-          "description": "<Compendium>\n<p>O mestre dos disfarces causa 3d6 de dano de precisão adicional a criaturas @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Desprevenidas}.</p>"
+          "description": "<p>O mestre dos disfarces causa 3d6 de dano de precisão adicional a criaturas @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Desprevenidas}.</p>"
         },
         "lore->Underworld Lore": {
           "name": "Saber do Submundo"
@@ -6240,7 +6240,7 @@
           "description": "<p>Quando a mente mestra obtém um sucesso ao [[/act feint]]{Fintar}, o alvo fica @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Desprevenido} contra os ataques corpo a corpo dela até o final do próximo turno da mente mestra. Em um sucesso crítico, o alvo fica desprevenido contra todos os ataques corpo a corpo durante esse período, não apenas contra os da mente mestra.</p>"
         },
         "action->Sneak Attack": {
-          "description": "<Compendium>\n<p>A mente mestra causa 1d6 de dano de precisão adicional a criaturas @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Desprevenidas}.</p>"
+          "description": "<p>A mente mestra causa 1d6 de dano de precisão adicional a criaturas @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Desprevenidas}.</p>"
         },
         "lore->Underworld Lore": {
           "name": "Saber do Submundo"
@@ -6322,10 +6322,10 @@
       "speed": "movimento de tropa",
       "items": {
         "action->Troop Defenses": {
-          "description": "<Compendium>\n<p><strong>Limiares</strong> 120 (3 segmentos), 60 (2 segmentos)</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.TroopDefenses]</p>"
+          "description": "<p><strong>Limiares</strong> 120 (3 segmentos), 60 (2 segmentos)</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.TroopDefenses]</p>"
         },
         "action->Troop Movement": {
-          "description": "<Compendium>\n<p>Sempre que uma tropa se mover, você move um de seus segmentos e os demais o seguem. Ao final do movimento, você pode agrupar os outros segmentos adjacentes àquele que moveu como preferir, desde que nenhum deles se mova mais longe que o segmento movido. Se optar por não deslocar a tropa, você pode, em vez disso, reorganizar a posição de todos os segmentos, desde que um deles permaneça no lugar.</p>"
+          "description": "<p>Sempre que uma tropa se mover, você move um de seus segmentos e os demais o seguem. Ao final do movimento, você pode agrupar os outros segmentos adjacentes àquele que moveu como preferir, desde que nenhum deles se mova mais longe que o segmento movido. Se optar por não deslocar a tropa, você pode, em vez disso, reorganizar a posição de todos os segmentos, desde que um deles permaneça no lugar.</p>"
         },
         "action->Let 'em Have It!": {
           "name": "Acabem com Eles!",
@@ -6481,7 +6481,7 @@
           "name": "Pergaminho de Visão Falsa (5º Ranque)",
           "consumableSpellName": "Visão Falsa",
           "consumableSpellDescription": "<p>Você cria uma imagem falsa que engana qualquer tentativa de vidência na área. Magias de vidência verão, ouvirão, sentirão o cheiros e detectarão de outras formas o que você quiser dentro da área, em vez de o que está realmente nela. Você pode Sustentar esta Magia a cada turno de combate para alterar a ilusão como desejar, incluindo representar uma cena complexa. Se a magia de vidência for de um ranque mais alto do que visão falsa, o vidente pode fazer um teste de Percepção para desacreditar da ilusão, embora, mesmo que ele tenha sucesso, não conseguirá descobrir o que realmente está acontecendo na área.</p>",
-          "description": "<Compendium>\n<p>@UUID[Compendium.pf2e.spells-srd.Item.RCbLd7dfquHnuvrZ]{Visão Falsa}</p>\n<hr />\n<p>Conjurar uma Magia de um pergaminho requer segurar o pergaminho em uma mão e ativá-lo com a atividade Conjurar uma Magia usando a quantidade normal de ações para essa magia.</p>\n<p>A magia precisa estar em sua lista de magias. Como você está Conjurando a Magia, utilize seu modificador de ataque de magia e CD de magia. A magia também adquire o traço apropriado para sua tradição (arcano, divino, ocultista, primal).</p>\n<p>Quaisquer custos físicos são fornecidos na criação do pergaminho, você não precisa fornecê-los ao conjurar a magia de um pergaminho. Se a magia precisar de um locus, você deve possuir o locus para Conjurar a Magia do pergaminho.</p>\n<hr />\n<p><em>Nota: Para criar um pergaminho ou uma varinha de uma magia específica, arraste a magia do compêndio ou do navegador de compêndios para o inventário de um ator de PdJ, PdM ou espólio.</em></p>"
+          "description": "<p>@UUID[Compendium.pf2e.spells-srd.Item.RCbLd7dfquHnuvrZ]{Visão Falsa}</p>\n<hr />\n<p>Conjurar uma Magia de um pergaminho requer segurar o pergaminho em uma mão e ativá-lo com a atividade Conjurar uma Magia usando a quantidade normal de ações para essa magia.</p>\n<p>A magia precisa estar em sua lista de magias. Como você está Conjurando a Magia, utilize seu modificador de ataque de magia e CD de magia. A magia também adquire o traço apropriado para sua tradição (arcano, divino, ocultista, primal).</p>\n<p>Quaisquer custos físicos são fornecidos na criação do pergaminho, você não precisa fornecê-los ao conjurar a magia de um pergaminho. Se a magia precisar de um locus, você deve possuir o locus para Conjurar a Magia do pergaminho.</p>\n<hr />\n<p><em>Nota: Para criar um pergaminho ou uma varinha de uma magia específica, arraste a magia do compêndio ou do navegador de compêndios para o inventário de um ator de PdJ, PdM ou espólio.</em></p>"
         },
         "strike-melee->Dagger": {
           "name": "Adaga"
@@ -6708,7 +6708,7 @@
           "description": "<p><strong>Requerimentos</strong> O mosqueteiro está empunhando uma única arma de uma mão em uma das mãos e está com a outra mão livre</p>\n<hr />\n<p><strong>Efeito</strong> O mosqueteiro recebe +1 de bônus de circunstância na CA até o início de seu próximo turno. Aliados também recebem esse bônus enquanto estiverem adjacentes ao mosqueteiro. Se uma criatura puder se beneficiar da habilidade Um por Todos de mais de uma criatura, o bônus é +2 em vez de +1.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.CR2D12ZAhwmnbz15]{Efeito: Um por Todos}</p>"
         },
         "action->Sneak Attack": {
-          "description": "<Compendium>\n<p>O mosqueteiro causa 1d6 de dano de precisão adicional a criaturas @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenidas}.</p>"
+          "description": "<p>O mosqueteiro causa 1d6 de dano de precisão adicional a criaturas @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenidas}.</p>"
         }
       }
     },
@@ -6780,7 +6780,7 @@
         },
         "armor->Hooded Robe": {
           "name": "Manto com Capuz",
-          "description": "<Compendium>\n<p>Uma roupa de explorador é resistente o suficiente para ser reforçada para protegê-lo, embora não seja uma armadura. Ela pode assumir muitas formas, mas as mais comuns se parecem com vestimentas clericais, trajes de monge ou mantos de mago, pois membros dessas três classes costumam evitar o uso de armaduras.</p>"
+          "description": "<p>Uma roupa de explorador é resistente o suficiente para ser reforçada para protegê-lo, embora não seja uma armadura. Ela pode assumir muitas formas, mas as mais comuns se parecem com vestimentas clericais, trajes de monge ou mantos de mago, pois membros dessas três classes costumam evitar o uso de armaduras.</p>"
         },
         "strike-melee->Light Mace": {
           "name": "Maça Leve"
@@ -6842,7 +6842,7 @@
           "description": "<p><strong>Frequência</strong> Uma vez por turno de combate</p>\n<hr />\n<p><strong>Efeito</strong> O nobre usa [[/act feint]]{Fintar}. Em um sucesso, o nobre desfere um Golpe contra o alvo.</p>"
         },
         "action->Sneak Attack": {
-          "description": "<Compendium>\n<p>O nobre causa 1d6 de dano de precisão adicional a criaturas @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenidas}.</p>"
+          "description": "<p>O nobre causa 1d6 de dano de precisão adicional a criaturas @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenidas}.</p>"
         },
         "lore->Games Lore": {
           "name": "Saber de Jogos"
@@ -6972,7 +6972,7 @@
       "publicNotes": "<p>Guardas-caça vivem nos arredores da fortaleza, geralmente solitários, cuidando dos animais que capturaram. Todas as partes de um animal capturado podem ser úteis para produzir suprimentos ou para o comércio.</p>\n<hr />\n<p>Orcs seguem um código moral rigoroso que valoriza a bravura e as realizações, e expulsam aqueles que se recusam a segui-lo. Nas últimas gerações, os orcs têm tentado desfazer a ideia de que sua cultura se concentra apenas na guerra e na violência. Eles convidam outros povos e grupos de aventureiros para suas fortalezas, para que possam conhecer quem os orcs realmente são.</p>",
       "items": {
         "weapon->Bola": {
-          "description": "<Compendium>\n<p>Esta arma de arremesso consiste em pesos amarrados às pontas de cordas longas, que podem ser usados para golpear adversários ou emaranhar suas pernas.</p>"
+          "description": "<p>Esta arma de arremesso consiste em pesos amarrados às pontas de cordas longas, que podem ser usados para golpear adversários ou emaranhar suas pernas.</p>"
         },
         "strike-ranged->Bola": {
           "name": "Boleadeira"
@@ -7004,10 +7004,10 @@
       "speed": "movimento de tropa",
       "items": {
         "action->Troop Defenses": {
-          "description": "<Compendium>\n<p><strong>Limiares</strong> 80 (3 segmentos), 40 (2 segmentos)</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.TroopDefenses]</p>"
+          "description": "<p><strong>Limiares</strong> 80 (3 segmentos), 40 (2 segmentos)</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.TroopDefenses]</p>"
         },
         "action->Troop Movement": {
-          "description": "<Compendium>\n<p>Sempre que uma tropa se move, você move um de seus segmentos e os outros segmentos o seguem. Ao final do movimento, você pode agrupar os outros segmentos adjacentes ao que moveu como preferir, desde que nenhum deles se mova além da distância percorrida pelo segmento movido. Se optar por não deslocar a tropa, você pode, em vez disso, reorganizar a posição de todos os segmentos, desde que um deles permaneça no lugar.</p>"
+          "description": "<p>Sempre que uma tropa se move, você move um de seus segmentos e os outros segmentos o seguem. Ao final do movimento, você pode agrupar os outros segmentos adjacentes ao que moveu como preferir, desde que nenhum deles se mova além da distância percorrida pelo segmento movido. Se optar por não deslocar a tropa, você pode, em vez disso, reorganizar a posição de todos os segmentos, desde que um deles permaneça no lugar.</p>"
         },
         "action->Chant of Dominance": {
           "name": "Cântico de Dominação",
@@ -7247,10 +7247,10 @@
       "speed": "movimento de tropa",
       "items": {
         "action->Troop Defenses": {
-          "description": "<Compendium>\n<p><strong>Limiares</strong> 66 (3 segmentos), 33 (2 segmentos)</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.TroopDefenses]</p>"
+          "description": "<p><strong>Limiares</strong> 66 (3 segmentos), 33 (2 segmentos)</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.TroopDefenses]</p>"
         },
         "action->Troop Movement": {
-          "description": "<Compendium>\n<p>Sempre que uma tropa se move, você move um de seus segmentos e os outros o seguem. Ao final do movimento, você pode agrupar os outros segmentos adjacentes àquele que moveu como achar melhor, desde que nenhum deles se mova além da distância percorrida pelo segmento movido. Se optar por não deslocar a tropa, você pode, em vez disso, reorganizar a posição de todos os segmentos, desde que um deles permaneça no lugar.</p>"
+          "description": "<p>Sempre que uma tropa se move, você move um de seus segmentos e os outros o seguem. Ao final do movimento, você pode agrupar os outros segmentos adjacentes àquele que moveu como achar melhor, desde que nenhum deles se mova além da distância percorrida pelo segmento movido. Se optar por não deslocar a tropa, você pode, em vez disso, reorganizar a posição de todos os segmentos, desde que um deles permaneça no lugar.</p>"
         },
         "action->Hurl Javelins": {
           "name": "Arremessar Azagaias",
@@ -7549,7 +7549,7 @@
           "name": "Punho"
         },
         "action->Sneak Attack": {
-          "description": "<Compendium>\n<p>O prisioneiro causa 1d6 de dano de precisão adicional a criaturas @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenidas}.</p>"
+          "description": "<p>O prisioneiro causa 1d6 de dano de precisão adicional a criaturas @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenidas}.</p>"
         },
         "action->Surprise Attack": {
           "name": "Ataque Surpresa",
@@ -7889,7 +7889,7 @@
           "description": "<p>Quando o leshy de raízes jardineiro morre, uma explosão de energia primal irrompe de seu corpo, restaurando @Damage[1d4[healing,vitality]|shortLabel] Pontos de Vida de cada criatura planta em uma @Template[type:emanation|distance:30]{emanação de 9 metros (30 pés)}. Essa área imediatamente se enche de raízes e vinhas, tornando-se terreno difícil. Se o terreno não for um ambiente viável para essas plantas, elas murcham após 24 horas.</p>"
         },
         "action->Change Shape": {
-          "description": "<Compendium>\n<p>O leshy de raízes jardineiro se transforma em um vegetal de raiz Pequeno. Nos demais aspectos, esta habilidade usa os efeitos de @UUID[Compendium.pf2e.spells-srd.Item.dileJ0Yxqg76LMvu]{Uno com as Plantas}.</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.ChangeShape]</p>"
+          "description": "<p>O leshy de raízes jardineiro se transforma em um vegetal de raiz Pequeno. Nos demais aspectos, esta habilidade usa os efeitos de @UUID[Compendium.pf2e.spells-srd.Item.dileJ0Yxqg76LMvu]{Uno com as Plantas}.</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.ChangeShape]</p>"
         },
         "action->Root in Place": {
           "name": "Enraizar-se",
@@ -7926,7 +7926,7 @@
           "description": "<p><strong>Requerimentos</strong> O rufião tem uma mão livre</p>\n<hr />\n<p><strong>Efeito</strong> O rufião faz um Golpe corpo a corpo enquanto mantém uma mão livre. Se esse Golpe acertar, o rufião Atraca o alvo usando sua mão livre. A criatura permanece @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{agarrada} até o final do próximo turno do rufião ou até @UUID[Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9]{Escapar}, o que ocorrer primeiro.</p>"
         },
         "action->Sneak Attack": {
-          "description": "<Compendium>\n<p>O rufião causa 1d6 de dano de precisão adicional a criaturas @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenidas}.</p>"
+          "description": "<p>O rufião causa 1d6 de dano de precisão adicional a criaturas @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenidas}.</p>"
         }
       }
     },
@@ -7951,7 +7951,7 @@
           "description": "<p><strong>Requerimentos</strong> O nobre fugitivo está adjacente a pelo menos um inimigo</p>\n<hr />\n<p><strong>Efeito</strong> O nobre fugitivo adquire a condição @UUID[Compendium.pf2e.conditionitems.Item.sDPxOjQ9kx2RZE8D]{fugindo}, recebe +1,5 metro (5 pés) de bônus de estado na Velocidade e recebe +2 de bônus de circunstância na CA contra reações acionadas por seu movimento. O nobre Anda. Os efeitos duram até o final do turno atual do nobre.</p>"
         },
         "action->Sneak Attack": {
-          "description": "<Compendium>\n<p>O nobre fugitivo causa 1d6 de dano adicional a criaturas @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenidas}.</p>"
+          "description": "<p>O nobre fugitivo causa 1d6 de dano adicional a criaturas @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenidas}.</p>"
         },
         "lore->Genealogy Lore": {
           "name": "Saber de Genealogia"
@@ -7998,7 +7998,7 @@
           "name": "Reflexos +11 e CA 19 contra Armadilhas"
         },
         "action->Sneak Attack": {
-          "description": "<Compendium>\n<p>O sabotador causa 1d6 de dano de precisão adicional a criaturas @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenidas}.</p>"
+          "description": "<p>O sabotador causa 1d6 de dano de precisão adicional a criaturas @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenidas}.</p>"
         },
         "lore->Engineering Lore": {
           "name": "Saber de Engenharia"
@@ -8039,7 +8039,7 @@
         },
         "shield->Serving Platter": {
           "name": "Bandeja de Servir",
-          "description": "<Compendium>\n<p>Este escudo muito pequeno é um dos favoritos de duelistas e guerreiros ágeis com armaduras leves. Normalmente é feito de aço e preso ao seu antebraço. Você pode Erguer Escudo com seu broquel desde que esteja com essa mão livre ou segurando nela um objeto leve que não seja uma arma.</p>\n<table class=\"pf2e\">\n<thead>\n<tr>\n<th>Dureza</th>\n<th>PV</th>\n<th>LQ</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>3</td>\n<td>6</td>\n<td>3</td>\n</tr>\n</tbody>\n</table>"
+          "description": "<p>Este escudo muito pequeno é um dos favoritos de duelistas e guerreiros ágeis com armaduras leves. Normalmente é feito de aço e preso ao seu antebraço. Você pode Erguer Escudo com seu broquel desde que esteja com essa mão livre ou segurando nela um objeto leve que não seja uma arma.</p>\n<table class=\"pf2e\">\n<thead>\n<tr>\n<th>Dureza</th>\n<th>PV</th>\n<th>LQ</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>3</td>\n<td>6</td>\n<td>3</td>\n</tr>\n</tbody>\n</table>"
         },
         "equipment->Servant's Uniform": {
           "name": "Uniforme de Serviçal"
@@ -8405,7 +8405,7 @@
           "description": "<p><strong>Frequência</strong> uma vez por turno de combate</p>\n<hr />\n<p><strong>Efeito</strong> O espião saca uma arma e então faz um Golpe com ela. O alvo do Golpe está @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenido} contra o ataque.</p>"
         },
         "action->Sneak Attack": {
-          "description": "<Compendium>\n<p>O espião causa 2d6 de dano de precisão adicional a criaturas @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenidas}.</p>"
+          "description": "<p>O espião causa 2d6 de dano de precisão adicional a criaturas @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenidas}.</p>"
         },
         "lore->Local Court Lore": {
           "name": "Saber da Corte Local"
@@ -8471,7 +8471,7 @@
           "description": "<p><strong>Requerimentos</strong> O músico de rua está tocando seu instrumento</p>\n<hr />\n<p><strong>Efeito</strong> O músico de rua tenta um teste de @Check[type:performance|against:will|options:inflicts:fascinated,inflicts:off-guard] contra a CD de Vontade de um observador a até 9 metros (30 pés). Em um sucesso, o alvo fica @UUID[Compendium.pf2e.conditionitems.Item.AdPVz7rbaVSRxHFg]{fascinado} pelo músico de rua e @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenido} por 1 turno de combate.</p>"
         },
         "action->Sneak Attack": {
-          "description": "<Compendium>\n<p>O músico de rua causa 1d4 de dano de precisão adicional a criaturas @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenidas}. Esse dano aumenta para 1d6 contra criaturas desprevenidas devido à ação [[/act feint]] ou ao zumbido distrativo do músico de rua.</p>"
+          "description": "<p>O músico de rua causa 1d4 de dano de precisão adicional a criaturas @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenidas}. Esse dano aumenta para 1d6 contra criaturas desprevenidas devido à ação [[/act feint]] ou ao zumbido distrativo do músico de rua.</p>"
         }
       }
     },
@@ -8484,7 +8484,7 @@
         },
         "equipment->Chain (30 feet)": {
           "name": "Corrente (9 metros (30 pés))",
-          "description": "<Compendium>\n<p>9 metros (30 pés) de corrente.</p>"
+          "description": "<p>9 metros (30 pés) de corrente.</p>"
         },
         "strike-melee->Gauntlet": {
           "name": "Manopla"
@@ -8515,14 +8515,14 @@
       "items": {
         "weapon->Scalpel": {
           "name": "Bisturi",
-          "description": "<Compendium>\n<p>Uma navalha de guerra é uma versão exagerada da ferramenta dos barbeiros. É uma arma frágil, mas extremamente afiada, muito fácil de esconder em um bolso ou manga.</p>"
+          "description": "<p>Uma navalha de guerra é uma versão exagerada da ferramenta dos barbeiros. É uma arma frágil, mas extremamente afiada, muito fácil de esconder em um bolso ou manga.</p>"
         },
         "weapon->Bonesaw (Functions as a Temple Sword)": {
           "name": "Serra de Ossos (Funciona como uma Espada de Templo)"
         },
         "equipment->Healer's Tools": {
           "name": "Ferramentas de Curandeiro",
-          "description": "<Compendium>\n<p>Este conjunto de bandagens, ervas e ferramentas de sutura é necessário para testes de Medicina para Prestar Primeiros Socorros, Tratar Doença, Tratar Veneno ou Tratar Ferimentos.</p>"
+          "description": "<p>Este conjunto de bandagens, ervas e ferramentas de sutura é necessário para testes de Medicina para Prestar Primeiros Socorros, Tratar Doença, Tratar Veneno ou Tratar Ferimentos.</p>"
         },
         "strike-melee->Scalpel": {
           "name": "Bisturi"
@@ -8603,7 +8603,7 @@
         },
         "equipment->Collection of Expired Documents with Intact Seals": {
           "name": "Coleção de Documentos Vencidos com Selos Intactos",
-          "description": "<Compendium>\n<p>Documentos Vencidos com Selos Intactos</p>"
+          "description": "<p>Documentos Vencidos com Selos Intactos</p>"
         },
         "strike-melee->Dagger": {
           "name": "Adaga"
@@ -9343,14 +9343,14 @@
           "description": "<p>O leshy de erva-rolante mensageiro recebe +3 metros (+10 pés) de bônus de circunstância na Velocidade ao viajar no modo de exploração.</p>"
         },
         "action->Nimble Dodge": {
-          "description": "<Compendium>\n<p><strong>Acionamento</strong> O leshy de erva-rolante mensageiro é alvo de um ataque de um atacante que ele possa ver</p>\n<hr />\n<p><strong>Efeito</strong> O leshy recebe +2 de bônus de circunstância na CA contra o ataque acionador.</p>"
+          "description": "<p><strong>Acionamento</strong> O leshy de erva-rolante mensageiro é alvo de um ataque de um atacante que ele possa ver</p>\n<hr />\n<p><strong>Efeito</strong> O leshy recebe +2 de bônus de circunstância na CA contra o ataque acionador.</p>"
         },
         "action->Spiny Burst": {
           "name": "Explosão de Espinhos",
           "description": "<p>Quando o leshy de erva-rolante mensageiro morre, uma explosão de energia primal irrompe de seu corpo, restaurando @Damage[2d8[healing,vitality]|shortLabel] Pontos de Vida de cada criatura planta em uma @Template[type:emanation|distance:30]{emanação de 9 metros (30 pés)}. A área se enche imediatamente de sarças e cardos, tornando-se terreno difícil. Qualquer criatura que se mover pela área sofre @Damage[1[piercing]] de dano por quadrado percorrido. Se o terreno não for um ambiente adequado para essas plantas, elas murcham após 24 horas.</p>"
         },
         "action->Change Shape": {
-          "description": "<Compendium>\n<p>O leshy de erva-rolante mensageiro se transforma em uma erva-rolante Pequena. Nos demais aspectos, esta habilidade usa os efeitos de @UUID[Compendium.pf2e.spells-srd.Item.dileJ0Yxqg76LMvu]{Uno com as Plantas}. Além disso, quando o leshy usa sua habilidade Trocar Forma, ele mantém uma Velocidade de 3 metros (10 pés) para viajar no modo de exploração.</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.ChangeShape]</p>"
+          "description": "<p>O leshy de erva-rolante mensageiro se transforma em uma erva-rolante Pequena. Nos demais aspectos, esta habilidade usa os efeitos de @UUID[Compendium.pf2e.spells-srd.Item.dileJ0Yxqg76LMvu]{Uno com as Plantas}. Além disso, quando o leshy usa sua habilidade Trocar Forma, ele mantém uma Velocidade de 3 metros (10 pés) para viajar no modo de exploração.</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.ChangeShape]</p>"
         }
       }
     },
@@ -9450,7 +9450,7 @@
           "name": "Ratoeira"
         },
         "consumable->Arsenic": {
-          "description": "<Compendium>\n<p>Esta toxina é um composto de arsênico e outras substâncias. Não é possível reduzir sua condição enjoado enquanto estiver afetado.</p>\n<hr />\n<p><strong>Ativar</strong> <span class=\"action-glyph\">A</span> (manuseio)</p>\n<p><strong>Salvamento</strong> @Check[fortitude|dc:18]</p>\n<p><strong>Latência</strong> 10 minutos</p>\n<p><strong>Duração Máxima</strong> 5 minutos</p>\n<p><strong>Estágio 1</strong> @Damage[1d4[poison]] de dano e @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{enjoado 1} (1 minuto)</p>\n<p><strong>Estágio 2</strong> @Damage[1d6[poison]] de dano e @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{enjoado 2} (1 minuto)</p>\n<p><strong>Estágio 3</strong> @Damage[1d8[poison]] de dano e @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{enjoado 3} (1 minuto)</p>"
+          "description": "<p>Esta toxina é um composto de arsênico e outras substâncias. Não é possível reduzir sua condição enjoado enquanto estiver afetado.</p>\n<hr />\n<p><strong>Ativar</strong> <span class=\"action-glyph\">A</span> (manuseio)</p>\n<p><strong>Salvamento</strong> @Check[fortitude|dc:18]</p>\n<p><strong>Latência</strong> 10 minutos</p>\n<p><strong>Duração Máxima</strong> 5 minutos</p>\n<p><strong>Estágio 1</strong> @Damage[1d4[poison]] de dano e @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{enjoado 1} (1 minuto)</p>\n<p><strong>Estágio 2</strong> @Damage[1d6[poison]] de dano e @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{enjoado 2} (1 minuto)</p>\n<p><strong>Estágio 3</strong> @Damage[1d8[poison]] de dano e @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{enjoado 3} (1 minuto)</p>"
         },
         "strike-melee->Club": {
           "name": "Clava"
@@ -9466,7 +9466,7 @@
           "description": "<p>O caçador de pragas coloca uma ratoeira em um espaço adjacente. Qualquer criatura Pequena ou Média que entrar no espaço com a ratoeira a aciona e deve tentar um salvamento básico de @Check[reflex|dc:18|basic]. Em uma falha, a criatura sofre @Damage[1d4[bleed]] de dano (@Damage[2d4[bleed]] em uma falha crítica) e fica @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{imobilizada} e @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenida} por 1 turno de combate.</p>"
         },
         "action->Sneak Attack": {
-          "description": "<Compendium>\n<p>O caçador de pragas causa 1d6 de dano de precisão adicional a criaturas @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenidas}.</p>"
+          "description": "<p>O caçador de pragas causa 1d6 de dano de precisão adicional a criaturas @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenidas}.</p>"
         },
         "lore->Vermin Lore": {
           "name": "Saber de Pragas"
@@ -9520,7 +9520,7 @@
           "name": "Casco"
         },
         "action->Buck": {
-          "description": "<Compendium>\n<p>@Check[reflex|dc:21]</p>\n<p>@Localize[PF2E.NPC.Abilities.Glossary.Buck]</p>"
+          "description": "<p>@Check[reflex|dc:21]</p>\n<p>@Localize[PF2E.NPC.Abilities.Glossary.Buck]</p>"
         },
         "action->Gallop": {
           "name": "Galopar",
@@ -9652,7 +9652,7 @@
         },
         "equipment->Spellbook": {
           "name": "Grimório",
-          "description": "<Compendium>\n<p>Contém todas as magias preparadas, além de @UUID[Compendium.pf2e.spells-srd.Item.gPvtmKMRpg9I9D7H]{Prender à Terra}, @UUID[Compendium.pf2e.spells-srd.Item.0qaqksrGGDj74HXE]{Luz Reveladora}, @UUID[Compendium.pf2e.spells-srd.Item.o4lRVTwSxnOOn5vl]{Sono}, @UUID[Compendium.pf2e.spells-srd.Item.KcLVELhCUcKXxiKE]{Vento Favorável}.</p>\n<p>Um grimório contém o conhecimento escrito necessário para aprender e preparar várias magias, uma necessidade para magos (que normalmente recebem um gratuitamente) e um luxo útil para outros conjuradores que desejam aprender magias adicionais. Cada grimório pode conter até 100 magias. O Preço listado é para um grimório em branco.</p>"
+          "description": "<p>Contém todas as magias preparadas, além de @UUID[Compendium.pf2e.spells-srd.Item.gPvtmKMRpg9I9D7H]{Prender à Terra}, @UUID[Compendium.pf2e.spells-srd.Item.0qaqksrGGDj74HXE]{Luz Reveladora}, @UUID[Compendium.pf2e.spells-srd.Item.o4lRVTwSxnOOn5vl]{Sono}, @UUID[Compendium.pf2e.spells-srd.Item.KcLVELhCUcKXxiKE]{Vento Favorável}.</p>\n<p>Um grimório contém o conhecimento escrito necessário para aprender e preparar várias magias, uma necessidade para magos (que normalmente recebem um gratuitamente) e um luxo útil para outros conjuradores que desejam aprender magias adicionais. Cada grimório pode conter até 100 magias. O Preço listado é para um grimório em branco.</p>"
         },
         "strike-melee->Fist": {
           "name": "Punho"
@@ -9695,10 +9695,10 @@
           "description": "<p>A invisibilidade não pode tornar nada @UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{indetectado} ou @UUID[Compendium.pf2e.conditionitems.Item.9evPzg9E6muFcoSk]{despercebido} pelo esquadrão de guardamagos.</p>"
         },
         "action->Troop Defenses": {
-          "description": "<Compendium>\n<p><strong>Limiares</strong> 120 (3 segmentos), 60 (2 segmentos)</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.TroopDefenses]</p>"
+          "description": "<p><strong>Limiares</strong> 120 (3 segmentos), 60 (2 segmentos)</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.TroopDefenses]</p>"
         },
         "action->Troop Movement": {
-          "description": "<Compendium>\n<p>Sempre que uma tropa se mover, você move um de seus segmentos e os outros o seguem. Ao final do movimento, você pode agrupar os outros segmentos adjacentes ao que moveu como preferir, desde que nenhum deles se mova mais longe que o segmento movido. Se escolher não deslocar a tropa, você pode, em vez disso, reorganizar a posição de todos os segmentos, desde que um permaneça no lugar.</p>"
+          "description": "<p>Sempre que uma tropa se mover, você move um de seus segmentos e os outros o seguem. Ao final do movimento, você pode agrupar os outros segmentos adjacentes ao que moveu como preferir, desde que nenhum deles se mova mais longe que o segmento movido. Se escolher não deslocar a tropa, você pode, em vez disso, reorganizar a posição de todos os segmentos, desde que um permaneça no lugar.</p>"
         },
         "action->Bash Heads": {
           "name": "Esmurrar Cabeças",
@@ -9769,10 +9769,10 @@
       "speed": "passagem pela floresta, movimento de tropa",
       "items": {
         "action->Troop Defenses": {
-          "description": "<Compendium>\n<p><strong>Limiares</strong> 80 (3 segmentos), 40 (2 segmentos)</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.TroopDefenses]</p>"
+          "description": "<p><strong>Limiares</strong> 80 (3 segmentos), 40 (2 segmentos)</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.TroopDefenses]</p>"
         },
         "action->Troop Movement": {
-          "description": "<Compendium>\n<p>Sempre que uma tropa se mover, você move um de seus segmentos e os outros o seguem. Ao final do movimento, você pode agrupar os outros segmentos adjacentes ao que moveu como preferir, desde que nenhum deles se mova mais longe que o segmento movido. Se escolher não deslocar a tropa, você pode, em vez disso, reorganizar a posição de todos os segmentos, desde que um permaneça no lugar.</p>"
+          "description": "<p>Sempre que uma tropa se mover, você move um de seus segmentos e os outros o seguem. Ao final do movimento, você pode agrupar os outros segmentos adjacentes ao que moveu como preferir, desde que nenhum deles se mova mais longe que o segmento movido. Se escolher não deslocar a tropa, você pode, em vez disso, reorganizar a posição de todos os segmentos, desde que um permaneça no lugar.</p>"
         },
         "action->Among the Trees": {
           "name": "Entre as Árvores",

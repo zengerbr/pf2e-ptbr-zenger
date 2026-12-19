@@ -106,7 +106,7 @@
           "name": "Presa Longa"
         },
         "action->Ferocity": {
-          "description": "<Compendium>\n<p>Quando o javali é reduzido a 0 Pontos de Vida, ele pode usar sua reação para permanecer consciente com 1 Ponto de Vida, mas fica @UUID[Compendium.pf2e.conditionitems.Item.Yl48xTdMh3aeQYL2]{ferido 1} (ou aumenta seu valor de ferido em 1 se já tiver essa condição). Ele não pode usar esta habilidade enquanto estiver ferido 3.</p>"
+          "description": "<p>Quando o javali é reduzido a 0 Pontos de Vida, ele pode usar sua reação para permanecer consciente com 1 Ponto de Vida, mas fica @UUID[Compendium.pf2e.conditionitems.Item.Yl48xTdMh3aeQYL2]{ferido 1} (ou aumenta seu valor de ferido em 1 se já tiver essa condição). Ele não pode usar esta habilidade enquanto estiver ferido 3.</p>"
         },
         "action->Boar Charge": {
           "name": "Investida do Javali",
@@ -127,7 +127,7 @@
           "description": "<p>O tubarão de salmoura mergulha diretamente para baixo na água, nadando até 30 metros (100 pés) em uma linha reta vertical. Ele pode usar esta habilidade enquanto estiver mantendo uma criatura @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{agarrada}.</p>"
         },
         "action->Grab": {
-          "description": "<Compendium>\n<p>Quando o tubarão de salmoura obtém sucesso em seu Golpe de mandíbulas, ele pode usar esta ação imediatamente depois para tentar @UUID[Compendium.pf2e.actionspf2e.Item.PMbdMWc2QroouFGD]{Agarrar} o alvo. Este teste de Agarrar não sofre nem conta para a penalidade por ataques múltiplos do tubarão.</p>"
+          "description": "<p>Quando o tubarão de salmoura obtém sucesso em seu Golpe de mandíbulas, ele pode usar esta ação imediatamente depois para tentar @UUID[Compendium.pf2e.actionspf2e.Item.PMbdMWc2QroouFGD]{Agarrar} o alvo. Este teste de Agarrar não sofre nem conta para a penalidade por ataques múltiplos do tubarão.</p>"
         }
       }
     },
@@ -199,7 +199,7 @@
           "description": "<p>Quando um caligni dançarino morre, seu corpo se dissolve em um turbilhão de escuridão e luz. Todas as criaturas em uma @Template[emanation|distance:10]{emanação de 3 metros (10 pés)} devem obter sucesso em um salvamento de @Check[will|dc:17] ou sofrem –2 de penalidade de circunstância em todos os testes de ataque por 1 turno de combate.</p>"
         },
         "action->Sneak Attack": {
-          "description": "<Compendium>\n<p>O caligni dançarino causa 1d6 de dano adicional a criaturas @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenidas}.</p>"
+          "description": "<p>O caligni dançarino causa 1d6 de dano adicional a criaturas @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenidas}.</p>"
         }
       }
     },
@@ -223,7 +223,7 @@
         },
         "action->Sneak Attack": {
           "name": "Ataque Furtivo",
-          "description": "<Compendium>\n<p>O caligni caçador causa 1d6 de dano adicional a criaturas que estejam @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenidas}.</p>"
+          "description": "<p>O caligni caçador causa 1d6 de dano adicional a criaturas que estejam @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenidas}.</p>"
         },
         "action->Final Fate": {
           "name": "Destino Final",
@@ -260,7 +260,7 @@
         },
         "action->Sneak Attack": {
           "name": "Ataque Furtivo",
-          "description": "<Compendium>\n<p>O caligni espiador causa 1d6 de dano adicional a criaturas que estejam @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenidas}.</p>"
+          "description": "<p>O caligni espiador causa 1d6 de dano adicional a criaturas que estejam @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenidas}.</p>"
         }
       }
     },
@@ -329,7 +329,7 @@
           "description": "<p>Quando o doppelganger está transformado com Trocar Forma e outra criatura se move para um espaço adjacente a ele ou usa um Golpe ou outra ação hostil contra ele, o doppelganger pode usar sua reação para retornar à sua forma natural e fazer um Golpe contra essa criatura.</p>\n<p>Se a criatura não sabia que o doppelganger estava disfarçado, ela fica @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenida} contra esse Golpe.</p>"
         },
         "action->Change Shape": {
-          "description": "<Compendium>\n<p>O doppelganger assume a aparência específica de qualquer humanoide Pequeno ou Médio que tenha visto. Isso não altera a Velocidade de Andar do doppelganger nem seus bônus de ataque e dano com seus Golpes, mas pode alterar o tipo de dano causado por seus Golpes (normalmente para contundente).</p>"
+          "description": "<p>O doppelganger assume a aparência específica de qualquer humanoide Pequeno ou Médio que tenha visto. Isso não altera a Velocidade de Andar do doppelganger nem seus bônus de ataque e dano com seus Golpes, mas pode alterar o tipo de dano causado por seus Golpes (normalmente para contundente).</p>"
         },
         "action->Mind Reading": {
           "name": "Ler Mente",
@@ -351,13 +351,13 @@
         },
         "shield->Shield": {
           "name": "Escudo",
-          "description": "<Compendium>\n<p>Um escudo tem 20 Pontos de Vida. Se um escudo sofrer 10 de dano ou mais, ele fica @UUID[Compendium.pf2e.conditionitems.Item.6dNUvdb1dhToNDj3]{quebrado}. Um escudo quebrado não pode ser usado para @UUID[Compendium.pf2e.actionspf2e.Item.xjGwis0uaC2305pm]{Erguer Escudo} ou @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{Bloqueio com Escudo}, mas você ainda pode @UUID[Compendium.pf2e.actionspf2e.Item.bT3skovyLUtP22ME]{Repará-lo}. Se o escudo perder todos os 20 Pontos de Vida, ele é completamente destruído.</p>"
+          "description": "<p>Um escudo tem 20 Pontos de Vida. Se um escudo sofrer 10 de dano ou mais, ele fica @UUID[Compendium.pf2e.conditionitems.Item.6dNUvdb1dhToNDj3]{quebrado}. Um escudo quebrado não pode ser usado para @UUID[Compendium.pf2e.actionspf2e.Item.xjGwis0uaC2305pm]{Erguer Escudo} ou @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{Bloqueio com Escudo}, mas você ainda pode @UUID[Compendium.pf2e.actionspf2e.Item.bT3skovyLUtP22ME]{Repará-lo}. Se o escudo perder todos os 20 Pontos de Vida, ele é completamente destruído.</p>"
         },
         "armor->Chain Shirt": {
-          "description": "<Compendium>\n<p>Às vezes chamada de hauberk, é uma túnica longa feita com os mesmos anéis metálicos da cota de malha. No entanto, é muito mais leve que a cota de malha e protege apenas o tronco, os braços e a parte superior das pernas do usuário.</p>"
+          "description": "<p>Às vezes chamada de hauberk, é uma túnica longa feita com os mesmos anéis metálicos da cota de malha. No entanto, é muito mais leve que a cota de malha e protege apenas o tronco, os braços e a parte superior das pernas do usuário.</p>"
         },
         "equipment->Religious Symbol (Wooden)": {
-          "description": "<Compendium>\n<p>Este pedaço de madeira ou prata é ornamentado com uma imagem representando uma divindade. Alguns conjuradores divinos, como clérigos, podem usar um símbolo religioso de sua divindade como foco divino para usar certas habilidades e conjurar algumas magias. Um símbolo religioso deve ser segurado com uma mão para ser usado.</p>"
+          "description": "<p>Este pedaço de madeira ou prata é ornamentado com uma imagem representando uma divindade. Alguns conjuradores divinos, como clérigos, podem usar um símbolo religioso de sua divindade como foco divino para usar certas habilidades e conjurar algumas magias. Um símbolo religioso deve ser segurado com uma mão para ser usado.</p>"
         },
         "strike-melee->Rapier": {
           "name": "Rapieira"
@@ -366,10 +366,10 @@
           "name": "Besta de Mão"
         },
         "action->Light Blindness": {
-          "description": "<Compendium>\n<p>Ao ser exposta à luz forte pela primeira vez, a drow @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{não consegue enxergar} até o final do próximo turno dela. Todos os quadrados são terreno difícil para ela, e ela sofre –4 de penalidade de estado em Percepção. Se tentar atacar uma criatura, o ataque falha a menos que ela obtenha sucesso em um @Check[flat|dc:11]. A luz não a cega novamente por 1 hora.</p>"
+          "description": "<p>Ao ser exposta à luz forte pela primeira vez, a drow @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{não consegue enxergar} até o final do próximo turno dela. Todos os quadrados são terreno difícil para ela, e ela sofre –4 de penalidade de estado em Percepção. Se tentar atacar uma criatura, o ataque falha a menos que ela obtenha sucesso em um @Check[flat|dc:11]. A luz não a cega novamente por 1 hora.</p>"
         },
         "action->Shield Block": {
-          "description": "<Compendium>\n<p>Se tiver usado @UUID[Compendium.pf2e.actionspf2e.Item.xjGwis0uaC2305pm]{Erguer Escudo} desde seu último turno, a sacerdotisa pode gastar sua reação para bloquear um Golpe. Reduza o dano do Golpe em 5, mas então ela e o escudo sofrem o dano restante, o que pode deixar o escudo @UUID[Compendium.pf2e.conditionitems.Item.6dNUvdb1dhToNDj3]{quebrado} ou destruí-lo.</p>"
+          "description": "<p>Se tiver usado @UUID[Compendium.pf2e.actionspf2e.Item.xjGwis0uaC2305pm]{Erguer Escudo} desde seu último turno, a sacerdotisa pode gastar sua reação para bloquear um Golpe. Reduza o dano do Golpe em 5, mas então ela e o escudo sofrem o dano restante, o que pode deixar o escudo @UUID[Compendium.pf2e.conditionitems.Item.6dNUvdb1dhToNDj3]{quebrado} ou destruí-lo.</p>"
         }
       }
     },
@@ -385,14 +385,14 @@
           "name": "Besta de Mão"
         },
         "action->Light Blindness": {
-          "description": "<Compendium>\n<p>Ao ser exposto à luz forte pela primeira vez, o drow @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{não consegue enxergar} até o final do próximo turno dele. Todos os quadrados são terreno difícil para ele, e ele sofre –4 de penalidade de estado em Percepção. Se tentar atacar uma criatura, o ataque falha a menos que ele obtenha sucesso em um @Check[flat|dc:11]. A luz não o cega novamente por 1 hora.</p>"
+          "description": "<p>Ao ser exposto à luz forte pela primeira vez, o drow @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{não consegue enxergar} até o final do próximo turno dele. Todos os quadrados são terreno difícil para ele, e ele sofre –4 de penalidade de estado em Percepção. Se tentar atacar uma criatura, o ataque falha a menos que ele obtenha sucesso em um @Check[flat|dc:11]. A luz não o cega novamente por 1 hora.</p>"
         },
         "action->Quick Draw": {
           "name": "Saque Rápido",
           "description": "<p>O drow ladino saca uma arma usando a ação Interagir e então faz um Golpe com essa arma.</p>"
         },
         "action->Sneak Attack": {
-          "description": "<Compendium>\n<p>O drow furtivo causa 1d6 de dano adicional a criaturas que estejam @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenidas}.</p>"
+          "description": "<p>O drow furtivo causa 1d6 de dano adicional a criaturas que estejam @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenidas}.</p>"
         }
       }
     },
@@ -411,7 +411,7 @@
           "name": "Besta de Mão"
         },
         "action->Light Blindness": {
-          "description": "<Compendium>\n<p>Ao ser exposto à luz forte pela primeira vez, o drow @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{não consegue enxergar} até o final do próximo turno dele. Todos os quadrados são terreno difícil para ele, e ele sofre –4 de penalidade de estado em Percepção. Se tentar atacar uma criatura, o ataque falha a menos que ele obtenha sucesso em um @Check[flat|dc:11]. A luz não o cega novamente por 1 hora.</p>"
+          "description": "<p>Ao ser exposto à luz forte pela primeira vez, o drow @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{não consegue enxergar} até o final do próximo turno dele. Todos os quadrados são terreno difícil para ele, e ele sofre –4 de penalidade de estado em Percepção. Se tentar atacar uma criatura, o ataque falha a menos que ele obtenha sucesso em um @Check[flat|dc:11]. A luz não o cega novamente por 1 hora.</p>"
         },
         "action->Quick Draw": {
           "name": "Saque Rápido",
@@ -496,14 +496,14 @@
         },
         "action->Regeneration 20 (Deactivated by Electricity or Fire)": {
           "name": "Regeneração 20 (Desativada por Eletricidade ou Fogo)",
-          "description": "<Compendium>\n<p>O troll recupera 20 Pontos de Vida no início do turno dele, a menos que tenha sofrido dano de eletricidade ou fogo desde seu último turno. O troll não pode morrer a menos que sua regeneração esteja desativada quando ele for reduzido a 0 PV.</p>"
+          "description": "<p>O troll recupera 20 Pontos de Vida no início do turno dele, a menos que tenha sofrido dano de eletricidade ou fogo desde seu último turno. O troll não pode morrer a menos que sua regeneração esteja desativada quando ele for reduzido a 0 PV.</p>"
         },
         "action->Easily Misled": {
           "name": "Facilmente Enganado",
           "description": "<p>O troll da floresta sofre –4 de penalidade de circunstância na CD de Percepção contra testes de Dissimulação.</p>"
         },
         "action->Rend": {
-          "description": "<Compendium>\n<p>Se o troll obtiver sucesso em dois Golpes de garra contra a mesma criatura no mesmo turno, ele pode usar esta habilidade para causar automaticamente o dano de um Golpe de garra a essa criatura.</p>"
+          "description": "<p>Se o troll obtiver sucesso em dois Golpes de garra contra a mesma criatura no mesmo turno, ele pode usar esta habilidade para causar automaticamente o dano de um Golpe de garra a essa criatura.</p>"
         }
       }
     },
@@ -538,7 +538,7 @@
         },
         "action->Site Bound": {
           "name": "Ligado ao Lugar",
-          "description": "<Compendium>\n<p>Um fantasma não pode se afastar mais de 36 metros (120 pés) do local onde foi morto ou do lugar que assombra. Alguns estão ligados a itens ou criaturas que lhes eram especiais, em vez de a um local.</p>"
+          "description": "<p>Um fantasma não pode se afastar mais de 36 metros (120 pés) do local onde foi morto ou do lugar que assombra. Alguns estão ligados a itens ou criaturas que lhes eram especiais, em vez de a um local.</p>"
         },
         "action->Incorporeal": {
           "name": "Incorpóreo",
@@ -546,11 +546,11 @@
         },
         "action->Rejuvenation": {
           "name": "Rejuvenescimento",
-          "description": "<Compendium>\n<p>Reparar a injustiça que levou à morte do fantasma permite que ele siga para o além. Caso contrário, quando destruído, o fantasma se refaz após [[/gmr 2d4 #days]]{2d4 dias} no local ao qual está ligado, com todos os seus Pontos de Vida recuperados.</p>"
+          "description": "<p>Reparar a injustiça que levou à morte do fantasma permite que ele siga para o além. Caso contrário, quando destruído, o fantasma se refaz após [[/gmr 2d4 #days]]{2d4 dias} no local ao qual está ligado, com todos os seus Pontos de Vida recuperados.</p>"
         },
         "action->Frightful Moan": {
           "name": "Gemido Aterrador",
-          "description": "<Compendium>\n<p>Cada criatura viva em uma @Template[emanation|distance:30]{emanação de 9 metros (30 pés)} que ouvir o fantasma deve tentar um salvamento de @Check[will|dc:21|options:area-effect,inflicts:frightened]. Em uma falha, a criatura fica @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{assustada 2} (ou @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{assustada 3} em uma falha crítica).</p>\n<p>Em um sucesso, a criatura não pode ser afetada pelo Gemido Aterrador desse fantasma por 1 minuto.</p>"
+          "description": "<p>Cada criatura viva em uma @Template[emanation|distance:30]{emanação de 9 metros (30 pés)} que ouvir o fantasma deve tentar um salvamento de @Check[will|dc:21|options:area-effect,inflicts:frightened]. Em uma falha, a criatura fica @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{assustada 2} (ou @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{assustada 3} em uma falha crítica).</p>\n<p>Em um sucesso, a criatura não pode ser afetada pelo Gemido Aterrador desse fantasma por 1 minuto.</p>"
         }
       }
     },
@@ -571,7 +571,7 @@
         },
         "action->Consume Flesh": {
           "name": "Consumir Carne",
-          "description": "<Compendium>\n<p>O carniçal devora um pedaço de uma criatura que morreu na última hora e recupera @Damage[1d6[healing]] Pontos de Vida.</p>\n<p>O carniçal pode recuperar Pontos de Vida de um mesmo corpo apenas uma vez.</p>"
+          "description": "<p>O carniçal devora um pedaço de uma criatura que morreu na última hora e recupera @Damage[1d6[healing]] Pontos de Vida.</p>\n<p>O carniçal pode recuperar Pontos de Vida de um mesmo corpo apenas uma vez.</p>"
         },
         "action->Sneak Attack": {
           "name": "Ataque Furtivo",
@@ -602,7 +602,7 @@
           "description": "<p>Se a formiga gigante tiver uma criatura @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{agarrada} ou @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{restringida} com seus maxilares, ela pode gastar esta ação para Andar até sua Velocidade, carregando a criatura consigo. Ao final de Andar, coloque a criatura em qualquer quadrado desocupado adjacente à formiga gigante.</p>"
         },
         "action->Grab": {
-          "description": "<Compendium>\n<p>Quando a formiga obtiver sucesso em seu Golpe de maxilares, ela pode usar esta ação imediatamente depois para tentar [[/act grapple]] o alvo. Este Agarrar não sofre nem conta para a penalidade por ataques múltiplos da formiga.</p>"
+          "description": "<p>Quando a formiga obtiver sucesso em seu Golpe de maxilares, ela pode usar esta ação imediatamente depois para tentar [[/act grapple]] o alvo. Este Agarrar não sofre nem conta para a penalidade por ataques múltiplos da formiga.</p>"
         }
       }
     },
@@ -687,7 +687,7 @@
         },
         "action->Coiled Opportunity": {
           "name": "Oportunidade Enrolada",
-          "description": "<Compendium>\n<p>Se a víbora gigante estiver enrolada e uma criatura entrar em um quadrado adjacente a ela ou passar por ele, a víbora gigante pode usar sua reação para fazer um Golpe de presas contra essa criatura.</p>"
+          "description": "<p>Se a víbora gigante estiver enrolada e uma criatura entrar em um quadrado adjacente a ela ou passar por ele, a víbora gigante pode usar sua reação para fazer um Golpe de presas contra essa criatura.</p>"
         },
         "action->Coil": {
           "name": "Enrolar",
@@ -861,7 +861,7 @@
           "selfEffect": "Efeito: Erguer Escudo"
         },
         "action->Shield Block": {
-          "description": "<Compendium>\n<p>Se tiver @UUID[Compendium.pf2e.actionspf2e.Item.xjGwis0uaC2305pm]{Erguido o Escudo} desde seu último turno, o hobgoblin pode gastar sua reação para bloquear um Golpe. Reduza o dano em 5, mas tanto o hobgoblin quanto o escudo sofrem o dano restante, o que pode quebrar ou destruir o escudo.</p>"
+          "description": "<p>Se tiver @UUID[Compendium.pf2e.actionspf2e.Item.xjGwis0uaC2305pm]{Erguido o Escudo} desde seu último turno, o hobgoblin pode gastar sua reação para bloquear um Golpe. Reduza o dano em 5, mas tanto o hobgoblin quanto o escudo sofrem o dano restante, o que pode quebrar ou destruir o escudo.</p>"
         }
       }
     },
@@ -919,7 +919,7 @@
           "name": "Cajado"
         },
         "action->Sneak Attack": {
-          "description": "<Compendium>\n<p>Zolgran causa 1d6 de dano adicional a criaturas com a condição @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenido}.</p>"
+          "description": "<p>Zolgran causa 1d6 de dano adicional a criaturas com a condição @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenido}.</p>"
         },
         "lore->Dragon Lore": {
           "name": "Saber de Dragões"
@@ -1057,7 +1057,7 @@
           "description": "<p>Se estiver adjacente a pelo menos um inimigo, o kobold Anda até 9 metros (30 pés) e recebe +2 de bônus de circunstância na CA contra reações acionadas por esse movimento. O kobold deve encerrar esse movimento em um espaço que não esteja adjacente a nenhum inimigo.</p>"
         },
         "action->Sneak Attack": {
-          "description": "<Compendium>\n<p>O kobold batedor causa 1d6 de dano adicional a criaturas com a condição @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenido}.</p>"
+          "description": "<p>O kobold batedor causa 1d6 de dano adicional a criaturas com a condição @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenido}.</p>"
         }
       }
     },
@@ -1068,7 +1068,7 @@
       "items": {
         "consumable->Spike Trap": {
           "name": "Armadilha de Espinhos",
-          "description": "<Compendium>\n<p>Esta arapuca básica consiste em espinhos escondidos que usam o impulso de uma criatura para lacerá-la ou até mesmo empalá-la quando ela entra no quadrado da arapuca, causando 2d8 de dano perfurante. A criatura deve tentar um salvamento @Check[reflex|dc:17|basic].</p>"
+          "description": "<p>Esta arapuca básica consiste em espinhos escondidos que usam o impulso de uma criatura para lacerá-la ou até mesmo empalá-la quando ela entra no quadrado da arapuca, causando 2d8 de dano perfurante. A criatura deve tentar um salvamento @Check[reflex|dc:17|basic].</p>"
         },
         "strike-melee->Shortsword": {
           "name": "Espada Curta"
@@ -1085,7 +1085,7 @@
           "description": "<p>Se estiver adjacente a pelo menos um inimigo, o kobold Anda até 9 metros (30 pés) e recebe +2 de bônus de circunstância na CA contra reações acionadas por esse movimento. O kobold deve encerrar esse movimento em um espaço que não esteja adjacente a nenhum inimigo.</p>"
         },
         "action->Sneak Attack": {
-          "description": "<Compendium>\n<p>O kobold mestre de armadilhas causa 1d6 de dano adicional a criaturas com a condição @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenido}.</p>"
+          "description": "<p>O kobold mestre de armadilhas causa 1d6 de dano adicional a criaturas com a condição @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenido}.</p>"
         }
       }
     },
@@ -1110,7 +1110,7 @@
           "description": "<p>Se estiver adjacente a pelo menos um inimigo, o kobold Anda até 9 metros (30 pés) e recebe +2 de bônus de circunstância na CA contra reações acionadas por esse movimento. O kobold deve encerrar esse movimento em um espaço que não esteja adjacente a nenhum inimigo.</p>"
         },
         "action->Sneak Attack": {
-          "description": "<Compendium>\n<p>O kobold combatente causa 1d4 de dano adicional a criaturas com a condição @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenido}.</p>"
+          "description": "<p>O kobold combatente causa 1d4 de dano adicional a criaturas com a condição @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenido}.</p>"
         }
       }
     },
@@ -1139,10 +1139,10 @@
           "description": "<p>O leopardo Anda e faz um Golpe ao final desse movimento. Se o leopardo usou [[/act hide]] com sucesso antes desta ação, o alvo fica @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenido} contra esse Golpe.</p>"
         },
         "action->Sneak Attack": {
-          "description": "<Compendium>\n<p>O leopardo causa 1d4 de dano adicional a criaturas que estejam @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenidas}.</p>"
+          "description": "<p>O leopardo causa 1d4 de dano adicional a criaturas que estejam @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{desprevenidas}.</p>"
         },
         "action->Grab": {
-          "description": "<Compendium>\n<p>Quando obtém sucesso em seu Golpe de mandíbulas, o leopardo pode usar esta ação imediatamente depois para tentar [[/act grapple]] o alvo. Esse Agarrar não sofre nem conta para a penalidade por ataques múltiplos do leopardo.</p>"
+          "description": "<p>Quando obtém sucesso em seu Golpe de mandíbulas, o leopardo pode usar esta ação imediatamente depois para tentar [[/act grapple]] o alvo. Esse Agarrar não sofre nem conta para a penalidade por ataques múltiplos do leopardo.</p>"
         }
       }
     },
@@ -1286,7 +1286,7 @@
           "name": "Azagaia"
         },
         "action->Ferocity": {
-          "description": "<Compendium>\n<p>Quando é reduzido a 0 Pontos de Vida, o orc pode usar sua reação para permanecer consciente com 1 Ponto de Vida, mas fica @UUID[Compendium.pf2e.conditionitems.Item.Yl48xTdMh3aeQYL2]{ferido 1} (ou aumenta seu valor de ferido em 1 se já tiver essa condição). O orc não pode usar esta habilidade se estiver ferido 3.</p>"
+          "description": "<p>Quando é reduzido a 0 Pontos de Vida, o orc pode usar sua reação para permanecer consciente com 1 Ponto de Vida, mas fica @UUID[Compendium.pf2e.conditionitems.Item.Yl48xTdMh3aeQYL2]{ferido 1} (ou aumenta seu valor de ferido em 1 se já tiver essa condição). O orc não pode usar esta habilidade se estiver ferido 3.</p>"
         },
         "action->Battle Cry": {
           "name": "Brado de Batalha",
@@ -1309,7 +1309,7 @@
           "name": "Azagaia"
         },
         "action->Ferocity": {
-          "description": "<Compendium>\n<p>Quando é reduzido a 0 Pontos de Vida, o orc pode usar sua reação para permanecer consciente com 1 Ponto de Vida, mas fica @UUID[Compendium.pf2e.conditionitems.Item.Yl48xTdMh3aeQYL2]{ferido 1} (ou aumenta seu valor de ferido em 1 se já tiver essa condição). O orc não pode usar esta habilidade se estiver ferido 3.</p>"
+          "description": "<p>Quando é reduzido a 0 Pontos de Vida, o orc pode usar sua reação para permanecer consciente com 1 Ponto de Vida, mas fica @UUID[Compendium.pf2e.conditionitems.Item.Yl48xTdMh3aeQYL2]{ferido 1} (ou aumenta seu valor de ferido em 1 se já tiver essa condição). O orc não pode usar esta habilidade se estiver ferido 3.</p>"
         }
       }
     },
@@ -1331,7 +1331,7 @@
           "name": "Azagaia"
         },
         "action->Ferocity": {
-          "description": "<Compendium>\n<p>Quando é reduzido a 0 Pontos de Vida, o orc pode usar sua reação para permanecer consciente com 1 Ponto de Vida, mas fica @UUID[Compendium.pf2e.conditionitems.Item.Yl48xTdMh3aeQYL2]{ferido 1} (ou aumenta seu valor de ferido em 1 se já tiver essa condição). O orc não pode usar esta habilidade se estiver ferido 3.</p>"
+          "description": "<p>Quando é reduzido a 0 Pontos de Vida, o orc pode usar sua reação para permanecer consciente com 1 Ponto de Vida, mas fica @UUID[Compendium.pf2e.conditionitems.Item.Yl48xTdMh3aeQYL2]{ferido 1} (ou aumenta seu valor de ferido em 1 se já tiver essa condição). O orc não pode usar esta habilidade se estiver ferido 3.</p>"
         }
       }
     },
@@ -1355,7 +1355,7 @@
           "description": "<p>O urso-coruja usa Guincho Coagulador de Sangue e Anda duas vezes. Todas as criaturas a até @Template[emanation|distance:80]{24 metros (80 pés)} do urso-coruja em qualquer momento desse movimento são submetidas aos efeitos de Guincho Coagulador de Sangue.</p>"
         },
         "action->Grab": {
-          "description": "<Compendium>\n<p>Quando obtém sucesso em seu Golpe de garra, o urso-coruja pode usar esta ação imediatamente depois para deixar o alvo automaticamente @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{agarrado} até o final do próximo turno do urso-coruja.</p>"
+          "description": "<p>Quando obtém sucesso em seu Golpe de garra, o urso-coruja pode usar esta ação imediatamente depois para deixar o alvo automaticamente @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{agarrado} até o final do próximo turno do urso-coruja.</p>"
         }
       }
     },
@@ -1630,7 +1630,7 @@
       "tokenName": "Gigante Esquelético",
       "items": {
         "armor->Half Plate": {
-          "description": "<Compendium>\n<p>A meia armadura consiste das placas da parte superior do corpo utilizadas na armadura completa, com proteção de placa de aço mais leve ou mais esparsa para os braços e pernas. Isso fornece parte da proteção das armaduras de placas, ao mesmo tempo que permite maior flexibilidade e rapidez. Um conjunto desta armadura vem com uma armadura acolchoada por baixo e um par de manoplas.</p>"
+          "description": "<p>A meia armadura consiste das placas da parte superior do corpo utilizadas na armadura completa, com proteção de placa de aço mais leve ou mais esparsa para os braços e pernas. Isso fornece parte da proteção das armaduras de placas, ao mesmo tempo que permite maior flexibilidade e rapidez. Um conjunto desta armadura vem com uma armadura acolchoada por baixo e um par de manoplas.</p>"
         },
         "strike-melee->Greataxe": {
           "name": "Machado Longo"
@@ -1699,7 +1699,7 @@
           "description": "<p>O cão céspede escava através de qualquer matéria terrosa, incluindo rocha. Ele se move até 6 metros (20 pés), sem deixar túneis ou sinais de sua passagem.</p>"
         },
         "action->Knockdown": {
-          "description": "<Compendium>\n<p>Quando o cão céspede obtém sucesso em seu Golpe de mandíbulas, ele pode usar esta ação imediatamente depois para tentar @UUID[Compendium.pf2e.actionspf2e.Item.ge56Lu1xXVFYUnLP]{Derrubar} o alvo. Esse Derrubar não sofre a penalidade por ataques múltiplos do cão céspede nem conta para ela.</p>"
+          "description": "<p>Quando o cão céspede obtém sucesso em seu Golpe de mandíbulas, ele pode usar esta ação imediatamente depois para tentar @UUID[Compendium.pf2e.actionspf2e.Item.ge56Lu1xXVFYUnLP]{Derrubar} o alvo. Esse Derrubar não sofre a penalidade por ataques múltiplos do cão céspede nem conta para ela.</p>"
         }
       }
     },
@@ -1876,7 +1876,7 @@
           "description": "<p>Se o warg tiver uma criatura @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{agarrada}, ele pode gastar uma ação para dilacerá-la com os dentes. A criatura sofre @Damage[1d6[slashing]] de dano e pode tentar um salvamento de @Check[fortitude|dc:18|basic].</p>"
         },
         "action->Grab": {
-          "description": "<Compendium>\n<p>Quando o warg obtém sucesso em seu Golpe de mandíbulas, ele pode usar esta ação imediatamente depois para tentar [[/act grapple]] o alvo. Esse Agarrar não sofre a penalidade por ataques múltiplos do warg nem conta para ela.</p>"
+          "description": "<p>Quando o warg obtém sucesso em seu Golpe de mandíbulas, ele pode usar esta ação imediatamente depois para tentar [[/act grapple]] o alvo. Esse Agarrar não sofre a penalidade por ataques múltiplos do warg nem conta para ela.</p>"
         }
       }
     },
@@ -1968,7 +1968,7 @@
           "description": "<p>O Golpe de mandíbulas do lobo causa 1d4 de dano adicional a criaturas ao alcance de dois aliados do lobo.</p>"
         },
         "action->Knockdown": {
-          "description": "<Compendium>\n<p>Quando o lobo obtém sucesso em seu Golpe de mandíbulas, ele pode usar esta ação imediatamente depois para tentar [[/act trip]] o alvo. Esta tentativa de Derrubar não sofre nem conta para a penalidade por ataques múltiplos do lobo.</p>"
+          "description": "<p>Quando o lobo obtém sucesso em seu Golpe de mandíbulas, ele pode usar esta ação imediatamente depois para tentar [[/act trip]] o alvo. Esta tentativa de Derrubar não sofre nem conta para a penalidade por ataques múltiplos do lobo.</p>"
         }
       }
     },
@@ -2053,7 +2053,7 @@
           "description": "<p>Um zumbi possui apenas 2 ações em seu turno e não pode usar reações.</p>"
         },
         "action->Grab": {
-          "description": "<Compendium>\n<p>Quando o zumbi obtém sucesso em seu Golpe de punho, ele pode usar esta ação imediatamente depois para tentar [[/act grapple]] o alvo. Esta tentativa de Agarrar não sofre nem conta para a penalidade por ataques múltiplos do zumbi.</p>"
+          "description": "<p>Quando o zumbi obtém sucesso em seu Golpe de punho, ele pode usar esta ação imediatamente depois para tentar [[/act grapple]] o alvo. Esta tentativa de Agarrar não sofre nem conta para a penalidade por ataques múltiplos do zumbi.</p>"
         }
       }
     }
